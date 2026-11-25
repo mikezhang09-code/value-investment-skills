@@ -44,7 +44,11 @@ input.json example (millions, except price and per-share values):
     "reconciling_items": ""         # required if the computed total misses issuer_liquidity by >5%
   },
   "diluted_shares": 277,           # reconciled total from Step 2.5
-  "price": 306.96,                 # must have passed P1-P5
+  "price": 306.96,                 # must have passed P1-P5; the validated price, on its quoted basis
+  "ads_ratio": null,               # depositary listings: ordinary shares per ADS when the price is an ADS price.
+                                   #   Values are per ORDINARY share (diluted_shares is the ordinary count); the price
+                                   #   is divided by the ratio before any comparison, and per-ADS values are printed.
+                                   #   Required (and checked) when the validated inputs file has price.basis 'ads'.
   "currency": "USD",               # currency the cash flows are earned in; sets the base rate
   "risk": {"op_profit_declines": 1, "operating_loss_year": false, "moat": "narrow",
            "net_debt_ebitda": 0.0, "cyclical": false, "industry_beta": 1.28, "window": "FY22-FY26"},
@@ -215,12 +219,15 @@ def check_validation(cfg, cfg_path, reading=None):
         sys.exit(f"STOP: inputs file behind the validation is not readable ({e}).")
     if digest != v.get("inputs_sha256"):
         sys.exit("STOP: the inputs file changed after it was validated. Re-run validate_inputs.py.")
+    with open(ipath, encoding="utf-8") as fh:
+        inp = json.load(fh)
+    ads_ratio = (inp.get("meta") or {}).get("ads_ratio") if (inp.get("price") or {}).get("basis") == "ads" else None
     gate = {"status": status, "file": os.path.basename(vpath), "inputs_sha256": digest[:12],
             "measured_roic": (v.get("derived") or {}).get("roic"),
             "owner_earnings_alternative": (v.get("derived") or {}).get("owner_earnings_alternative"),
             "cyclical": (v.get("derived") or {}).get("cyclical"),
             "consequences": v.get("consequences", {}), "gaps": v.get("gaps", []), "conflicts": v.get("conflicts", []),
-            "not_validated": []}
+            "ads_ratio": ads_ratio, "not_validated": []}
     if status == "UNRESOLVED":
         if not reading:
             sys.exit("STOP: the data is UNRESOLVED — a number that drives value disagrees with its cross-check:\n  "
@@ -267,7 +274,8 @@ def main(path, illustrative=False, reading=None):
     if sh <= 0 or price <= 0:
         sys.exit("STOP: diluted_shares and price must be positive.")
     if illustrative:
-        gate = {"status": "UNVALIDATED", "note": "illustrative run — figures may not be published"}
+        gate = {"status": "UNVALIDATED", "note": "illustrative run — figures may not be published",
+                "ads_ratio": cfg.get("ads_ratio")}
         warnings.append("UNVALIDATED: --illustrative run; no figure here may enter a report or the command center")
     else:
         gate = check_validation(cfg, path, reading)
@@ -280,6 +288,19 @@ def main(path, illustrative=False, reading=None):
         elif gate["status"] == "UNRESOLVED":
             warnings.append(f"UNRESOLVED data — this run is ONE reading ('{reading}'). No verdict; margin-of-safety "
                             f"figures here are per-reading and may not be quoted as the fair value")
+
+    # Depositary listings: values are per ordinary share, the validated price is per ADS. Put the price on the
+    # same basis before any comparison (YMM 2026-11-25: MoS, implied return and reverse DCF were compared
+    # against a 20x price until this check existed).
+    ratio, v_ratio = cfg.get("ads_ratio"), gate.get("ads_ratio")
+    if not illustrative and v_ratio and ratio != v_ratio:
+        sys.exit(f"STOP: the validated price is per ADS (ads_ratio {v_ratio} in the inputs file) but this input gives "
+                 f"ads_ratio {ratio}. Set \"ads_ratio\": {v_ratio} so the price is compared per ordinary share.")
+    if not illustrative and ratio and not v_ratio:
+        sys.exit("STOP: ads_ratio is set here but the validated price is not on an ADS basis (price.basis).")
+    if ratio is not None and (not isinstance(ratio, (int, float)) or ratio <= 0):
+        sys.exit("STOP: ads_ratio must be a positive number of ordinary shares per ADS.")
+    px = price / ratio if ratio else price          # price per ordinary share, the basis of every value below
 
     ccy = cfg.get("currency", "USD").upper()
     if ccy not in RATE_TABLE:
@@ -358,7 +379,8 @@ def main(path, illustrative=False, reading=None):
     if len(set(names)) != len(names):
         sys.exit("STOP: scenario names must be unique")
 
-    out = {"ticker": cfg.get("ticker"), "data_gate": gate, "price": price, "currency": ccy, "discount_rate": r,
+    out = {"ticker": cfg.get("ticker"), "data_gate": gate, "price": price, "ads_ratio": ratio,
+           "price_per_share": round(px, 6), "currency": ccy, "discount_rate": r,
            "method": "operating owner earnings (pre-interest, after tax), growth charged at g / RONIC",
            "reinvestment": {"ronic": ronic, "terminal_ronic": tronic, "terminal_ronic_cap": round(cap, 4),
                             "basis": rv.get("basis", "")},
@@ -382,12 +404,13 @@ def main(path, illustrative=False, reading=None):
         weighted += v * s["p"]
         if v <= 0:
             warnings.append(f"scenario '{s['name']}' value is <= 0; equity is impaired in it")
-        out["scenarios"].append({**s, "value_per_share": round(v, 2), "mos_pct": mos_pct(v, price),
+        out["scenarios"].append({**s, "value_per_share": round(v, 2), "mos_pct": mos_pct(v, px),
+                                 **({"value_per_ads": round(v * ratio, 2)} if ratio else {}),
                                  "terminal_value_share_pct": round(tv / (pv + tv) * 100, 1) if pv + tv > 0 else None,
                                  "per_share_bridge": {"operations_years_1_10": round(pv / sh, 2), "terminal": round(tv / sh, 2),
                                                       "net_cash": round(-nd / sh, 2), "other": round(bridge / sh, 2)}})
     out["weighted_iv"] = round(weighted, 2)
-    out["weighted_mos_pct"] = mos_pct(weighted, price)
+    out["weighted_mos_pct"] = mos_pct(weighted, px)
 
     # Zero-growth capitalization of owner earnings -- NOT the EPV of intrinsic-value.md.
     out["zero_growth_oe_value"] = round((oe / r - nd + bridge) / sh, 2)
@@ -415,10 +438,15 @@ def main(path, illustrative=False, reading=None):
     out["fair_value_basis"] = ("Base (single scenario)" if len(scen) == 1 else
                                "probability-weighted (below Base)" if out["weighted_iv"] < base_v else
                                "Base (probability-weighted is higher and is not used)")
-    out["fair_value_mos_pct"] = mos_pct(fv, price)
+    out["fair_value_mos_pct"] = mos_pct(fv, px)
+    if ratio:
+        out["per_ads"] = {"ads_ratio": ratio, "price": round(price, 4), "fair_value": round(fv * ratio, 2),
+                          "weighted_iv": round(out["weighted_iv"] * ratio, 2),
+                          "epv": None if out["epv_per_share"] is None else round(out["epv_per_share"] * ratio, 2),
+                          "note": "per-ADS = per-ordinary x ads_ratio, in the reporting currency; convert with the dated fixing"}
     b_oe, b_ronic = oe * base.get("oe_factor", 1.0), base.get("ronic", ronic)
     step = base["g2"] - base["g1"]
-    g_rev = reverse_dcf(b_oe, price, r, nd, sh, base["tg"], step, b_ronic, tronic, bridge)
+    g_rev = reverse_dcf(b_oe, px, r, nd, sh, base["tg"], step, b_ronic, tronic, bridge)
     out["reverse_dcf"] = {
         "implied_g1_pct": None if g_rev is None else round(g_rev * 100, 2),
         "implied_g2_pct": None if g_rev is None else round(implied_g2(g_rev, step, base["tg"]) * 100, 2),
@@ -429,7 +457,7 @@ def main(path, illustrative=False, reading=None):
         warnings.append("reverse DCF has no solution in g1 between -30% and the RONIC ceiling; "
                         "the price implies growth outside that range (or is below net cash) -- check inputs")
 
-    ir = implied_return(b_oe, price, nd, sh, base["g1"], base["g2"], base["tg"], b_ronic, tronic, bridge)
+    ir = implied_return(b_oe, px, nd, sh, base["g1"], base["g2"], base["tg"], b_ronic, tronic, bridge)
     out["implied_return_pct"] = None if ir is None else round(ir * 100, 2)
     out["discount_rate_basis"] = cfg.get("discount_rate_basis") or (f"{ccy} base {base_r:.1%} + risk {adj*100:.1f} (table {RATE_TABLE_DATE})" if abs(r - table_r) < 1e-9 else cfg.get("discount_rate_reason", ""))
     if ir is None:
@@ -458,14 +486,14 @@ def main(path, illustrative=False, reading=None):
                                       s.get("ronic", ronic), tronic)
             v = (pv + tv - nd + bridge) / sh
             a_w += v * s["p"]
-            a_out.append({"name": s["name"], "p": s["p"], "value_per_share": round(v, 2), "mos_pct": mos_pct(v, price)})
+            a_out.append({"name": s["name"], "p": s["p"], "value_per_share": round(v, 2), "mos_pct": mos_pct(v, px)})
         a_base = next(x["value_per_share"] for x in a_out if x["name"] == base["name"])
         a_fv = min(a_base, round(a_w, 2)) if len(scen) > 1 else a_base
-        a_ir = implied_return(a_oe * base.get("oe_factor", 1.0), price, nd, sh, base["g1"], base["g2"], base["tg"],
+        a_ir = implied_return(a_oe * base.get("oe_factor", 1.0), px, nd, sh, base["g1"], base["g2"], base["tg"],
                               b_ronic, tronic, bridge)
         out["alternative_basis"] = {"basis": alt.get("basis", "alternative"), "owner_earnings": a_oe,
                                     "scenarios": a_out, "weighted_iv": round(a_w, 2), "fair_value": a_fv,
-                                    "fair_value_mos_pct": mos_pct(a_fv, price),
+                                    "fair_value_mos_pct": mos_pct(a_fv, px),
                                     "implied_return_pct": None if a_ir is None else round(a_ir * 100, 2),
                                     "note": alt.get("note", "")}
         warnings.append(f"owner earnings use the latest year's margin; on the {alt.get('basis', 'alternative')} "
