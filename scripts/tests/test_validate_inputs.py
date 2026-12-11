@@ -278,7 +278,7 @@ class Price(unittest.TestCase):
 
 class Treasury(unittest.TestCase):
     def test_trip_com_omitted_deposits(self):
-        # process-lessons.md Check 21: issuer headline RMB105.8B vs RMB39.8B gross used in October.
+        # checks.md Check 21: issuer headline RMB105.8B vs RMB39.8B gross used in October.
         d = clean()
         d["treasury"].update(cash=39800, issuer_liquidity=105800)     # debt line stays synthetic
         self.assertEqual(run(d)[1]["D5"], "CONFLICT")
@@ -627,7 +627,7 @@ class FxAndStakes(unittest.TestCase):
         return with_provenance(d)
 
     def test_tme_spotify_stake_containment(self):
-        # process-lessons.md Check 22: 8,552,440 shares at ~US$596 = US$5.10bn inside a US$3.75bn line.
+        # checks.md Check 22: 8,552,440 shares at ~US$596 = US$5.10bn inside a US$3.75bn line.
         self.assertEqual(run(self.stake(8552440))[1]["D11.Spotify"], "CONFLICT")
         self.assertEqual(run(self.stake(4276200))[1]["D11.Spotify"], "PASS")
 

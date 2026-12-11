@@ -7,7 +7,7 @@ Load this file **every time** before creating a web report.
 
 ## 1. CSS Variables & Theming
 
-### Dark Terminal Theme (Default)
+### Dark Terminal Theme (Alternative — analytical)
 
 ```css
 :root {
@@ -82,7 +82,7 @@ Load this file **every time** before creating a web report.
 }
 ```
 
-### Dark Luxe Theme (Portfolio / Premium)
+### Dark Luxe Theme (Default — single-stock and portfolio)
 
 ```css
 :root {
@@ -278,6 +278,8 @@ Body font alternatives: `DM Sans`, `Work Sans`, `Outfit`, `Plus Jakarta Sans`.
 .verdict-buy { background: var(--positive-bg); color: var(--positive); border: 1px solid rgba(63,185,80,0.3); }
 .verdict-hold { background: var(--warning-bg); color: var(--warning); border: 1px solid rgba(210,153,34,0.3); }
 .verdict-avoid { background: var(--negative-bg); color: var(--negative); border: 1px solid rgba(248,81,73,0.3); }
+/* Verdict → class: BUY, ACCUMULATE → .verdict-buy · WATCHLIST, HOLD → .verdict-hold · PASS, AVOID → .verdict-avoid.
+   "NO VERDICT — data conflict" (UNRESOLVED data) → .verdict-hold. SELL is an action, never a badge. */
 ```
 
 ---

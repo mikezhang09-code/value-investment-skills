@@ -18,7 +18,7 @@ defines the section structure, data requirements, and Chart.js visualizations fo
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <style>
   /* Load CSS from design-system.md */
-  /* Choose theme: Dark Terminal / Light Editorial / Dark Luxe */
+  /* Theme: Dark Luxe (default) — alternatives Dark Terminal / Light Editorial */
   /* Include all component styles needed */
 </style>
 </head>
@@ -76,7 +76,7 @@ defines the section structure, data requirements, and Chart.js visualizations fo
 - Key bull points (3)
 - Key bear points (3)
 - KPI stat cards (4–6): Current Price, Intrinsic Value (base), MoS%, Graham Score, Buffett Score, Moat Rating
-- **Discount rate card (mandatory, even at the 10% default):** rate, basis, terminal growth — and beside it the **implied return at the current price** from `scenario_dcf.py`. Repeat the rate in the hero line
+- **Discount rate card (mandatory, even at the plain currency-table rate):** rate and its build-up, terminal growth — and beside it the **implied return at the current price** from `scenario_dcf.py`. Repeat the rate in the hero line
 
 ### Layout
 
@@ -615,7 +615,7 @@ const bankingKPIs = [
 
 - 5–8 risk factors with severity ratings (1–5)
 - Visual risk meters for each factor
-- **Sell Criteria Check** (4 criteria — mandatory for HOLD/SELL)
+- **Sell Criteria Check** (4 criteria — mandatory for HOLD verdicts and any SELL action)
 - **Value Trap Diagnostic** (5-type check)
 - **Inflation Scorecard** (6-factor, if macro relevant)
 - **Derivatives Exposure Check** (if applicable)
@@ -632,7 +632,7 @@ const risks = [
 ];
 ```
 
-### Sell Criteria Check Table (required for HOLD/SELL verdicts)
+### Sell Criteria Check Table (required for HOLD verdicts and any SELL action)
 
 ```javascript
 const sellCriteria = [
@@ -764,7 +764,7 @@ company.downsideScenario = {
 ## Section 7: Investment Verdict (tab-verdict)
 
 ### Required Content
-- Final verdict: BUY / HOLD / SELL / AVOID with large badge
+- Final verdict: one of BUY / ACCUMULATE / WATCHLIST / HOLD / PASS / AVOID with large badge (+ "(PROVISIONAL)" on QUALIFIED data; "NO VERDICT — data conflict" on UNRESOLVED). SELL is an action, recorded in the note
 - Position sizing recommendation (Full / Half / Watch)
 - Target price range (bear/base/bull)
 - Entry zone and exit zone

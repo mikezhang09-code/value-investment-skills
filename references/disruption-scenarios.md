@@ -30,7 +30,7 @@ segments by owner-earnings contribution, not equally and not by revenue alone.
 | Bull | the technology is net accretive; growth near the top of guidance | 10–20% |
 
 - Probabilities sum to 100%, each justified in one line citing the evidence in §3.
-- **Same discount rate in every scenario** (10% default). Do not lower it in the bull case to lift
+- **Same discount rate in every scenario** (currency table + Step 3b, `intrinsic-value.md` Method 1). Do not lower it in the bull case to lift
   value; uncertainty belongs in the probabilities and the cash flows, not in r.
 - Owner earnings and share count are the validated figures in every scenario. Growth and terminal
   assumptions differ, and a scenario may **shift the level** of owner earnings (`oe_factor`, with a

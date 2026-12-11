@@ -23,7 +23,7 @@ When installed, this skill gives Claude the ability to:
 - **Apply Output Plausibility Checks** ("too good to be true", peer multiples, reverse DCF, analyst consensus divergence)
 - Deliver a clear **BUY / ACCUMULATE / WATCHLIST / HOLD / PASS / AVOID** verdict with conviction, margin of safety, and tripwires that state both an operational and a valuation condition
 - **Run sell discipline and value-trap checks** — 4 sell criteria, a 5-type value-trap diagnostic, inflation/goodwill/derivatives scorecards, and a behavioral-bias self-check
-- **Learn from its own mistakes** — `process-lessons.md` records 16 error classes and 27 checks, each derived from a real analysis error
+- **Learn from its own mistakes** — `references/checks.md` defines 27 checks and `process-lessons.md` records the 16 error classes behind them, each derived from a real analysis error; a one-page `checks-index.md` is the only rules file read at the start of a run besides `SKILL.md`
 - Produce **three deliverables** per analysis — a Markdown research report, an interactive HTML dashboard, and a bilingual EN/简体中文 executive summary — each opening with the data-status box, all derived from one canonical figure block and checked by a final Deliverable Gate
 
 ## Markets Covered
@@ -45,8 +45,13 @@ value-investment-skills/
 │                                               #   behavioral bias checks; Step 2.5 data gate (three
 │                                               #   outcomes), Step 6 one fair value per business type,
 │                                               #   Step 6.5 Plausibility Checks
+├── CHANGELOG.md                                # Every dated rule change, collected from all files
+│                                               #   (not loaded by the skill)
 ├── assets/
 │   ├── inputs-template.json                    # A passing synthetic inputs file to copy for a new name
+│   ├── validation_inputs-template.json         # The validator's output for that template (VERIFIED) —
+│   │                                           #   the shape of validation_<ticker>_<date>.json; generated,
+│   │                                           #   not hand-edited
 │   └── report-template.md                      # Spec for the THREE deliverables: data-status box, then a
 │                                               #   10-section Markdown report (exec summary → business →
 │                                               #   management → moat → financials + profit bridge →
@@ -110,10 +115,15 @@ value-investment-skills/
 │   ├── portfolio-construction.md               # Building a concentrated 10–20 stock portfolio;
 │   │                                           #   position sizing; geographic & sector diversification;
 │   │                                           #   rebalancing rules
-│   ├── process-lessons.md                      # Self-improvement reference for analytical errors:
-│   │                                           #   16 error classes (mechanical / interpretive / omission)
-│   │                                           #   and 27 checks, each derived from a real case
-│   │                                           #   (BYD, Tencent, China Taiping, GWM, Intuit, ...)
+│   ├── checks-index.md                         # Read at Stage 0: one line per gate, check, RF pattern and
+│   │                                           #   error class with where its full text lives; the
+│   │                                           #   pre/during/post-analysis checklists
+│   ├── checks.md                               # Full text of Checks 1–27 (opened when a check fires);
+│   │                                           #   share-class cheat sheet; "always verify" list
+│   ├── process-lessons.md                      # Case library: 16 error classes (mechanical /
+│   │                                           #   interpretive / omission), each with its real case
+│   │                                           #   (BYD, Tencent, China Taiping, GWM, Intuit, ...);
+│   │                                           #   process behaviors; recognition patterns
 │   ├── quarterly-profit-bridge.md              # Operating vs tax / one-off / non-operating / seasonal
 │   │                                           #   decomposition of a quarter's profit change
 │   ├── sell-discipline-and-traps.md            # 4 sell criteria (overvaluation, moat destruction,
@@ -148,8 +158,11 @@ value-investment-skills/
 │   │                                           #   fade ladder, justified-P/B validity test
 │   └── tests/                                  # Unit tests for all three scripts:
 │                                               #   python3 -m unittest discover -s scripts/tests
-├── *_bilingual.md, value_investing_skill_*.md  # EN/中文 records of rule amendments and sweeps, and a
+├── history/                                   # EN/中文 records of rule amendments and sweeps, and a
 │                                               #   Mermaid architecture diagram (not loaded by the skill)
+│   (not in the repo) command-center.md / .html # The coverage universe, revised in place at Stage 6.
+│                                               #   Kept in Project Knowledge or your working folder;
+│                                               #   if absent, the skill says so and proceeds
 └── web-report/                                 # Interactive HTML web report generation skill
     ├── SKILL.md                                # Skill definition — triggers, workflow, quality
     │                                           #   checklist; bilingual EN/ZH glossary
@@ -276,7 +289,7 @@ Reduced scopes (quick thesis, thesis refresh, earnings reaction, comparison) run
 The `web-report/` subdirectory contains an interactive HTML web report generation skill — the visual counterpart to traditional Word/PDF reports. It produces single-file, self-contained HTML pages with:
 
 - **Chart.js visualizations** — revenue/profit combos, margin trends, moat radar, intrinsic value bars, sensitivity tables, scenario analysis, peer comparisons (7+ charts per report)
-- **Three design themes** — Dark Terminal (default), Light Editorial, Dark Luxe — with editorial-grade typography (Playfair Display + Source Sans 3 + IBM Plex Mono)
+- **Three design themes** — Dark Luxe (default), Dark Terminal, Light Editorial — with editorial-grade typography (Playfair Display + Source Sans 3 + IBM Plex Mono)
 - **Bilingual English/Chinese** labeling throughout, with full financial glossary (40+ terms)
 - **Three report types** — single-stock deep dive, multi-stock comparison/screening, portfolio overview
 - **Interactive features** — tabbed navigation, sortable tables, filter controls, expandable rows, smooth animations

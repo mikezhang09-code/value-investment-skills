@@ -2,7 +2,7 @@
 
 Separates operating deterioration from tax, one-off, non-operating, seasonal and definitional effects
 **before** a quarterly profit print is allowed to move the moat view, the growth assumptions or the
-verdict. This is the full procedure behind `process-lessons.md` Check 19; Check 19's operating /
+verdict. This is the full procedure behind `checks.md` Check 19; Check 19's operating /
 non-operating split is step 2 below.
 
 ## When to run it

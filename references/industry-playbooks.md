@@ -141,15 +141,15 @@ of the compression as transitional and carried a BUY at a fair value ~48% above 
 > **Triangulating on both and calling it two confirmations overstates confidence.** On PICC P&C the
 > base case produced a P/B fair value of HK$17.52 and an EPV of HK$16.55; that 6% agreement is
 > arithmetic, not corroboration. Where both are used, say so explicitly and treat them as **one**
-> method for the purpose of the probability weighting, then reach for a genuinely independent third —
-> DDM, SOTP, or a peer multiple cross-check.
+> cross-check, then reach for a genuinely independent one — DDM, SOTP, or a peer multiple
+> cross-check.
 
 **Arithmetic:** `scripts/residual_income.py` computes the residual-income value, its split (book /
 fade period / terminal), the fade ladder (including the no-fade rung, printed as undefined where it
 does not exist) and the justified-P/B validity test. State which rung is the house case and why.
 
-This means a financial will usually triangulate on **residual income with explicit fade + EPV + DDM
-or SOTP** (justified P/B only where it clears the #11-R condition, and then counted with EPV as one method),
+This means a financial's fair value comes from **residual income with explicit fade**, cross-checked
+against **EPV + DDM or SOTP** (justified P/B only where it clears the #11-R condition, and then counted with EPV as one cross-check),
 not on the DCF-led combination used elsewhere. State the method set explicitly in the report — a
 reader who sees no DCF should be told why, not left to assume it was skipped.
 
@@ -705,135 +705,6 @@ When applying these playbooks to HK/China-listed companies:
 
 ---
 
-## Change Log
+## Change log
 
-- **2026-10-11** — **Housekeeping, no rule change.** §F.5 fade note updated from the superseded
-  "UNVALIDATED / (r − g) < 3pp" wording to the binding #11-R condition; the "usually triangulate
-  on" sentence aligned with the corrected method table; §F.3/§F.4 dangling references resolved (the
-  content lives in §Insurance "Additional Metrics").
-
-- **2026-07-27** — **Amendment #15: §F.8 outcome set extended to UNRUNNABLE.** **BINDING on adoption**
-  — the amendment adds a third bucket to an outcome set, and a category meaning *"we do not know"*
-  cannot produce a worse answer than forcing the case into PASSED or FAILED. Derivation: Taiping
-  Insurance (the P&C arm of China Taiping, 0966.HK) discloses only a **headline combined ratio
-  (98.8%, −1.3pt)** with no expense/loss split, so the improvement is real but undiagnosable — it could
-  be underwriting discipline, expense leverage or reserve release, three findings with three different
-  persistence profiles. Recorded as **unrunnable, not failed**; improvement **excluded from fair
-  value**; the disclosure gap logged as a governance datapoint. Contrast **PICC P&C (#48)**, where the
-  same test **ran and failed** — materially different information that must not be conflated.
-  Companion to Amendment #12 (`earnings-quality-and-distortions.md`): both hold that **the issuer's
-  disclosure perimeter constrains the analysis**, and that saying so explicitly beats manufacturing a
-  number to fill the gap.
-
-- **2026-07-27** — **#11-R: third live case, and the first PASS. No rule change.** China Taiping
-  (0966.HK) **cleared** the gate — g = ROE 11.5% × (1 − 0.70 payout) = **8.05%** against r = 11.0%,
-  **(r − g) = +2.95pp** — where HDB and IBN both failed it. It passed **precisely because ROE is low
-  and payout is high**, which is the perverse property #11-R was written to capture, now **observed
-  from the passing side** rather than inferred from two failures. The rule has therefore been tested
-  on both sides of the threshold and **stands as written**. Second observation, logged for future
-  calibration: where **ROE ≈ r**, the mandatory fade ladder is unusually **fade-*insensitive***. CTIH's
-  full ladder spanned 282% (HK$16.79–64.17), but the *defensible* rungs clustered tightly at
-  **HK$25–33**, against HDB's ₹542–1,051 (94%) swing across the same rungs. Reading: **the ladder's
-  informativeness scales with (ROE − r)** — printing it remains mandatory in all cases, but where
-  ROE ≈ r it is *confirming* the answer rather than *choosing* it, and the analyst should say so
-  rather than presenting the wide headline spread as though it were live uncertainty.
-
-- **2026-07-26 (d)** — **Amendment #11 validated on ICICI Bank (IBN) and promoted to binding as
-  #11-R.** The scheduled validation ran the same day and **confirmed the rule while proving the
-  original threshold too weak.** IBN — non-merged, CASA 39%, ROE 16.0%, payout 15.5% — produced a
-  **negative** justified P/B (g 13.53% ≥ r 12%), not merely a fragile one. The problem is **general
-  to financials**, not specific to post-merger franchises; HDB was the milder case.
-
-  | Change | Detail |
-  |---|---|
-  | **#11-R** | Binding condition rewritten from "(r − g) < 3pp" to **g ≥ r, i.e. ROE × (1 − payout) ≥ r**. Where g ≥ r the method is **VOID**, not demoted. Primary-weight ban where ROE × (1 − payout) ≥ r − 1pp. No-fade rung must be **stated as undefined** rather than omitted |
-  | **#11-R(b)** | **§F.5 method table corrected** — "P/B calibrated to sustainable ROE" demoted from **Primary anchor** to **Conditional** for both insurance and banking; **residual income with explicit moat-calibrated fade** inserted as the primary anchor. This inconsistency was *created* by #11 on the same day and is fixed in the same commit |
-  | **#9-R** | B-1 positive case given **two branches**. The original construction assumed a miss and was undefined on IBN, which beat. **Miss branch:** did management decline a release that would have converted it? **Beat branch:** was the beat earned or manufactured — test PAT growth against pre-provision/core operating profit growth, buffer intact. Miss branch is probative; beat branch confirmatory |
-
-  **Why the perverse property matters:** higher ROE and lower payout are the two defining features of
-  a great compounder, and **both push g up toward and past r.** Justified P/B is most reliable on
-  mediocre, high-payout banks and breaks down entirely on the franchises a value investor most wants
-  to own. Visible from the algebra before either deep dive — it was not run.
-
-  **Materiality:** #11 cut base fair value **~33% on HDB and ~17% on IBN**, with negligible FX
-  contribution. Not cosmetic.
-
-  **Process note — RF-4 fired twice in one run, both times on my own arithmetic:** (i) 1bn shares =
-  100 crore, not 10 → the A1 market-cap anchor first returned a 90% gap; (ii) 1 crore = 0.01bn, not
-  0.1 → EPV first returned P/B 13.6×. **Both were caught by the gates and neither reached the
-  report.** Absurd-output checking earned its place twice in a single session; the lesson is that
-  crore/billion conversion is the highest-frequency unit trap in Indian filings and should be done
-  once, explicitly, at the top of the working file.
-
-  **Confirmation-bias control used:** the #11 hypothesis was **pre-registered in the report before
-  IBN data was fetched**. The confirming input (payout 15.5%) is a reported fact rather than a
-  modelling choice. Recommend adopting pre-registration as standard practice whenever a run's stated
-  purpose is to validate a prior amendment.
-
-- **2026-07-26 (c)** — **Validated against a third live deep dive** (HDFC Bank, HDB — Q1 FY27 thesis
-  refresh). Amendments **#9–12** applied, continuing the #1–8 series from 2026-07-26 (b). The refresh
-  downgraded HDB from BUY 8/10 to HOLD 6/10 and cut base FV from $31.23 to $21.00; three of the four
-  amendments are direct outputs of root-causing that error.
-
-  | # | Amendment | File |
-  |---|---|---|
-  | 9 | **§F.7 B-1 given a positive-case diagnostic** — mirrors amendment #3 (I-1). A bank that leaves a discretionary buffer unreleased through a consensus miss has demonstrated reporting integrity; the diagnostic is the **ratio of the miss to the buffer**. On HDB, 3.0% of an unreleased ~₹9,000cr buffer would have turned a ₹272cr miss into a beat. Set the verdict floor at HOLD rather than AVOID | this file |
-  | 10 | **§F.2 post-merger funding-mix rule** — decompose margin compression into asset-side (CD ratio, transitional) and liability-side (CASA mix, **structural**). **Never assume a merged bank recovers to the acquirer's pre-merger NIM.** Track CASA as the deciding series | this file |
-  | 11 | **Mandatory fade disclosure** — print the fade-sensitivity ladder; demote justified P/B to corroborative where **(r − g) < 3pp**. ⚠ **UNVALIDATED** — single-case derivation | `intrinsic-value.md`, §F.5 note here |
-  | 12 | **Transition-break rule extended to corporate transactions** — merger/demerger/disposal breaks a series like an accounting standard does, and **the issuer's own "not comparable" statement is binding on the analysis** | `earnings-quality-and-distortions.md` |
-
-  **What performed as designed:** the B-1 harvesting check returned a clean negative on first use and
-  the positive-case extension then produced the decision-relevant finding — the same two-step that
-  I-1 produced on PICC P&C. The Step 2.5 four-anchor gate passed cleanly (single share class, ADR
-  1:3), and the A1-reverse test from amendment #5 correctly landed on the ADR as the listing under
-  analysis.
-
-  **What did not, and is now flagged:** amendment **#11 is provisional.** It was derived from one
-  name and would retroactively demote the primary valuation method for every financial in the book
-  (CMB, ICICI, Berkshire, PICC ×2, Waterdrop). **Scheduled validation: ICICI Bank (IBN)** — same
-  market and sector but a *non*-merged balance sheet, which isolates whether the fade problem is
-  general to financials or specific to post-merger franchises. Do not extend #11 beyond financials
-  until that run completes.
-
-  **File-hygiene defect logged:** the 2026-07-26 (b) entries reference **§F.3** and **§F.4**, but no
-  such headers exist — the file runs §F.2 → §F.5 and that content sits inside §F.2. Amendment #10 was
-  placed in §F.2 accordingly. Either create the headers or correct the dangling references on next
-  touch; do not add more of them.
-
-- **2026-07-26 (b)** — **Validated against two live deep dives** (PICC P&C 2328.HK; PICC Group
-  1339.HK). Eight amendments applied across four files:
-
-  | # | Amendment | File |
-  |---|---|---|
-  | 1 | Float cost promoted from prose to a **mandatory metrics table** in §Insurance "Additional Metrics" (then labelled §F.3) | this file |
-  | 2 | **Book-value quality caveat** added to §F.2 — BVPS is itself mark-to-market for equity-heavy insurers, so P/B struck at a market high re-imports the cyclicality that normalizing the numerator removed | this file |
-  | 3 | §F.7 **I-1 given a positive-case diagnostic** — a *rising* reserve ratio is strengthening and acts as a credibility multiplier on every other underwriting number, not merely the absence of harvesting | this file |
-  | 4 | §F.5 notes that **P/B and EPV are not independent** (they converge as normalized ROE → r); count them as one method in the probability weighting | this file |
-  | 5 | **Step 2.5 Anchor 1 must run in reverse** (market cap ÷ share count → implied price, matched to the listing under analysis) — catches dual-listing *price-basis* errors that the forward test passes | `SKILL.md`, `data-sources.md` |
-  | 6 | **Duplicate-exposure test** added to SOTP Method 6 — above ~80% stake concentration, holdco-vs-subsidiary replaces holdco-vs-NAV as the deciding comparison | `intrinsic-value.md` |
-  | 7 | §Insurance "Additional Metrics" (then labelled §F.3) requires **PV of loss-making (onerous) new contracts** and channel mix for life — NBV growth alone actively misled (sector's fastest NBV belonged to its worst new business) | this file |
-  | 8 | **Parent + listed subsidiary = one exposure** for concentration caps; combined cap is the subsidiary's, never the sum | `intrinsic-value.md`, `SKILL.md` |
-
-  Two open questions **resolved**: the pre-2023 insurance series is unusable (comparable window is
-  four years, not ten — a ten-year table is impossible for any HK/mainland insurer), and
-  comprehensive solvency is always > core.
-
-  What performed as designed and needed no change: the §F.2 metric substitutions, the §F.8 signature
-  test (which returned a clean, decision-relevant negative on its first use), the I-3 transition
-  break, and the §F.9 data-source routing.
-
-- **2026-07-26 (a)** — File created. Resolves the dangling `references/industry-playbooks.md` reference in
-  SKILL.md Step 5. §F Financials written, covering insurance and banking, adapted from an external
-  insurance sector draft. Changes from that source: scope widened from insurance-only to all
-  financials (the existing book holds two banks that hit the identical misfires); proposed earnings
-  quality Classes 9–11 renumbered to I-1/I-2/I-3 to avoid collision with the `process-lessons.md`
-  error-class series, and made binary gating flags rather than scored dimensions so the /40 composite
-  stays comparable across the book; screener Q5/Q6 substitutions added (the source asserted the
-  screener applied unchanged, which contradicted its own deletion of cash-conversion logic); banking
-  metrics and class B-1 added; data-source block added; the IFRS 17 rule generalized into
-  `earnings-quality-and-distortions.md` with I-3 retained as the sector instance; the underlying
-  directional thesis and its candidate shortlist deliberately excluded from Project Knowledge.
-
-- **Pre-2026-07** — Original ten-sector playbook (Insurance, Banking, Consumer Brands & Retail, Media
-  & Publishing, Energy & Utilities, Railways, Technology, Industries to Avoid, HK/China notes).
-  Retained in full; the §F financials block was added alongside it, not in place of it.
+Moved to `CHANGELOG.md` (2026-12-11), with every earlier entry.

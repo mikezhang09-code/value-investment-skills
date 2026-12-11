@@ -1,7 +1,7 @@
 # Working Conventions — Stage 0, Stage 6 and Session Rules
 
 > Operating rules that `SKILL.md` relies on but does not spell out. They make the skill runnable
-> from this repository alone. Analytical rules live in `SKILL.md`, `process-lessons.md` and
+> from this repository alone. Analytical rules live in `SKILL.md`, `checks.md`, `process-lessons.md` and
 > `data-sources.md`; this file holds only procedure.
 >
 > **In a Claude Project** the project instructions may restate these and add project-specific items
@@ -18,11 +18,16 @@ work:
 | File | Why |
 |---|---|
 | `SKILL.md` | workflow, scope routing, gates |
-| `assets/report-template.md` | the three deliverables and the Step 10.5 manifest |
-| `references/process-lessons.md` (+ any `process-lessons-ADDENDUM_*`) | error classes and checks; addendum items marked PROPOSED are not binding |
-| `references/data-sources.md` | where to fetch, structured sources, the live-price gate P1–P5, the RF list |
+| `references/working-conventions.md` | this file: procedure |
 | `references/data-inputs.md` | the inputs file, the validator checks D1–D11, the second pass |
+| `references/checks-index.md` (+ any `process-lessons-ADDENDUM_*`) | one line per gate, check, RF pattern and error class, with where its full text lives; the pre/during/post-analysis checklists; addendum items marked PROPOSED are not binding |
 | `command-center.md` | the coverage universe; needed to position the name and for Stage 6 |
+
+**Read at the step that needs it** (not at Stage 0): `references/data-sources.md` at Step 2, before
+fetching; `references/checks.md` for a check's full text when its trigger fires;
+`assets/report-template.md` at Step 10, before any deliverable (Step 10.5 records it);
+`references/process-lessons.md` when a check fires on a name, a rule is challenged, or a rule is
+being amended.
 
 Load the other reference files when the step that needs them is reached (Reference Files table in
 `SKILL.md`). For any bank, insurer or financial holding company, load
@@ -131,7 +136,4 @@ applicable, or failed).
 
 ## Change log
 
-- **2026-11-10** — Created, so the skill can run from the repository without the Claude Project's
-  instructions. Content taken from the Stock Deep Analysis project instructions as of this date.
-  Not included: the project's pilot Step 4.5 (management evidence ledger) and its flat-folder path
-  mapping, which are project-specific.
+Moved to `CHANGELOG.md` (2026-12-11), with every earlier entry.

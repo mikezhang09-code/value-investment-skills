@@ -718,21 +718,6 @@ The value investing analyst's job is to bridge that gap, gate by gate, distortio
 
 ---
 
-## Change Log
+## Change log
 
-- **2026-12-11** — **Gate condition defined.** Material = class score ≤2; the gate fires on three or more
-  such classes or a composite below 24/40; missing evidence scores 3 ("unverified") and cannot fire the
-  gate; consequences fixed at +10 points of margin of safety and conviction ≤ 6 (larger-applies with
-  QUALIFIED). Same change as SKILL.md 2026-12-11; merged from `process-lessons-ADDENDUM_2026-12-11.md`.
-
-- **2026-07-26 (c)** — **Amendment #12: transition-break rule extended to corporate transactions.** A
-  material merger, demerger, spin-off or disposal breaks a time series exactly as an accounting
-  transition does. **The binding test is the issuer's own statement** — where a company states that
-  prior periods are not comparable, that statement governs the analysis and is not boilerplate to be
-  noted and stepped past. Derivation: HDFC Bank's own deck states prior periods are not comparable
-  after the 1-Jul-2023 HDFC Ltd merger, collapsing a 2026 analysis to a **three-year** comparable
-  window (FY24–FY27); the pre-merger 16–18% ROE series belongs to a differently-funded institution,
-  and anchoring a recovery thesis to it was the substantive error in the May-2026 analysis of that
-  name. Parallels **I-3** in `industry-playbooks.md`, where HKFRS 17 collapsed the insurance window
-  to four years. Both produce the same instruction: **state the truncated window explicitly rather
-  than silently building a ten-row table.**
+Moved to `CHANGELOG.md` (2026-12-11), with every earlier entry.

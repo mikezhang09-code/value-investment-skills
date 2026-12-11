@@ -418,43 +418,172 @@ stack**, not the share register.
 
 ### The Four Reconciliation Anchors
 
-Before any per-share calculation, verify all four (per SKILL.md Step 2.5):
+Before any per-share calculation, verify all four (SKILL.md Step 2.5). This is their one full
+definition — moved here from SKILL.md on 2026-12-11, replacing a shorter copy.
 
-**Anchor 1: Market Cap Reconciliation** — run in BOTH directions
+#### Anchor 1: Market Cap Reconciliation
 ```
-Forward:  Computed: Shares × Price = $X B
-          Published (Yahoo): $Y B
-          Published (Bloomberg/Reuters): $Z B
-          Gap: ±X% — must be ≤ 5%
+Computed Market Cap = Shares Outstanding × Current Price
 
-Reverse:  Implied Price = Published Market Cap ÷ Your Share Count
-          ⚠️ MANDATORY for dual-listed (A+H, ADR+local) names.
-          The implied price must match the listing you are analysing.
-```
-The reverse test catches **price-basis** errors that the forward test passes: an aggregator striking
-market cap on the *other* listing's price and displaying it beside your quote. Caught live on PICC
-Group (1339.HK) — see SKILL.md Step 2.5. Anchor 2 is the tiebreaker when the two directions disagree.
+This MUST match published market cap from 2+ sources (Yahoo, Bloomberg, 
+Investing.com, Google Finance) within ±5%.
 
-**Anchor 2: EPS Back-Check** (most reliable) — ⚠️ deduct senior distributions first (amendment #13)
-```
-Reported Net Income (attributable to owners): $X B
-LESS perpetual / AT1 / preference distribution: $S B   ← Warning Class G; often overlooked
-Reported EPS: $Y per share
-Implied Shares = (X − S) / Y = Z B
-Gap vs. the WEIGHTED-AVERAGE count for the same period: ±W% — must be ≤ 2%
-```
-EPS is struck on the weighted average, so that is what the back-check tests. **The count used for
-valuation is the latest period-end count plus dilution** (validator D3) — the back-check confirms
-the profit line and the capital stack, it does not supply the valuation count.
+If gap > 5% → STOP. One of the following is wrong:
+  - Your share count
+  - Your price (wrong listing? wrong currency?)
+  - The published figure (rare but possible)
 
-**Anchor 3: Per-Share Metrics Cross-Check**
-```
-Reported BV per share × Shares = $X B ≈ Total Equity
-Reported DPS × Shares = $X M ≈ Total Dividends Paid
-Ladder: ≤2% pass · 2–5% only with a written reconciling item · >5% stop
+Investigate before proceeding.
 ```
 
-**Anchor 4: Share-Class Structure**
+**⚠️ Run Anchor 1 in REVERSE as well — mandatory for every dual-listed name (amendment 2026-07-26).**
+
+```
+Implied Price = Published Market Cap ÷ Your Share Count
+
+This implied price MUST match the quoted price OF THE LISTING YOU ARE ANALYSING.
+```
+
+The forward test alone is not sufficient. On an A+H or dual-listed name the aggregator's error is
+often **not** a share-count error but a **price-basis error** — the market cap is struck on the *other*
+listing's price and then displayed beside the quote you are reading. The forward test can pass on
+that, because the numbers are internally consistent; they are just consistent with a different stock.
+
+*Live example — PICC Group (1339.HK), 2026-07-26.* Published market cap HK$331.40B beside a quoted
+H-share price of HK$5.40 implies 61,370mn shares, against a true count of 44,224mn (+39%). Running it
+in reverse: HK$331.40B ÷ 44,224mn = **HK$7.49**, which is the **A-share** price converted. Any ratio
+built from that market cap against the H-share price is overstated by roughly the A/H premium. A
+second source claimed 69,410mn shares (+57%).
+
+**Where the two directions disagree, Anchor 2 (EPS back-check) is the tiebreaker** — it is
+listing-agnostic because both net income and EPS come from the same filing.
+
+#### Anchor 2: EPS Back-Check (The Most Reliable Verification)
+```
+Implied Shares = Reported Net Income ÷ Reported EPS
+
+This MUST match the WEIGHTED-AVERAGE share count for the same period within ±2%.
+(EPS is struck on the weighted average. The count used for VALUATION is the latest
+period-end count plus dilution — Check 21 R6 — never the back-solved figure.)
+
+This is mechanical arithmetic — no judgment involved. The company has 
+already done the division for you when they reported EPS. If your share 
+count doesn't reconcile, your share count is wrong.
+
+Example (BYD FY25):
+  Reported Net Income: RMB 32.62B
+  Reported EPS:        RMB 3.58
+  Implied shares:      32.62 ÷ 3.58 = 9.11B
+  
+If you had been using 3.04B shares, this check immediately reveals 
+the error.
+```
+
+**⚠️ Subtract senior-instrument distributions before dividing — mandatory (amendment #13, 2026-07-27).**
+
+**Step 1 — the classification gate (added 2026-07-27, sweep-validated).** Before doing any
+arithmetic, establish **where the instrument sits**:
+
+```
+Is the perpetual / AT1 / preference instrument classified as EQUITY or as a LIABILITY?
+
+  EQUITY      → the trap is LIVE. Its distribution is NOT in net profit.
+                Subtract it. Continue to Step 2.
+
+  LIABILITY   → NO TRAP. The coupon is already in interest expense and
+                net profit is net of it. Anchor 2 is clean by construction.
+                Record "classification gate: liability — #13 not applicable"
+                and move on.
+```
+
+**The discriminator is not whether the instrument is called "perpetual." It is where it sits.**
+Indian banks report AT1 under *borrowings* (RBI Basel III framework, Banking Regulation Act
+schedule format); mainland insurers' capital supplementary bonds are subordinated debt. Both are
+liability-classified and neither creates the trap. HK/PRC insurer **perpetual capital securities**
+are equity-classified and do. Skip this gate and #13 false-alarms on most of a financials sleeve.
+
+**Step 2 — the arithmetic** (only where the gate returned EQUITY):
+
+```
+Implied Shares = (Profit attributable to owners
+                  − distributions to perpetual / AT1 / preference holders)
+                 ÷ Reported basic EPS
+```
+
+The numerator is **not** "profit attributable to owners" as printed. Perpetual capital securities,
+preference shares and other AT1-style instruments sit *inside* equity but are **senior in substance**.
+The issuer removes their coupon before striking basic EPS, even where the income statement does not
+show the deduction on its face. Omit the step and you overstate the share count — and every
+per-share figure built on it.
+
+**Step 3 — state the resolution (added 2026-07-27, sweep-validated).** Anchor 2's precision is
+bounded by the **decimal places in reported EPS**, and across a book it varies by two orders of
+magnitude:
+
+```
+resolution (±%) = (0.5 × 10^−dp) ÷ EPS × 100
+
+  China Taiping  HK$7.251 (3dp) → ±0.007%   detects anything
+  PICC P&C       RMB 1.815 (3dp) → ±0.028%   detects ~0.1%
+  PICC Group     RMB 1.04  (2dp) → ±0.481%   detects only >1%
+```
+
+**Never report an unqualified pass.** Report *"passes at ±X% resolution"* — which means
+"no distortion above X%", not "no distortion". Where resolution is worse than ~0.5% **and** the
+gate returned EQUITY, confirm against the statement of changes in equity rather than resting on the
+arithmetic. This is why China Taiping was catchable: its 3.83% gap was **~550×** the diagnostic's
+resolution. The same proportional error on a low-EPS name would have hidden completely.
+
+**Diagnostic.** If Anchor 2 disagrees with the dividend-derived and BVPS-derived counts by **1–5%**
+while those two agree with *each other* to <0.1%, the gap is a senior-instrument distribution — not
+a rounding artifact and not a share-class problem. Locate the figure in the statement of changes in
+equity. **Check the gap against the resolution first** — a sub-resolution gap is rounding, and is
+not evidence of anything.
+
+**Second-order — carry the correction into every per-share value metric.** Any per-share figure the
+issuer strikes off *total* equity (embedded value per share, NAV per share, book value per share) may
+carry perpetual capital in the numerator while the claim it represents belongs to someone else.
+Compute an **ex-perpetual** version before using it in valuation.
+
+*Live example — China Taiping (0966.HK), 2026-07-27.* Naive back-check HK$27,059.28mn ÷ HK$7.251 =
+3,731.8mn shares against a true count of **3,594.2mn — a 3.83% overstatement** — because HK$997.63mn
+of perpetual securities distribution had not been removed. Dividend-derived (3,594.0mn) and
+BVPS-derived counts agreed to 0.01%, which is what isolated the error to Anchor 2 alone. Reported
+embedded value per share HK$58.297 fell to **HK$53.85 ex-perpetual (−7.6%)**, and P/EV was one of
+five valuation methods.
+
+**This is structurally different from the A+H trap.** China Taiping has a single share class, a
+single listing and no A-share twin — **Anchor 4 was clean**. The trap lives in the *capital stack*,
+not the share register, so a name can pass every share-class test and still fail here. Run this on
+every financial and on any issuer carrying hybrid capital.
+
+#### Anchor 3: Per-Share Metrics Cross-Check
+```
+Reported BV per share × Shares ≈ Total Equity
+Reported DPS × Shares ≈ Total Dividends Paid
+Reported FCF per share × Shares ≈ Total FCF
+
+One ladder: gap ≤2% passes · 2–5% passes only with a written reconciling item · >5% STOP.
+```
+
+#### Anchor 4: Share-Class Structure Check (Critical for Multi-Class Stocks)
+```
+Total Diluted Shares = sum of ALL share classes
+
+Common multi-class structures:
+  HK-listed Chinese companies: H-shares + A-shares (+ ADRs if any)
+  US dual-class: Class A + Class B + Class C (Google: GOOGL + GOOG + non-voting)
+  Indian dual-listings: NSE + BSE (same shares, different exchanges — DON'T double count)
+  Chinese cross-listings: A-shares + H-shares + ADRs (often a single underlying share, 
+    but verify; some are separate)
+
+⚠️ HK Trap: HK-focused data sources sometimes report H-share float as 
+"shares outstanding." Total company shares = H + A combined.
+
+Document each class's count and source explicitly in the report.
+```
+
+**Anchor 4 recording template:**
 ```
 □ Class 1: ___ B shares (source: ___)
 □ Class 2: ___ B shares (source: ___)
@@ -463,7 +592,8 @@ Ladder: ≤2% pass · 2–5% only with a written reconciling item · >5% stop
 □ Reconciled with EPS back-check: Yes/No
 ```
 
-If any anchor fails → STOP, re-source data from primary filings, re-run all four.
+If any anchor fails → re-source from primary filings and re-run all four; what stays open is a GAP or
+a CONFLICT (`data-inputs.md`).
 
 ### Quick-Lookup Patterns
 
@@ -596,7 +726,7 @@ Announced-but-not-closed acquisitions must not appear in the current sum-of-part
 *Case: TME — pending Ximalaya acquisition was initially double-counted in SOTP.*
 
 ### RF-2. Unverified stakes or cross-holdings
-Minority investments and strategic stakes must come from the most recent annual report's notes, not from press summaries or legacy filings. **For a listed investee, the share count is read from the investee's own ownership filings** (13G/13D, "Major Shareholders" / top-holder tables) — process-lessons.md Check 22 (added 2026-10-23) — and never back-solved as a residual from a portfolio total. **Use the investee's total-holding table (restricted shares included), not the tradable-float table, and re-verify every stake % against announcements up to the latest filing used** (Check 22 S7, 2026-11-10). **Before normalizing or deducting an associate, run the zero-carry test** (Check 25).
+Minority investments and strategic stakes must come from the most recent annual report's notes, not from press summaries or legacy filings. **For a listed investee, the share count is read from the investee's own ownership filings** (13G/13D, "Major Shareholders" / top-holder tables) — checks.md Check 22 (added 2026-10-23) — and never back-solved as a residual from a portfolio total. **Use the investee's total-holding table (restricted shares included), not the tradable-float table, and re-verify every stake % against announcements up to the latest filing used** (Check 22 S7, 2026-11-10). **Before normalizing or deducting an associate, run the zero-carry test** (Check 25).
 *Case: TME — unverified Spotify stake estimate drove a ~$11B vs. ~$6.4B non-operating asset discrepancy until corrected against the balance sheet; resolved 2026-10-23 to 4,276,200 shares from two Schedule 13Gs filed on Spotify.*
 
 ### RF-3. Headline loss vs. cash performance
@@ -630,7 +760,7 @@ reverse DCF and the price-vs-floor statement were all wrong; caught by the user 
 A flow ratio, a segment profit or a balance-sheet growth rate compared across windows of different
 length or season: FY vs a YTD stub, September vs December, H1 × 2 vs a full year. Print FY,
 YTD-vs-YTD and TTM; measure balance-sheet growth quarter-end on quarter-end; never annualise a
-part-year segment result. Full rule: process-lessons.md Check 23 (W1–W5).
+part-year segment result. Full rule: checks.md Check 23 (W1–W5).
 *Cases: Anker #73, 2026-11-09 — "cash conversion broken down" built on FY25 OCF/NI 0.19 vs a 9M stub
 0.16; TTM was 0.60 and 9M-on-9M improved −0.45 → +0.17. Shenzhen International #43 v1, 2026-11-09 —
 toll segment H1 × 2 = HK$951m vs FY25 HK$565m.*

@@ -2,7 +2,7 @@
 name: value-investing-web-report
 description: >
   Creates stunning, interactive single-file HTML web page reports for value investing analysis —
-  the web counterpart to the finance-documents (.docx/.pdf) skill. Use this skill whenever the user
+  the web counterpart to the Markdown report and bilingual summary. Use this skill whenever the user
   wants to: generate an HTML report for a stock analysis, convert an existing analysis to a web page,
   create an interactive investment dashboard with Chart.js visualizations, build a bilingual
   (English/Chinese) equity research page, produce a portfolio overview as a web report, or export
@@ -12,8 +12,9 @@ description: >
   says "report" and the output should be an HTML file rather than Word/PDF. Also trigger proactively
   when the user has completed a value investing analysis and would benefit from an interactive
   HTML presentation — especially for analyses with charts, sensitivity tables, or moat radar data.
-  Always use alongside the value-investing skill for analytical content and the hk-china-us-india-equities
-  skill for market-specific context.
+  Always use alongside the value-investing skill (the parent of this folder), which supplies the
+  analytical content, the canonical figure block and market-specific context
+  (references/data-sources.md).
 ---
 
 # Value Investing Web Report Skill
@@ -80,9 +81,9 @@ financial publication's art director.
 
 | Theme | When to Use | Feel |
 |-------|-----------|------|
-| **Dark Terminal** | Default for single-stock deep dives, HK/China equities | Dark navy/charcoal bg, gold accents, editorial serif headers |
+| **Dark Luxe** | **Default** — single-stock deep dives, portfolio overviews, high-conviction picks | Black bg, gold typography, premium feel |
+| **Dark Terminal** | Alternative for a more analytical feel (e.g. dense HK/China data pages) | Dark navy/charcoal bg, gold accents, editorial serif headers |
 | **Light Editorial** | Clean comparison reports, educational content | Warm white bg, deep navy accents, classic financial publication feel |
-| **Dark Luxe** | Portfolio overviews, high-conviction picks | Black bg, gold typography, premium feel |
 
 ---
 
@@ -152,10 +153,12 @@ Pattern:
 
 1. **Load design system**: Always read `references/design-system.md` first
 2. **Load report template**: Read the appropriate template reference
-3. **Gather data**: From prior analysis, user input, or web search
-4. **Build HTML**: Create the single-file HTML in `/home/claude/`
-5. **Copy to outputs**: `cp /home/claude/report.html /mnt/user-data/outputs/[name].html`
-6. **Present**: Use `present_files` tool
+3. **Gather data**: from the finished analysis — the canonical figure block (command-center JSON row)
+   and the `scenario_dcf.py` / `validate_inputs.py` outputs. Never retype a figure (Key Principle 14)
+4. **Build HTML**: create the single-file HTML as `report_<ticker>_<YYYY-MM-DD>.html` in the working directory
+5. **Deliver**: write it to the environment's output location — Claude Project: copy to
+   `/mnt/user-data/outputs/` and present it with `present_files`; Claude Code: leave it in the
+   working directory and give the path
 
 ---
 
@@ -167,7 +170,10 @@ Before delivering, verify:
 - [ ] All fonts load from Google Fonts
 - [ ] Responsive: looks good on 320px mobile through 1440px desktop
 - [ ] Bilingual labels on all section headers and key metrics
-- [ ] Verdict badge prominently displayed (BUY green / HOLD amber / AVOID red / SELL red)
+- [ ] Data-status box at the top (output of `validate_inputs.py --status-box`), before any tab content
+- [ ] Verdict badge prominently displayed, one of the six verdicts only (BUY / ACCUMULATE green ·
+      WATCHLIST / HOLD amber · PASS / AVOID red), with "(PROVISIONAL)" on QUALIFIED data and
+      "NO VERDICT — data conflict" on UNRESOLVED data. SELL is an action, recorded in the note
 - [ ] Quick-Kill Screener panel present with 8-question pass/fail grid
 - [ ] Moat trend indicator present (Widening ▲ / Stable ● / Narrowing ▼)
 - [ ] Sell Criteria Check table present (mandatory for HOLD/SELL verdicts)

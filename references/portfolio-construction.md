@@ -138,9 +138,10 @@ Only buy when the margin of safety is adequate. The price you pay determines you
 | Portfolio-level review | Annually |
 
 ### When to Add
-- Price drops below margin of safety entry point for a high-quality business
-- New information increases your conviction (strong earnings, moat confirmation)
+- Price drops below the margin-of-safety entry point for a high-quality business
+- New information increases your conviction (strong earnings, moat confirmation) — **and** the margin of safety is still at or above the required margin
 - Market crash or sector selloff creates broad opportunity
+- **Never add below the required margin of safety** (SKILL.md Step 7, 2026-12-11) — below it the position is HOLD
 
 ### When to Trim
 - Position exceeds 20% of portfolio (trim to 15%)

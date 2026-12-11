@@ -66,11 +66,11 @@ When asked to research a company or build a portfolio, follow this process:
 3.5 EARNINGS QUALITY GATE  → MANDATORY 8-distortion check (interpretive accuracy)
 4. MOAT ASSESSMENT         → Competitive advantage quality, durability, and TREND
 5. INDUSTRY ANALYSIS       → Sector-specific metrics and macro sensitivities
-6. INTRINSIC VALUATION     → Multiple methods → triangulated fair value range
+6. INTRINSIC VALUATION     → Primary method for the business type → ONE fair value; others are cross-checks
 6.5 PLAUSIBILITY CHECKS    → Sanity-check outputs before publishing
 7. MARGIN OF SAFETY        → Compare price to intrinsic value
 8. RISK & SELL CHECK       → Value trap diagnostic, inflation/derivatives exposure, sell criteria
-9. INVESTMENT DECISION     → Buy / Monitor / Pass with clear rationale + behavioral bias check
+9. INVESTMENT DECISION     → BUY / ACCUMULATE / WATCHLIST / HOLD / PASS / AVOID + behavioral bias check
 10. REPORT GENERATION      → THREE deliverables: Markdown report + HTML dashboard
                              + bilingual EN/中文 summary (+ optional Excel model)
 ```
@@ -106,15 +106,21 @@ reduced scope reduces the *analysis*; it never reduces the gates. **Q-bridge** =
 ## Step 0: Load & Verify Context (do this with a directory listing, not from memory)
 
 Run an actual `ls` of the skill directory and confirm every file is accounted for before reporting
-what was loaded. **`report-template.md` must be opened before producing any deliverable** — it defines
-the three-deliverable set, the 16-section bilingual summary spec, the presentation order and the
-▲/▲▲ conventions. A Stage 0 report written from memory is how the BYD Aug-2026 omission happened:
-the file listing the three deliverables had not synced yet, and nothing later forced a re-read.
+what was loaded. Then read the **Stage 0 set** (`references/working-conventions.md` §1): `SKILL.md`,
+`working-conventions.md`, `data-inputs.md` and `checks-index.md` — one line per gate, check and error
+class with where its full text lives. Every other file is read at the step that needs it (Reference
+Files table), and a check's full text is opened when its trigger fires.
+
+**`assets/report-template.md` must be opened at Step 10, before producing any deliverable** — it
+defines the three-deliverable set, the 16-section bilingual summary spec, the presentation order and
+the ▲/▲▲ conventions. Step 10.5 records that it was opened. A deliverable written from memory is how
+the BYD Aug-2026 omission happened: the file listing the three deliverables had not synced yet, and
+nothing later forced a re-read.
 
 If files sync mid-session, re-run the listing and re-read anything new.
 
-**Addenda.** If the listing shows any `process-lessons-ADDENDUM_*` file, read it with
-`process-lessons.md`. Items it marks as merged or binding apply now; items it marks **PROPOSED** are
+**Addenda.** If the listing shows any `process-lessons-ADDENDUM_*` file, read it at Stage 0 with
+`checks-index.md`. Items it marks as merged or binding apply now; items it marks **PROPOSED** are
 not binding and may not be applied as rules until adopted.
 
 ---
@@ -175,22 +181,14 @@ page and the line as printed (`references/data-inputs.md`). History comes from s
 first, with the latest three years tied to the filing (`references/data-sources.md`). A number
 supplied from memory has no quote to record and shows up as a gap or a conflict — that is the intent.
 
-### Live price — the input with no anchor until now
+### Live price — the Live Price Verification Gate (P1–P5)
 
-```
-P1 TIMESTAMP  date read from the quote data, not the page header; any conflict → reject
-P2 FRESHNESS  ≤1 trading day old, or labelled as an older vintage
-P3 RANGE      source's 52-wk low ≤ every price on file (command center, prior reports,
-              buyback prices) ≤ its 52-wk high; violation = stale page → reject
-P4 MOVE       >10% vs last price on file → second source within ±2% or a dated event
-P5 SOURCES    two independent sources within ±2%; else ▲ single-source, and only if P1–P4 passed
-```
-
-**A flag is not a fix** — a source that fails a check is rejected, not marked ▲ and used. The
-±20% band protects the verdict, not statements like "price is below the EPV floor". A price the
-user supplies outranks an aggregator. *Case: GWM 2333.HK, 2026-10-08 — HK$8.64 from a stale
-Investing.com snapshot vs a true HK$7.115; its 52-wk low (HK$8.23) sat above a price already on
-file (HK$7.58).* See process-lessons.md Class 15 / Check 20.
+Run it on every live price before the price enters any calculation: **P1** timestamp read from the
+quote data · **P2** ≤1 trading day old or labelled as an older vintage · **P3** the source's 52-week
+range contains every price on file · **P4** a >10% move needs a second source or a dated event ·
+**P5** two independent sources within ±2%. **A flag is not a fix** — a source that fails a check is
+rejected, not marked ▲ and used. A price the user supplies outranks an aggregator. Full spec:
+`references/data-sources.md`; validator D4; case: GWM 2333.HK (`process-lessons.md` Class 15).
 
 ---
 
@@ -220,214 +218,20 @@ each open item affects, with its size where it can be sized. The anchors and
 checks below explain what the script tests and why; the parts it cannot test (reading the right
 filing, naming the right entity) stay with the analyst.
 
-### The Four Reconciliation Anchors
+### The reconciliation anchors and checks
 
-#### Anchor 1: Market Cap Reconciliation
-```
-Computed Market Cap = Shares Outstanding × Current Price
+Each line names the check, what it catches and where its one full definition lives. Open the full
+text when the step runs.
 
-This MUST match published market cap from 2+ sources (Yahoo, Bloomberg, 
-Investing.com, Google Finance) within ±5%.
-
-If gap > 5% → STOP. One of the following is wrong:
-  - Your share count
-  - Your price (wrong listing? wrong currency?)
-  - The published figure (rare but possible)
-
-Investigate before proceeding.
-```
-
-**⚠️ Run Anchor 1 in REVERSE as well — mandatory for every dual-listed name (amendment 2026-07-26).**
-
-```
-Implied Price = Published Market Cap ÷ Your Share Count
-
-This implied price MUST match the quoted price OF THE LISTING YOU ARE ANALYSING.
-```
-
-The forward test alone is not sufficient. On an A+H or dual-listed name the aggregator's error is
-often **not** a share-count error but a **price-basis error** — the market cap is struck on the *other*
-listing's price and then displayed beside the quote you are reading. The forward test can pass on
-that, because the numbers are internally consistent; they are just consistent with a different stock.
-
-*Live example — PICC Group (1339.HK), 2026-07-26.* Published market cap HK$331.40B beside a quoted
-H-share price of HK$5.40 implies 61,370mn shares, against a true count of 44,224mn (+39%). Running it
-in reverse: HK$331.40B ÷ 44,224mn = **HK$7.49**, which is the **A-share** price converted. Any ratio
-built from that market cap against the H-share price is overstated by roughly the A/H premium. A
-second source claimed 69,410mn shares (+57%).
-
-**Where the two directions disagree, Anchor 2 (EPS back-check) is the tiebreaker** — it is
-listing-agnostic because both net income and EPS come from the same filing.
-
-#### Anchor 2: EPS Back-Check (The Most Reliable Verification)
-```
-Implied Shares = Reported Net Income ÷ Reported EPS
-
-This MUST match the WEIGHTED-AVERAGE share count for the same period within ±2%.
-(EPS is struck on the weighted average. The count used for VALUATION is the latest
-period-end count plus dilution — Check 21 R6 — never the back-solved figure.)
-
-This is mechanical arithmetic — no judgment involved. The company has 
-already done the division for you when they reported EPS. If your share 
-count doesn't reconcile, your share count is wrong.
-
-Example (BYD FY25):
-  Reported Net Income: RMB 32.62B
-  Reported EPS:        RMB 3.58
-  Implied shares:      32.62 ÷ 3.58 = 9.11B
-  
-If you had been using 3.04B shares, this check immediately reveals 
-the error.
-```
-
-**⚠️ Subtract senior-instrument distributions before dividing — mandatory (amendment #13, 2026-07-27).**
-
-**Step 1 — the classification gate (added 2026-07-27, sweep-validated).** Before doing any
-arithmetic, establish **where the instrument sits**:
-
-```
-Is the perpetual / AT1 / preference instrument classified as EQUITY or as a LIABILITY?
-
-  EQUITY      → the trap is LIVE. Its distribution is NOT in net profit.
-                Subtract it. Continue to Step 2.
-
-  LIABILITY   → NO TRAP. The coupon is already in interest expense and
-                net profit is net of it. Anchor 2 is clean by construction.
-                Record "classification gate: liability — #13 not applicable"
-                and move on.
-```
-
-**The discriminator is not whether the instrument is called "perpetual." It is where it sits.**
-Indian banks report AT1 under *borrowings* (RBI Basel III framework, Banking Regulation Act
-schedule format); mainland insurers' capital supplementary bonds are subordinated debt. Both are
-liability-classified and neither creates the trap. HK/PRC insurer **perpetual capital securities**
-are equity-classified and do. Skip this gate and #13 false-alarms on most of a financials sleeve.
-
-**Step 2 — the arithmetic** (only where the gate returned EQUITY):
-
-```
-Implied Shares = (Profit attributable to owners
-                  − distributions to perpetual / AT1 / preference holders)
-                 ÷ Reported basic EPS
-```
-
-The numerator is **not** "profit attributable to owners" as printed. Perpetual capital securities,
-preference shares and other AT1-style instruments sit *inside* equity but are **senior in substance**.
-The issuer removes their coupon before striking basic EPS, even where the income statement does not
-show the deduction on its face. Omit the step and you overstate the share count — and every
-per-share figure built on it.
-
-**Step 3 — state the resolution (added 2026-07-27, sweep-validated).** Anchor 2's precision is
-bounded by the **decimal places in reported EPS**, and across a book it varies by two orders of
-magnitude:
-
-```
-resolution (±%) = (0.5 × 10^−dp) ÷ EPS × 100
-
-  China Taiping  HK$7.251 (3dp) → ±0.007%   detects anything
-  PICC P&C       RMB 1.815 (3dp) → ±0.028%   detects ~0.1%
-  PICC Group     RMB 1.04  (2dp) → ±0.481%   detects only >1%
-```
-
-**Never report an unqualified pass.** Report *"passes at ±X% resolution"* — which means
-"no distortion above X%", not "no distortion". Where resolution is worse than ~0.5% **and** the
-gate returned EQUITY, confirm against the statement of changes in equity rather than resting on the
-arithmetic. This is why China Taiping was catchable: its 3.83% gap was **~550×** the diagnostic's
-resolution. The same proportional error on a low-EPS name would have hidden completely.
-
-**Diagnostic.** If Anchor 2 disagrees with the dividend-derived and BVPS-derived counts by **1–5%**
-while those two agree with *each other* to <0.1%, the gap is a senior-instrument distribution — not
-a rounding artifact and not a share-class problem. Locate the figure in the statement of changes in
-equity. **Check the gap against the resolution first** — a sub-resolution gap is rounding, and is
-not evidence of anything.
-
-**Second-order — carry the correction into every per-share value metric.** Any per-share figure the
-issuer strikes off *total* equity (embedded value per share, NAV per share, book value per share) may
-carry perpetual capital in the numerator while the claim it represents belongs to someone else.
-Compute an **ex-perpetual** version before using it in valuation.
-
-*Live example — China Taiping (0966.HK), 2026-07-27.* Naive back-check HK$27,059.28mn ÷ HK$7.251 =
-3,731.8mn shares against a true count of **3,594.2mn — a 3.83% overstatement** — because HK$997.63mn
-of perpetual securities distribution had not been removed. Dividend-derived (3,594.0mn) and
-BVPS-derived counts agreed to 0.01%, which is what isolated the error to Anchor 2 alone. Reported
-embedded value per share HK$58.297 fell to **HK$53.85 ex-perpetual (−7.6%)**, and P/EV was one of
-five valuation methods.
-
-**This is structurally different from the A+H trap.** China Taiping has a single share class, a
-single listing and no A-share twin — **Anchor 4 was clean**. The trap lives in the *capital stack*,
-not the share register, so a name can pass every share-class test and still fail here. Run this on
-every financial and on any issuer carrying hybrid capital.
-
-#### Anchor 3: Per-Share Metrics Cross-Check
-```
-Reported BV per share × Shares ≈ Total Equity
-Reported DPS × Shares ≈ Total Dividends Paid
-Reported FCF per share × Shares ≈ Total FCF
-
-One ladder: gap ≤2% passes · 2–5% passes only with a written reconciling item · >5% STOP.
-```
-
-#### Anchor 4: Share-Class Structure Check (Critical for Multi-Class Stocks)
-```
-Total Diluted Shares = sum of ALL share classes
-
-Common multi-class structures:
-  HK-listed Chinese companies: H-shares + A-shares (+ ADRs if any)
-  US dual-class: Class A + Class B + Class C (Google: GOOGL + GOOG + non-voting)
-  Indian dual-listings: NSE + BSE (same shares, different exchanges — DON'T double count)
-  Chinese cross-listings: A-shares + H-shares + ADRs (often a single underlying share, 
-    but verify; some are separate)
-
-⚠️ HK Trap: HK-focused data sources sometimes report H-share float as 
-"shares outstanding." Total company shares = H + A combined.
-
-Document each class's count and source explicitly in the report.
-```
-
-#### Check 21: Non-Operating Asset Reconciliation (the numerator twin of Anchors 1–4)
-```
-R1 COMPONENTS  net cash = cash + ST investments + term deposits/HTM/wealth products
-               − ALL interest-bearing debt. Never one XBRL tag. Restricted cash shown, excluded.
-R2 HEADLINE    gross cash-like within ±5% of the issuer's published liquidity figure,
-               or the reconciling items listed
-R3 ONE SOURCE  every valuation method reads net cash and stakes from that one figure —
-               a number typed into a method basis does not count
-R4 AGREE       a quantity stated twice in one analysis agrees within 1%
-R5 STAKES      listed stakes = shares held × quote × FX, each dated. SHARES HELD IS READ FROM
-               THE INVESTEE'S OWN OWNERSHIP FILINGS (Check 22), never back-solved as a residual
-               from a portfolio total and never carried from a third-party report. FX from a
-               dated official fixing. Each stake must be CONTAINED: stake value ≤ carrying value
-               of its balance-sheet line, same date. Unlisted holdings get an explicit treatment
-               with a reason
-R6 DATES       cash, debt and shares from one balance-sheet date (latest available, Tier 2 if
-               newer); period-end shares, never weighted; subsequent cash events deducted
-R7 MOVE        FV moves >15% while operating value moves <5% → print the non-operating
-               bridge component by component
-```
-R1, R2 and R4 are enforced by `scripts/scenario_dcf.py`: give it a `treasury` block and it builds
-net debt itself, stops if a line is missing or the total misses the issuer's figure by >5%, and
-stops if a typed `net_debt` disagrees. R3 and R5–R7 are manual checks. *Case: TCOM #29 — a
-2026-10-19 valuation (run outside this project) built net cash from the cash-and-equivalents line
-alone, leaving out RMB59.3B of short-term investments and deposits; FV printed $44.74 against
-~$52–58.* See process-lessons.md Class 16 / Check 21.
-
-#### Check 22: Verify a Stake From the Investee's Own Filings — and Contain It
-```
-S1 INVESTEE SIDE   13G / 13D / proxy / "Major Shareholders" / top-holder table filed ON THE
-                   INVESTEE names each holder with an exact share count
-S2 NAME THE ENTITY match the exact legal entity; a parent's total is not a subsidiary's holding
-S3 TWO DATES       pull the holding at two dates; if it moved, find the disposal first
-S4 DENOMINATOR     shares outstanding from the investee's own cover page; exclude instruments
-                   with votes but no economic rights
-S5 CONTAIN IT      shares × quote ≤ carrying value of the balance-sheet line, same date
-S6 VOTES           check for proxies and lock-ups
-S7 TOTAL + FRESH   counts from the investee's TOTAL-holding table (restricted shares included),
-                   never the float table; every stake % re-verified against announcements up to
-                   the latest filing used
-```
-*Case: TME #53, 2026-10-23 — Spotify carried at ~1.6% as a residual, with 4.155% and 2.5% circulating
-elsewhere; two Schedule 13Gs filed on Spotify name 4,276,200 shares = 2.0775%. S5 alone refuted the
-circulating figure with one division.* See process-lessons.md Check 22.
+| Check | Catches | Full definition | Enforced by |
+|---|---|---|---|
+| **Anchor 1** — market cap, forward **and reverse** (reverse mandatory for dual-listed names) | wrong share count; a market cap struck on the other listing's price (PICC Group) | `data-sources.md` "The Four Reconciliation Anchors" | D3 |
+| **Anchor 2** — EPS back-check against the weighted average: classification gate first, subtract equity-classified senior distributions, state the resolution | share count overstated by perpetual / AT1 capital (China Taiping, 3.83%) | same, and Warning Class G | D3 |
+| **Anchor 3** — BVPS, DPS and FCF per share × shares against the totals | per-share basis slips | same | D3 |
+| **Anchor 4** — every share class summed and sourced | H-share float taken as the total (BYD) | same, and Warning Classes A–F | D3 |
+| **Check 21** — net cash from every treasury line, reconciled to the issuer's liquidity figure; one figure read by every method (R1–R7) | partial-tag treasury (TCOM #29) | `checks.md` Check 21 | D5; `scenario_dcf.py` R1/R2/R4 |
+| **Check 22** — a stake's shares read from the investee's own filings and contained in its balance-sheet line (S1–S7) | residual or third-party stake counts (TME #53) | `checks.md` Check 22 | D11 (S5) |
+| **Checks 26–27** — statement articulation, owner-earnings tie, provenance, second read | an unanchored owner-earnings base; transcription | `checks.md` | D1, D6–D8 |
 
 ### Reconciliation Output — generated, not typed
 
@@ -603,45 +407,17 @@ or turns negative while revenue grows. Bridge through **pretax income first** �
 benefit can turn a +47% pretax quarter into a −5% net income headline (Intuit Q4 FY26). Only the
 operational component of the gap may move the moat trend, growth assumptions or verdict.
 
-### Matched Windows (Check 23) ⚠️ NEW (Nov 2026)
+### Matched windows, gain tie-out, zero-carry (Checks 23–25)
 
-Any statement about cash conversion, working-capital growth, or an annual figure built from a
-part-year result must use matched windows:
+- **Check 23 (W1–W5)** — cash conversion, working-capital growth and any part-year segment figure on
+  matched windows: FY vs FY, YTD vs the same YTD, and TTM; never annualise a part-year segment (H1 × 2).
+  Distortion Class 4 is scored on FY, TTM and the five-year aggregate. Validator D9 enforces W1–W3.
+- **Check 24 (E1–E6)** — gain-dependent issuers (land, REIT-injection, disposal or revaluation gains,
+  or one gain type above 50% of attributable profit): tie every event to a year's segment profit and
+  print an ex-gain series before any recurring base; a finite land bank is never a perpetuity.
+- **Check 25** — a zero-carried associate contributes 0 to normalized profit and 0 to a SOTP deduction.
 
-```
-W1 THREE WINDOWS   OCF/NI for FY vs FY, YTD vs the same YTD a year earlier, and TTM — never one
-W2 NO STUB MIXING  a full-year figure is never set beside a YTD figure as a trend
-W3 COMPUTE TTM     TTM = FY(t−1) − YTD(t−1) + YTD(t); if computable, no ▲ estimate
-W4 SAME QUARTER-END balance-sheet growth vs the same quarter-end a year earlier
-W5 SEASONALITY     state which quarter or half carries the cash or profit; never annualise a
-                   part-year SEGMENT result (H1 × 2) — use the last full-year figure or TTM
-```
-
-Class 4 is scored on FY, TTM and the 5-year aggregate; a YTD stub lowers a score only if the
-same-YTD comparison also deteriorates. If the cash-flow statement is not in the trail, declare
-W1–W3 UNRUNNABLE under Data gaps. *Cases: Anker #73 (FY 0.19 vs a 9M stub 0.16; TTM was 0.60) and
-Shenzhen International #43 (toll H1 × 2 = HK$951m vs FY HK$565m), 2026-11-09.* See
-process-lessons.md Check 23.
-
-### Gain Tie-Out and Zero-Carry (Checks 24–25) ⚠️ NEW (Nov 2026)
-
-**Check 24** runs for any issuer whose profit depends on land, REIT-injection, disposal or
-revaluation gains, and whenever one gain type exceeds 50% of attributable profit:
-
-```
-E1 LIST EVENTS    every approval / injection / disposal in the year, with date and stated gain
-E2 TIE            each event tied to that year's segment profit, or to a named other year;
-                  an untied event blocks normalization
-E3 NO PRICE=GAIN  a contract price or land premium is not a gain
-E4 EX-GAIN SERIES reported vs ex-gain attributable profit for ≥3 periods before any recurring base
-E5 FINITE BANK    a depleting land/parcel bank is a finite asset, never a perpetuity credit
-E6 DIVIDEND FUND  if profit is majority non-cash gains: DPS cash cost, scrip, OCF, debt movement
-```
-
-**Check 25** runs before normalizing an associate's drag or deducting its carrying value in a SOTP:
-if the associate is zero-carried (losses no longer recognised), its normalized contribution is 0 and
-its carrying deduction is 0. *Case for both: Shenzhen International #43, 2026-11-09.* See
-process-lessons.md Checks 24–25.
+Full text and cases: `references/checks.md` Checks 23–25.
 
 ### Stop Conditions
 
@@ -745,7 +521,7 @@ to the currency the cash flows are earned in (`references/intrinsic-value.md` Me
 RMB 8%, INR 12%, JPY 8%, SGD 8%, TWD 8% as of 9 Oct 2026). The currency rate is the rate for the steadiest business;
 **Step 3b adds 0 to +2 points for business risk** (operating-profit variability, moat, leverage,
 cyclical flag), read from data before the valuation. No other adjustment is allowed. Every deliverable
-shows the rate and its build-up, the terminal growth rate and the industry-beta cross-check in the verdict box, even when the rate is the 10% default, with the
+shows the rate and its build-up, the terminal growth rate and the industry-beta cross-check in the verdict box, even when the rate is the plain currency-table rate, with the
 **implied return at the current price** beside it (`implied_return_pct` from `scenario_dcf.py`: the
 return the price offers if the Base case happens). Any rate that differs from the table needs a one-line
 reason, and financials keep their validated cost-of-equity rates. An undefended 9.5% once lifted base IV ~9%. Use the same
@@ -802,11 +578,16 @@ Graham's principle: **never buy without a margin of safety**.
 the two do not stack beyond the larger). Business risk is priced in the discount rate,
 so the requirement no longer varies by moat — see `references/intrinsic-value.md`.
 
-Guidelines:
-- **Excellent opportunity**: > 40% margin of safety (buy aggressively)
-- **Good opportunity**: 25–40% margin of safety (buy)
-- **Fair price**: 10–25% margin of safety (monitor, accumulate slowly)
-- **Fully valued**: < 10% or at premium (pass or hold if already owned)
+**From margin of safety to action** (R = the required margin for this name, after every add-on above;
+25% for a plain going concern). **No new money goes in below R — not a new position, not an addition
+to an existing one** (strict rule, adopted 2026-12-11):
+
+| Margin of safety on fair value | Not owned | Already owned |
+|---|---|---|
+| ≥ R + 15 points (above 40% at R = 25%) | **BUY** | BUY — add up to the position cap |
+| R to R + 15 points | **ACCUMULATE** — build in stages | ACCUMULATE — add in stages, on weakness |
+| Below R, price at or below fair value | **WATCHLIST** — entry zone = price at which MoS reaches R | **HOLD** — keep, do not add |
+| Price above fair value | **PASS** | **HOLD**, or trim / sell per Step 8 sell criteria |
 
 ---
 
@@ -853,10 +634,10 @@ Read `references/inflation-goodwill-derivatives.md` for macro risk overlays.
 
 Deliver a clear, unambiguous recommendation:
 
-**BUY** — Strong business, undervalued, meaningful margin of safety
-**ACCUMULATE** — Strong business, approaching fair value, add on weakness
-**WATCHLIST** — Good business but no adequate margin of safety yet; pre-committed entry zone set
-**HOLD** — Already owned: keep, do not add at this price (not an entry recommendation)
+**BUY** — Strong business; margin of safety at least 15 points above the required margin (Step 7)
+**ACCUMULATE** — Strong business; margin of safety at or above the required margin but less than 15 points above it — build or add in stages, on weakness. Never below the required margin
+**WATCHLIST** — Good business but margin of safety below the required margin; pre-committed entry zone set at the price where it reaches it
+**HOLD** — Already owned, margin of safety below the required margin: keep, do not add (not an entry recommendation)
 **PASS** — Business quality insufficient or no margin of safety
 **AVOID** — Structural decline, excessive debt, or integrity concerns
 
@@ -895,7 +676,7 @@ produce **THREE deliverables, not two**:
 
 ### Deliverable 2 — HTML Dashboard (always, except on reduced scopes)
 `report_<ticker>_<YYYY-MM-DD>.html` · **English**, bilingual EN/ZH headers
-- 12 tabs per `assets/single-stock-report.md`; Dark Luxe per `references/design-system.md`
+- 12 tabs per `web-report/references/single-stock-report.md`; **Dark Luxe** theme by default, components per `web-report/references/design-system.md`
 - This is the **browsing surface** — charts, tabs, interactivity
 
 ### Deliverable 3 — Bilingual Executive Summary (always, EVERY scope) ⚠️ NEW
@@ -965,6 +746,8 @@ recorded failure mode (see process-lessons.md Class 6).
 ### The check itself
 
 ```
+Before the manifest:
+  [ ] assets/report-template.md opened this session before the first deliverable was written
 For each artifact in the manifest:
   [ ] file exists on disk at the expected filename
   [ ] copied to the outputs directory
@@ -996,7 +779,7 @@ Read these when needed — don't load all at once:
 | File | When to Read |
 |------|-------------|
 | `references/financial-analysis.md` | Step 3 — scoring and ratio analysis |
-| `references/data-sources.md` | Step 2 — before fetching any data; structured sources, share-class structure guidance |
+| `references/data-sources.md` | **Step 2, every run** (not Stage 0) — before fetching any data: structured sources, filing URLs per market, the live-price gate P1–P5, the four reconciliation anchors (full text), share-class warnings A–G, RF-1–RF-10 |
 | `references/data-inputs.md` | **Steps 2 and 2.5, every run** — the inputs file, validator checks D1–D11, tolerance ladder, the second pass |
 | `scripts/validate_inputs.py` | Step 2.5 — the data gate; `--trail` prints the report's Data Trail |
 | `assets/inputs-template.json` | Step 2 — a passing synthetic inputs file to copy |
@@ -1006,7 +789,7 @@ Read these when needed — don't load all at once:
 | `references/disruption-scenarios.md` | Step 4 → 6 — when a technology/regulation could hit a segment's revenue line; per-segment Deflation Sign Test and four probability-weighted scenarios |
 | `references/quarterly-profit-bridge.md` | Step 3.5, thesis refresh and earnings reaction — when a quarter's profit diverges from revenue or surprises consensus |
 | `scripts/scenario_dcf.py` | Step 6 — scenario DCF on operating owner earnings with reinvestment; one `fair_value`; reverse DCF, implied return, terminal-value share, per-share bridge, sensitivity grid |
-| `scripts/residual_income.py` | Step 6, banks and insurers — residual income with explicit fade, the fade ladder and the justified-P/B validity test |
+| `scripts/residual_income.py` | Step 6, banks and insurers — residual income with explicit fade, the fade ladder and the justified-P/B validity test. Not yet gated: take its inputs from the validated inputs file by hand (`data-inputs.md` §5) |
 | `references/industry-playbooks.md` | **Step 1 (check sector index), then Steps 0/3/5/6** — sector-specific metric substitutions, valuation method overrides, and sector distortion classes. Financials (insurance + banking) written; other sectors use the generic workflow |
 | `references/intrinsic-value.md` | Step 6 — valuation calculations; includes output plausibility checks |
 | `references/sell-discipline-and-traps.md` | Step 8 — sell criteria, value traps, behavioral biases, error recognition |
@@ -1014,7 +797,10 @@ Read these when needed — don't load all at once:
 | `references/portfolio-construction.md` | Portfolio construction or adding a new name |
 | `assets/report-template.md` | **Step 10 — the THREE deliverables**: the 10-section report, the 12-tab dashboard, and the bilingual EN/中文 summary (16-section spec + terminology table + anti-drift controls) |
 | `references/working-conventions.md` | **Step 0, every run** — what to read at Stage 0, fetch budgets, thesis-refresh structure, presentation order, the Stage 6 command-center procedure and the final chat summary |
-| `references/process-lessons.md` (+ any `process-lessons-ADDENDUM_*`) | **Step 0, every run** — error classes and Checks 1–25; addendum items marked PROPOSED are not binding |
+| `references/checks-index.md` (+ any `process-lessons-ADDENDUM_*`) | **Step 0, every run** — one line per gate, check, RF pattern and error class, with where its full text lives; the pre/during/post-analysis checklists. Addendum items marked PROPOSED are not binding |
+| `references/checks.md` | **When a check's trigger fires** (Steps 2–10.5) — full text of Checks 1–27, the share-class cheat sheet, the "always verify" list |
+| `references/process-lessons.md` | **On demand** — error classes 1–16 with their cases, process behaviors, recognition patterns. Open when a check fires on a name, when a rule is challenged, or before amending a rule |
+| `CHANGELOG.md` | Not loaded — every dated rule change |
 
 ---
 
@@ -1052,152 +838,6 @@ Read these when needed — don't load all at once:
 
 ---
 
-## Change Log
+## Change log
 
-- **2026-12-11** — **Earnings-quality gate defined** (Step 3.5 Gate Condition; Step 7). "Material" now
-  means a class score ≤2; the gate fires on three or more such classes or a composite below 24/40;
-  missing evidence scores 3 ("unverified") and cannot fire the gate; consequences fixed at +10 points of
-  margin of safety and conviction ≤ 6, not stacking with QUALIFIED. Replaces the undefined "material",
-  "add 10–15pp" and "typically max 6/10". Derivation: the 11-case compounder backtest
-  (`intrinsic-value` ADDENDUM 2026-12-10, entries (l) and (q)) found scorers reading "material" as ≤3 in
-  some cases and ≤2 in others; ≤3 would fire the gate on a 34/40 "exceptional" company. No valuation rule
-  changed; entry zones and conviction move at each name's next refresh. Merged from
-  `process-lessons-ADDENDUM_2026-12-11.md` (audit of the command center there).
-
-- **2026-11-11 (b)** — **`meta.cyclical` required for every name** (Step 6 rule 3). The validator's new
-  check D7.cyclical makes a missing flag a GAP (QUALIFIED) under any method, so the rate build's
-  cyclical flag can be checked against it on every run.
-
-- **2026-11-11** — **Structural-margin exception added to Step 6** (rule 4): the latest year's
-  margin may replace the three-year average only with a filed cause that persists over two reported
-  periods and explains at least half the gap, never for a cyclical; both bases are valued to fair
-  value. Enforced by `validate_inputs.py` D7.structural and `scenario_dcf.py` `alternative_basis`.
-  Stakes and minority interests now enter every per-share figure, EPV included. Derivation: the Zoom
-  pilot, where stock compensation fell about $300m and the three-year average understated the margin.
-
-- **2026-11-10 (f)** — **Valuation method rebuilt** (full record in `references/intrinsic-value.md`).
-  Operating, pre-interest owner earnings with stock compensation left as an expense (ends the debt
-  and cash double count and the three conflicting definitions); growth charged at g ÷ RONIC with a
-  moat-set terminal RONIC; mid-cycle base for cyclicals; one headline fair value from a primary
-  method per business type (non-financials: lower of Base and probability-weighted) replacing
-  free-weight triangulation; scenarios may shift the earnings level. Step 6 rewritten; Step 6.5 now
-  points to the single home of the four tests (the two files carried different reverse-DCF bands);
-  Step 7 strikes the margin of safety on the fair value only. `scripts/residual_income.py` added.
-  Not swept across the coverage book: each name moves at its next refresh with old and new values
-  side by side.
-
-- **2026-11-10 (e)** — **Data gate no longer stops the analysis.** Three outcomes replace pass / stop:
-  VERIFIED, QUALIFIED (gaps only: analysis produced with a data-status box, PROVISIONAL verdict,
-  conviction ≤ 6, margin of safety +10) and UNRESOLVED (a conflict: value under each reading, no
-  verdict). Step 2.5 "Stop Conditions" rewritten; Steps 6, 7 and 9 updated. Reason: the Great Wall
-  pilot stopped on seven checks that were all "not yet read" — an analysis that says so is worth
-  more than none.
-
-- **2026-11-10 (d)** — **Data gate added.** Step 2.5 now runs through an inputs file
-  (`references/data-inputs.md`), `scripts/validate_inputs.py` (checks D1–D11, 43 unit tests
-  including the recorded BYD, China Taiping, PICC, Great Wall, Trip.com, Anker, Shenzhen
-  International and TME cases) and an independent second pass; `scenario_dcf.py` takes its figures
-  from the validation (superseded in part by (e): it no longer refuses on gaps). New: provenance with quote matching, unit checks, statement articulation and
-  the owner-earnings tie (Checks 26–27). Changed: one tolerance ladder (2% / 5%) replaces the
-  5% / 10% bands; the valuation share count is the period-end count plus dilution and the EPS
-  back-check tests the weighted average (Key Principle 3 reworded); history is verdict-moving and
-  comes from structured sources; one source-tier ladder; fetch budget about 16 for a deep dive.
-  No valuation rule changed.
-
-- **2026-11-10 (c)** — **`references/working-conventions.md` added** and listed in the Reference
-  Files table. It carries the Stage 0 read list, fetch budgets, thesis-refresh structure,
-  presentation order, the Stage 6 command-center procedure and the final chat summary, so the skill
-  runs from the repository without a Claude Project's instructions. No analytical rule changed.
-
-- **2026-11-10 (b)** — **Checks 24–25 and Check 22 S7 adopted** from the 2026-11-09 addendum.
-  Step 3.5 gains the gain tie-out (Check 24, E1–E6) and the zero-carry test for associates
-  (Check 25); the Step 2.5 Check 22 block gains S7 (total-holding table, stake freshness). Full
-  specs in `process-lessons.md`. Still a proposal, not adopted: the SOTP-only headline for holding
-  companies (it conflicts with the triangulation table in `intrinsic-value.md`).
-
-- **2026-11-10** — **Synced with `process-lessons.md` Checks 22–23 and the 2026-11-09 merge.**
-  (1) Check 21 R5 brought up to the 2026-10-23 wording: shares held read from the investee's own
-  ownership filings, never a residual or third-party figure, with the containment test; a compact
-  **Check 22** block (S1–S6) added to Step 2.5, to the reconciliation output format and to the stop
-  conditions. (2) **Check 23 (matched windows W1–W5)** added to Step 3.5, including the rule against
-  annualising a part-year segment result; Class 4 quick check references it. (3) Step 2 data list
-  gains the investee ownership filing, the full-year segment table with prior-year YTD comparatives,
-  and a **dated official FX fixing** for every valuation leg. (4) Step 0 now reads any
-  `process-lessons-ADDENDUM_*` file and treats PROPOSED items as non-binding. (5) Hot-spot row for
-  HK/PRC SOE infrastructure holdcos; Key Principle 16 extended and **Key Principle 17** added;
-  Reference Files row for process-lessons. Derivation: TME #53 (2026-10-23), Anker #73 and Shenzhen
-  International #43 (2026-11-09). Not included at that point: the four proposals staged in
-  `process-lessons-ADDENDUM_2026-11-09.md` (three were adopted later the same day — see (b)).
-
-- **2026-10-21** — **Check 21 (non-operating asset reconciliation) added to Step 2.5**, Key
-  Principle 16, and the Step 2 data list. Full spec in `process-lessons.md` (Class 16 / Check 21).
-  `scenario_dcf.py` gains a `treasury` block that builds net debt from every line and reconciles it
-  to the issuer's published figure; a typed `net_debt` still runs but warns. Derivation: a TCOM #29
-  valuation run outside this project (2026-10-19) printed $44.74 vs $57.00 with the operating value
-  unchanged; its net cash used only the cash-and-equivalents line (RMB9.08B vs RMB68.39B), and a
-  comparison written to explain the drop repeated the error.
-
-- **2026-10-13** — **Business-risk adjustment added to the discount rate; required margin of safety
-  unified at 25%** (40%+ turnarounds/distressed). Rate = currency base + 0 to +2 points from
-  operating-profit variability, moat, leverage and a cyclical flag (`intrinsic-value.md` Step 3b).
-  Industry beta is a printed cross-check; stock beta is reference only. `scenario_dcf.py` takes a
-  `risk` block and computes the build-up. Validated on a seven-name sweep; each name moves at its next
-  refresh and no entry zone rises on a rate change alone.
-
-- **2026-10-11 (c)** — **Currency-based discount-rate table adopted** (Step 6; full rule and table in
-  `references/intrinsic-value.md` Method 1 Step 3). One 10% USD hurdle translated by government-yield
-  differential, 8% floor, terminal-growth cap; no per-stock or quality-based adjustment; financials
-  unchanged. `scenario_dcf.py` takes a `currency` field and warns when the rate differs from the table.
-  Existing fair values are not restated; each name moves at its next refresh.
-
-- **2026-10-11 (b)** — **Discount-rate disclosure made mandatory.** The rate, its basis, terminal growth
-  and the implied return at the current price now appear in the verdict box of all three deliverables
-  and in the command-center row (`dr`, `drBasis`, `impRet`), even at the 10% default.
-  `scenario_dcf.py` gains `implied_return_pct`. Derivation: the Zoom (#28) v2 deep dive cut fair value
-  $95 → $79 and $8.42 of that was the move from an unstated ~9%-equivalent multiple to the 10% rule —
-  invisible without opening the valuation section; the command center had no record of which rate any
-  name used. Disclosure only: no valuation rule changed. A currency-based rate table is under
-  consideration and is NOT adopted.
-
-- **2026-10-11** — **Consistency cleanup after the project-knowledge review.** (1) Step 6 financials
-  note aligned with #11-R: residual income with explicit fade is the primary anchor, not P/B.
-  (2) Dead `industry-playbooks.md` references §1.2 / §1.5 / §1.8 corrected to §F.2 / §F.5 / §F.8 across
-  SKILL.md, `intrinsic-value.md`, `moat-analysis.md` and the research note; §F.3/§F.4 references
-  resolved. (3) Step 9 verdict vocabulary aligned with the command center: BUY / ACCUMULATE /
-  WATCHLIST / HOLD / PASS / AVOID, SELL as an action. (4) `single-stock-report.md` pre-verdict
-  checklist brought up to the current `data-sources.md` list; slots added for the quarterly bridge,
-  disruption scenarios and data gaps. (5) `scenario_dcf.py` reverse DCF no longer lets years 6–10
-  growth fall below terminal growth. (6) Line endings normalised in `frameworks.md` and
-  `moat-analysis.md`. No analytical rule changed.
-
-- **2026-10-10** — **Scope routing table, quarterly profit bridge, disruption scenarios and a
-  scenario-DCF script**, adapted from the `value-investing-plus` fork after review. Scope routing
-  (Workflow Overview) states which steps each scope runs and that the four gates never skip. Step 2
-  now requires 8 quarters, two call transcripts, dated consensus, the fiscal-year convention and a
-  "Data gaps" list, and **an empty debt/share/tax field blocks valuation**. Step 3.5 gains the
-  quarterly profit bridge (`references/quarterly-profit-bridge.md`), widening Check 19's trigger to
-  include revenue/profit divergence; Intuit Q4 FY26 added as a Class 13 sub-case. Step 4 links the
-  per-segment Deflation Sign Test to `references/disruption-scenarios.md`. Step 6 adds the 10%
-  default-discount-rate rule and `scripts/scenario_dcf.py` (fixed versus the fork: reverse DCF no
-  longer saturates silently, EPV follows `intrinsic-value.md`, grid centre equals Base). Net-buyback
-  rule added to `earnings-quality-and-distortions.md` Class 5. Not adopted: the fork's
-  report-in-user-language rule (conflicts with the 2026-08-23 decision) and its environment-specific
-  `finance_*` tool map.
-
-- **2026-10-09** — **Live Price Verification Gate (P1–P5) added to Step 2** and Key Principle 15.
-  Full spec in `references/data-sources.md` (new section + RF-8 + pre-verdict checklist item);
-  error class and check in `process-lessons.md` (Class 15, Check 20). Derivation: the GWM
-  (2333.HK) H1 FY26 refresh used a stale cached quote (HK$8.64 vs true HK$7.115) whose page
-  carried two internal signs of staleness, both noticed and neither acted on. Until now the share
-  count had four anchors and the price had none.
-- **2026-08-23** — **Step 10 restructured: THREE deliverables, not two.** Added **Deliverable 3 — the
-  bilingual EN/简体中文 executive summary** (`summary_<ticker>_<date>_EN-CN.md`), which runs at
-  **every scope** including quick thesis, thesis refresh and earnings reaction. Full spec (16 required
-  sections, interleaved-block layout, 32-pair terminology table, what NOT to carry over) lives in
-  `assets/report-template.md` under "Deliverable 3". Rationale recorded there and summarised at Step 10:
-  **language follows the document's job** — the full report stays English because it is an audit
-  document, and a bilingual full report would double every number's surface area inside one file.
-  Three **anti-drift controls** made mandatory: derived-not-parallel-authored, mechanical figure
-  cross-check before delivery, and one canonical figure block sourced from the command-center JSON row.
-  Added **Key Principle 14 (derive, never retype)**, whose worked example is the Xtep #14 master-table
-  drift found on 2026-08-23. Workflow Overview line 10 and the Reference Files table updated to match.
+Moved to `CHANGELOG.md` (2026-12-11), with every earlier entry.

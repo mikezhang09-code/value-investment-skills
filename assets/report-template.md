@@ -28,15 +28,16 @@ Date: [DATE]   Analyst: Value Investing Research
 ═══════════════════════════════════════════════════════════════
 
 RECOMMENDATION:  [BUY / ACCUMULATE / WATCHLIST / HOLD / PASS / AVOID]
+                 (+ "(PROVISIONAL)" on QUALIFIED data · "NO VERDICT — data conflict" on UNRESOLVED)
 Current Price:   [CURRENCY + PRICE]
-Intrinsic Value: [CURRENCY + RANGE] (Conservative: X | Base: X | Optimistic: X)
-Margin of Safety: [X%] (at base case intrinsic value)
+Fair Value:      [CURRENCY + X] (basis: Base / probability-weighted — the lower) · Conservative: X | Optimistic: X
+Margin of Safety: [X%] on fair value (required: [X%])
 Discount Rate:   [X%] = [currency] base [X%] + business risk [+X] (variability · moat · leverage · cyclical) · Terminal growth [X%]
 Rate check:      industry beta [X] → [X%]; reason if the gap exceeds 1 point
 Implied Return:  [X%] a year at the current price if the Base case happens (scenario_dcf.py)
 Target Horizon:  5–10 years
 Risk Rating:     [Low / Medium / High]
-Conviction:      [High / Medium / Low]
+Conviction:      [X]/10 (capped at 6 on QUALIFIED data)
 ```
 
 ---
@@ -450,15 +451,16 @@ Reverse-DCF implied growth: [X%] · EPV floor: $[X] · Source: `scenario_dcf.py`
 | Markdown §  | Dashboard tab |
 |---|---|
 | 1 Executive Summary | `summary` |
-| 2 Business Overview | `business` |
+| 2 Business Overview (incl. Industry Context) | `business`, `industry` |
 | 3 Management Assessment | `management` |
-| 4 Financial Analysis | `financials` |
-| 5 Valuation | `valuation` |
-| 6 Moat Assessment | `moat` |
-| 7 Industry Context | `industry` |
-| 8 Risk & Trap Diagnostic | `risk` |
-| 9 Monitoring & Catalysts | `monitoring` |
-| 10 Verdict / Sources | `verdict`, `sources` |
+| 4 Competitive Moat Analysis | `moat` |
+| 5 Financial Analysis | `financials` |
+| 6 Intrinsic Value Calculation | `valuation` |
+| 7 Risk Factors | `risk` |
+| 8 Investment Thesis (Key Metrics to Monitor) + 10 Revisit Triggers | `monitoring` |
+| 9 Portfolio Recommendation + 10 Conclusion | `verdict` |
+| Sources & References (Data Trail, Data Gaps) | `sources` |
+| Data Status Box | top of every tab set (above `summary`) |
 | Step 0 output | `screener` |
 
 **Do not invent tabs.** A thesis-specific analysis (an SOTP walk-through, a named hypothesis test)
@@ -498,7 +500,7 @@ Produce these, in this order. Omit one only if the analysis genuinely has no con
 | 4 | What the business is | 业务本质 | 2–4 paragraphs. Plain language. How it actually makes money |
 | 5 | **The decisive finding** | **分析核心** | The one analytical result the verdict turns on, with its comparison table. Name it explicitly |
 | 6 | Headline decomposition | 拆解财报标题 | Check 19 or equivalent — operating vs non-operating split, wherever the headline and the business disagree |
-| 7 | Valuation | 估值 | Method set stated explicitly (including what was NOT used and why) · any gate that fired · **the mandatory fade/sensitivity ladder** · triangulation table · reverse valuation |
+| 7 | Valuation | 估值 | Primary method and why · method set stated explicitly (including what was NOT used and why) · any gate that fired · **the mandatory fade/sensitivity ladder** · fair value with its cross-checks table (each gap >30% explained) · reverse valuation |
 | 8 | **The ±20% verdict-mover** | **决定性敏感性分析** | The sensitivity table that decides the call, and a plain statement of which variable actually matters |
 | 9 | Quality scorecard | 质量评分 | Moat /30 with pillars, EQ /40, franchise test, value trap, 4-framework, quick-kill result, sector flags |
 | 10 | Risk and downside | 风险与下行 | Risk register, Munger inversion one-liner, bear case, floor, and the risk/reward ratio at spot vs at the entry price |

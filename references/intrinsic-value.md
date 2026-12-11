@@ -1,6 +1,6 @@
 # Intrinsic Value Calculation Methods
 
-Intrinsic value is what a business is actually worth — independent of what the market says. Graham called it "that value which is determined by the facts." Never rely on a single method. Use at least two, triangulate, and present a range.
+Intrinsic value is what a business is actually worth — independent of what the market says. Graham called it "that value which is determined by the facts." State **one** fair value from the primary method for the business type, and test it against at least two other methods as cross-checks — never averaged in (see "Fair Value — one headline figure" below). Conservative and optimistic values are shown beside it; they are not a range to choose from.
 
 ---
 
@@ -182,7 +182,7 @@ Sources: Trading Economics and FXMacroData, 9 Oct 2026; ▲ = single source.
    ADR-listed company reporting in RMB uses the RMB rate; value it in RMB and convert the result at spot.
 2. **The only per-stock adjustment is Step 3b below** — a fixed, one-directional business-risk
    addition read from data. Free judgment ("safer business", "riskier business") is not a reason. Country and governance risks (VIE structures, trapped cash, withholding)
-   stay in the cash flows and haircuts — see `process-lessons.md` Checks 15–16.
+   stay in the cash flows and haircuts — see `checks.md` Checks 15–16.
 3. **The floor is deliberate.** The formula gives 6.5% for RMB. An equity discount rate that low rests
    on interest-rate parity actually holding for a foreign holder; the 8% floor declines to rely on that.
 4. **Financials are unchanged.** Banks and insurers keep their cost-of-equity rates as validated
@@ -677,7 +677,7 @@ Negative = stock is overvalued (premium to intrinsic value)
 |-----------|--------------------------|-----------|
 | All going concerns | **25%** | Business risk is now priced in the discount rate (Step 3b); a tiered requirement would charge it twice |
 | Turnaround or distressed | **40%+** | Outcomes the cash-flow model cannot represent |
-| Earnings-quality gate failed (3+ distortion classes) | **+10–15 points** on the above | Unchanged — model-input uncertainty, not business risk |
+| Earnings-quality gate fires (SKILL.md Step 3.5: three or more classes ≤2, or composite below 24/40) | **+10 points** on the above | Model-input uncertainty, not business risk (gate defined 2026-12-11) |
 | Data gate QUALIFIED (`data-inputs.md`) | **+10 points** (not stacked beyond the larger of this and the row above) | Unverified inputs |
 
 *Replaces the moat-tiered table (wide 20–25%, narrow 30–35%, cyclical 40–50%).* Existing entry zones
@@ -832,91 +832,6 @@ Particularly common share-count errors:
 
 ---
 
-## Change Log
+## Change log
 
-- **2026-11-11 (b)** — **`meta.cyclical` required for every name** (validator check D7.cyclical: not
-  stated is a GAP; true is a FLAG that the mid-cycle base applies). The rate build's cyclical flag is
-  checked against it on every validated run, not only under `latest_margin`.
-
-- **2026-11-11** — **Structural-margin exception to the three-year margin rule (Method 1 Step 1,
-  rule 6).** `"method": "latest_margin"` uses the latest full year's actual margin only with a
-  filed, quantified cause that shows in the last two reported periods and explains at least half the
-  gap; both bases print through to fair value; not available to cyclicals (`meta.cyclical`, enforced).
-  Enforced by `validate_inputs.py` D7.structural and
-  `scenario_dcf.py` `alternative_basis`. Derivation: the Zoom pilot (2026-11-10), where the
-  three-year average valued a 23% margin business on 13.6% after stock compensation fell ~$300m.
-
-- **2026-11-10** — **Method 1 rebuilt on operating owner earnings; growth charged for reinvestment;
-  one headline fair value.** (1) Owner earnings start from operating profit after normal tax, not
-  net income — the old base deducted interest and then deducted net debt again (and capitalised
-  interest income, then added the cash). (2) Stock compensation is never added back; the three
-  conflicting definitions are one. (3) Step 2b: each year reinvests g ÷ RONIC, the terminal year
-  tg ÷ terminal RONIC (r / r+2 / r+4 by moat class). (4) Mid-cycle base for cyclicals. (5) Scenarios
-  may shift the level of owner earnings. (6) "Triangulation" with free weights is replaced by a
-  primary method per business type with cross-checks; fair value for non-financials is the lower of
-  Base and probability-weighted. (7) Stale constants removed (EPV 8–12%, DDM 8–10%, a 2024 bond
-  yield). `scripts/scenario_dcf.py` implements 1–6; `scripts/residual_income.py` added for
-  financials. **Effect, script sample (USD, r 11%):** Base $427 on the old method; $329 at RONIC 30%
-  / terminal 15%; $260 at RONIC 15% / terminal 11% — the same growth path. **Not validated by a
-  retrospective sweep** of the coverage book; the terminal-RONIC spreads (0 / 2 / 4 points) are a
-  house calibration to be tested at each refresh. Holding companies unchanged.
-
-- **2026-10-13** — **Step 3b business-risk adjustment adopted; margin of safety unified at 25%.** The
-  rate is now currency base + a one-directional addition (0 to +2) from operating-profit variability,
-  moat, leverage and a cyclical flag; industry beta printed as a cross-check; stock beta reference
-  only. Validated on a seven-name sweep in which a two-sided draft failed (6 of 7 rates lowered, 0
-  raised). The margin-of-safety tiers collapse to 25% (40%+ turnaround/distressed) so risk is not
-  charged twice. Effect: cyclicals and narrow-moat names get higher rates but a smaller required MoS;
-  wide-moat steady names keep the base rate and need 25% instead of 20–25%. Each name moves at its next refresh.
-
-- **2026-10-11 (c)** — **Method 1 Step 3 rewritten: currency-based discount-rate table adopted.** One
-  hurdle (10% in USD) translated to other currencies by the 10-year government-yield differential,
-  rounded to 0.5, floored at 8%; terminal growth capped at r − 7 points and at the local yield. The
-  quality-based ladder (8–9% safe … 12–15% risky) is withdrawn. Financials unchanged. **Not validated
-  by a retrospective sweep:** the per-name models are not on file, so fair values are not restated;
-  each name moves at its next refresh with old-rate and table-rate values shown side by side, and
-  entry zones do not rise on a rate change alone. Expected direction: RMB-earning non-financials move
-  from 10% to 8% (fair values up); USD names unchanged; HKD-earning names 10% → 9%.
-
-- **2026-07-27** — **Amendment #14: a Method 6 holding-company discount now requires a named
-  enforcing mechanism.** **BINDING on adoption** — the rule is a *restraint*, not a number: it demands
-  that an assumption be stated rather than imposing a valuation input, so adopting it can only surface
-  an assumption, never manufacture one. Derived from the **China Taiping (0966.HK) vs PICC Group
-  (1339.HK)** contrast: both are holding companies over regulated insurance subsidiaries, but PICC
-  Group's 22% discount is *enforced* by a separately listed subsidiary (PICC P&C, 2328.HK) plus an A/H
-  pair — observable stub — while CTIH has no listed subsidiary, no A-share twin, and minority leakage
-  already removed via attributable figures. **No discount applied to CTIH.** Materiality: a reflexive
-  15% would have cut base FV HK$24.51 → ~HK$20.83, **to roughly spot**, turning a 15%-MoS WATCHLIST
-  into a false PASS on a manufactured number. General form: **structural resemblance is not a
-  mechanism.** The mechanism table (1–3) is **explicitly non-exhaustive** and is the part still open —
-  a fourth candidate (controlling shareholder with a demonstrated history of value transfer) is a
-  *governance* discount with different sizing logic and should be argued separately rather than folded
-  in. Companion rule added in the same commit: **decompose bundled discounts** — a single "SOE /
-  holdco / leverage" range is three claims wearing one number. Retrospective scope: PICC Group (#49)
-  **passes** as written; **Shenzhen International (#43)** carries a bundled 30–40% discount ▲ on a name
-  where the SOTP *is* the valuation, and is flagged for re-examination.
-
-- **2026-07-26 (d)** — **#11 VALIDATED on ICICI Bank (IBN) → promoted to #11-R, binding.** Threshold
-  rewritten from "(r − g) < 3pp" to **g ≥ r**; where g ≥ r the method is **void**, not demoted. IBN
-  returned a negative justified P/B (−1.62×). Perverse property identified: the method breaks down
-  precisely on high-ROE, low-payout compounders. §F.5 method table corrected in the same commit —
-  P/B demoted from primary anchor to conditional; residual income with explicit fade promoted in its
-  place. Materiality: ~33% FV cut on HDB, ~17% on IBN.
-- **2026-07-26 (c)** — **Amendment #11: Mandatory Fade Disclosure (financials) added.** ⚠ **UNVALIDATED —
-  single-case derivation from HDFC Bank (HDB) Q1 FY27 refresh.** Requires the fade-sensitivity ladder
-  to be printed for any financial valued on justified P/B or residual income, and demotes justified
-  P/B to corroborative where **(r − g) < 3pp**. Derivation: HDB base fair value swung **₹542 → ₹1,051
-  (94%)** on the fade assumption alone, from an identical ROE and discount rate; roughly two-thirds of
-  the gap to sell-side consensus was attributable to that one choice. Note that for a bank the
-  narrow-spread condition is the **normal** case, since sustainable g = ROE × (1 − payout).
-  **Scheduled validation: ICICI Bank (IBN)** — non-merged balance sheet in the same market and
-  sector. Do not extend beyond financials until validated. Companion to `industry-playbooks.md` §F.5
-  (P/B and EPV are not independent — count as one method).
-- **2026-07-26 (b)** — Method 6 (SOTP) duplicate-exposure test and the parent/subsidiary
-  single-exposure rule for concentration caps added (amendments #6 and #8, PICC session).
-
-> **Commit-letter convention (set 2026-07-26 (d)).** Suffix letters are **session-level, not
-> per-file**: (a) file created · (b) PICC session · (c) HDB session · (d) IBN validation session.
-> A given letter therefore means the same commit in every knowledge file, so cross-file references
-> resolve. Corrected here on 2026-07-26 (d), where the IBN commit had been labelled (c) in this file
-> and (d) in `industry-playbooks.md` while a cross-reference in the same file pointed to (d).
+Moved to `CHANGELOG.md` (2026-12-11), with every earlier entry.

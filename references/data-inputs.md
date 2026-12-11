@@ -10,6 +10,9 @@
 > plainly what is verified, what is missing and what disagrees.
 
 A passing synthetic example is `assets/inputs-template.json`. Copy it and replace every value.
+`assets/validation_inputs-template.json` is the validator's output for that template (status
+VERIFIED) — a reference for the shape of `validation_<ticker>_<date>.json` and the file
+`scenario_dcf.py` reads. It is generated, not edited by hand; regenerate it when the template changes.
 
 ---
 
@@ -41,7 +44,7 @@ must be shown, e.g. ▲ single-source price) · **SKIP** (not applicable) · or 
 
 A gap is closed by fetching and reading; a conflict is closed by finding which figure is wrong.
 Neither is closed by a note that restates it. The caps for QUALIFIED match the existing
-earnings-quality gate (conviction ≤ 6, margin of safety +10–15) and do not stack beyond the larger
+earnings-quality gate (conviction ≤ 6, margin of safety +10; SKILL.md Step 3.5) and do not stack beyond the larger
 of the two.
 
 **What to say for each gap.** State what it affects, and the size where it can be sized: the
@@ -183,31 +186,16 @@ the other. A missing `value_read` is a GAP; a different one is a CONFLICT.
 `--illustrative` runs without a validation file for sweeps and teaching examples; its output is
 labelled UNVALIDATED and may not enter a report or the command center.
 
+**`residual_income.py` (banks and insurers) is not yet gated.** It does not read a validation file,
+so the gate is manual: take `bvps` (ex-perpetual), `price` and the inputs behind `roe` and `payout`
+from the validated inputs file, record in the report which validation file they came from, and
+carry its data status (QUALIFIED → PROVISIONAL, conviction ≤ 6, margin of safety +10; UNRESOLVED →
+one run per reading, no verdict). Never type these figures from memory.
+
 Tests: `python3 -m unittest discover -s scripts/tests`.
 
 ---
 
 ## Change log
 
-- **2026-11-11 (b)** — **D7.cyclical: `meta.cyclical` required for every name.** Not stated (or not
-  true/false) is a GAP under `average` and `margin`; under `latest_margin` it stays a CONFLICT in
-  D7.structural and is not reported twice. True is a FLAG reminding that the base must be mid-cycle.
-  Every validated run can now be checked against its rate build's cyclical flag.
-
-- **2026-11-11** — **D7.structural and the `latest_margin` method.** The structural cause's figures
-  are verdict-moving numbers (provenance, quote and second read required); the validation file
-  carries `derived.owner_earnings_alternative` (the three-year-margin basis), which `scenario_dcf.py`
-  values through to a second fair value. A cyclical (`meta.cyclical` true) cannot use it, and the flag
-  must be stated; `scenario_dcf.py` stops when its rate build's `risk.cyclical` disagrees with the
-  validated flag. Rule in `intrinsic-value.md` Method 1 Step 1.
-
-- **2026-11-10 (b)** — **Three outcomes replace pass / stop.** Every failed check is a GAP or a
-  CONFLICT; the result is VERIFIED, QUALIFIED or UNRESOLVED. The analysis is always produced: gaps
-  qualify it (status box, PROVISIONAL, conviction ≤ 6, margin of safety +10), conflicts remove the
-  verdict and show each reading. Decision by the user after the Great Wall pilot stopped on seven
-  checks that were all "not yet read".
-
-- **2026-11-10** — Created. Mechanises Anchors 1–4, P2–P5, Check 21 R1/R2/R6, Check 22 S5,
-  Check 23 W1–W3 and the dated-fixing rule; adds provenance with quote matching (D1), unit checks
-  (D2), statement articulation (D6), the owner-earnings tie (D7), history basis rules (D8) and the
-  second pass. Resolves the Key Principle 3 / Check 21 R6 conflict in favour of the period-end count.
+Moved to `CHANGELOG.md` (2026-12-11), with every earlier entry.
