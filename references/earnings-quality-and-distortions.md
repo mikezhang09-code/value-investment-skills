@@ -670,7 +670,9 @@ Use this checklist after Step 3 (financial analysis) and before Step 4 (moat ass
   - Serial acquirer pattern check
 ```
 
-**Gate condition:** If 3+ distortion classes show material issues, the company's reported earnings are not a reliable proxy for underlying economics. The valuation in Step 6 must use normalized figures throughout, and the report must flag this prominently in the executive summary.
+**Gate condition:** A class is **material when it scores ≤2** on the scorecard below (a 3 is acceptable: normalize where needed, but it does not count). The gate **fires** when **three or more classes score ≤2, or the composite is below 24/40**, whichever comes first: the company's reported earnings are then not a reliable proxy for underlying economics. The valuation in Step 6 must use normalized figures throughout, the report must flag this prominently in the executive summary, the required margin of safety rises **10 points**, and conviction is capped at **6/10** (not stacking with a QUALIFIED data status: the larger applies — SKILL.md Step 7).
+
+**Missing evidence:** a class with no evidence in the source trail scores **3, marked "unverified"**, and goes on the Data gaps list. It may not score above 3 without evidence and cannot fire the gate by itself.
 
 ---
 
@@ -701,6 +703,9 @@ Score interpretation:
 - 16-23: Questionable — meaningful normalization required; treat reported with caution
 - <16: Poor — reported numbers cannot be relied upon; deep skepticism warranted
 
+Below the table, state the gate in one line: *"Gate: N classes ≤2, composite X/40 → fires / does not fire."*
+Mark any "unverified" class.
+
 ---
 
 ## The Meta-Principle
@@ -714,6 +719,11 @@ The value investing analyst's job is to bridge that gap, gate by gate, distortio
 ---
 
 ## Change Log
+
+- **2026-12-11** — **Gate condition defined.** Material = class score ≤2; the gate fires on three or more
+  such classes or a composite below 24/40; missing evidence scores 3 ("unverified") and cannot fire the
+  gate; consequences fixed at +10 points of margin of safety and conviction ≤ 6 (larger-applies with
+  QUALIFIED). Same change as SKILL.md 2026-12-11; merged from `process-lessons-ADDENDUM_2026-12-11.md`.
 
 - **2026-07-26 (c)** — **Amendment #12: transition-break rule extended to corporate transactions.** A
   material merger, demerger, spin-off or disposal breaks a time series exactly as an accounting
