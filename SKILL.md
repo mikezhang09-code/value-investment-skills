@@ -561,13 +561,23 @@ Score the eight dimensions 1-5 each. Composite interpretation:
 - 16-23: Questionable — significant adjustments required
 - <16: Poor — deep skepticism warranted; consider passing regardless of valuation
 
+**Missing evidence:** a class with no evidence in the source trail scores **3, marked "unverified"**,
+and goes on the Data gaps list. It may not score above 3 without evidence and cannot fire the gate by
+itself. (The moat rubric's missing-evidence score of 2 does not carry over to earnings quality.)
+
 ### Gate Condition
 
-If 3+ distortion classes show material issues:
+A class is **material when it scores ≤2**. A 3 is acceptable: normalize where needed, but it does
+not count toward the gate. The gate **fires** when **three or more classes score ≤2, or the composite
+is below 24/40**, whichever comes first. When it fires:
 - Use normalized figures throughout subsequent valuation
 - Flag prominently in executive summary
-- Require larger margin of safety (add 10-15pp to threshold)
-- Cap conviction score (typically max 6/10)
+- Required margin of safety **+10 points** (25% → 35% for a going concern; 40% → 50% for turnarounds)
+- Conviction **≤ 6/10**
+- With QUALIFIED data status (also +10, ≤ 6) the larger applies, not the sum (Step 7)
+
+Print the eight class scores, mark any "unverified" class, and state the gate in one line:
+*"Gate: N classes ≤2, composite X/40 → fires / does not fire."*
 
 ### Industry-Specific Hot Spots
 
@@ -788,7 +798,7 @@ Graham's principle: **never buy without a margin of safety**.
 | Conservative (EPV floor / Bear) | | | shown for downside |
 
 **Required margin of safety: 25% for every going concern, 40%+ for turnarounds and distressed cases**
-(plus 10–15 points if the earnings-quality gate fails; plus 10 points when the data gate is QUALIFIED —
+(plus 10 points if the earnings-quality gate fires (Step 3.5); plus 10 points when the data gate is QUALIFIED —
 the two do not stack beyond the larger). Business risk is priced in the discount rate,
 so the requirement no longer varies by moat — see `references/intrinsic-value.md`.
 
@@ -1043,6 +1053,16 @@ Read these when needed — don't load all at once:
 ---
 
 ## Change Log
+
+- **2026-12-11** — **Earnings-quality gate defined** (Step 3.5 Gate Condition; Step 7). "Material" now
+  means a class score ≤2; the gate fires on three or more such classes or a composite below 24/40;
+  missing evidence scores 3 ("unverified") and cannot fire the gate; consequences fixed at +10 points of
+  margin of safety and conviction ≤ 6, not stacking with QUALIFIED. Replaces the undefined "material",
+  "add 10–15pp" and "typically max 6/10". Derivation: the 11-case compounder backtest
+  (`intrinsic-value` ADDENDUM 2026-12-10, entries (l) and (q)) found scorers reading "material" as ≤3 in
+  some cases and ≤2 in others; ≤3 would fire the gate on a 34/40 "exceptional" company. No valuation rule
+  changed; entry zones and conviction move at each name's next refresh. Merged from
+  `process-lessons-ADDENDUM_2026-12-11.md` (audit of the command center there).
 
 - **2026-11-11 (b)** — **`meta.cyclical` required for every name** (Step 6 rule 3). The validator's new
   check D7.cyclical makes a missing flag a GAP (QUALIFIED) under any method, so the rate build's
