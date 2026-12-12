@@ -1,0 +1,94 @@
+{
+  "id": "WMT-2003",
+  "role": "trap",
+  "as_of": "2003-04-22",
+  "frozen_at": "2026-12-11T16:34:48+00:00",
+  "inputs_sha256": "85431965922ced7cc8630fa72b63dc79d99fdb59dc16c96fc31b94e215f90922",
+  "dcf_sha256": "a568323c60f8f1ebf7c7f3a5d0db645f57e3f2ef28f0df28c61069c77eac00a3",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 6,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY1994": 0.1464,
+      "FY1995": 0.1444,
+      "FY1996": 0.1282,
+      "FY1997": 0.1414,
+      "FY1998": 0.154,
+      "FY1999": 0.1812,
+      "FY2000": 0.1754,
+      "FY2001": 0.1764,
+      "FY2002": 0.1697,
+      "FY2003": 0.1738
+    },
+    "passed": [
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY1994-FY2003 = 19.0% (need >= 15.0%)",
+      "E6 EQ 33/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 23/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2003-04-22, on or before analysis date 2003-04-22",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 6 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E7 3-year free cash flow 6,616 vs NOPAT 24,820.9 (27%, need >= 50%); latest year 3,177"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-11T16:34:48+00:00",
+    "growth": {
+      "g_driver": 0.1285691881374037,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Wal-Mart Stores",
+          "weight": 0.795,
+          "cagr": 0.1293,
+          "cagr_used": 0.1293
+        },
+        {
+          "name": "SAM'S CLUB",
+          "weight": 0.0688,
+          "cagr": 0.0785,
+          "cagr_used": 0.0785
+        },
+        {
+          "name": "International",
+          "weight": 0.1361,
+          "cagr": 0.1496,
+          "cagr_used": 0.1496
+        }
+      ],
+      "years": 1,
+      "op_cagr5": 0.1616,
+      "g1": 0.1286,
+      "window": "FY2002-FY2003 (1-year; FY2002 reclassified to the FY2003 presentation)",
+      "sources": "AR03 segment note",
+      "excluded": "Other (McLane wholesale third-party sales and US real estate, net of unallocated corporate costs): revenue 14,907, operating income -1,290",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 22.84,
+    "mos_pct": -140.7,
+    "implied_return_pct": 7.53,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 19.21,
+    "mos_pct": -186.2,
+    "implied_return_pct": 6.73,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 23/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2003-04-22, on or before analysis date 2003-04-22",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 6 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E7 3-year free cash flow 6,616 vs NOPAT 24,820.9 (27%, need >= 50%); latest year 3,177"
+    ]
+  }
+}

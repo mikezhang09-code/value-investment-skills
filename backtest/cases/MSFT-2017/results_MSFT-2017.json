@@ -1,0 +1,94 @@
+{
+  "id": "MSFT-2017",
+  "role": "winner",
+  "as_of": "2017-08-09",
+  "frozen_at": "2026-12-10T10:36:21+00:00",
+  "inputs_sha256": "057e5b0f1178e198f1353eb3dba4ac3a637cde34eb67742dd618d6b3747688d9",
+  "dcf_sha256": "8dbe23dbfe60085d36588af6b23368e9c30bc924527a934c03881d1dfbc0e42a",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2008": "n/m",
+      "FY2009": "n/m",
+      "FY2010": "n/m",
+      "FY2011": "n/m",
+      "FY2012": "n/m",
+      "FY2013": "n/m",
+      "FY2014": "n/m",
+      "FY2015": "n/m",
+      "FY2016": "n/m",
+      "FY2017": "n/m"
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 10 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2008-FY2017: NOPAT +44.3465 with organic capital -8,715 — n/m; passes only if NOPAT grew",
+      "E7 3-year free cash flow 80,084 vs NOPAT 48,917.4 (164%, need >= 50%); latest year 31,378",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 22/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2017-08-09, on or before analysis date 2017-08-09",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1)",
+      "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-10T10:36:21+00:00",
+    "growth": {
+      "g_driver": 0.03772328774531836,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Productivity and Business Processes",
+          "weight": 0.406,
+          "cagr": 0.0733,
+          "cagr_used": 0.0733
+        },
+        {
+          "name": "Intelligent Cloud",
+          "weight": 0.3115,
+          "cagr": 0.0757,
+          "cagr_used": 0.0757
+        },
+        {
+          "name": "More Personal Computing",
+          "weight": 0.2825,
+          "cagr": -0.0552,
+          "cagr_used": -0.0552
+        }
+      ],
+      "years": 2,
+      "op_cagr5": 0.0051,
+      "g1": 0.0377,
+      "window": "FY2015-FY2017 (segments recast in the FY2017 10-K; 2-year window)",
+      "sources": "10-K FY2017 XBRL R119 (Segment Revenue) and R120 (Operating Income by Segment)",
+      "excluded": "Corporate and Other (FY2017 revenue -6,707: Windows 10 revenue deferral; operating income -7,013): not a business segment",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 27.31,
+    "mos_pct": -166.5,
+    "implied_return_pct": 5.2,
+    "signal": false
+  },
+  "discount_rate": 0.115,
+  "current": {
+    "fair_value": 25.07,
+    "mos_pct": -190.3,
+    "implied_return_pct": 4.56,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 22/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2017-08-09, on or before analysis date 2017-08-09",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1)",
+      "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "AAPL-2016",
+  "role": "winner",
+  "as_of": "2016-05-16",
+  "frozen_at": "2026-12-10T08:53:08+00:00",
+  "inputs_sha256": "b425577cdbb1a9af57da41bc539141b117a4ff04192d2ce94b48a066cc141f40",
+  "dcf_sha256": "716528c4dda1524fa96b6868bff6ba0fd26523860cbdee0a9a5e0f81a943d513",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2006": "n/m",
+      "FY2007": "n/m",
+      "FY2008": "n/m",
+      "FY2009": "n/m",
+      "FY2010": "n/m",
+      "FY2011": "n/m",
+      "FY2012": 199.3574,
+      "FY2013": "n/m",
+      "FY2014": "n/m",
+      "FY2015": "n/m"
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 9 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2006-FY2015: NOPAT +50,386 with organic capital -7,163 — n/m; passes only if NOPAT grew",
+      "E6 EQ 37/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 164,268 vs NOPAT 126,543 (130%, need >= 50%); latest year 69,778",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 21/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2016-05-16, on or before analysis date 2016-05-16"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "discount_rate": 0.10500000000000001,
+  "current": {
+    "fair_value": 190.93,
+    "mos_pct": 52.7,
+    "implied_return_pct": 22.78,
+    "signal": true
+  },
+  "track": {
+    "eligible": false,
+    "signal": true,
+    "gated_by": [
+      "E1 moat 21/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2016-05-16, on or before analysis date 2016-05-16"
+    ]
+  }
+}

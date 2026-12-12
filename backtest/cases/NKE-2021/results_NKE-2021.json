@@ -1,0 +1,104 @@
+{
+  "id": "NKE-2021",
+  "role": "trap",
+  "as_of": "2021-07-23",
+  "frozen_at": "2026-12-10T12:26:37+00:00",
+  "inputs_sha256": "6e612d5a634baf531433832e547c17426d545ed8364679e560bf429e9ed29d47",
+  "dcf_sha256": "48bcaa6bc0bca98bfa077ad38493b96487f75514cb7825ca9947ff22edd88df7",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2012": 0.4272,
+      "FY2013": 0.4333,
+      "FY2014": 0.492,
+      "FY2015": 0.5303,
+      "FY2016": 0.4828,
+      "FY2017": 0.4553,
+      "FY2018": 0.4301,
+      "FY2019": 0.4562,
+      "FY2020": 0.2167,
+      "FY2021": 0.5038
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2012-FY2021 = 58.8% (need >= 15.0%)",
+      "E6 EQ 35/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 12,145 vs NOPAT 12,807.9 (95%, need >= 50%); latest year 5,962",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 23/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2021-07-23, on or before analysis date 2021-07-23"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-10T12:26:38+00:00",
+    "growth": {
+      "g_driver": 0.08109688294835284,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "North America",
+          "weight": 0.3963,
+          "cagr": 0.0496,
+          "cagr_used": 0.0496
+        },
+        {
+          "name": "Europe, Middle East & Africa",
+          "weight": 0.1896,
+          "cagr": 0.0742,
+          "cagr_used": 0.0742
+        },
+        {
+          "name": "Greater China",
+          "weight": 0.2526,
+          "cagr": 0.1732,
+          "cagr_used": 0.1732
+        },
+        {
+          "name": "Asia Pacific & Latin America",
+          "weight": 0.1192,
+          "cagr": 0.0113,
+          "cagr_used": 0.0113
+        },
+        {
+          "name": "Converse",
+          "weight": 0.0423,
+          "cagr": 0.0535,
+          "cagr_used": 0.0535
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.0903,
+      "g1": 0.0811,
+      "window": "FY2018-FY2021 (3-year)",
+      "sources": "10-K FY2021 XBRL R84 (FY2021 revenue and EBIT); 10-K FY2019 XBRL R81 (FY2018 revenue)",
+      "excluded": "Global Brand Divisions (FY2021 EBIT -3,656: brand, design and digital costs, loss-making -> weight 0) and Corporate (EBIT -2,261): not revenue-generating segments",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 36.17,
+    "mos_pct": -352.5,
+    "implied_return_pct": 3.76,
+    "signal": false
+  },
+  "discount_rate": 0.11,
+  "current": {
+    "fair_value": 31.56,
+    "mos_pct": -418.6,
+    "implied_return_pct": 3.24,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 23/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2021-07-23, on or before analysis date 2021-07-23"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "1044-2018",
+  "role": "trap",
+  "as_of": "2018-04-19",
+  "frozen_at": "2026-12-10T17:07:03+00:00",
+  "inputs_sha256": "54dffaf6afc275615f8306737b5ba9ebfd835af393d157493268c7fdc7f751a1",
+  "dcf_sha256": "6d4d919bd2f2788379c9386fb2eff15fb3d6aa3eb7b5260bd6d1d19b8c264a94",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.13,
+    "roic_by_year": {
+      "FY2008": 0.1508,
+      "FY2009": 0.2529,
+      "FY2010": 0.2116,
+      "FY2011": 0.1799,
+      "FY2012": 0.2116,
+      "FY2013": 0.1948,
+      "FY2014": 0.2052,
+      "FY2015": 0.23,
+      "FY2016": 0.2228,
+      "FY2017": 0.2065
+    },
+    "passed": [
+      "E2 organic ROIC >= 13.0% (RMB base 8.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2008-FY2017 = 24.8% (need >= 13.0%)",
+      "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 8,926.29 vs NOPAT 9,122.4 (98%, need >= 50%); latest year 3,137.46",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 14/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2018-04-19, on or before analysis date 2018-04-19"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-10T17:07:03+00:00",
+    "growth": {
+      "g_driver": 0.04603083463614085,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Sanitary napkins",
+          "weight": 0.7654,
+          "cagr": 0.0617,
+          "cagr_used": 0.0617
+        },
+        {
+          "name": "Disposable diapers",
+          "weight": 0.0783,
+          "cagr": -0.0968,
+          "cagr_used": -0.0968
+        },
+        {
+          "name": "Tissue paper",
+          "weight": 0.1306,
+          "cagr": 0.0393,
+          "cagr_used": 0.0393
+        },
+        {
+          "name": "Others",
+          "weight": 0.0256,
+          "cagr": 0.048,
+          "cagr_used": 0.048
+        }
+      ],
+      "years": 2,
+      "op_cagr5": 0.0391,
+      "g1": 0.046,
+      "window": "FY2015-FY2017 (2-year: FY2015 is the first RMB, continuing-operations year)",
+      "sources": "AR16 and AR17 Report of the Directors (revenue and contribution to operating profit)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 24.99,
+    "mos_pct": -140.9,
+    "implied_return_pct": 6.76,
+    "signal": false
+  },
+  "discount_rate": 0.115,
+  "current": {
+    "fair_value": 23.89,
+    "mos_pct": -152.0,
+    "implied_return_pct": 6.31,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 14/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2018-04-19, on or before analysis date 2018-04-19"
+    ]
+  }
+}

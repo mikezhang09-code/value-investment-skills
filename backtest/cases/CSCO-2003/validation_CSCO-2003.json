@@ -1,0 +1,286 @@
+{
+  "ticker": "CSCO",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 24,
+    "NOTE": 2,
+    "FLAG": 2,
+    "SKIP": 5,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 2093.5317,
+    "owner_earnings_alternative": null,
+    "valuation_count": 7097,
+    "net_debt": -20652,
+    "price": 21.29,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 21.29,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 6998,
+    "usable_history": [
+      "FY1994",
+      "FY1995",
+      "FY1996",
+      "FY1997",
+      "FY1998",
+      "FY1999",
+      "FY2000",
+      "FY2001",
+      "FY2002",
+      "FY2003"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY1996-FY2000",
+      "tax_rate_used": 0.3564,
+      "average": null,
+      "incremental": null,
+      "organic_average": 5.121,
+      "organic_incremental": null,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": true,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 0,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY1996": 1.5503,
+        "FY1997": 1.2182,
+        "FY1998": 2.4054,
+        "FY1999": "n/m",
+        "FY2000": 15.3102,
+        "FY2001": -1.0,
+        "FY2002": "n/m",
+        "FY2003": "n/m"
+      },
+      "passed": [
+        "E7 3-year free cash flow 12,590 vs NOPAT 3,731.2 (337%, need >= 50%); latest year 4,523",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 22/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2003-09-17, on or before analysis date 2003-09-17",
+        "E2 needs 10 usable years with invested_capital_organic (has 8), a known cash-flow currency (USD) and a tax rate",
+        "E3 10 years, operating loss year: True, operating-profit falls > 15%: 1 (max 1)",
+        "E4 meta.cyclical = True (must be stated false)",
+        "E5 incremental organic ROIC not computable (see E2)",
+        "E6 EQ 25/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "14 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 6,998 vs period-end count 6,998 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 7,097 vs period-end 6,998 + dilution 99"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 3,578 − senior 0) ÷ EPS 0.5 = 7,156 vs weighted average 7,124 (gap 0.45%); passes at ±1.000% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 1.80%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "NOTE",
+      "affects": "share count",
+      "detail": "shares × 13.1 (price the cap was struck at, 2002-12-31) vs published market cap (companiesmarketcap.com year-end 2002 market cap $95.15bn): 91,673.8 vs 95,150 (gap 3.65%) — the published cap is at 31 Dec 2002 on the share count then outstanding (95.15bn / 13.10 = about 7,263m shares); Cisco repurchased 424m shares in FY2003 (Aug 2002-Jul 2003), so the 26 Jul 2003 count of 6,998m is about 3.6% lower. Sanity check after as-of (not a source): year-end 2003 cap 167.26bn vs 6,998m x 24.23 = 169.6bn, 1.4%"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Tuesday 16 Sep 2003 Nasdaq close $21.29 (O 20.42 / H 21.42 / L 20.31, volume about 67.88m; prior close 20.39); last close before the 2003-09-17 as-of; FY2003 10-K filed 2003-09-10. Supplied by Mike: Yahoo raw close and stockspricehistory agree (Yahoo adjusted close 13.5977 is dividend-adjusted and not used)"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 1 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "NOTE",
+      "affects": "price",
+      "detail": "move +11.6% vs 19.08 — close rose from 19.08 at fiscal year end to 21.29; two independent sources agree to the cent"
+    },
+    {
+      "id": "D4.P5",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "2 sources within ±2% of 21.29"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 20,652 − debt 0 + subsequent events 0 = net cash 20,652; 0.0% from the issuer's own figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2003-07-26"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY1994', 'FY1995', 'FY1996', 'FY1997', 'FY1998', 'FY1999', 'FY2000', 'FY2001', 'FY2002', 'FY2003']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2001",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2001 cash roll-forward: 6,392 vs 6,392 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2001",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2001 equity roll-forward: 27,120 vs 27,120 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2002",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2002 cash roll-forward: 9,484 vs 9,484 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2002",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2002 equity roll-forward: 28,656 vs 28,656 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2003",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2003 cash roll-forward: 5,240 vs 5,240 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2003",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2003 equity roll-forward: 28,029 vs 28,029 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "2-year free cash flow 8,469 vs distributions, acquisitions and change in net cash 8,041: 8,897 vs 8,469 (gap 5.05%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 2,093.53 vs computed (latest revenue 18,878 × 7-year average owner-earnings margin) 2,093.53 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 2,093.53 vs average free cash flow 3,559.4"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "FLAG",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical is true: owner earnings must rest on a mid-cycle base (at least 7 years with a down year), and the rate build carries the +1.0 cyclical add-on"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 22/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2003-09-17, on or before analysis date 2003-09-17; E2 needs 10 usable years with invested_capital_organic (has 8), a known cash-flow currency (USD) and a tax rate; E3 10 years, operating loss year: True, operating-profit falls > 15%: 1 (max 1); E4 meta.cyclical = True (must be stated false); E5 incremental organic ROIC not computable (see E2); E6 EQ 25/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    }
+  ],
+  "inputs_file": "inputs_CSCO-2003.json",
+  "inputs_sha256": "2034c88521896748a3ebda54d5f7c9b59fd43ae41f1c8827c58e874de33ac725"
+}

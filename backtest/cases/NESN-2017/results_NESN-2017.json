@@ -1,0 +1,111 @@
+{
+  "id": "NESN-2017",
+  "role": "trap",
+  "as_of": "2017-03-14",
+  "frozen_at": "2026-12-12T08:23:36+00:00",
+  "inputs_sha256": "426c9efbbfc746be5acbaf9d9a0cdef3e05672449b2b72fc5ca3250cb6a0dbc3",
+  "dcf_sha256": "51502e8e6055152fdd100233460220eeac4d24a5c3bac97b1050dac7c95ee5fe",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.13,
+    "roic_by_year": {
+      "FY2007": 0.3818,
+      "FY2008": 0.4067,
+      "FY2009": 0.4541,
+      "FY2010": 0.421,
+      "FY2011": 0.3098,
+      "FY2012": 0.3175,
+      "FY2013": 0.3701,
+      "FY2014": 0.3511,
+      "FY2015": 0.3798,
+      "FY2016": 0.3962
+    },
+    "passed": [
+      "E2 organic ROIC >= 13.0% (CHF base 8.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E6 EQ 28/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 32,788 vs NOPAT 30,006.8 (109%, need >= 50%); latest year 11,572",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 20/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2017-03-14, on or before analysis date 2017-03-14",
+      "E5 incremental organic ROIC FY2007-FY2016: NOPAT -971.896 with organic capital -3,497 — n/m; passes only if NOPAT grew"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-12T08:23:36+00:00",
+    "growth": {
+      "g_driver": 0.007057302594773854,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Zone EMENA",
+          "weight": 0.1698,
+          "cagr": -0.0094,
+          "cagr_used": -0.0094
+        },
+        {
+          "name": "Zone AMS",
+          "weight": 0.3176,
+          "cagr": 0.0198,
+          "cagr_used": 0.0198
+        },
+        {
+          "name": "Zone AOA",
+          "weight": 0.1725,
+          "cagr": 0.0108,
+          "cagr_used": 0.0108
+        },
+        {
+          "name": "Nestlé Waters",
+          "weight": 0.0592,
+          "cagr": 0.0395,
+          "cagr_used": 0.0395
+        },
+        {
+          "name": "Nestlé Nutrition",
+          "weight": 0.1466,
+          "cagr": -0.0129,
+          "cagr_used": -0.0129
+        },
+        {
+          "name": "Other businesses",
+          "weight": 0.1342,
+          "cagr": 0.0004,
+          "cagr_used": 0.0004
+        }
+      ],
+      "years": 1,
+      "op_cagr5": 0.0178,
+      "g1": 0.0071,
+      "window": "FY2015-FY2016 (1-year)",
+      "sources": "FS16 note 3.1",
+      "excluded": "Unallocated items (trading operating profit -2,281)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 29.86,
+    "mos_pct": -154.2,
+    "implied_return_pct": 3.54,
+    "signal": false
+  },
+  "discount_rate": 0.09,
+  "current": {
+    "fair_value": 30.02,
+    "mos_pct": -152.8,
+    "implied_return_pct": 3.58,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 20/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2017-03-14, on or before analysis date 2017-03-14",
+      "E5 incremental organic ROIC FY2007-FY2016: NOPAT -971.896 with organic capital -3,497 — n/m; passes only if NOPAT grew"
+    ]
+  }
+}

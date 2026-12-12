@@ -1,0 +1,495 @@
+{
+ "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)",
+ "created": "2026-12-10",
+ "cases_dir": "cases",
+ "outcomes_file": "outcomes.json",
+ "rules": [
+  "Every case is built ONLY from documents published on or before as_of (sources[].published)",
+  "Moat /30 and EQ /40 are scored blind: by an agent given the as_of filings and nothing later (meta.blind_scoring true, meta.moat_evidence_cutoff = as_of)",
+  "Scenarios are written before any outcome is looked at; `value` freezes results; outcomes.json is filled afterwards, ideally by a different agent",
+  "Price at as_of: close on that date from two sources; outcome: close on end_date, dividends per share over the period, split factor",
+  "Horizon: to date (end_date = latest completed session when the outcome is entered), the holding period in years printed with every result. Amended 2026-12-11 with Mike's agreement, before any S1 trap was admitted; the earlier text ('5 years where available') was never applied — all 13 outcomes entered so far were measured to date",
+  "2026-12-10: five 'steady' winner cases added after the first two crisis-date winners (Tencent 2022, Apple 2016) showed the case list tested only panic lows. Dates follow a mechanical rule (one week after the annual report), not a judgement of price",
+  "2026-12-11: ten cases added to test the S1 starter signal (addendum 2026-12-11), written down with the rule before any of them was read; six wide-moat traps and four admitted-winner candidates. Admission is decided by blind scoring; if fewer than four traps are admitted, reserves are added in the order listed in s1_reserves and reported, never swapped silently",
+  "2026-12-11: role labels (winner/trap) describe why a case was chosen; scoring uses realized return against r, so a 'trap' that compounded above r + 3 to date scores as a miss (FN), not as a trap. The S1 sample count of traps uses realized < r to date"
+ ],
+ "cases": [
+  {
+   "id": "AAPL-2016",
+   "ticker": "AAPL",
+   "role": "winner",
+   "as_of": "2016-05-16",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "Berkshire 13F disclosure; market priced it as a hardware cyclical",
+   "fetch": [
+    "FY2015 10-K",
+    "FY2010 10-K (5-yr selected data FY2006-10)",
+    "10-Q Mar-2016",
+    "SEC companyfacts XBRL"
+   ]
+  },
+  {
+   "id": "MSFT-2013",
+   "ticker": "MSFT",
+   "role": "winner",
+   "as_of": "2013-08-30",
+   "currency": "USD",
+   "non_us": false,
+   "status": "PENDING_DATA",
+   "why": "post-Ballmer-exit trough; cloud transition doubted",
+   "fetch": [
+    "FY2013 10-K",
+    "FY2008 10-K (selected data FY2004-08)",
+    "SEC companyfacts XBRL"
+   ]
+  },
+  {
+   "id": "GOOGL-2013",
+   "ticker": "GOOGL",
+   "role": "winner",
+   "as_of": "2013-02-15",
+   "currency": "USD",
+   "non_us": false,
+   "status": "PENDING_DATA",
+   "why": "Buffett's self-described miss; mobile-search fears",
+   "fetch": [
+    "FY2012 10-K",
+    "FY2007 10-K",
+    "SEC companyfacts XBRL"
+   ]
+  },
+  {
+   "id": "V-2013",
+   "ticker": "V",
+   "role": "winner",
+   "as_of": "2013-11-25",
+   "currency": "USD",
+   "non_us": false,
+   "status": "PENDING_DATA",
+   "why": "network compounder; Durbin-era regulatory overhang",
+   "fetch": [
+    "FY2013 10-K",
+    "FY2008 S-1/10-K (pre-IPO history may limit E2)",
+    "SEC companyfacts XBRL"
+   ]
+  },
+  {
+   "id": "600519-2014",
+   "ticker": "600519.SH",
+   "role": "winner",
+   "as_of": "2014-03-31",
+   "currency": "RMB",
+   "non_us": true,
+   "status": "PENDING_DATA",
+   "why": "anti-graft demand shock; P/E near decade low",
+   "fetch": [
+    "FY2013 annual report",
+    "FY2008 annual report",
+    "SSE filings"
+   ]
+  },
+  {
+   "id": "0700-2022",
+   "ticker": "0700.HK",
+   "role": "winner",
+   "as_of": "2022-10-31",
+   "currency": "RMB",
+   "non_us": true,
+   "status": "READY",
+   "why": "regulatory and political sell-off; horizon only ~4 years to date",
+   "fetch": [
+    "FY2021 annual report",
+    "2022 interim report",
+    "FY2016 annual report"
+   ],
+   "data_file": "backtest_0700-2022_data.json"
+  },
+  {
+   "id": "IBM-2011",
+   "ticker": "IBM",
+   "role": "trap",
+   "as_of": "2011-11-14",
+   "currency": "USD",
+   "non_us": false,
+   "status": "PENDING_DATA",
+   "why": "Berkshire disclosure; buyback-funded EPS 'roadmap'",
+   "fetch": [
+    "FY2010 10-K",
+    "FY2005 10-K",
+    "10-Q Sep-2011",
+    "SEC companyfacts XBRL"
+   ]
+  },
+  {
+   "id": "KHC-2017",
+   "ticker": "KHC",
+   "role": "trap",
+   "as_of": "2017-02-24",
+   "currency": "USD",
+   "non_us": false,
+   "status": "PENDING_DATA",
+   "why": "brand-moat thesis at the post-merger peak; Berkshire's own write-down",
+   "fetch": [
+    "FY2016 10-K",
+    "Kraft and Heinz pre-merger 10-Ks (E2 history across a merger: expect E2 to fail)"
+   ]
+  },
+  {
+   "id": "INTC-2020",
+   "ticker": "INTC",
+   "role": "trap",
+   "as_of": "2020-01-24",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "decades of high ROIC just before the process-lead loss",
+   "fetch": [
+    "FY2019 10-K",
+    "FY2014 10-K",
+    "SEC companyfacts XBRL"
+   ],
+   "anchor_filing": "10-K FY2019 filed 2020-01-24, accepted 2020-01-23 18:39 (accession 0000050863-20-000011); price = 24 Jan 2020 close, the first after the results"
+  },
+  {
+   "id": "NKE-2021",
+   "ticker": "NKE",
+   "role": "trap",
+   "as_of": "2021-07-23",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "wide brand moat, record margins, before the DTC reversal",
+   "fetch": [
+    "FY2021 10-K",
+    "FY2016 10-K",
+    "SEC companyfacts XBRL"
+   ],
+   "anchor_filing": "10-K FY2021 filed 2021-07-20 (accession 0000320187-21-000028)"
+  },
+  {
+   "id": "EL-2022",
+   "ticker": "EL",
+   "role": "trap",
+   "as_of": "2022-08-26",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "prestige-beauty moat before the China travel-retail collapse",
+   "fetch": [
+    "FY2022 10-K",
+    "FY2017 10-K",
+    "SEC companyfacts XBRL"
+   ],
+   "anchor_filing": "10-K FY2022 filed 2022-08-24 (accession 0001001250-22-000122)"
+  },
+  {
+   "id": "1044-2018",
+   "ticker": "1044.HK",
+   "role": "trap",
+   "as_of": "2018-04-19",
+   "currency": "RMB",
+   "non_us": true,
+   "status": "READY",
+   "why": "staples 'moat' in tissue and diapers before share loss",
+   "fetch": [
+    "FY2017 annual report",
+    "FY2012 annual report",
+    "HKEX filings"
+   ],
+   "group": "steady-rule",
+   "anchor_filing": "FY2017 annual report published 2018-04-12 (company's 2018 ESG report); annual results announced 2018-03-22. as_of = report + 7 days; price = 18 Apr 2018 close. Placeholder 2018-03-20 (before the results) replaced before any data was read"
+  },
+  {
+   "id": "AAPL-2019",
+   "ticker": "AAPL",
+   "role": "winner",
+   "group": "steady",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2019 filed 2019-10-31 (EDGAR index)",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "no-crisis entry for a compounder; reuses FY2010-15 data from AAPL-2016",
+   "fetch": [
+    "10-K FY2019",
+    "10-K FY2017",
+    "price 1 week after filing"
+   ],
+   "as_of": "2019-11-07"
+  },
+  {
+   "id": "MSFT-2017",
+   "ticker": "MSFT",
+   "role": "winner",
+   "group": "steady",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2017 filed 2017-08-02 (accession 0001564590-17-014900)",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "no-crisis entry, cloud transition visible",
+   "fetch": [
+    "10-K FY2017",
+    "10-K FY2015",
+    "10-K FY2013",
+    "10-K FY2011",
+    "10-K FY2009"
+   ],
+   "as_of": "2017-08-09"
+  },
+  {
+   "id": "600519-2017",
+   "ticker": "600519.SH",
+   "role": "winner",
+   "group": "steady",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "FY2016 annual report dated 2017-04-15 on cninfo/SSE (announcement 1203301659; released the evening of 14 Apr)",
+   "currency": "RMB",
+   "non_us": true,
+   "status": "READY",
+   "why": "no-crisis entry after the 2013-14 anti-graft trough",
+   "fetch": [
+    "FY2016 annual report",
+    "FY2014",
+    "FY2012",
+    "FY2010",
+    "FY2008"
+   ],
+   "as_of": "2017-04-22"
+  },
+  {
+   "id": "V-2017",
+   "ticker": "V",
+   "role": "winner",
+   "group": "steady",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2017 filed 2017-11-17 (accession 0001403161-17-000044)",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "no-crisis entry for a network compounder (10 years of public filings from FY2008)",
+   "fetch": [
+    "10-K FY2017",
+    "10-K FY2015",
+    "10-K FY2013",
+    "10-K FY2011",
+    "10-K FY2009"
+   ],
+   "as_of": "2017-11-24"
+  },
+  {
+   "id": "GOOGL-2018",
+   "ticker": "GOOGL",
+   "role": "winner",
+   "group": "steady",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2017 filed 2018-02-06 (accession 0001652044-18-000007)",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "no-crisis entry for the compounder Buffett called a miss",
+   "fetch": [
+    "10-K FY2017",
+    "10-K FY2015",
+    "10-K FY2013",
+    "10-K FY2011",
+    "10-K FY2009"
+   ],
+   "as_of": "2018-02-13"
+  },
+  {
+   "id": "KO-2003",
+   "ticker": "KO",
+   "role": "trap",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2002 filed 2003-03-26 (accession 0000021344-03-000031); price = 1 Apr 2003 close",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "wide brand moat; returns below hurdle for a decade",
+   "as_of": "2003-04-02"
+  },
+  {
+   "id": "MSFT-2003",
+   "ticker": "MSFT",
+   "role": "trap",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2003 (FYE 30 Jun 2003) filed 2003-09-05, accepted 2003-09-04 19:42 (accession 0001193125-03-045632); price = 11 Sep 2003 close",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "dominant franchise, then a decade going roughly nowhere",
+   "as_of": "2003-09-12"
+  },
+  {
+   "id": "WMT-2003",
+   "ticker": "WMT",
+   "role": "trap",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2003 (FYE 31 Jan 2003) filed 2003-04-15, accepted 17:15 (accession 0000104169-03-000005); price = 21 Apr 2003 close",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "scale moat, high ROIC; flat stock for ten years",
+   "as_of": "2003-04-22"
+  },
+  {
+   "id": "PFE-2003",
+   "ticker": "PFE",
+   "role": "trap",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2002 filed 2003-03-27, accepted 15:04 (accession 0000950123-03-003360); price = 2 Apr 2003 actual close $32.48 (spin-off-unadjusted). Pharmacia acquisition pending at the as-of date",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "pharma moat into a patent cliff",
+   "as_of": "2003-04-03"
+  },
+  {
+   "id": "NESN-2017",
+   "ticker": "NESN.SW",
+   "role": "trap",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "Annual Report 2016 published 2017-03-07 (Financial Statements 2016 released with results 2017-02-16; annual-report date used, as for 1044-2018); price = 13 Mar 2017 SIX close CHF 75.90",
+   "currency": "CHF",
+   "non_us": true,
+   "status": "READY",
+   "why": "staples moat; low total return since",
+   "as_of": "2017-03-14"
+  },
+  {
+   "id": "DGE-2021",
+   "ticker": "DGE.L",
+   "role": "trap",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "Annual Report 2021 and Form 20-F published 2021-08-05 (accession 0000835403-21-000011); price = 11 Aug 2021 LSE close 3,593.5p (cum the final dividend, ex 12 Aug)",
+   "currency": "GBP",
+   "non_us": true,
+   "status": "READY",
+   "why": "spirits moat; fell sharply after",
+   "as_of": "2021-08-12"
+  },
+  {
+   "id": "COST-2013",
+   "ticker": "COST",
+   "role": "winner",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "FY Aug-2013 10-K (~Oct 2013) — to confirm",
+   "currency": "USD",
+   "non_us": false,
+   "status": "PENDING_DATA",
+   "why": "wide moat at an ordinary price",
+   "as_of": null
+  },
+  {
+   "id": "MCO-2014",
+   "ticker": "MCO",
+   "role": "winner",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "FY2013 10-K (~Feb 2014) — to confirm",
+   "currency": "USD",
+   "non_us": false,
+   "status": "PENDING_DATA",
+   "why": "ratings duopoly at an ordinary price",
+   "as_of": null
+  },
+  {
+   "id": "ASML-2016",
+   "ticker": "ASML",
+   "role": "winner",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "FY2015 20-F (~Feb 2016) — to confirm",
+   "currency": "EUR",
+   "non_us": true,
+   "status": "PENDING_DATA",
+   "why": "lithography monopoly; EUR",
+   "as_of": null
+  },
+  {
+   "id": "RMS-2015",
+   "ticker": "RMS.PA",
+   "role": "winner",
+   "group": "S1-test (2026-12-11)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "FY2014 annual report (~Mar 2015) — to confirm",
+   "currency": "EUR",
+   "non_us": true,
+   "status": "PENDING_DATA",
+   "why": "luxury moat; EUR",
+   "as_of": null
+  },
+  {
+   "id": "MCD-1999",
+   "ticker": "MCD",
+   "role": "trap",
+   "group": "S1-reserve (2026-12-12)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY1998 filed 1999-03-31 (accession 0000950131-99-001938); 2-for-1 split effected March 1999, before the as-of; price = 6 Apr 1999 close (awaiting Mike)",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "first reserve: brand and scale moat, then a weak 1999-2003",
+   "as_of": "1999-04-07",
+   "reserve_trigger": "all six registered traps screened out by blind scoring (2026-12-12); reserves added in the registered order"
+  },
+  {
+   "id": "JNJ-2004",
+   "ticker": "JNJ",
+   "role": "trap",
+   "group": "S1-reserve (2026-12-12)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2003 (FYE 28 Dec 2003) filed 2004-03-11, accepted 08:55 (accession 0000950123-04-003155); price = 17 Mar 2004 close $50.88 (Mike; Yahoo raw and stockspricehistory agree)",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "second reserve: diversified healthcare moat, then a flat decade",
+   "as_of": "2004-03-18",
+   "reserve_trigger": "MCD-1999 screened out by blind scoring (2026-12-12); next reserve in registered order"
+  },
+  {
+   "id": "ULVR-2019",
+   "ticker": "ULVR.L",
+   "role": "trap",
+   "group": "S1-reserve (2026-12-12)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "Annual Report and Accounts 2018 and Form 20-F 2018 published 2019-03-11 (RNS 5112S; 20-F accession 0001193125-19-070426); price = 15 Mar 2019 LSE close (awaiting Mike). Reports in EUR; dual PLC/NV structure until 2020",
+   "currency": "EUR",
+   "non_us": true,
+   "status": "READY",
+   "why": "third reserve: staples brand moat; flat after 2019",
+   "as_of": "2019-03-18",
+   "reserve_trigger": "JNJ-2004 screened out by blind scoring (2026-12-12); next reserve in registered order"
+  },
+  {
+   "id": "CSCO-2003",
+   "ticker": "CSCO",
+   "role": "trap",
+   "group": "S1-reserve (2026-12-12)",
+   "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+   "anchor_filing": "10-K FY2003 (FYE 26 Jul 2003) filed 2003-09-10, accepted 2003-09-09 21:44 (accession 0001193125-03-047374); price = 16 Sep 2003 Nasdaq close $21.29 (Mike; Yahoo raw and stockspricehistory agree; Yahoo adjusted close is dividend-adjusted and not used)",
+   "currency": "USD",
+   "non_us": false,
+   "status": "READY",
+   "why": "fourth reserve: networking-equipment franchise with large net cash after the 2001 bust; stock flat for years after",
+   "as_of": "2003-09-17",
+   "reserve_trigger": "ULVR-2019 screened out by blind scoring (2026-12-12); next and last reserve in registered order"
+  }
+ ],
+ "s1_reserves": [
+  "MCD-1999",
+  "JNJ-2004",
+  "ULVR-2019",
+  "CSCO-2003"
+ ]
+}

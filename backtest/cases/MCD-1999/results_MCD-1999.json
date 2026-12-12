@@ -1,0 +1,101 @@
+{
+  "id": "MCD-1999",
+  "role": "trap",
+  "as_of": "1999-04-07",
+  "frozen_at": "2026-12-12T09:30:55+00:00",
+  "inputs_sha256": "5643dbdb0ac01b9cae821f19a7b002dba1ec9b65b732fe8c6ab39feeb4e081c7",
+  "dcf_sha256": "217e1f553ea27b5f71ed64aa6bc7118faddd10d9948a95ab070f00662059943d",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 0,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY1995": 0.1544,
+      "FY1996": 0.1396,
+      "FY1997": 0.1416,
+      "FY1998": 0.1301
+    },
+    "passed": [
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E6 EQ 30/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 1999-04-07, on or before analysis date 1999-04-07",
+      "E2 needs 10 usable years with invested_capital_organic (has 4), a known cash-flow currency (USD) and a tax rate",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E7 3-year free cash flow 1,303.8 vs NOPAT 6,003.78 (22%, need >= 50%); latest year 887"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-12T09:30:55+00:00",
+    "growth": {
+      "g_driver": 0.09428816602078668,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "U.S.",
+          "weight": 0.3678,
+          "cagr": 0.0577,
+          "cagr_used": 0.0577
+        },
+        {
+          "name": "Europe",
+          "weight": 0.4016,
+          "cagr": 0.1361,
+          "cagr_used": 0.1361
+        },
+        {
+          "name": "Asia/Pacific",
+          "weight": 0.1238,
+          "cagr": 0.0725,
+          "cagr_used": 0.0725
+        },
+        {
+          "name": "Latin America",
+          "weight": 0.0651,
+          "cagr": 0.1488,
+          "cagr_used": 0.1488
+        },
+        {
+          "name": "Other (Canada, Middle East, Africa)",
+          "weight": 0.0416,
+          "cagr": -0.0061,
+          "cagr_used": -0.0061
+        }
+      ],
+      "years": 1,
+      "op_cagr5": 0.0684,
+      "g1": 0.0943,
+      "window": "FY1997-FY1998 (1-year)",
+      "sources": "10K98 segment note",
+      "excluded": "Corporate (operating income -76.1)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": -7.25,
+    "mos_pct": null,
+    "implied_return_pct": 5.32,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 4.03,
+    "mos_pct": -1043.0,
+    "implied_return_pct": 5.14,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 1999-04-07, on or before analysis date 1999-04-07",
+      "E2 needs 10 usable years with invested_capital_organic (has 4), a known cash-flow currency (USD) and a tax rate",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E7 3-year free cash flow 1,303.8 vs NOPAT 6,003.78 (22%, need >= 50%); latest year 887"
+    ]
+  }
+}

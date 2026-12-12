@@ -1,0 +1,145 @@
+{
+ "ticker": "ULVR",
+ "validation": "validation_ULVR-2019.json",
+ "owner_earnings": 5815.5802,
+ "treasury": {
+  "cash": 3230,
+  "short_term_investments": 874,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   3235,
+   21650
+  ]
+ },
+ "diluted_shares": 2625.6,
+ "price": 49.8039,
+ "currency": "EUR",
+ "price_note": "LSE close 15 Mar 2019 GBP 42.54 (4,254p, unrestated) x 1.170754 EUR per GBP (ECB 15 Mar 2019) = EUR 49.80 per combined share unit",
+ "discount_rate": 0.09,
+ "discount_rate_reason": "EUR base (case's own as-of yields) = 10% + (Bund 10y 0.08% - US 10y 2.60%) = 7.48%, rounded 7.5%, floor 8% -> 8.0%; Step 3b: variability 0 (no operating-profit fall >15% in FY2009-18), moat narrow (blind 21/30) +0.5, leverage +0.5 (net debt 20,781 / EBITDA 9,984 = 2.08x), cyclical 0",
+ "terminal_growth_cap": 0.0008,
+ "terminal_growth_cap_reason": "min(r - 7 points, Bund 10-year 0.08% on 15 Mar 2019) - the local yield binds (the 2026 rate table's 1.0% applies to live work only)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 2.08,
+  "cyclical": false,
+  "window": "FY2009-FY2018"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.11,
+  "basis": "lower of 5-yr average organic ROIC 107.8% (FY2014-18) and incremental 980% (FY2013->18), cap 60%; terminal r + 2 for a narrow moat"
+ },
+ "bridge": [
+  {
+   "label": "Financial assets, non-current (carrying value)",
+   "amount": 642,
+   "reason": "financial assets outside organic capital"
+  },
+  {
+   "label": "Non-controlling interests (carrying value)",
+   "amount": -720,
+   "reason": "operating profit includes the minority share (mainly Hindustan Unilever's 32.8% outside holders, carried at book)"
+  }
+ ],
+ "bridge_note": "joint ventures and associates (share of profit 185 in 2018) not added: carrying value not reachable from the sources here; pension net deficit about 0.9bn not deducted, as in the other cases",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0189,
+   "g2": 0.0113,
+   "tg": 0.0008,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0489,
+   "g2": 0.0293,
+   "tg": 0.0008,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0008,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.03,
+   "g2": 0.018,
+   "tg": 0.0008,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": -0.011803793314913713,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Beauty & Personal Care",
+    "weight": 0.4817,
+    "cagr": 0.0091,
+    "cagr_used": 0.0091
+   },
+   {
+    "name": "Foods & Refreshment",
+    "weight": 0.3776,
+    "cagr": -0.0425,
+    "cagr_used": -0.0425
+   },
+   {
+    "name": "Home Care",
+    "weight": 0.1407,
+    "cagr": -0.0009,
+    "cagr_used": -0.0009
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.0378,
+  "g1": 0.0,
+  "window": "FY2015-FY2018 (3-year)",
+  "sources": "R16 (2015 categories), R18 (2018 divisions)",
+  "excluded": "none",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating profit (after restructuring) 5-yr CAGR FY2013-18 3.78% -> g1 = half = 1.89%; R1: driver growth -1.18%, cap 8.78% -> g1 0.00%"
+}

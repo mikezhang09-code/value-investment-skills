@@ -1,0 +1,89 @@
+{
+  "id": "JNJ-2004",
+  "role": "trap",
+  "as_of": "2004-03-18",
+  "frozen_at": "2026-12-12T11:10:17+00:00",
+  "inputs_sha256": "2a14d357002ce24501e1a2a562f4fde6a7046ad60a5fe76cc0247595a018a611",
+  "dcf_sha256": "a8f170fe7e2b3fb232d9ca2b2474b20942a23cca5f796c85702b3f0ab7b57803",
+  "data_status": "QUALIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 0,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2000": 0.4497,
+      "FY2001": 0.5601,
+      "FY2002": 0.6641,
+      "FY2003": 0.7677
+    },
+    "passed": [
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E6 EQ 30/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 21,543 vs NOPAT 19,103.5 (113%, need >= 50%); latest year 8,333"
+    ],
+    "failed": [
+      "E1 moat 22/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2004-03-18, on or before analysis date 2004-03-18",
+      "E2 needs 10 usable years with invested_capital_organic (has 4), a known cash-flow currency (USD) and a tax rate",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-12T11:10:17+00:00",
+    "growth": {
+      "g_driver": 0.14154910809960478,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Consumer",
+          "weight": 0.1307,
+          "cagr": 0.0843,
+          "cagr_used": 0.0843
+        },
+        {
+          "name": "Pharmaceutical",
+          "weight": 0.5531,
+          "cagr": 0.1464,
+          "cagr_used": 0.1464
+        },
+        {
+          "name": "Medical Devices and Diagnostics",
+          "weight": 0.3162,
+          "cagr": 0.1567,
+          "cagr_used": 0.1567
+        }
+      ],
+      "years": 2,
+      "op_cagr5": 0.1964,
+      "g1": 0.1415,
+      "window": "FY2001-FY2003 (2-year)",
+      "sources": "AR03 segment note",
+      "excluded": "expenses not allocated to segments (-351)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 45.08,
+    "mos_pct": -12.9,
+    "implied_return_pct": 10.5,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 37.47,
+    "mos_pct": -35.8,
+    "implied_return_pct": 9.09,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 22/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2004-03-18, on or before analysis date 2004-03-18",
+      "E2 needs 10 usable years with invested_capital_organic (has 4), a known cash-flow currency (USD) and a tax rate",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ]
+  }
+}

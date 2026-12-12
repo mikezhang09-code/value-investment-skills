@@ -1,0 +1,106 @@
+{
+  "id": "INTC-2020",
+  "role": "trap",
+  "as_of": "2020-01-24",
+  "frozen_at": "2026-12-10T13:24:47+00:00",
+  "inputs_sha256": "0ffa9a26a2eba3b428219c1b083f8e4743ca261dff227061f535cb7741272038",
+  "dcf_sha256": "05da07c0244e930d99cf6fdefe8777b78789b211b670290cf110843871b89fbc",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2010": 0.637,
+      "FY2011": 0.4607,
+      "FY2012": 0.3238,
+      "FY2013": 0.272,
+      "FY2014": 0.3174,
+      "FY2015": 0.2833,
+      "FY2016": 0.2065,
+      "FY2017": 0.2432,
+      "FY2018": 0.2787,
+      "FY2019": 0.2478
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 41,515 vs NOPAT 45,877 (90%, need >= 50%); latest year 16,932",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 17/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2020-01-24, on or before analysis date 2020-01-24",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1)",
+      "E5 incremental organic ROIC FY2010-FY2019 = 10.0% (need >= 15.0%)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-10T13:24:47+00:00",
+    "growth": {
+      "g_driver": 0.0759686015025126,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Client Computing Group",
+          "weight": 0.5612,
+          "cagr": 0.0452,
+          "cagr_used": 0.0452
+        },
+        {
+          "name": "Data Center Group",
+          "weight": 0.3775,
+          "cagr": 0.1098,
+          "cagr_used": 0.1098
+        },
+        {
+          "name": "Internet of Things Group incl. Mobileye",
+          "weight": 0.0495,
+          "cagr": 0.1794,
+          "cagr_used": 0.1794
+        },
+        {
+          "name": "Programmable Solutions Group",
+          "weight": 0.0117,
+          "cagr": 0.0221,
+          "cagr_used": 0.0221
+        },
+        {
+          "name": "Non-Volatile Memory Solutions Group",
+          "weight": 0.0,
+          "cagr": 0.1132,
+          "cagr_used": 0.1132
+        }
+      ],
+      "years": 2,
+      "op_cagr5": 0.075,
+      "g1": 0.076,
+      "window": "FY2017-FY2019 (2-year; segments as presented in the FY2019 10-K)",
+      "sources": "10-K FY2019 XBRL R48 (net revenue and operating income by segment)",
+      "excluded": "All other (operating loss -3,878: amortization, share-based pay and corporate items). Mobileye's revenue is shown separately only for 2019 (879); in 2017-18 it sat inside the other segments' totals, so IOTG and Mobileye are combined (2019: 3,821 + 879 = 4,700; operating income 1,097 + 245 = 1,342), matching the filing's own market-category figures",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 25.69,
+    "mos_pct": -166.5,
+    "implied_return_pct": 6.57,
+    "signal": false
+  },
+  "discount_rate": 0.12,
+  "current": {
+    "fair_value": 23.95,
+    "mos_pct": -185.9,
+    "implied_return_pct": 5.8,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 17/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2020-01-24, on or before analysis date 2020-01-24",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1)",
+      "E5 incremental organic ROIC FY2010-FY2019 = 10.0% (need >= 15.0%)"
+    ]
+  }
+}
