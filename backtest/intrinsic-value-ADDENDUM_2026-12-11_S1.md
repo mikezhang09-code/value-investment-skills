@@ -32,6 +32,54 @@ as post-registration diagnostics: at k = 2 both are misses; at k = 3 Visa signal
 
 Code: `run_backtest.py` `decide_s1` (S1_REGISTERED, S1_KS); `score` prints the three k rows and the decision.
 
+## G — growth-premium cap (registered 2026-12-12 17:28:49 UTC, before any counted case)
+
+> **Status: PROPOSED · BACKTEST REGISTERED · NOT BINDING**, like the rest of S1. Mike agreed the three levels on
+> 2026-12-12 at 17:25 UTC ("可以，三档都登记"), before any case was valued against them.
+
+**Why.** Greenwald splits value into assets, earnings power at zero growth, and growth; only growth inside a moat at
+returns above the cost of capital is worth paying for, and growth traps are the norm. Widening k lowers the return S1
+asks for; G limits how much of the price may rest on growth. At MCO-2014 the zero-growth value was $37.32 against a
+price of $82.01, so more than half the price was paid for growth.
+
+**Rule.** S1 + G signals only when S1 signals (D12 ELIGIBLE, track implied return ≥ r − k) **and**
+price ≤ **m** × zero-growth value per share, where
+- zero-growth value per share = (owner earnings ÷ **full r** − net debt + bridge items) ÷ diluted shares, never at r − k:
+  `scenario_dcf.py` `zero_growth_oe_value`, on the same owner earnings, rate, treasury lines, bridge items (stakes +,
+  minorities −) and share count the case's valuation uses; price per ordinary share as in the valuation (`price_per_share`).
+  This is not the `epv` block of intrinsic-value.md. Equivalently, price / zero-growth value ≈ r ÷ owner-earnings yield
+  on enterprise value, adjusted for net cash and bridge items.
+- A zero-growth value at or below zero gives no signal.
+- **m ∈ {2.0, 2.5, 3.0}**, evaluated at the same freeze as k.
+
+**Choosing k and m (fixed now).** On cases frozen after this registration, a pair (k, m) passes when it has **zero
+false positives among counted cases and at least half of the counted eligible winners signalling** (TP), scored as in
+§The rule. Choose the **largest k that passes with some m, then the largest m that passes at that k** (looser hurdle
+first, then the loosest cap). If no pair passes, S1 + G is rejected. A chosen pair is provisional until it holds on at
+least two further cases not yet valued. S1 alone (no cap) is printed on the same cases, so the cap's own effect shows:
+G earns its place only if, on counted cases, it removes a false positive that S1 alone has at the chosen k or lets a
+larger k pass. S1's own registered decision (k chosen on cases after 2026-12-11T10:59:01Z) is unchanged.
+
+**Counting.** Only cases frozen after 2026-12-12T17:28:49Z count for G; the multiple is written into the results file
+at the freeze (`results.zero_growth`). Every case valued before this time is reference only.
+
+**Reference only — not counted** (eligible cases already scored; multiples computed after the fact from each frozen
+dcf file, sha256 checked against the results file):
+
+| Case | Price | Zero-growth value | Price / ZGV | Track implied | r | Would pass m = 2.0 / 2.5 / 3.0 | Realized |
+|---|---|---|---|---|---|---|---|
+| COST-2013 | $117.81 | $42.80 | 2.75× | 5.8% | 10.0% | no / no / yes | 19.0% |
+| MCO-2014 | $82.01 | $37.32 | 2.20× | 7.49% | 10.5% | no / yes / yes | 15.3% |
+| V-2017 (pre-S1 diagnostic) | $110.82 | $29.89 | 3.71× | 7.5% | 10.5% | no / no / no | 16.9% |
+| 600519-2017 (pre-S1 diagnostic) | RMB 400.53 | RMB 163.45 | 2.45× | 7.2% | 11.0% | no / yes / yes | 17.0% |
+
+Read with care: all four are winners, so on these cases the cap can only cost signals (Visa at every level; at
+m = 2.0 all four), never prevent a false positive. No trap has reached the price test yet. MCO without bridge items
+(net cash only) is $37.56, 2.18×.
+
+Code: `run_backtest.py` `decide_s1g` (G_REGISTERED, G_MS, `s1g_signal`); `value_case` records `zero_growth`; `score`
+prints S1 alone and S1 + G for each pair and the decision.
+
 ## Horizon (settled 2026-12-11, before any trap was admitted)
 
 Outcomes are measured **to date**: the latest completed session when the outcome agent enters it, with the holding
@@ -260,3 +308,8 @@ are vacuous: no trap reached the price test. Two traps (WMT, DGE) missed wide by
   (3) Hermès's implied return 5.2% is within 3 points of its 8.0% rate, so had its organic-capital history been reachable
   and E2 passed, it would have signalled at k = 3 and 4 (a would-be TP lost to a data limit; not counted); (4) both eligible winners compounded 15-19% a year against
   track implied returns of 5.8-7.5%: the method's growth assumptions sit well below what these businesses delivered.
+- **2026-12-12 17:28:49 UTC** — **G (growth-premium cap) registered** with Mike's agreement (17:25 UTC, "可以，三档都登记"):
+  S1 may signal only if price ≤ m × zero-growth value at full r, m ∈ {2.0, 2.5, 3.0}; largest passing k first, then
+  the largest passing m; only cases frozen after this time count. `decide_s1g` added to `run_backtest.py`, and
+  `value_case` now records the multiple at the freeze (no frozen result changed; 67 tests pass). Reference multiples,
+  not counted: COST 2.75×, MCO 2.20×, Visa 3.71×, Moutai 2.45×.
