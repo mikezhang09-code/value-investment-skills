@@ -22,15 +22,14 @@ harness in `backtest/`, with the ULVR-2019 and CSCO-2003 case files.
 - 21 cases scored, 14 traps, 6 non-US.
 - Compounder track: **DO NOT ADOPT**. A1–A3 pass; A4 fails (0 of 6 current-method misses recovered).
 - R1 growth rule: **NOT YET SHOWN** (B3 fails).
-- S1 starter signal: **no counted case yet**, so not decided. All six registered traps and all four reserves were kept
-  out by the eligibility gate, so no trap reached the price test. The reserve list for traps is used up.
-- **Still pending (correction, 2026-12-12):** the four winners registered with the traps on 2026-12-11 — COST-2013,
-  MCO-2014, ASML-2016 and RMS-2015 — have not been run yet (status PENDING_DATA in `claude/backtest_cases.json`). They
-  are part of the registered test, not cases picked after seeing results. They are being run in the
-  value-investment-skill channel now. The earlier wording here ("NOT SHOWN at k = 2, 3 and 4") left them out.
-- Even if those winners signal, the trap side of S1 stays untested, because no trap got past the eligibility gate to the
-  price test. Any pass would therefore be provisional, and under the registered rule it must still hold on at least two
-  further cases not yet valued.
+- S1 starter signal: **PROVISIONAL at k = 4** (update 2026-12-12, value-investment-skill channel). The four registered
+  winners were run under the same protocol: COST-2013 and MCO-2014 passed eligibility; ASML-2016 failed E3/E4 (loss year,
+  cyclical) and RMS-2015 failed E2 on history length (a data limit). MCO's track implied return 7.49% clears r − 4 = 6.5%
+  (TP; realized 15.3% a year) but misses k = 3 by 0.01 pt; COST's 5.8% misses even k = 4 (FN; realized 19.0%). So k = 4
+  passes with 1 of 2 eligible winners and zero false positives; k = 2 and 3 fail.
+- The pass is fragile and provisional: it rests on one winner, and no trap has reached the price test, so the
+  false-positive side is untested. Under the registered rule it must hold on at least two further cases not yet valued.
+  Details, tally rows and method notes: the addendum's change log (2026-12-12, four winners).
 - New today:
   - **ULVR-2019** (reserve 3): moat 21/30 narrow, EQ 26/40; not admitted (E1, E6). Fair value €18.40 vs €49.80.
     Realized 4.5% a year vs a 9.0% hurdle: true negative.
@@ -75,7 +74,7 @@ ULVR-2019 (also flagged):
 ## Possible next steps (Mike decides)
 
 - Review the method notes above, the option-cost one first.
-- Wait for the four winner cases before deciding anything about S1. Whether to register new trap cases (the reserve
-  list is used up) can be decided after that.
+- Decide whether to register new cases (traps that can pass the eligibility gate, and more winners) to confirm or
+  reject the provisional S1 pass at k = 4.
 - Evidence, inputs and validation files for the 17 earlier cases live only in this project; the repo has their frozen
   results only.

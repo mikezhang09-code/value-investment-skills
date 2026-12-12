@@ -1,0 +1,134 @@
+{
+  "id": "COST-2013",
+  "role": "winner",
+  "as_of": "2013-10-23",
+  "frozen_at": "2026-12-12T15:00:30+00:00",
+  "inputs_sha256": "8c879341f3d976f40cf073df6a9cf3cb768d9aff6945ac39488085c52f5ecbec",
+  "dcf_sha256": "882eeb7d658e86777b4adc5515e36c2ae9b289cd537d7d88684ad4cbbc7e5f63",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": true,
+    "cap_years": 10,
+    "roic_streak_years": 4,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2004": 0.1612,
+      "FY2005": 0.1626,
+      "FY2006": 0.162,
+      "FY2007": 0.1482,
+      "FY2008": 0.1631,
+      "FY2009": 0.1381,
+      "FY2010": 0.1632,
+      "FY2011": 0.1683,
+      "FY2012": 0.1904,
+      "FY2013": 0.191
+    },
+    "passed": [
+      "E1 moat 24/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2013-10-23, on or before analysis date 2013-10-23",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 8 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2004-FY2013 = 22.6% (need >= 15.0%)",
+      "E6 EQ 34/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 4,839 vs NOPAT 5,338.12 (91%, need >= 50%); latest year 1,354",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-12T15:00:30+00:00",
+    "growth": {
+      "g_driver": 0.11946046480612935,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "United States Operations",
+          "weight": 0.5929,
+          "cagr": 0.0818,
+          "cagr_used": 0.0818
+        },
+        {
+          "name": "Canadian Operations",
+          "weight": 0.2476,
+          "cagr": 0.1254,
+          "cagr_used": 0.1254
+        },
+        {
+          "name": "Other International Operations",
+          "weight": 0.1595,
+          "cagr": 0.258,
+          "cagr_used": 0.25
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.0917,
+      "g1": 0.1195,
+      "window": "FY2010-FY2013 (3-year revenue CAGR; segment definitions unchanged)",
+      "sources": "10K11 R77 (FY2010 segment revenue), 10K13 R68 (FY2013 segment revenue and operating income)",
+      "excluded": "none (segment operating income sums to consolidated 3,053)",
+      "scope_note": "Other International includes Costco Mexico only from FY2011 (consolidation of the 50% joint venture under a new accounting standard), so its FY2010-13 CAGR of 25.8% (clipped to 25%) contains the consolidation step, as ULVR-2019 counted a disposal as lost growth (method note). On the like-for-like 2-year window FY2011-13 the driver is 9.18% and R1 g1 would be 9.18%; recorded for review, not used",
+      "alt_2year_FY2011_13": {
+        "g_driver": 0.09181161716146237,
+        "segments": [
+          {
+            "name": "United States Operations",
+            "weight": 0.5929,
+            "cagr": 0.0785,
+            "cagr_used": 0.0785
+          },
+          {
+            "name": "Canadian Operations",
+            "weight": 0.2476,
+            "cagr": 0.1069,
+            "cagr_used": 0.1069
+          },
+          {
+            "name": "Other International Operations",
+            "weight": 0.1595,
+            "cagr": 0.1178,
+            "cagr_used": 0.1178
+          }
+        ],
+        "g1": 0.0918
+      },
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 59.53,
+    "mos_pct": -97.9,
+    "implied_return_pct": 7.11,
+    "signal": false
+  },
+  "discount_rate": 0.1,
+  "current": {
+    "fair_value": 48.26,
+    "mos_pct": -144.1,
+    "implied_return_pct": 5.8,
+    "signal": false
+  },
+  "track": {
+    "eligible": true,
+    "cap_years": 10,
+    "fair_value": 48.26,
+    "mos_pct": -144.1,
+    "implied_return_pct": 5.8,
+    "signal": false,
+    "signal_kind": null,
+    "step_table": [
+      {
+        "step": "current method (10 years, lower-of)",
+        "fair_value": 48.26
+      },
+      {
+        "step": "+ C1 advantage period 10 years (lower-of kept)",
+        "fair_value": 48.26,
+        "change": 0.0
+      },
+      {
+        "step": "+ C2 probability-weighted fair value",
+        "fair_value": 48.26,
+        "change": 0.0
+      }
+    ]
+  }
+}

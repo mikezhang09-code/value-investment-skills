@@ -1,0 +1,1178 @@
+{
+ "case": "RMS-2015",
+ "as_of": "2015-04-23",
+ "documents": [
+  {
+   "id": "DDR14",
+   "doc": "Hermes International, Document de reference 2014 (annual financial report FY2014), filed with the AMF on 16 April 2015: p.20 key consolidated figures 2010-2014, p.22 stock market data, p.31 revenue by business line, p.59 revenue by geographic area. Consolidated financial statements (tome 2, p.157 on) are beyond what the fetch tool returns (text cut at about p.83)",
+   "url": "https://www.bnains.org/archives/communiques/Hermes_International/20150416_Document_de_reference_2014_Hermes_International.pdf",
+   "published": "2015-04-16"
+  },
+  {
+   "id": "R14",
+   "doc": "Hermes International 2014 annual results press release ('Paris, le 25 mars 2015'), AMF regulated information (French; English version FCCNS133384)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2015/03/FCCNS133383_20150325.pdf",
+   "published": "2015-03-25"
+  },
+  {
+   "id": "SH1412",
+   "doc": "Hermes International, 'Actions et droits de vote au 31 decembre 2014' (monthly regulated disclosure of share capital and voting rights), financialfilings document share-issuecapital-change/2015/1124305",
+   "url": "https://financialfilings.com/companies/hermes-international/",
+   "published": "2015-01-16"
+  },
+  {
+   "id": "H14",
+   "doc": "Hermes International half-year financial report at 30 June 2014 (Gerance 28 Aug 2014): full-year 2013 income statement, balance sheet at 31 Dec 2013, 2013 cash flow statement, 2013 segment information and EPS note as comparatives",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2014/08/FCCNS128458_20140829.pdf",
+   "published": "2014-08-29"
+  },
+  {
+   "id": "H13",
+   "doc": "Hermes International half-year financial report at 30 June 2013: full-year 2012 comparatives (income statement, balance sheet, cash flow, segments, EPS), financialfilings document interim/2013/1218143",
+   "url": "https://financialfilings.com/companies/hermes-international/",
+   "published": "2013-08-30"
+  },
+  {
+   "id": "H12",
+   "doc": "Hermes International half-year financial report at 30 June 2012: full-year 2011 comparatives, financialfilings document interim/2012/1251378",
+   "url": "https://financialfilings.com/companies/hermes-international/",
+   "published": "2012-08-31"
+  },
+  {
+   "id": "H11",
+   "doc": "Hermes International half-year financial report at 30 June 2011: full-year 2010 comparatives, financialfilings document interim/2011/1279409",
+   "url": "https://financialfilings.com/companies/hermes-international/",
+   "published": "2011-08-31"
+  },
+  {
+   "id": "H10",
+   "doc": "Hermes International half-year financial report at 30 June 2010: full-year 2009 comparatives, financialfilings document interim/2010/10356215",
+   "url": "https://financialfilings.com/companies/hermes-international/",
+   "published": "2010-08-31"
+  },
+  {
+   "id": "H09",
+   "doc": "Hermes International half-year financial report at 30 June 2009: balance sheet at 31 Dec 2008 restated for IAS 38 (no full-year 2008 income statement or cash flow), financialfilings document interim/2009/1333828",
+   "url": "https://financialfilings.com/companies/hermes-international/",
+   "published": "2009-08-31"
+  },
+  {
+   "id": "DDR08",
+   "doc": "Hermes International, Document de reference 2008: 'Chiffres cles' five-year table 2004-2008 (IFRS), sales by area and by business line 2008/2007, financialfilings document annual-report/2009/1354966",
+   "url": "https://financialfilings.com/companies/hermes-international/",
+   "published": "2009-04-10"
+  },
+  {
+   "id": "R11",
+   "doc": "Hermes International 2011 annual results press release (Conseil de surveillance 21 March 2012)",
+   "url": "https://www.bnains.org/archives/communiques/Hermes_International/20120322_Communique_resultats_annuels_2011_Hermes_International.pdf",
+   "published": "2012-03-22"
+  },
+  {
+   "id": "R08",
+   "doc": "Hermes International 2008 annual results press release (19 March 2009): buybacks, Jean Paul Gaultier stake, dividend",
+   "url": "https://www.bnains.org/archives/communiques/Hermes_International/",
+   "published": "2009-03-19"
+  },
+  {
+   "id": "R07",
+   "doc": "Hermes International 2007 annual results press release (bnains archive 20080319): non-recurring item (Leica Camera AG bonds), buybacks, dividend",
+   "url": "https://www.bnains.org/archives/communiques/Hermes_International/",
+   "published": "2008-03-19"
+  },
+  {
+   "id": "BBK",
+   "doc": "Deutsche Bundesbank, 'Prices and yields of listed Federal securities', April 2015: 0.5% Bund 15.02.2025 (DE0001102374), yield 0.09% on 22.04.15 (0.07% on 20 and 21 April)",
+   "url": "https://www.bundesbank.de/",
+   "published": "2015-04-22"
+  },
+  {
+   "id": "UST",
+   "doc": "US 10-year Treasury constant-maturity yield 1.92% as of 22 Apr 2015 (macroradar.io as-of page citing FRED DGS10); single aggregator source",
+   "url": "https://macroradar.io/as-of/2015-04-22",
+   "published": "2015-04-22"
+  },
+  {
+   "id": "AR14EN",
+   "doc": "Hermes 2014 Annual Report volume 1 (English translation of DDR14 tome 1), read as a cross-check of the p.20 key figures only; its summary financial statements (p.101) are beyond the fetch tool's cut",
+   "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-06/hermes_2014_rapportannuel_en.pdf",
+   "published": "publication date not separately confirmed; figures used only where identical to DDR14 (filed 2015-04-16)"
+  },
+  {
+   "id": "AR14T",
+   "doc": "Hermes International, Rapport annuel 2014 Tome 1 and Tome 2 (French), financialfilings filings annual-report/2015/1106374 and 1106354; same content as DDR14; text served cut at 120,000 characters (tome 2 ends in the governance section). The filing page's summary (aggregator extraction) shows cash from operations 966.8, total assets 4.77bn, total equity 3.46bn: cross-check only, not used",
+   "url": "https://financialfilings.com/filings/hermes-international/annual-report/2015/1106354/",
+   "published": "2015-04-17"
+  }
+ ],
+ "notes": {
+  "op": "op = recurring operating income ('resultat operationnel courant', ROC) as printed: revenue less cost of sales, administrative and selling expenses and other income and expenses (which carry depreciation, amortisation and impairment, share-based payment expense and pension costs). Before non-recurring items, the financial result, tax and the share of associates. ROC equals operating income ('resultat operationnel') in every year except FY2006 (non-recurring +14.1) and FY2007 (+9.2, the sale of the remaining Leica Camera AG bonds, R07); op_profit_ifrs holds operating income. The 2011 gain on the Jean Paul Gaultier stake (gross 29.5, R11; 28.7 in the cash flow statement) is not in ROC (ROC = RO = 885.2).",
+  "ic": "organic invested capital = net PP&E + inventories + trade receivables + other receivables + current tax receivables - trade payables - other current payables - current tax payables. Excluded: cash and marketable securities, goodwill, intangible assets, investment property, non-current financial assets, loans and deposits, associates, deferred taxes, derivatives (assets and liabilities), provisions, employee benefits, borrowings and other non-current payables. Applied the same way FY2008-FY2013; FY2004-FY2007 and FY2014 balance sheets not reachable (see gaps), so E2 has 6 of the 10 years it needs (data limit, not a finding).",
+  "cyclical": "meta.cyclical false: luxury goods are not on the Step 3b list (autos, semiconductors, batteries, materials, shipping, airlines) and revenue does not follow a capital-spending cycle. On the record, revenue rose every year FY2005-FY2014 including FY2009 (+8.5%, 1,914.3 vs 1,764.6) and recurring operating income rose every year (383.5 to 1,299.3).",
+  "D7.window": "owner-earnings margin window FY2011-FY2013, not FY2012-FY2014: FY2014 tax charge, pretax income, D&A and capex are in DDR14 tome 2, which the fetch tool does not reach. The FY2014 operating margin (31.5%, R14: currency effect) is inside the FY2011-13 range (31.2%, 32.1%, 32.4%).",
+  "D7.tax": "tax_rate = reported tax charge / pretax income per year: 32.3% (2011), 31.7% (2012), 33.3% (2013); applied to operating income before the financial result",
+  "D7.vs_fcf": "owner earnings 887.7 apply the 2011-13 average owner-earnings margin (21.6%) to FY2014 revenue 4,118.6, 23% above the 2011-13 average revenue 3,360; average free cash flow 2011-13 was 581.5 because capex ran above D&A (185.2 / 263.0 / 211.2 vs 111.1 / 117.1 / 135.3: stores and production sites; Greenwald growth capex), inventories built from 534.5 to 813.4, and tax paid exceeded the charge in 2012-13 (359.3 / 474.9 vs 349.1 / 397.6). On FY2011-13 revenue the margin gives 724.2 a year vs 581.5 free cash flow.",
+  "D3.mcap": "issuer-published market cap EUR 31.12bn at 31 Dec 2014 (DDR14 p.22) is struck on the 105,569,412 registered shares including treasury shares (105.569 x 294.80 = 31,122); the count here excludes 1,167,745 treasury shares, hence about -1.1%",
+  "D3.weighted": "weighted 2014 basic shares (excluding treasury) 104,267,723 vs 104,401,667 outstanding net of treasury at year end (0.1%)",
+  "D5.dates": "treasury and shares both at 31 Dec 2014",
+  "treasury": "Net cash on the template definition (cash, marketable securities and term placements less all borrowings), 31 Dec 2014: 1,451.8 before the interim dividend, 1,295.2 after it. Three issuer figures exist: (a) 'tresorerie nette' 1,421.6 (DDR14 p.20) = cash and cash equivalents incl. marketable securities (VMP) less bank overdrafts (H14 note 20 layout: 2013 306.3 + 747.6 - 31.9 = 1,022.0); (b) 'tresorerie nette retraitee' 1,493.6 = (a) plus 'placements financiers non liquides' less 'emprunts' (DDR14 p.20 footnote 2). Reconciled at 31 Dec 2013 from H14: 1,022.0 + term placements 51.9 (note 15) - borrowings other than overdrafts 24.7 (56.6 total less 31.9 overdrafts) = 1,049.2, and the remaining 41.8 equals the balance-sheet line 'loans and deposits' 41.8, so the restated figure also carries loans and deposits (store lease deposits, operating assets in this case, not cash); 1,091.0 restated at end 2013 = 1,049.2 + 41.8. (c) Template definition = restated less loans and deposits. The 31 Dec 2014 balance sheet is not reachable, so loans and deposits are taken at the last read value (41.8, 31 Dec 2013; about 34.8 implied at 30 Jun 2014 by the same reconciliation, H14): 1,493.6 - 41.8 = 1,451.8. Recorded as cash 1,421.6 + short_term_investments 30.2 (term placements net of borrowings other than overdrafts, derived 72.0 - 41.8; gross lines not reachable) + debt 0 (borrowings already netted). Uncertainty about +/-10 (loans and deposits at end 2014 unknown); the fully sourced issuer net cash 1,421.6 lies 30.2 below. The earlier figure 1,337 (restated 1,493.6 less dividend) included the loans and deposits and is replaced. Subsequent event: EUR 1.50 interim dividend paid 5 Mar 2015 (-156.6, 1.50 x 104.401667m). The proposed 1.45 balance and the EUR 5.00 exceptional dividend (R14, AGM 2 June 2015) are paid after the price date and are not deducted.",
+  "shares": "one class of ordinary shares (no preference or second class); double voting rights for registered holdings explain theoretical voting rights 151.8m on 105.6m shares (SH1412). Valuation count = 104,401,667 outstanding net of treasury at 31 Dec 2014 + 739,368 dilutive (FY2013 diluted less basic weighted shares: options 40,655 + free shares 698,713, H14; the FY2014 EPS note is in tome 2 and not reached).",
+  "structure": "Hermes International is a partnership limited by shares (societe en commandite par actions) managed by the Gerance; listed on Euronext Paris (RMS). DDR14 records a settlement protocol between Hermes and LVMH dated 2 Sep 2014; the H51 family holding and the LVMH stake details were not read from a pre-as-of filing here (data limit). No effect on the consolidated accounts.",
+  "buybacks": "2007: buybacks 101 (73 cancelled, R07); 2008: 50.9 (48.0 cancelled, R08); 2011: 286.0 bought outside the liquidity contract for employee shareholding (free shares) (R11), treasury shares at cost rose from 33.0 to 304.1; 2014: 38,396 shares for 10.0 outside the liquidity contract (DDR14 p.22)",
+  "dividends": "ordinary DPS 2012 2.50, 2013 2.70, 2014 2.95 (DDR14 p.22). Exceptional EUR 5.00 per share proposed with the 2011 results (R11, AGM 29 May 2012) and paid in 2012 (distribution paid 742.3 vs 167.3 in 2011, H13). A second exceptional EUR 5.00 per share is proposed with the 2014 results (R14; DDR14 p.22 shows 2014 DPS 7.95 = 2.95 + 5.00; interim 1.50 paid 5 Mar 2015)",
+  "restatements": "31 Dec 2008 balance sheet restated for IAS 38 (samples and advertising material, equity -2.3, H09); IAS 19 amendments applied from FY2012 (H13 flags no restatement of 2011); each income and cash-flow year is read from the half-year report that prints it as the full-year comparative (no restated year used beyond that)",
+  "D8.basis": "FY2009-FY2013 full statements from the half-year reports (full-year comparative columns); FY2005-FY2008 and FY2014 revenue, recurring operating income and net income from the five-year key-figure tables in DDR08 and DDR14 (filed annual reports). FY2014 also carries a derived ocf (CAF less working capital, see ocf_note) and capex including acquisitions (key-figure investments, see capex_note); it has no tax, D&A or balance-sheet lines. FY2005-2007 carry no tax, cash-flow or balance-sheet lines",
+  "segments": "operating segments are geographic areas (France, Europe excl. France, Japan, Asia-Pacific excl. Japan, Americas, Other) with revenue and recurring operating income, plus a holding line (negative); revenue by business line is also reported (leather goods & saddlery, ready-to-wear & accessories, silk & textiles, other Hermes sectors, perfumes, watches, other products)",
+  "fx_method": "Hermes reports in EUR; DDR14 p.59: 2014 revenue France 644 (16%), Europe excl. France 800, Japan 484, Asia-Pacific excl. Japan 1,405 (Asia-Pacific 46% of revenue), Americas 711, Other 74. Most of the cash is earned outside the euro area; the EUR rate row is used as registered (as ULVR-2019, whose 58% emerging-market turnover was flagged, not changed)",
+  "gaps": "not obtained from sources reachable here (second search round 2026-12-12): FY2014 income statement detail (pretax, tax), D&A, the reported operating cash flow (only CAF less working capital is known), the capex / acquisitions split, investing and financing totals, balance sheet at 31 Dec 2014 (so FY2014 organic capital, loans and deposits, NCI and associates; 31 Dec 2013 values used where needed) and FY2014 segment operating income: they are in DDR14 tome 2 (consolidated accounts from p.157). The fetch tool stops at 120,000 characters of text, which ends in the governance section for the financialfilings copy of tome 2 (filing 1106354, 17 Apr 2015), in the 'Communication' section for tome 1 (1106374, whose abridged statements come later) and at about p.83 for the bnains copy; the 2014 results release (R14, French and English) carries no statements; cdn.financialreports.eu refuses fetching (robots) and curl to financialfilings.com, bnains.org, echanges.dila.gouv.fr, assets-finance.hermes.com and cdn.financialreports.eu is refused by the proxy. FY2004-FY2007 balance sheets and FY2004-2008 tax, D&A and cash-flow lines: the half-year reports of 2005-2008 are not on financialfilings.com (its 2008 page starts in November 2008; the 2006 and 2007 pages fail) and were not found by search on other hosts; the 2007 and 2008 results releases (R07, financialfilings 1358220) carry no statements; the DDR 2007 (filed 15 Apr 2008) is only on cdn.financialreports.eu and the DDR08 text stops before its accounts. Also not read: auditors, related parties, competition and risk-factor sections",
+  "D6.cumulative": "net_cash_end = cash and equivalents less bank overdrafts (the cash-flow statement's 'tresorerie nette', equal to DDR14 p.20 'tresorerie nette'); other_cash_uses = other financial-asset purchases net of disposals, disposals of operating assets, change in fixed-asset payables, borrowings repaid net of new borrowings and fx/scope effects. FY2014 enters the five-year identity with the derived ocf 943.7, capex 322.2 (including acquisitions), dividends 285 and buybacks 10; its other cash uses (other financial assets, borrowings, fx, the change in tax liabilities left out of ocf) are not known and are not back-solved, so the identity carries them as its residual",
+  "fy2014_cash_flow": "derived, not the reported line: capacite d'autofinancement 1,048.7 (DDR14 p.20) less the working-capital requirement linked to the activity 105 (DDR14 'Evolution generale', R14). Hermes' operating cash flow = CAF + change in working capital + change in tax liabilities (tax paid vs current tax charge): 2013 1,015.9 - 73.8 - 45.2 = 896.9 (H14). The 2014 tax line is in tome 2, not reached, so 943.7 leaves it out (2009-13 range of that line -45.2 to +38.7). A data aggregator's page summary of tome 2 (financialfilings, 17 Apr 2015) shows 'cash from operations' 966.8, i.e. a tax line of about +23; not used (aggregator, statement not read). 'Investissements (hors placements financiers)' 322.2 (DDR14 p.20) = purchases of intangible and tangible fixed assets PLUS acquisitions of equity interests: the same row reconciles to the cash-flow statements in 2010-2013 (153.8 = 138.3 + 15.5; 214.4 = 185.2 + 29.2; 370.0 = 263.0 + 106.9; 232.4 = 211.2 + 21.1). The 2014 split is in tome 2, not reached, so capex here includes any 2014 acquisitions (an upper bound; acquisitions recorded as 0 to avoid counting them twice)"
+ },
+ "annual_EUR_million": {
+  "FY2005": {
+   "src": "DDR08",
+   "revenue": 1427.4,
+   "op": 383.5,
+   "op_ifrs": 383.5,
+   "ni": 247.0,
+   "caf": 305.9,
+   "investments": 118.5,
+   "equity": 1380.2,
+   "net_cash": 584.7,
+   "net_cash_restated": 584.5,
+   "roce_issuer": 0.27,
+   "employees": 6150,
+   "op_margin": 0.2687
+  },
+  "FY2006": {
+   "src": "DDR08",
+   "revenue": 1514.9,
+   "op": 401.1,
+   "op_ifrs": 415.2,
+   "ni": 268.4,
+   "caf": 321.7,
+   "investments": 134.3,
+   "equity": 1409.0,
+   "net_cash": 538.2,
+   "net_cash_restated": 536.3,
+   "roce_issuer": 0.26,
+   "employees": 6825,
+   "op_note": "operating income 415.2 includes non-recurring +14.1 (RO less ROC)",
+   "op_margin": 0.2648
+  },
+  "FY2007": {
+   "src": "DDR08",
+   "revenue": 1625.1,
+   "op": 414.5,
+   "op_ifrs": 423.7,
+   "ni": 288.0,
+   "caf": 356.6,
+   "investments": 155.9,
+   "equity": 1462.4,
+   "net_cash": 480.5,
+   "net_cash_restated": 485.5,
+   "roce_issuer": 0.25,
+   "employees": 7455,
+   "op_note": "operating income 423.7 includes non-recurring +9.2: sale of the remaining Leica Camera AG bonds (R07)",
+   "op_margin": 0.2551
+  },
+  "FY2008": {
+   "src": "DDR08",
+   "revenue": 1764.6,
+   "op": 449.2,
+   "op_ifrs": 449.2,
+   "ni": 290.2,
+   "caf": 378.9,
+   "investments": 160.4,
+   "equity": 1590.8,
+   "net_cash": 450.5,
+   "net_cash_restated": 432.4,
+   "roce_issuer": 0.22,
+   "employees": 7894,
+   "bs_src": "H09",
+   "gw": 35.7,
+   "intang": 53.2,
+   "ppe": 672.1,
+   "inv_property": 10.1,
+   "fin_assets": 49.7,
+   "associates": 15.7,
+   "loans_deposits": 19.8,
+   "dta": 141.2,
+   "inv": 521.6,
+   "ar": 153.4,
+   "tax_rec": 5.0,
+   "other_rec": 65.9,
+   "deriv_a": 94.8,
+   "cash": 485.8,
+   "total_assets": 2325.5,
+   "treasury_shares": -36.8,
+   "equity_restated": 1588.5,
+   "nci": 14.0,
+   "debt_nc": 24.5,
+   "debt_c": 71.0,
+   "empl_benefits": 51.9,
+   "ap": 210.8,
+   "deriv_l": 105.3,
+   "taxl": 44.5,
+   "other_pay": 165.8,
+   "bs_note": "31 Dec 2008 as restated in H09 for IAS 38 (samples and advertising material expensed): equity 1,588.5 vs 1,590.8 published, inventories 521.6 vs 523.6, other receivables 65.9 vs 67.4, deferred tax assets 141.2 vs 140.0",
+   "ic_organic": 996.9,
+   "op_margin": 0.2546
+  },
+  "FY2009": {
+   "src": "H10",
+   "revenue": 1914.3,
+   "cogs": 701.7,
+   "gross": 1212.6,
+   "sga": 660.6,
+   "other_exp": 89.1,
+   "op": 462.9,
+   "op_ifrs": 462.9,
+   "fin": -12.7,
+   "pretax": 450.2,
+   "tax": 148.2,
+   "assoc": -6.5,
+   "ni_total": 295.4,
+   "nci_share": 6.7,
+   "ni": 288.8,
+   "eps": 2.75,
+   "eps_dil": 2.74,
+   "w_basic": 105.12887,
+   "w_dil": 105.211224,
+   "da": 81.7,
+   "impairment": 2.8,
+   "sbc": 4.9,
+   "caf": 401.1,
+   "d_wc": 59.2,
+   "tax_paid": 164.0,
+   "ocf": 457.5,
+   "capex_int": 19.2,
+   "capex_tan": 178.5,
+   "capex": 197.7,
+   "stakes_acq": 9.5,
+   "other_fin_acq": 69.8,
+   "icf": -277.9,
+   "div_paid": 116.2,
+   "treasury_net": 4.3,
+   "cff": -127.5,
+   "net_cash_begin": 450.5,
+   "net_cash_end": 507.6,
+   "bs_src": "H10",
+   "gw": 34.8,
+   "intang": 61.2,
+   "ppe": 685.1,
+   "inv_property": 95.3,
+   "fin_assets": 118.6,
+   "associates": 15.0,
+   "loans_deposits": 21.0,
+   "dta": 143.1,
+   "inv": 485.8,
+   "ar": 132.3,
+   "tax_rec": 3.5,
+   "other_rec": 55.6,
+   "deriv_a": 58.2,
+   "cash": 529.5,
+   "total_assets": 2440.5,
+   "treasury_shares": -32.5,
+   "equity": 1789.9,
+   "nci": 14.0,
+   "debt_nc": 19.4,
+   "debt_c": 45.4,
+   "empl_benefits": 58.8,
+   "ap": 198.3,
+   "deriv_l": 36.8,
+   "taxl": 39.4,
+   "other_pay": 183.3,
+   "ic_organic": 941.3,
+   "op_margin": 0.2418,
+   "gross_margin": 0.6334,
+   "ocf_to_ni": 1.58
+  },
+  "FY2010": {
+   "src": "H11",
+   "revenue": 2400.8,
+   "cogs": 815.0,
+   "gross": 1585.8,
+   "sga": 802.2,
+   "other_exp": 115.4,
+   "op": 668.2,
+   "op_ifrs": 668.2,
+   "fin": -12.5,
+   "pretax": 655.7,
+   "tax": 220.9,
+   "assoc": -3.1,
+   "ni_total": 431.7,
+   "nci_share": 10.0,
+   "ni": 421.7,
+   "eps": 4.01,
+   "eps_dil": 4.0,
+   "w_basic": 105.162445,
+   "w_dil": 105.428153,
+   "da": 97.1,
+   "impairment": 3.8,
+   "sbc": 9.1,
+   "caf": 571.5,
+   "d_wc": 59.5,
+   "tax_paid": 193.6,
+   "ocf": 663.8,
+   "capex_int": 23.9,
+   "capex_tan": 114.4,
+   "capex": 138.3,
+   "stakes_acq": 15.5,
+   "other_fin_acq": 62.5,
+   "icf": -188.1,
+   "div_paid": 119.1,
+   "treasury_net": -0.5,
+   "cff": -140.9,
+   "net_cash_begin": 507.6,
+   "net_cash_end": 828.5,
+   "equity": 2150.3,
+   "net_cash_restated": 950.1,
+   "roce_issuer": 0.32,
+   "eva": 332.7,
+   "employees": 8366,
+   "bs_src": "H11",
+   "gw": 37.2,
+   "intang": 75.2,
+   "ppe": 774.2,
+   "inv_property": 98.3,
+   "fin_assets": 151.7,
+   "associates": 14.3,
+   "loans_deposits": 24.3,
+   "dta": 178.1,
+   "inv": 468.6,
+   "ar": 159.0,
+   "tax_rec": 1.1,
+   "other_rec": 69.5,
+   "deriv_a": 21.7,
+   "cash": 843.8,
+   "total_assets": 2918.6,
+   "treasury_shares": -33.0,
+   "nci": 12.9,
+   "debt_nc": 17.9,
+   "debt_c": 26.0,
+   "empl_benefits": 62.5,
+   "ap": 234.6,
+   "deriv_l": 30.1,
+   "taxl": 76.3,
+   "other_pay": 220.3,
+   "ic_organic": 941.2,
+   "op_margin": 0.2783,
+   "gross_margin": 0.6605,
+   "ocf_to_ni": 1.57,
+   "investments": 153.8
+  },
+  "FY2011": {
+   "src": "H12",
+   "revenue": 2841.2,
+   "cogs": 886.4,
+   "gross": 1954.8,
+   "sga": 945.7,
+   "other_exp": 123.9,
+   "op": 885.2,
+   "op_ifrs": 885.2,
+   "fin": 12.4,
+   "pretax": 897.7,
+   "tax": 289.8,
+   "assoc": -4.5,
+   "ni_total": 603.4,
+   "nci_share": 9.2,
+   "ni": 594.3,
+   "eps": 5.68,
+   "eps_dil": 5.66,
+   "w_basic": 104.556945,
+   "w_dil": 104.972275,
+   "da": 111.1,
+   "impairment": 2.1,
+   "sbc": 11.7,
+   "caf": 722.8,
+   "d_wc": 2.7,
+   "tax_paid": 276.7,
+   "ocf": 735.9,
+   "capex_int": 20.7,
+   "capex_tan": 164.5,
+   "capex": 185.2,
+   "stakes_acq": 29.2,
+   "other_fin_acq": 19.6,
+   "disposal_gains": 28.7,
+   "icf": -67.6,
+   "div_paid": 167.3,
+   "treasury_net": -284.6,
+   "cff": -451.8,
+   "net_cash_begin": 828.5,
+   "net_cash_end": 1038.3,
+   "equity": 2312.8,
+   "net_cash_restated": 1044.2,
+   "roce_issuer": 0.42,
+   "eva": 463.8,
+   "employees": 9081,
+   "bs_src": "H12",
+   "gw": 38.7,
+   "intang": 96.7,
+   "ppe": 869.4,
+   "inv_property": 98.8,
+   "fin_assets": 29.8,
+   "associates": 12.9,
+   "loans_deposits": 35.0,
+   "dta": 194.2,
+   "inv": 534.5,
+   "ar": 175.7,
+   "tax_rec": 0.8,
+   "other_rec": 94.4,
+   "deriv_a": 17.7,
+   "cash": 1048.2,
+   "total_assets": 3248.4,
+   "treasury_shares": -304.1,
+   "nci": 12.7,
+   "debt_nc": 18.4,
+   "debt_c": 20.5,
+   "empl_benefits": 67.0,
+   "ap": 299.7,
+   "deriv_l": 58.3,
+   "taxl": 89.9,
+   "other_pay": 271.9,
+   "ic_organic": 1013.3,
+   "op_margin": 0.3116,
+   "gross_margin": 0.688,
+   "ocf_to_ni": 1.24,
+   "investments": 214.4
+  },
+  "FY2012": {
+   "src": "H13",
+   "revenue": 3484.1,
+   "cogs": 1110.8,
+   "gross": 2373.3,
+   "sga": 1130.8,
+   "other_exp": 123.8,
+   "op": 1118.6,
+   "op_ifrs": 1118.6,
+   "fin": -18.6,
+   "pretax": 1100.0,
+   "tax": 349.1,
+   "assoc": -0.4,
+   "ni_total": 750.5,
+   "nci_share": 10.6,
+   "ni": 739.9,
+   "eps": 7.11,
+   "eps_dil": 7.07,
+   "w_basic": 104.087228,
+   "w_dil": 104.684282,
+   "da": 117.1,
+   "impairment": 28.0,
+   "sbc": 28.4,
+   "caf": 884.8,
+   "d_wc": -152.3,
+   "tax_paid": 359.3,
+   "ocf": 771.2,
+   "capex_int": 22.7,
+   "capex_tan": 240.3,
+   "capex": 263.0,
+   "stakes_acq": 106.9,
+   "other_fin_acq": 27.7,
+   "icf": -358.9,
+   "div_paid": 742.3,
+   "treasury_net": -9.1,
+   "cff": -762.6,
+   "net_cash_begin": 1038.3,
+   "net_cash_end": 686.1,
+   "equity": 2344.4,
+   "net_cash_restated": 721.0,
+   "roce_issuer": 0.46,
+   "eva": 628.5,
+   "employees": 10118,
+   "dps": 2.5,
+   "bs_src": "H13",
+   "gw": 79.3,
+   "intang": 101.6,
+   "ppe": 1007.5,
+   "inv_property": 98.3,
+   "fin_assets": 28.5,
+   "associates": 25.8,
+   "loans_deposits": 42.9,
+   "dta": 217.8,
+   "inv": 726.9,
+   "ar": 207.1,
+   "tax_rec": 0.8,
+   "other_rec": 116.6,
+   "deriv_a": 54.4,
+   "cash": 697.0,
+   "total_assets": 3405.8,
+   "treasury_shares": -313.3,
+   "nci": 13.9,
+   "debt_nc": 23.7,
+   "debt_c": 14.7,
+   "empl_benefits": 70.2,
+   "ap": 345.5,
+   "deriv_l": 19.3,
+   "taxl": 124.1,
+   "other_pay": 323.4,
+   "ic_organic": 1265.9,
+   "op_margin": 0.3211,
+   "gross_margin": 0.6812,
+   "ocf_to_ni": 1.04,
+   "investments": 370.0
+  },
+  "FY2013": {
+   "src": "H14",
+   "revenue": 3754.8,
+   "cogs": 1170.3,
+   "gross": 2584.4,
+   "sga": 1215.2,
+   "other_exp": 151.1,
+   "op": 1218.0,
+   "op_ifrs": 1218.0,
+   "fin": -23.5,
+   "pretax": 1194.6,
+   "tax": 397.6,
+   "assoc": 2.0,
+   "ni_total": 798.9,
+   "nci_share": 8.6,
+   "ni": 790.3,
+   "eps": 7.59,
+   "eps_dil": 7.54,
+   "w_basic": 104.118188,
+   "w_dil": 104.857556,
+   "da": 135.3,
+   "impairment": 23.6,
+   "sbc": 42.5,
+   "caf": 1015.9,
+   "d_wc": -73.8,
+   "tax_paid": 474.9,
+   "current_tax": 429.6,
+   "ocf": 896.9,
+   "capex_int": 26.0,
+   "capex_tan": 185.2,
+   "capex": 211.2,
+   "stakes_acq": 21.1,
+   "other_fin_acq": 50.5,
+   "icf": -260.6,
+   "div_paid": 273.3,
+   "treasury_net": -0.6,
+   "cff": -280.7,
+   "net_cash_begin": 686.1,
+   "net_cash_end": 1022.0,
+   "equity": 2825.6,
+   "net_cash_restated": 1091.0,
+   "roce_issuer": 0.41,
+   "eva": 679.1,
+   "employees": 11037,
+   "dps": 2.7,
+   "bs_src": "H14",
+   "gw": 51.4,
+   "intang": 108.9,
+   "ppe": 1025.1,
+   "inv_property": 94.1,
+   "fin_assets": 59.1,
+   "associates": 44.5,
+   "loans_deposits": 41.8,
+   "dta": 242.5,
+   "inv": 813.4,
+   "ar": 193.6,
+   "tax_rec": 5.8,
+   "other_rec": 115.7,
+   "deriv_a": 67.0,
+   "cash": 1053.7,
+   "total_assets": 3937.6,
+   "treasury_shares": -313.9,
+   "nci": 15.6,
+   "debt_nc": 24.6,
+   "debt_c": 32.0,
+   "empl_benefits": 88.5,
+   "ap": 362.1,
+   "deriv_l": 15.6,
+   "taxl": 94.8,
+   "other_pay": 343.6,
+   "cash_note": "note 20: cash 306.3 + marketable securities 747.6 = 1,053.9; bank overdrafts (31.9); net cash 1,022.0",
+   "ic_organic": 1353.1,
+   "op_margin": 0.3244,
+   "gross_margin": 0.6883,
+   "ocf_to_ni": 1.13,
+   "investments": 232.4,
+   "term_placements": 51.9,
+   "net_cash_restated_reconciliation": "1,022.0 net cash + 51.9 term placements (note 15) - 24.7 borrowings other than overdrafts + 41.8 loans and deposits = 1,091.0 (H14)",
+   "net_cash_template": 1049.0
+  },
+  "FY2014": {
+   "src": "DDR14",
+   "revenue": 4118.6,
+   "op": 1299.3,
+   "op_ifrs": 1299.3,
+   "ni": 858.8,
+   "caf": 1048.7,
+   "investments": 322.2,
+   "equity": 3449.0,
+   "net_cash_end": 1421.6,
+   "net_cash_restated": 1493.6,
+   "eva": 722.9,
+   "roce_issuer": 0.39,
+   "employees": 11718,
+   "eps": 8.24,
+   "w_basic": 104.267723,
+   "dps": 7.95,
+   "div_paid": 285.0,
+   "buybacks_outside_liquidity_contract": 10.0,
+   "note": "derived, not the reported line: capacite d'autofinancement 1,048.7 (DDR14 p.20) less the working-capital requirement linked to the activity 105 (DDR14 'Evolution generale', R14). Hermes' operating cash flow = CAF + change in working capital + change in tax liabilities (tax paid vs current tax charge): 2013 1,015.9 - 73.8 - 45.2 = 896.9 (H14). The 2014 tax line is in tome 2, not reached, so 943.7 leaves it out (2009-13 range of that line -45.2 to +38.7). A data aggregator's page summary of tome 2 (financialfilings, 17 Apr 2015) shows 'cash from operations' 966.8, i.e. a tax line of about +23; not used (aggregator, statement not read). 'Investissements (hors placements financiers)' 322.2 (DDR14 p.20) = purchases of intangible and tangible fixed assets PLUS acquisitions of equity interests: the same row reconciles to the cash-flow statements in 2010-2013 (153.8 = 138.3 + 15.5; 214.4 = 185.2 + 29.2; 370.0 = 263.0 + 106.9; 232.4 = 211.2 + 21.1). The 2014 split is in tome 2, not reached, so capex here includes any 2014 acquisitions (an upper bound; acquisitions recorded as 0 to avoid counting them twice). Income statement detail, D&A, balance sheet and segment profit for FY2014 are in DDR14 tome 2 (p.157 on), not reached.",
+   "op_margin": 0.3155,
+   "ocf_derived": 943.7,
+   "d_wc_activity": -105.0,
+   "capex_incl_acquisitions": 322.2,
+   "investments_row_reconciliation": {
+    "FY2010": [
+     153.8,
+     138.3,
+     15.5
+    ],
+    "FY2011": [
+     214.4,
+     185.2,
+     29.2
+    ],
+    "FY2012": [
+     370.0,
+     263.0,
+     106.9
+    ],
+    "FY2013": [
+     232.4,
+     211.2,
+     21.1
+    ],
+    "format": "[key-figure investments excl. financial placements, capex, acquisitions of equity interests]"
+   },
+   "ocf_aggregator_crosscheck": 966.8,
+   "net_cash_template": 1451.8,
+   "loans_deposits_used": 41.8
+  }
+ },
+ "segments_R1": {
+  "window": "FY2011-FY2014 (3-year revenue CAGR)",
+  "source": "H12 (2011 segment revenue), DDR14 p.59 (2014 revenue by area, whole millions), H14 (2013 segment recurring operating income)",
+  "segments": [
+   {
+    "name": "France",
+    "revenue_start": 494.9,
+    "revenue_latest": 644.0,
+    "profit_latest": 208.0
+   },
+   {
+    "name": "Europe (excl. France)",
+    "revenue_start": 559.7,
+    "revenue_latest": 800.0,
+    "profit_latest": 202.8
+   },
+   {
+    "name": "Japan",
+    "revenue_start": 471.6,
+    "revenue_latest": 484.0,
+    "profit_latest": 178.1
+   },
+   {
+    "name": "Asia-Pacific (excl. Japan)",
+    "revenue_start": 808.0,
+    "revenue_latest": 1405.0,
+    "profit_latest": 490.3
+   },
+   {
+    "name": "Americas",
+    "revenue_start": 464.2,
+    "revenue_latest": 711.0,
+    "profit_latest": 210.6
+   },
+   {
+    "name": "Other",
+    "revenue_start": 42.8,
+    "revenue_latest": 74.0,
+    "profit_latest": 12.0
+   }
+  ],
+  "basis": "geographic operating segments as filed; profit_latest = FY2013 segment recurring operating income (FY2014 segment profit not reached); holding line excluded (no revenue, negative profit)",
+  "excluded": "holding (2013 -83.7)"
+ },
+ "segment_recurring_op": {
+  "source": "H11 (2010), H12 (2011), H13 (2012), H14 (2013); FY2014 not reached (DDR14 tome 2)",
+  "FY2013": {
+   "France": [
+    613.1,
+    208.0
+   ],
+   "Europe excl. France": [
+    737.0,
+    202.8
+   ],
+   "Japan": [
+    463.2,
+    178.1
+   ],
+   "Asia-Pacific excl. Japan": [
+    1248.1,
+    490.3
+   ],
+   "Americas": [
+    627.4,
+    210.6
+   ],
+   "Other": [
+    66.1,
+    12.0
+   ],
+   "Holding": [
+    null,
+    -83.7
+   ]
+  },
+  "FY2012": {
+   "France": [
+    555.5,
+    155.6
+   ],
+   "Europe excl. France": [
+    661.8,
+    188.7
+   ],
+   "Japan": [
+    545.0,
+    201.3
+   ],
+   "Asia-Pacific excl. Japan": [
+    1100.3,
+    456.9
+   ],
+   "Americas": [
+    568.9,
+    181.1
+   ],
+   "Other": [
+    52.6,
+    3.2
+   ],
+   "Holding": [
+    null,
+    -68.2
+   ]
+  },
+  "FY2011": {
+   "France": [
+    494.9,
+    139.0
+   ],
+   "Europe excl. France": [
+    559.7,
+    147.7
+   ],
+   "Japan": [
+    471.6,
+    163.6
+   ],
+   "Asia-Pacific excl. Japan": [
+    808.0,
+    336.5
+   ],
+   "Americas": [
+    464.2,
+    148.7
+   ],
+   "Other": [
+    42.8,
+    0.6
+   ],
+   "Holding": [
+    null,
+    -50.9
+   ]
+  },
+  "FY2010": {
+   "France": [
+    437.2,
+    102.0
+   ],
+   "Europe excl. France": [
+    463.4,
+    110.0
+   ],
+   "Japan": [
+    453.2,
+    152.0
+   ],
+   "Asia-Pacific excl. Japan": [
+    630.9,
+    248.1
+   ],
+   "Americas": [
+    384.7,
+    115.3
+   ],
+   "Other": [
+    31.3,
+    3.1
+   ],
+   "Holding": [
+    null,
+    -62.2
+   ]
+  },
+  "format": "[revenue, recurring operating income]",
+  "FY2013_da_by_segment": {
+   "France": 15.3,
+   "Europe excl. France": 24.2,
+   "Japan": 10.5,
+   "Asia-Pacific excl. Japan": 34.7,
+   "Americas": 20.6,
+   "Other": 0.7,
+   "Holding": 9.2
+  }
+ },
+ "revenue_by_area": {
+  "FY2014": {
+   "France": 644,
+   "Europe excl. France": 800,
+   "Japan": 484,
+   "Asia-Pacific excl. Japan": 1405,
+   "Americas": 711,
+   "Other": 74,
+   "total": 4119,
+   "src": "DDR14 p.59"
+  },
+  "FY2013": {
+   "France": 613,
+   "Europe excl. France": 737,
+   "Japan": 463,
+   "Asia-Pacific excl. Japan": 1248,
+   "Americas": 627,
+   "Other": 66,
+   "total": 3755,
+   "src": "DDR14 p.59"
+  },
+  "FY2008": {
+   "France": 359,
+   "Europe excl. France": 382,
+   "Japan": 393,
+   "Asia-Pacific excl. Japan": 321,
+   "Americas": 265,
+   "Other": 46,
+   "src": "DDR08"
+  },
+  "FY2007": {
+   "France": 327,
+   "Europe excl. France": 346,
+   "Japan": 382,
+   "Asia-Pacific excl. Japan": 282,
+   "Americas": 246,
+   "Other": 43,
+   "src": "DDR08"
+  }
+ },
+ "revenue_by_business_line": {
+  "FY2014": {
+   "Leather goods & saddlery": 1842,
+   "Ready-to-wear & accessories": 934,
+   "Silk & textiles": 482,
+   "Other Hermes sectors": 281,
+   "Perfumes": 231,
+   "Watches": 148,
+   "Other products": 201,
+   "src": "DDR14 p.31"
+  },
+  "FY2013": {
+   "Leather goods & saddlery": 1634,
+   "Ready-to-wear & accessories": 843,
+   "Silk & textiles": 454,
+   "Other Hermes sectors": 247,
+   "Perfumes": 210,
+   "Watches": 167,
+   "Other products": 200,
+   "src": "DDR14 p.31"
+  },
+  "FY2008": {
+   "Leather goods & saddlery": 763,
+   "Ready-to-wear & accessories": 337,
+   "Silk & textiles": 208,
+   "Perfumes": 125,
+   "Watches": 95,
+   "Tableware": 48,
+   "Other Hermes sectors": 80,
+   "Other products": 109,
+   "src": "DDR08"
+  },
+  "FY2007": {
+   "Leather goods & saddlery": 675,
+   "Ready-to-wear & accessories": 315,
+   "Silk & textiles": 193,
+   "Perfumes": 119,
+   "Watches": 105,
+   "Tableware": 51,
+   "Other Hermes sectors": 85,
+   "Other products": 82,
+   "src": "DDR08"
+  },
+  "H1_2014_vs_H1_2013": {
+   "Leather goods & saddlery": [
+    840.7,
+    779.9
+   ],
+   "Ready-to-wear & accessories": [
+    440.6,
+    395.6
+   ],
+   "Silk & textiles": [
+    216.0,
+    201.7
+   ],
+   "Other Hermes sectors": [
+    124.5,
+    109.7
+   ],
+   "Perfumes": [
+    114.6,
+    106.7
+   ],
+   "Watches": [
+    67.2,
+    74.9
+   ],
+   "Other products": [
+    103.3,
+    98.6
+   ],
+   "src": "H14"
+  }
+ },
+ "moat_facts": {
+  "gross_margin": {
+   "FY2009": 0.6334,
+   "FY2010": 0.6605,
+   "FY2011": 0.688,
+   "FY2012": 0.6812,
+   "FY2013": 0.6883
+  },
+  "gross_margin_note": "cost of sales not read for FY2005-2008 and FY2014",
+  "recurring_operating_margin": {
+   "FY2005": 0.2687,
+   "FY2006": 0.2648,
+   "FY2007": 0.2551,
+   "FY2008": 0.2546,
+   "FY2009": 0.2418,
+   "FY2010": 0.2783,
+   "FY2011": 0.3116,
+   "FY2012": 0.3211,
+   "FY2013": 0.3244,
+   "FY2014": 0.3155
+  },
+  "recurring_operating_margin_note": "R14: 2014 operating margin 31.5% vs 32.4% in 2013, lower because of currency effects; revenue +10% reported, +11% at constant exchange rates",
+  "organic_roic_computed": {
+   "FY2008": 0.3045,
+   "FY2009": 0.3323,
+   "FY2010": 0.4797,
+   "FY2011": 0.5902,
+   "FY2012": 0.597,
+   "FY2013": 0.6082
+  },
+  "organic_roic_note": "op x (1 - 32.43%) / closing organic invested capital (notes.ic)",
+  "roce_issuer": {
+   "FY2005": 0.27,
+   "FY2006": 0.26,
+   "FY2007": 0.25,
+   "FY2008": 0.22,
+   "FY2010": 0.32,
+   "FY2011": 0.42,
+   "FY2012": 0.46,
+   "FY2013": 0.41,
+   "FY2014": 0.39
+  },
+  "eva_issuer": {
+   "FY2010": 332.7,
+   "FY2011": 463.8,
+   "FY2012": 628.5,
+   "FY2013": 679.1,
+   "FY2014": 722.9
+  },
+  "revenue_growth_every_year": "revenue 1,427 (2005), 1,515, 1,625, 1,765, 1,914, 2,401, 2,841, 3,484, 3,755, 4,119 (2014) (DDR14 p.20 chart)",
+  "stores": "311 exclusive stores at end 2014, of which 207 directly operated (DDR14)",
+  "employees": {
+   "FY2005": 6150,
+   "FY2006": 6825,
+   "FY2007": 7455,
+   "FY2008": 7894,
+   "FY2010": 8366,
+   "FY2011": 9081,
+   "FY2012": 10118,
+   "FY2013": 11037,
+   "FY2014": 11718
+  },
+  "geographic_mix_2014": "Asia-Pacific (incl. Japan) 46% of revenue; France 16% (DDR14 p.59)",
+  "segment_margin_note": "segment recurring operating margins in segment_recurring_op (FY2010-13)",
+  "not_read": "customer concentration, market-share statements, the competition section and the risk factors in DDR14 were not reached"
+ },
+ "eq_facts": {
+  "share_based_payments_cash_flow_addback": {
+   "FY2009": 4.9,
+   "FY2010": 9.1,
+   "FY2011": 11.7,
+   "FY2012": 28.4,
+   "FY2013": 42.5
+  },
+  "treasury_shares_at_cost": {
+   "FY2008": -36.8,
+   "FY2009": -32.5,
+   "FY2010": -33.0,
+   "FY2011": -304.1,
+   "FY2012": -313.3,
+   "FY2013": -313.9
+  },
+  "weighted_shares_basic_diluted_m": {
+   "FY2009": [
+    105.12887,
+    105.211224
+   ],
+   "FY2010": [
+    105.162445,
+    105.428153
+   ],
+   "FY2011": [
+    104.556945,
+    104.972275
+   ],
+   "FY2012": [
+    104.087228,
+    104.684282
+   ],
+   "FY2013": [
+    104.118188,
+    104.857556
+   ],
+   "FY2014": [
+    104.267723,
+    null
+   ]
+  },
+  "registered_shares": "105,569,412 at 31 Dec 2012, 2013 and 2014 (DDR14 p.22)",
+  "diluted_2013": "dilutive instruments 2013: options 40,655, free shares 698,713 (H14)",
+  "ocf_vs_ni": {
+   "FY2009": [
+    457.5,
+    288.8
+   ],
+   "FY2010": [
+    663.8,
+    421.7
+   ],
+   "FY2011": [
+    735.9,
+    594.3
+   ],
+   "FY2012": [
+    771.2,
+    739.9
+   ],
+   "FY2013": [
+    896.9,
+    790.3
+   ],
+   "FY2014": [
+    943.7,
+    858.8
+   ]
+  },
+  "caf": {
+   "FY2005": 305.9,
+   "FY2006": 321.7,
+   "FY2007": 356.6,
+   "FY2008": 378.9,
+   "FY2009": 401.1,
+   "FY2010": 571.5,
+   "FY2011": 722.8,
+   "FY2012": 884.8,
+   "FY2013": 1015.9,
+   "FY2014": 1048.7
+  },
+  "working_capital_change_cash_flow": {
+   "FY2009": 59.2,
+   "FY2010": 59.5,
+   "FY2011": 2.7,
+   "FY2012": -152.3,
+   "FY2013": -73.8,
+   "FY2014": -105.0
+  },
+  "tax_paid_vs_charge": {
+   "FY2009": [
+    164.0,
+    148.2
+   ],
+   "FY2010": [
+    193.6,
+    220.9
+   ],
+   "FY2011": [
+    276.7,
+    289.8
+   ],
+   "FY2012": [
+    359.3,
+    349.1
+   ],
+   "FY2013": [
+    474.9,
+    397.6
+   ]
+  },
+  "impairment_in_cash_flow": {
+   "FY2009": 2.8,
+   "FY2010": 3.8,
+   "FY2011": 2.1,
+   "FY2012": 28.0,
+   "FY2013": 23.6
+  },
+  "inventories_receivables_payables": {
+   "FY2008": [
+    521.6,
+    153.4,
+    210.8
+   ],
+   "FY2009": [
+    485.8,
+    132.3,
+    198.3
+   ],
+   "FY2010": [
+    468.6,
+    159.0,
+    234.6
+   ],
+   "FY2011": [
+    534.5,
+    175.7,
+    299.7
+   ],
+   "FY2012": [
+    726.9,
+    207.1,
+    345.5
+   ],
+   "FY2013": [
+    813.4,
+    193.6,
+    362.1
+   ]
+  },
+  "non_recurring_items": "FY2006 +14.1 and FY2007 +9.2 (Leica Camera AG bonds) between ROC and operating income; none FY2008-FY2014 (ROC = RO). 2011 disposal gain on the Jean Paul Gaultier stake (gross 29.5, R11) outside ROC",
+  "acquisitions_and_goodwill": "purchases of equity stakes 9.5 (2009), 15.5, 29.2, 106.9 (2012), 21.1 (2013); goodwill 34.8 (2009) to 79.3 (2012) and 51.4 (2013); associates carried at 12.9 (2011), 25.8 (2012), 44.5 (2013); JPG stake raised from 35% to 45% in 2008 (R08) and sold in 2011 (R11)",
+  "investment_portfolio": "marketable securities 747.6 at end 2013 inside cash equivalents; non-current financial assets 151.7 (2010) to 29.8 (2011) after 165.6 disposals in 2011",
+  "pensions": "employee-benefit liabilities 51.9 (2008), 58.8, 62.5, 67.0, 70.2, 88.5 (2013)",
+  "non_gaap": "issuer key figures use 'capacite d'autofinancement', 'tresorerie nette retraitee', ROCE and EVA alongside IFRS lines",
+  "accounting_changes": "IAS 38 restatement of 2008 (equity -2.3); IAS 19 amendments applied from 2012",
+  "not_read": "auditors and their reports, related-party note, FY2014 notes (tome 2)",
+  "ocf_vs_ni_note": "FY2014 ocf derived (CAF 1,048.7 less working capital 105), see notes.fy2014_cash_flow"
+ },
+ "yields": {
+  "de10y": 0.0009,
+  "us10y": 0.0192,
+  "source": "Bundesbank 'Prices and yields of listed Federal securities' April 2015: 0.5% Bund 15.02.2025 yield 0.09% on 22.04.15 (0.07% on 20.04 and 21.04); US 10-year 1.92% as of 22 Apr 2015 (macroradar.io as-of page, FRED DGS10; single aggregator source). Any US yield between about 1.6% and 2.6% gives the same 8.0% EUR base"
+ },
+ "fx": {
+  "note": "no conversion: Hermes reports in EUR and RMS trades in EUR on Euronext Paris"
+ },
+ "price": {
+  "value": null,
+  "date": "2015-04-22",
+  "note": "supplied by Mike"
+ }
+}

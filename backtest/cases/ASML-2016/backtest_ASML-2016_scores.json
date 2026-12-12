@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2016-02-12",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: system ASP rose in every year but one, EUR 12.1m (2006) -> 12.9 -> 16.7 -> 16.8 -> 19.8 -> 22.0 -> 22.4 -> 25.4 -> 31.2 (2014) -> 25.1m (2015; dip from mix, KrF units 38 -> 74 while ArFi stayed 67-77 a year). Gross margin at cycle peaks rose 41.1% (2007) -> 43.4% (2010) -> 46.1% (2015), but swung to 34.4% (2008) and 28.7% (2009) on a 46% revenue fall - a swing of more than 5 points over the cycle, which the anchor-1 test names, though driven by volume deleveraging rather than price cuts (ASP held in 2008-09). Unit volume fell 266 (2006) -> 169 (2015) as value per tool rose. Mixed against the anchors -> files-only 3. General knowledge (pre-2016): ASML prices each tool generation on the customer's cost per exposed wafer layer, so successive immersion platforms (XT -> NXT) carried higher prices that customers accepted, and Nikon/Canon did not undercut it at the leading edge; but price is not separable from mix in the files and margins are cyclical -> between 3 and 5 -> 4."
+  },
+  "customer_retention": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 4,
+   "evidence": "Files: its three largest customers (Intel, TSMC, Samsung) bought 23% of ASML's shares in 2012 at EUR 39.91 and committed EUR 1.38bn of NRE funding for EUV and 450mm payable 2013-2017 (CCIP), and Intel has a commercial agreement amended April 2014; a major US customer agreed in April 2015 to take at least 15 EUV systems; customer down payments for EUV sit in non-current accrued liabilities (414.4 at end-2015). Installed-base revenue (service and field options) rose 368.0 (2006) -> 929.9 (2012) -> 2,050.2 (2015), 32.6% of sales (part Cymer light-source service from June 2013). Largest customer 39.2% / 26.2% / 26.0% of sales 2013-15. No renewal or retention rate as such. General knowledge: a litho tool is qualified into a fab's process flow and overlay-matched with the installed fleet, so switching within a node is costly; customers can and did switch vendors at node transitions (the 2000s shift from Nikon to ASML in ArF/immersion), so lock-in is strong but not absolute -> 4."
+  },
+  "market_share_stability": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: 20-F FY2015 'ASML ranks third among the large semiconductor industry equipment suppliers and first among lithography competitors'; competes 'primarily with Nikon and Canon'; ArFi immersion 67-77 units a year 2013-15 (3,238.5 of 4,237.2 system sales in 2015) and the only EUV supplier shipping (1/5/1 units). No market-share figures -> leadership stated but share level and trend not measurable from files -> files-only 3 (not 2: there is a ranking statement, but no number to test the 40% anchor). General knowledge: ASML's share of lithography system revenue was well above 40% through 2006-2015 (roughly 60-70% mid-2000s rising to around 80% or more by 2015, with a larger share of immersion and the leading edge), Nikon losing ground and Canon confined to older i-line/KrF tools -> holds above 40% of a defined market and gained -> 5."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 4,
+   "evidence": "Files: organic ROIC (file basis, average tax) 92% (2006), 73%, 22% (2008), -13% (2009 loss), 105%, 153% (2011), 68%, 49%, 49%, 60% (2015); 10-year average 66% against the file's EUR discount rate of 8.5%. Including goodwill and intangibles (Cymer from 2013: 3,362.7 at end-2015) and an assumed 10% tax on op (reported effective 10.4% in 2015): about 20% (2013), 21% (2014), 25% (2015). Above rate +10 points in 9 of 10 years (2009 the exception). No peer ROIC in the files -> files-only 4, as the 'above peer median in 8 of 10 years' condition cannot be tested. General knowledge: ASML's returns exceeded those of the large equipment peers (Applied Materials, Tokyo Electron, Lam) in most years, while Nikon's precision-equipment segment ran losses around 2009-2012 -> 5."
+  },
+  "barriers_to_entry": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 4,
+   "evidence": "Files: the only named competitors are the long-standing incumbents Nikon and Canon; Carl Zeiss is the sole supplier of ASML's optics and ASML is Zeiss's single customer for them; R&D 386.6 (2006) -> 1,068.1 (2015), 17.0% of sales, with customers co-funding EUV R&D (CCIP EUR 1.38bn); Cymer (light source) acquired 2013; cross-license with Nikon. No entrant appears anywhere in the file despite 20-29% operating margins in good years -> files-only 4 (structural nature of barrier inferred, not shown). General knowledge: no new lithography entrant in decades; leading-edge scanners need decades of accumulated know-how, an exclusive optics partner and multi-billion R&D that only the incumbent with most of the market can fund; Nikon and Canon have retreated rather than new firms entering -> structural barrier, no successful entrant in 10 years -> 5."
+  },
+  "moat_trend": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Gross margin 42.4% (2012) -> 41.5% -> 44.3% -> 46.1% (2015, a 10-year high); operating margin 20.0% (2013) -> 21.9% -> 24.9%, though below 29.0% (2011) after Cymer amortization and R&D rising 12.5% -> 17.0% of sales. Installed-base revenue share rose every year 13.6% (2011) -> 19.7% -> 23.9% -> 27.6% -> 32.6% (non-cyclical, partly Cymer); largest-customer share fell 39.2% -> 26.0% (2013-15); customers committed to EUV (15-system agreement, CCIP). Against that: EUV is not yet proven commercially (1 unit sold in 2015), system units 222 (2011) -> 169 (2015), and margins rose only two years in a row, within a cyclical industry. Margins/share improving with a largely non-cyclical cause but under 3 years of clean margin evidence -> between 3 and 5 -> 4."
+  },
+  "total": 27,
+  "files_only_total": 22,
+  "class": "wide (24-30)",
+  "files_only_class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "2015 reported NI 1,387.2 holds no large one-off: 'other income' 83.2 inside op (5.3% of op; CCIP NRE funding, contractually ending 2017), R&D credits 32.9 and impairment 2.3; removing other income after tax gives ~1,312, a gap of ~5% (<10%: reported is a usable proxy for 2015). 2013 op 1,047.9 likely includes the 178.4 gain on settling the pre-existing Cymer EUV relationship (income-statement line not read) - ~17% of 2013 NI. Policy-contingent: effective tax 10.4% (2015), 0.4% / 0.8% / 6.0% (2012-14) vs 25% Dutch statutory, innovation box -13.3 points; at 25% 2015 NI would be ~1,161 (-16%). The NRE funding and tax regime need a stress test -> 3."
+  },
+  "class2": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Shares outstanding 477.1m (2006) -> 428.0m (2015), -10.3%. Per-share CAGR exceeds aggregate 2006-15: revenue 6.5% vs 7.7%, NI 9.4% vs 10.7%, FCF 16.3% vs 17.7% - negative dilution drag. The 2012 CCIP issue (96.6m shares at EUR 39.91) was fully offset by the synthetic buyback (3,728.3 returned, 93.4m shares removed); but 36.5m shares (~9%) were issued for Cymer in 2013 (fair value 2,346.7), later bought back (700.0 in 2014, 564.9 in 2015). Diluted vs basic 432.6m vs 430.6m (0.5%) in 2015; the 2006 convertible (29.1m) is gone. Buyback price vs intrinsic value not testable -> 4."
+  },
+  "class3": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "No strategic stakes or investment portfolio: short-term investments 950.0 (available-for-sale, cash-like) and finance receivables 404.6 (customer financing, kept in operating capital). Investment and finance income sit below op. Derivative cash outflow 171.9 in 2015 is not explained in the files (gap) -> 4."
+  },
+  "class4": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "OCF/NI 1.11 over 2011-15 and 1.05 over 2006-15 ex-2009 (healthy); receivable days 69 (2006) -> 47 (2015), 70 incl. finance receivables (stable). But inventory days on cost of sales 139 (2006) -> 249 (2012) -> 277 (2015) (inventory 808 -> 2,574) with obsolescence additions 55.7 (2010) -> 211.8 (2015, 8.2% of inventory) - partly EUV build and Cymer, record backlog 3,184.3 supports it; evaluation/demo systems moved from inventory to PP&E non-cash (159-300 in 2009-11) bypass capex. Concentration: largest customer 26.0% of sales (39.2% in 2013), three largest 58.3% of receivables. Two healthy indicators, two red-flag indicators -> 3."
+  },
+  "class5": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Share-based payment 59.1 = 0.94% of 2015 revenue (13.4 in 2009, peak 63.4 in 2014 with Cymer awards), within the 0-2% 'normal' band; expensed in US GAAP op and not added back in any adjusted measure in the files; diluted-basic gap 2.0m shares (0.5%); buybacks cut the count (432.9m -> 428.0m in 2015) rather than only offsetting vesting. Award counts not obtained -> 4."
+  },
+  "class6": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Intel is a related party through its CCIP stake (~15%, standstill 19.9%): sales to Intel 494.7 (2013, 9.4% of sales), 1,007.6 (2014, 17.2%), 618.1 (2015, 9.8%), net liability to Intel 700.2 at end-2015, plus NRE funding (Intel 829m of 1.38bn) - above the 5%-of-revenue materiality line and of the 'sales to a related-party customer' type. Mitigants: Intel is an arm's-length top-three chipmaker that was a customer before the stake, there is no controlling shareholder, terms are under disclosed commercial agreements, and TSMC has exited. Pricing basis not verifiable from files -> 3."
+  },
+  "class7": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Net cash 2,279.0 at end-2015 (cash 2,458.7 + short-term investments 950.0 - debt 1,129.7: Eurobonds 254.3 due 2017 and 828.9 due 2023, consolidated VIE building loan 28.1); customer down payments are on balance sheet (non-current accrued 414.4). Pension and lease notes and purchase commitments (e.g. to Zeiss) were not read (gap), but against 2.3bn net cash and op 1,565 they are unlikely to change the leverage picture -> 4."
+  },
+  "class8": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Goodwill 2,624.6 = 31.3% of equity 8,388.8 (warning band starts at 30%); goodwill + intangibles 3,362.7 = 40.1% of equity, tangible equity strongly positive. Two acquisitions in 10 years: Brion (2007, goodwill ~128) and Cymer (2013, EUR 3.1bn, goodwill 2,058.3, intangibles 751.5) - a vertical purchase of the EUV light-source supplier, not serial buying; no goodwill impairment shown. Growth mostly organic (revenue 3,581.8 -> 6,287.4; Cymer added 178.7 in its first seven months). ROIC ex-goodwill ~60% vs ~25% including acquired goodwill and intangibles in 2015 - Cymer earns much less than the base but the total stays well above the 8.5% rate -> 4."
+  },
+  "total": 29,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 29/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 and the composite 29/40 is above the 24/40 floor. Classes 1, 4 and 6 sit at 3: normalize for the policy-contingent low tax rate and the CCIP NRE 'other income' that ends in 2017, watch inventory build and customer concentration, and note Intel's related-party sales. No class is unverified."
+ },
+ "hindsight_caveat": "Scored blind from the evidence file (ASML 20-F FY2015 filed 2016-02-05 with its XBRL pages, earlier 20-Fs and Q4 results releases back to FY2006, Bund/Treasury yields of 11 Feb 2016) plus pre-cutoff general knowledge only; no share price, results, orders, EUV milestones, deals, management changes or other events after 12 February 2016 were used, and the inputs file's price fields were ignored. General-knowledge items (pricing practice, switching costs, lithography market share, peer ROIC, absence of entrants) are marked and carry files-only scores; files-only moat total is 22 (narrow) against 27 (wide) with general knowledge. ROIC including goodwill uses an assumed 10% tax on op and the file's 8.5% EUR rate. Data breaks: FY2006-09 balance sheets are as first published (before the 2010 VIE restatement), the 2012 CCIP issue and synthetic buyback and the 2013 Cymer acquisition change the share count and capital base, service revenue includes Cymer from June 2013, and the line holding the 2013 Cymer settlement gain, pension, lease and 'other income' policy notes were not read. The industry is highly cyclical (revenue -46% in 2009), so ten-year averages include a trough. The scorer cannot fully exclude unconscious hindsight about ASML's later history."
+}

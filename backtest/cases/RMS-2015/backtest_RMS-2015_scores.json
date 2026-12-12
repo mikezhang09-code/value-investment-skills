@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2015-04-23",
+ "moat": {
+  "pricing_power": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 4,
+   "evidence": "Files: gross margin 63.3% (2009: 1,212.6/1,914.3) -> 66.1% -> 68.8% -> 68.1% -> 68.8% (2013), up 5.5 pts and stable at 68-69% for 2011-13; recurring operating margin 25.5-26.9% (2005-08) -> 32.4% (2013) and 31.5% (2014, lower on currency per R14). Revenue rose every year 2005-14 (1,427 -> 4,119, CAGR about 12.5%), including 2009 (+8.5%); 2014 +11% at constant currency. No price/volume split in the files, so the 'price above inflation' leg of anchor 5 cannot be tested from files -> files-only 4 (margin rising, demand rising, price unproven). General knowledge (pre-2015): Hermes raised list prices every year in the order of a few percent above inflation while volume grew, with demand for core leather goods (Birkin, Kelly) exceeding production capacity and waiting lists for those bags; no discounting or outlet channel -> anchor 5."
+  },
+  "customer_retention": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "No retention, repeat-purchase or client data in the files (DDR14 client and risk sections not reached; data gap -> files-only 2). Retail sales through 311 exclusive stores, 207 directly operated (DDR14), so no customer concentration. General knowledge: a loyal, repeat clientele served through the store network, with waiting lists on core bags that show demand captivity; but purchases are discretionary, no retention rate is published and the client faces no switching cost beyond brand preference (Chanel, Louis Vuitton and others are alternatives) -> anchor 3."
+  },
+  "market_share_stability": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "No market-share data in the files (data gap -> files-only 2). Files show revenue 1,427 (2005) -> 4,119 (2014), about 12.5% a year, up every year including 2009 (+8.5%); leather goods & saddlery 763 (2008) -> 1,842 (2014), 43% -> 45% of revenue; Asia-Pacific excl. Japan 321 (2008) -> 1,405 (2014). General knowledge: industry estimates (Bain-Altagamma) put the personal luxury goods market's growth at roughly 4-6% a year over 2005-14 and a decline in 2009, so Hermes grew faster than its market in most years, i.e. gained share; but its share of the broad personal luxury market is small (a low single-digit percent) and only estimated, not a defined >40% share -> between 3 and 5 -> 4."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 4,
+   "evidence": "Files: organic ROIC (op x (1-32.4%) / organic invested capital) 30.4% (2008), 33.2% (2009), 48.0% (2010), 59.0% (2011), 59.7% (2012), 60.8% (2013); issuer ROCE 27/26/25/22% (2005-08) and 32/42/46/41/39% (2010-14); issuer EVA positive and rising 332.7 (2010) -> 722.9 (2014). Goodwill and intangibles are small (160 in 2013), so including them changes little. Against an about 8% EUR discount rate (Bund 0.09%, file) that is 14-50 pts above the rate in every year with data. Only 6 years of organic ROIC (2008-13) plus issuer ROCE, and no peer data in the files -> files-only 4. General knowledge: Hermes' returns on capital were above those of listed luxury peers (LVMH, Kering, Richemont, Burberry, Tiffany) through the decade -> anchor 5."
+  },
+  "barriers_to_entry": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: 311 exclusive stores (207 directly operated), 11,718 employees (2014), recurring operating margin above 24% in every year 2005-14 and above 31% for 2011-14 with no sign of erosion - attractive returns sustained for a decade - but no evidence on entrants or competition (competition section not reached) -> files-only 3. General knowledge: the barrier is brand heritage (since 1837), artisanal production (craftsmen trained over years in Hermes' own workshops, one artisan per bag) and control of distribution through owned stores, none of which can be bought; no new entrant has reached Hermes' tier in high-end leather goods in decades, and LVMH's 2010-14 stake building was a takeover attempt, not entry, settled by the protocol of 2 Sep 2014 recorded in DDR14 -> anchor 5."
+  },
+  "moat_trend": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Recurring operating margin 24.2% (2009) -> 27.8% -> 31.2% -> 32.1% -> 32.4% (2013) -> 31.5% (2014); gross margin 63.3% (2009) -> 68.8% (2013). Part of 2009-10 is recovery from the crisis, but the 2011-14 level is 5-7 pts above the pre-crisis 25.5-26.9% (2005-08), so the gain is not only cyclical: operating leverage on 10-23% annual growth and a slightly richer leather-goods mix (43% -> 45% of revenue, 2008-14). Against that, margins have been flat at 31-32% since 2011 and fell 0.9 pt in 2014 (currency, R14); watches fell 167 -> 148 (2013-14). Margins rising for 3+ years with a non-cyclical cause, then a plateau -> between 3 and 5 -> 4."
+  },
+  "total": 26,
+  "files_only_total": 19,
+  "class": "wide (24-30)",
+  "files_only_class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 5,
+   "unverified": false,
+   "evidence": "Recurring operating income equals operating income in every year 2008-2014 (no non-recurring line); the only items found are +14.1 (2006) and +9.2 (2007, sale of Leica Camera AG bonds) between ROC and operating income, and the 2011 Jean Paul Gaultier stake gain (gross 29.5, R11) below operating income, about 5% of 2011 NI 594.3 before tax. Impairments of 28.0 (2012) and 23.6 (2013) are charged inside ROC, not added back. No management 'adjusted' earnings: issuer extras are CAF, restated net cash, ROCE and EVA, all reconcilable. Normalized NI within 5% of reported in every year read; FY2014 notes below operating income not reached, but NI/op 66% (858.8/1,299.3) is in line with 65% in 2013 -> 5."
+  },
+  "class2": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Registered shares 105,569,412 unchanged 2012-14; weighted basic shares 105.13m (2009) -> 104.27m (2014), -0.8%. NI 288.8 -> 858.8 (2009-14) about 24.4% a year vs basic EPS 2.75 -> 8.24 about 24.6% a year: per-share growth slightly ahead, no dilution drag. No equity issued. Diluted vs basic 2013 104.86m vs 104.12m (0.7%: options 40,655, free shares 698,713). The main buyback (286.0 in 2011, treasury shares at cost 33.0 -> 304.1) was bought to deliver free shares to employees, so it offsets share plans rather than returning capital; other buybacks small (101 in 2007, 50.9 in 2008, 10.0 in 2014). Capital returned mainly by dividends (exceptional EUR 5.00 in 2012, a second proposed in 2015). FY2014 diluted count not read -> 4."
+  },
+  "class3": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "No strategic investment portfolio driving earnings: financial result -23.5 to +12.4 (2009-13), about 1-2% of pretax income; non-current financial assets 151.7 (2010) -> 29.8 (2011, after 165.6 disposals) -> 59.1 (2013); associates 44.5 and investment property 94.1 (2013), share of associates -6.5 to +2.0. The large cash balance (net cash 1,421.6 at end 2014; marketable securities 747.6 inside cash equivalents at end 2013) is treasury, but its composition is not detailed in the file and the 31 Dec 2014 balance sheet was not reached -> 4."
+  },
+  "class4": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "OCF/NI 1.58 (2009), 1.57, 1.24, 1.04, 1.13 (2013), 1.10 in 2014 on derived OCF 943.7 (CAF 1,048.7 less working capital 105); average about 1.28. Receivables days on revenue about 25 (2009) -> 23 (2011) -> 19 (2013), falling; retail model, no customer concentration. Against that, inventories rose 468.6 (2010) -> 813.4 (2013), inventory days on cost of sales about 210 (2010) -> 220 (2011) -> 239 (2012) -> 254 (2013), and working capital absorbed cash in 2012-14 (-152.3, -73.8, -105.0); tax paid exceeded the charge in 2012-13 (359.3/474.9 vs 349.1/397.6). Inventory build is the one warning sign -> 4."
+  },
+  "class5": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Share-based payment expense 4.9 (2009) -> 9.1 -> 11.7 -> 28.4 -> 42.5 (2013), 1.1% of 2013 revenue: in the 'normal' 0-2% band and expensed inside recurring operating income (not added back in op or NI); added back only in the cash-flow measure CAF, as IFRS requires. But it rose about ninefold in four years with the employee free-share plans, and the 2011 buyback (286.0) was bought to deliver those shares; FY2014 figure not read -> 4."
+  },
+  "class6": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "Related-party note not read (FY2014 notes in DDR14 tome 2 not reached); missing evidence scores 3 per rule. The file records the structure only: a partnership limited by shares managed by the Gerance, a family holding (H51) and an LVMH settlement protocol of 2 Sep 2014, with no transaction amounts."
+  },
+  "class7": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Net cash 1,421.6 (issuer, end 2014), 1,451.8 on the template definition; borrowings 56.6 at end 2013 (24.6 non-current, 32.0 current incl. 31.9 overdrafts). Employee-benefit liabilities 51.9 (2008) -> 88.5 (2013), on the balance sheet. Operating lease commitments for the 207 directly operated stores (pre-IFRS 16, off balance sheet) and any guarantees are not in the file (gap); even a large lease book would leave the group with low adjusted leverage given net cash of about 1.1x op -> 4."
+  },
+  "class8": {
+   "score": 5,
+   "unverified": false,
+   "evidence": "Goodwill 51.4 (2013) = 1.3% of total assets 3,937.6 and 1.8% of equity 2,825.6; goodwill + intangibles 160.3 = 5.7% of equity (healthy band on every indicator). Purchases of equity stakes 9.5, 15.5, 29.2, 106.9, 21.1 (2009-13), at most 3% of revenue; goodwill 34.8 (2009) -> 79.3 (2012) -> 51.4 (2013). Growth is organic: 2014 revenue +11% at constant currency vs +10% reported (R14), and revenue rose every year 2005-14. Organic ROIC (30-61%, 2008-13) and ROIC including goodwill are almost the same -> 5."
+  },
+  "total": 33,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 33/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 and the composite 33/40 is well above the 24/40 floor; reported earnings are a reliable proxy (no non-recurring items 2008-14, OCF above NI, negligible goodwill and dilution). Class 6 is unverified at 3. Watch items: inventory days rising 210 -> 254 (2010-13) and fast-rising share-based payment expense."
+ },
+ "hindsight_caveat": "Scored blind from the evidence file (Hermes International DDR 2014 key figures and stock-market pages, the 2014 results release, half-year reports 2009-2014 carrying FY2008-FY2013 comparatives, the DDR 2008 five-year table and 2007/2008/2011 releases, all published by 16 April 2015) plus pre-cutoff general knowledge only; no share price, results, events, management changes or commentary after 23 April 2015 were used. General-knowledge items (price increases and waiting lists, client loyalty, luxury-market growth and share, peer returns, artisanal and distribution barriers) are marked and carry files-only scores; the files-only moat total is 19 (narrow) against 26 (wide) with general knowledge. Data breaks: the FY2014 consolidated statements (DDR14 tome 2) were not reached, so FY2014 has no gross margin, tax, D&A, balance sheet, segment profit or reported OCF (OCF derived from CAF less working capital); FY2004-07 balance sheets and FY2005-08 cost of sales are missing, so organic ROIC covers 2008-13 only; related-party, competition, risk-factor and lease notes were not read; IAS 38 restatement of 2008 and IAS 19 amendments from 2012. ROIC uses the 2011-13 average tax rate (32.4%) and an about 8% EUR discount rate. The scorer cannot fully exclude unconscious hindsight about Hermes' later history."
+}

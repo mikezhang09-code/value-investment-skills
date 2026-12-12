@@ -1,0 +1,101 @@
+{
+  "id": "ASML-2016",
+  "role": "winner",
+  "as_of": "2016-02-12",
+  "frozen_at": "2026-12-12T15:00:30+00:00",
+  "inputs_sha256": "cd84e51ef55041cf4288900a08ccbac4b2939ca8935dc8d3f1e2b399a2a2dce6",
+  "dcf_sha256": "186c650df250b48429dc4bbb0003bef2db3b4e43ccc6f4e1c1df50d4ff742998",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 6,
+    "hurdle": 0.13,
+    "roic_by_year": {
+      "FY2006": 0.9223,
+      "FY2007": 0.7334,
+      "FY2008": 0.2213,
+      "FY2009": -0.1345,
+      "FY2010": 1.0489,
+      "FY2011": 1.5314,
+      "FY2012": 0.6822,
+      "FY2013": 0.4864,
+      "FY2014": 0.4907,
+      "FY2015": 0.6042
+    },
+    "passed": [
+      "E1 moat 27/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2016-02-12, on or before analysis date 2016-02-12",
+      "E2 organic ROIC >= 13.0% (EUR base 8.0% + 5%) in 9 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E5 incremental organic ROIC FY2006-FY2015 = 42.4% (need >= 13.0%)",
+      "E6 EQ 29/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 3,156.05 vs NOPAT 3,570.17 (88%, need >= 50%); latest year 1,652.7",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E3 10 years, operating loss year: True, operating-profit falls > 15%: 3 (max 1)",
+      "E4 meta.cyclical = True (must be stated false)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-12T15:00:31+00:00",
+    "growth": {
+      "g_driver": 0.10097869571227104,
+      "weights_basis": "segment gross profit (net sales less the cost of sales filed for each revenue line)",
+      "segments": [
+        {
+          "name": "System sales",
+          "weight": 0.699,
+          "cagr": 0.0368,
+          "cagr_used": 0.0368
+        },
+        {
+          "name": "Service and field option sales",
+          "weight": 0.301,
+          "cagr": 0.3015,
+          "cagr_used": 0.25
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.0459,
+      "g1": 0.0959,
+      "window": "FY2012-FY2015 (3-year revenue CAGR)",
+      "sources": "20F13 R2 (FY2012 split), 20F15 R2 (FY2015 split; FY2015 net system sales 4,237,183 from R121/R122)",
+      "excluded": "none (one reportable segment; two filed revenue lines)",
+      "inputs": [
+        {
+          "name": "System sales",
+          "revenue_start": 3801.632,
+          "revenue_latest": 4237.183,
+          "profit_latest": 2024.218
+        },
+        {
+          "name": "Service and field option sales",
+          "revenue_start": 929.923,
+          "revenue_latest": 2050.192,
+          "profit_latest": 871.526
+        }
+      ],
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 38.94,
+    "mos_pct": -85.1,
+    "implied_return_pct": 6.53,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 32.36,
+    "mos_pct": -122.7,
+    "implied_return_pct": 4.69,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E3 10 years, operating loss year: True, operating-profit falls > 15%: 3 (max 1)",
+      "E4 meta.cyclical = True (must be stated false)"
+    ]
+  }
+}

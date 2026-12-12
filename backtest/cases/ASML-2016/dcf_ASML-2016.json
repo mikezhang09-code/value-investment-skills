@@ -1,0 +1,143 @@
+{
+ "ticker": "ASML",
+ "validation": "validation_ASML-2016.json",
+ "owner_earnings": 1167.0508,
+ "treasury": {
+  "cash": 2458.717,
+  "short_term_investments": 950.0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   4.211,
+   1125.474
+  ]
+ },
+ "diluted_shares": 429.992,
+ "price": 72.06,
+ "price_date": "2016-02-11",
+ "currency": "EUR",
+ "discount_rate": 0.105,
+ "discount_rate_reason": "EUR base (case's own as-of yields) = 10% + (Bund 10y 0.17% - US 10y 1.63%, both 11 Feb 2016) = 8.54%, rounded 8.5% (above the 8% floor); Step 3b from data: variability +2.0 (operating loss in FY2009; also operating-profit falls >15% in FY2008 and FY2012; window FY2006-2015), leverage 0 (net cash 2,279), cyclical +1.0 (semiconductor equipment) -> capped at +2.0 before the moat add-on. The moat add-on (+0.5 narrow, +1.0 none) is added after blind scoring subject to the +2.0 cap, which already binds, so the rate stays 10.5% whatever the score; moat add-on: blind score 27/30 wide -> +0; r stays 10.5%",
+ "terminal_growth_cap": 0.0017,
+ "terminal_growth_cap_reason": "min(r - 7 points = 3.5%, Bund 10-year 0.17% on 11 Feb 2016) - the local yield binds (the 2026 rate table's 1.0% applies to live work only)",
+ "risk": {
+  "op_profit_declines": 3,
+  "operating_loss_year": true,
+  "moat": "wide",
+  "net_debt_ebitda": -1.22,
+  "cyclical": true,
+  "window": "FY2006-FY2015"
+ },
+ "reinvestment": {
+  "ronic": 0.2249,
+  "terminal_ronic": 0.145,
+  "basis": "lower of 5-yr average organic ROIC 75.9% (FY2011-15) and incremental 22.5% (FY2010->15), tax at the 7-year component average 8.35%; below the 60% cap. Terminal RONIC set by the blind moat class: wide r + 4 = 14.5%, narrow r + 2 = 12.5% (none: r = 10.5%), all below the years 1-10 RONIC; the session finalises it; FINAL (blind moat 27/30 wide): terminal r + 4 = 14.5%"
+ },
+ "bridge": [],
+ "bridge_note": "no non-controlling interests, no listed stakes; finance receivables are in organic capital; the 2015 non-current other assets (450.9) and deferred tax balances are not added; the 2016-17 buyback plan named in the 20 Jan 2016 results release is not a bridge item",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0229,
+   "g2": 0.0138,
+   "tg": 0.0017,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0529,
+   "g2": 0.0318,
+   "tg": 0.0017,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0459,
+   "g2": 0.0275,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0959,
+   "g2": 0.0575,
+   "tg": 0.0017,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1259,
+   "g2": 0.0755,
+   "tg": 0.0017,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.10097869571227104,
+  "weights_basis": "segment gross profit (net sales less the cost of sales filed for each revenue line)",
+  "segments": [
+   {
+    "name": "System sales",
+    "weight": 0.699,
+    "cagr": 0.0368,
+    "cagr_used": 0.0368
+   },
+   {
+    "name": "Service and field option sales",
+    "weight": 0.301,
+    "cagr": 0.3015,
+    "cagr_used": 0.25
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.0459,
+  "g1": 0.0959,
+  "window": "FY2012-FY2015 (3-year revenue CAGR)",
+  "sources": "20F13 R2 (FY2012 split), 20F15 R2 (FY2015 split; FY2015 net system sales 4,237,183 from R121/R122)",
+  "excluded": "none (one reportable segment; two filed revenue lines)",
+  "inputs": [
+   {
+    "name": "System sales",
+    "revenue_start": 3801.632,
+    "revenue_latest": 4237.183,
+    "profit_latest": 2024.218
+   },
+   {
+    "name": "Service and field option sales",
+    "revenue_start": 929.923,
+    "revenue_latest": 2050.192,
+    "profit_latest": 871.526
+   }
+  ],
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY2010-15 4.59% -> g1 = half = 2.29%; R1: driver growth 10.10% (service and field options clipped at 25%), cap min(15%, 4.59% + 5) = 9.59% -> g1 9.59%",
+ "price_note": "Euronext Amsterdam close 2016-02-11 EUR 72.06, actual unadjusted (via Mike)"
+}

@@ -85,7 +85,9 @@ figure and does not clear D3 (DGE stays QUALIFIED). Pre-2001 10-K filings on EDG
 about 53k characters, so balance sheets before 2000 are often out of reach; E2 then fails on history (MCD, JNJ), reported as a
 data limit, not a finding. Stock-option cost is not an expense in pre-2006 US earnings (APB 25); owner earnings are not reduced for it, so for a
 heavy option user (CSCO-2003: after-tax pro forma cost 37% of nine-month FY2003 profit) the value is overstated and only the EQ
-score carries it; flagged for method review.
+score carries it; flagged for method review. Where the annual report's statement volume is out of the fetch tool's reach (Hermès
+2015: document de référence tome 2 from p.157; pre-2008 half-year reports not online), E2 fails on history as a data
+limit, as for MCD and JNJ.
 
 ## Running tally
 
@@ -101,9 +103,16 @@ score carries it; flagged for method review.
 | JNJ-2004 (reserve 2) | 22.7 | QUALIFIED (cap does not reconcile) | No (E1 moat 22; E2 4 years; E5; E8) | 10.5% | 10.5% | 8.6% | not counted (TN) |
 | ULVR-2019 (reserve 3) | 7.7 | VERIFIED | No (E1 moat 21; E6 EQ 26) | 3.9% | 9.0% | 4.5% | not counted (TN) |
 | CSCO-2003 (reserve 4) | 23.2 | VERIFIED | No (E1 moat 22; E2 8 years; E3 FY2001 loss; E4 cyclical; E5; E6 EQ 25) | 5.2% | 12.0% | 8.3% | not counted (TN) |
+| COST-2013 (winner) | 13.1 | VERIFIED | **Yes** (moat 24 wide, trend 4; E2 8/10 at the margin; EQ 34) | 7.1% (track 5.8%) | 10.0% | 19.0% | counted: no signal at k = 2, 3, 4 → FN |
+| MCO-2014 (winner) | 12.8 | VERIFIED | **Yes** (moat 24 wide, trend 3; E2 10/10, organic capital negative; EQ 32) | 10.1% (track 7.49%) | 10.5% | 15.3% | counted: signal at k = 4 only → TP; FN at k = 2, 3 (k = 3 missed by 0.01 pt) |
+| ASML-2016 (winner) | 10.8 | VERIFIED | No (E3 FY2009 loss and three >15% falls; E4 cyclical; moat 27, EQ 29) | 6.5% | 10.5% | 30.2% | not counted (FN) |
+| RMS-2015 (winner) | 11.6 | QUALIFIED (FY2014 statements not reached) | No (E2/E5 6 years of organic capital; E8; moat 26, EQ 33) | 5.9% | 8.0% | 12.7% | not counted (FN) |
 
 Traps admitted: 0 of 6 registered (5 were real traps to date; MSFT compounded 13.0%). Reserves triggered: all four (MCD-1999, JNJ-2004, ULVR-2019, CSCO-2003) also screened out (0 of 4); the reserve list is used up. Winners
-admitted: 0 of 0 scored. Two traps (WMT, DGE) missed wide by one moat point; PFE was kept out only by history length.
+admitted: 2 of 4 (COST-2013, MCO-2014); ASML failed on its loss year and cyclicality, Hermès on history length (a data
+limit). **S1 decision (2026-12-12, `score`): k = 2 FAIL (0/2 winners), k = 3 FAIL (0/2), k = 4 PASS (1/2, MCO; zero false
+positives) → S1 PROVISIONAL at k = 4.** It needs at least two further cases not yet valued, and the zero false positives
+are vacuous: no trap reached the price test. Two traps (WMT, DGE) missed wide by one moat point; PFE was kept out only by history length.
 
 ## Change log
 - **2026-12-11** — Registered with Mike's approval ("批准"); ten cases added to `backtest_cases.json`; `decide_s1`
@@ -219,3 +228,35 @@ admitted: 0 of 0 scored. Two traps (WMT, DGE) missed wide by one moat point; PFE
   RMS-2015) are still PENDING_DATA. They are part of the registered test and are now being run, in the registered order
   of the table above. Even if they signal, the trap side of S1 is untested (no trap passed eligibility), so any pass is
   provisional and must still hold on at least two further cases not yet valued.
+
+- **2026-12-12** — The four registered winners, run under the same protocol. Filing dates from the filings (registration
+  had guessed Hermès in March; the document de référence 2014 was filed with the AMF on 16 April 2015): COST as-of
+  2013-10-23 ($117.81 on 22 Oct), MCO 2014-03-06 ($82.01 on 5 Mar), ASML 2016-02-12 (EUR 72.06 on 11 Feb, Euronext
+  Amsterdam), RMS 2015-04-23 (EUR 338.95 on 22 Apr, Euronext Paris); actual closes and fiscal-year-end closes from Mike, each
+  checked against a second series or an issuer figure (ASML: own buyback average EUR 74.86 that week; RMS: Digrin
+  ex-dividend closes). Evidence and inputs by four separate agents; blind scoring by four further agents (evidence file,
+  rubric, pre-cutoff knowledge only): moat 24 / 24 / 27 / 26, all wide (files only 20 / 17 / 22 / 19), trend 4 / 3 / 4 / 4;
+  EQ 34 / 32 / 29 / 33, no gate. Wide moat adds nothing to r; terminal RONIC r + 4. MCO's published cap: the 10-K cover's
+  non-affiliate value was struck on another count and price (31% CONFLICT), replaced by the year-end 2013 provider cap
+  $16.78bn struck at Mike's $78.47 close. All four frozen 15:00:30-31 UTC with R1 and the track.
+  COST: VERIFIED, ELIGIBLE (E2 8 of 10 at 15%, FY2007 14.8% and FY2009 13.8% the two misses). r 10.0%, tg 2.60%. Current
+  $48.26 (5.8%), track 5.8%, R1 $59.53 (7.1%; R1 g1 11.95% includes the Mexico consolidation step, like-for-like 9.18%
+  recorded, not used). Outcome $1,048.88 + $107.21 dividends (58, five specials incl. $30 ex 24 Nov 2026) → 19.0% a year →
+  FN at every k.
+  MCO: VERIFIED, ELIGIBLE (organic capital negative every year; RONIC at the 60% cap). r 10.5% (one fall, FY2008). Current
+  $46.85 (7.49%), R1 $68.72 (10.1%). Outcome $474.99 + $30.84 (51) → 15.3% a year → TP at k = 4 (r − k = 6.5% ≤ 7.49%);
+  FN at k = 3 (needs 7.5%).
+  ASML: VERIFIED (provider cap 3.4% above the count, unreconciled NOTE; JNJ was QUALIFIED on a similar gap, which would
+  not change the result). Not eligible (E3, E4). r 10.5% (capped). Current EUR 32.36 (4.7%), R1 6.5%. Outcome EUR
+  1,214.80 + 45.96 (28) → 30.2% a year → FN.
+  RMS: QUALIFIED. FY2014 tome 2 (statements) and the FY2004-07 balance sheets could not be reached, so organic capital has
+  six years (FY2008-13); E2, E5 and E8 fail on data. Net cash corrected to EUR 1,295m (template definition, after the March
+  2015 interim dividend). r 8.0% (EUR floor), tg 0.09%. Current EUR 190.16 (5.2%), R1 5.9%. Outcome EUR 1,230.00 + 126.30
+  (27, four exceptional) → 12.7% a year → FN.
+  **S1 decision: PROVISIONAL at k = 4** (k = 2, 3 FAIL). Compounder track still DO NOT ADOPT (A4: the track recovers none
+  of the misses), R1 NOT YET SHOWN. 64 tests pass. Method notes (flagged, not changed): (1) the pass rests on one winner
+  that cleared by 1 point at k = 4 and missed k = 3 by 0.01 pt; (2) no trap has reached the price test, so the
+  false-positive side is untested; PFE-2003 would have been a false positive at k = 3 or 4 had its history existed;
+  (3) Hermès's implied return 5.2% is within 3 points of its 8.0% rate, so had its organic-capital history been reachable
+  and E2 passed, it would have signalled at k = 3 and 4 (a would-be TP lost to a data limit; not counted); (4) both eligible winners compounded 15-19% a year against
+  track implied returns of 5.8-7.5%: the method's growth assumptions sit well below what these businesses delivered.

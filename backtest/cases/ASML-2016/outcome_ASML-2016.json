@@ -1,0 +1,189 @@
+{
+  "start_date": "2016-02-11",
+  "end_date": "2026-12-11",
+  "price_start": 72.06,
+  "price_end": 1214.8,
+  "currency": "EUR",
+  "dividends_per_share": 45.96,
+  "split_factor": 1.0,
+  "dividend_count": 28,
+  "splits": [],
+  "price_end_sources": [
+    "https://nl.marketscreener.com/koers/aandeel/ASML-HOLDING-N-V-12002973/ (Euronext Amsterdam, EUR 1.214,80 +2,51% on 11-12-2026, market closed; 10-12-26 close 1.185,00)",
+    "https://www.debelegger.nl/en/stock/ASML.AS (EUR 1,214.80 close, +2.5%, Euronext Amsterdam, price as of Dec 11 17:39)",
+    "https://twelvedata.com/markets/890108/stock/euronext/asml/historical-data (XAMS EUR, Dec 11 2026 close shown rounded as 1.21K, volume 752,481)"
+  ],
+  "components": [
+    {
+      "ex_date": "2016-05-03",
+      "amount": 1.05,
+      "type": "final FY2015",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+    },
+    {
+      "ex_date": "2017-04-28",
+      "amount": 1.2,
+      "type": "final FY2016",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+    },
+    {
+      "ex_date": "2018-04-27",
+      "amount": 1.4,
+      "type": "final FY2017",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+    },
+    {
+      "ex_date": "2019-04-26",
+      "amount": 2.1,
+      "type": "final FY2018",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+    },
+    {
+      "ex_date": "2019-11-04",
+      "amount": 1.05,
+      "type": "interim FY2019",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+    },
+    {
+      "ex_date": "2020-04-24",
+      "amount": 1.35,
+      "type": "final FY2019",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+    },
+    {
+      "ex_date": "2020-11-02",
+      "amount": 1.2,
+      "type": "interim FY2020",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+    },
+    {
+      "ex_date": "2021-05-03",
+      "amount": 1.55,
+      "type": "final FY2020",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+    },
+    {
+      "ex_date": "2021-11-02",
+      "amount": 1.8,
+      "type": "interim FY2021",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/"
+    },
+    {
+      "ex_date": "2022-05-03",
+      "amount": 3.7,
+      "type": "final FY2021",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2022-08-04",
+      "amount": 1.37,
+      "type": "interim FY2022",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2022-11-03",
+      "amount": 1.37,
+      "type": "interim FY2022",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2023-02-06",
+      "amount": 1.37,
+      "type": "interim FY2022",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2023-04-28",
+      "amount": 1.69,
+      "type": "final FY2022",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2023-08-01",
+      "amount": 1.45,
+      "type": "interim FY2023",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2023-11-01",
+      "amount": 1.45,
+      "type": "interim FY2023",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2024-02-05",
+      "amount": 1.45,
+      "type": "interim FY2023",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2024-04-26",
+      "amount": 1.75,
+      "type": "final FY2023",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2024-07-29",
+      "amount": 1.52,
+      "type": "interim FY2024",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2024-10-29",
+      "amount": 1.52,
+      "type": "interim FY2024",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2025-02-10",
+      "amount": 1.52,
+      "type": "interim FY2024",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2025-04-25",
+      "amount": 1.84,
+      "type": "final FY2024",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2025-07-28",
+      "amount": 1.6,
+      "type": "interim FY2025",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2025-10-28",
+      "amount": 1.6,
+      "type": "interim FY2025",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2026-02-09",
+      "amount": 1.6,
+      "type": "interim FY2025",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2026-04-24",
+      "amount": 2.7,
+      "type": "final FY2025",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2026-07-27",
+      "amount": 1.88,
+      "type": "interim FY2026",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+    },
+    {
+      "ex_date": "2026-10-26",
+      "amount": 1.88,
+      "type": "interim FY2026",
+      "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends ; https://investor.asml.com/investor-resources/capital-return-and-financing (EUR 1.88 interim, Euronext ex 26 Oct 2026, record 27 Oct, paid 4 Nov 2026)"
+    }
+  ],
+  "entered_at": "2026-12-12T15:11:08+00:00",
+  "entered_by": "outcome agent, separate from the valuation",
+  "notes": "Euronext Amsterdam ASML (EUR), not the Nasdaq USD line. Unadjusted close 11 Dec 2026 = EUR 1,214.80 (MarketScreener and DeBelegger agree; Twelve Data's XAMS history shows 1.21K, consistent; prior close 1,185.00 gives +2.51%). Dividends: 28 cash dividends, gross EUR, by Euronext ex-date, 3 May 2016 to 26 Oct 2026: annual final only in 2016-2018; final + one interim in 2019-2021; from Aug 2022 quarterly (3 interims + final per year). Count per ex-year: 2016 1, 2017 1, 2018 1, 2019 2, 2020 2, 2021 2, 2022 3, 2023-2026 4 each. Amounts and ex-dates from Fintel (EUR rows; its one USD row for the Nasdaq line ignored) for 2016-Oct 2025; DividendMax per-year amounts match every row 2016-2026; StockAnalysis (AMS) and HL match Nov 2021/May 2022 onward incl. 2026 (EUR 1.60 Feb, 2.70 final Apr, 1.88 Jul, 1.88 Oct); ASML IR page confirms the 26 Oct 2026 EUR 1.88 interim and annual totals 2022-2025 (5.8, 6.1, 6.4, 7.5 matching the rows by fiscal year). The FY2015 final dividend EUR 1.05 went ex 3 May 2016, after the 11 Feb 2016 start, so it is included. No splits, share consolidations or synthetic buyback/capital repayment after the start date (the last share consolidation accompanied the 2012 synthetic buyback; ASML IR page mentions none since); no special or non-cash distributions. split_factor 1.0."
+}

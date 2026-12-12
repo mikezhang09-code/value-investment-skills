@@ -10,10 +10,10 @@ adopts or rejects them.
 - **Compounder track** (intrinsic-value ADDENDUM 2026-12-10): DO NOT ADOPT. A1–A3 pass, A4 fails (0 of 6 misses
   recovered).
 - **R1 growth rule**: NOT YET SHOWN (B3 fails).
-- **S1 starter signal** (`intrinsic-value-ADDENDUM_2026-12-11_S1.md`): no counted case yet. All six registered traps and
-  all four reserves (MCD-1999, JNJ-2004, ULVR-2019, CSCO-2003) screened out. The four registered winners (COST-2013,
-  MCO-2014, ASML-2016, RMS-2015) are still pending and are being run. The trap side stays untested, so any pass would be
-  provisional.
+- **S1 starter signal** (`intrinsic-value-ADDENDUM_2026-12-11_S1.md`): **PROVISIONAL at k = 4** (2026-12-12). Two of
+  the four registered winners passed eligibility (COST-2013, MCO-2014); MCO signalled at k = 4 only (TP), COST did not
+  (FN); k = 2 and 3 fail. No trap reached the price test, so the false-positive side is untested, and the pass must hold
+  on at least two further cases not yet valued.
 - Four method notes in the S1 addendum await review. The main one: stock-option cost is not deducted from owner
   earnings for years before 2006.
 

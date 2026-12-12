@@ -1,0 +1,103 @@
+{
+  "id": "MCO-2014",
+  "role": "winner",
+  "as_of": "2014-03-06",
+  "frozen_at": "2026-12-12T15:00:30+00:00",
+  "inputs_sha256": "52ff008765d1e8836e4ab1ec1a05609214917090ab2b8c0cc040b3c9748342d5",
+  "dcf_sha256": "89e3f8b2c5f0390d3316ef749feaadfc317f26f1002e96a85404e4cae2660e2d",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": true,
+    "cap_years": 10,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2004": "n/m",
+      "FY2005": "n/m",
+      "FY2006": "n/m",
+      "FY2007": "n/m",
+      "FY2008": "n/m",
+      "FY2009": "n/m",
+      "FY2010": "n/m",
+      "FY2011": "n/m",
+      "FY2012": "n/m",
+      "FY2013": "n/m"
+    },
+    "passed": [
+      "E1 moat 24/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2014-03-06, on or before analysis date 2014-03-06",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 10 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2004-FY2013: NOPAT +309.168 with organic capital -22 — n/m; passes only if NOPAT grew",
+      "E6 EQ 32/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 2,398.2 vs NOPAT 2,207.64 (109%, need >= 50%); latest year 884.5",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-12T15:00:30+00:00",
+    "growth": {
+      "g_driver": 0.13378383212190437,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "MIS",
+          "weight": 0.8657,
+          "cagr": 0.134,
+          "cagr_used": 0.134
+        },
+        {
+          "name": "MA",
+          "weight": 0.1343,
+          "cagr": 0.1327,
+          "cagr_used": 0.1327
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.1054,
+      "g1": 0.1338,
+      "window": "FY2010-FY2013 (3-year segment revenue CAGR)",
+      "sources": "10K12 R123 (FY2010 segment revenue), 10K13 R121 (FY2013 segment revenue and operating income)",
+      "excluded": "eliminations (intersegment royalty and revenue); segment revenue includes intersegment amounts at both ends",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 68.72,
+    "mos_pct": -19.3,
+    "implied_return_pct": 10.11,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 46.85,
+    "mos_pct": -75.0,
+    "implied_return_pct": 7.49,
+    "signal": false
+  },
+  "track": {
+    "eligible": true,
+    "cap_years": 10,
+    "fair_value": 46.85,
+    "mos_pct": -75.0,
+    "implied_return_pct": 7.49,
+    "signal": false,
+    "signal_kind": null,
+    "step_table": [
+      {
+        "step": "current method (10 years, lower-of)",
+        "fair_value": 46.85
+      },
+      {
+        "step": "+ C1 advantage period 10 years (lower-of kept)",
+        "fair_value": 46.85,
+        "change": 0.0
+      },
+      {
+        "step": "+ C2 probability-weighted fair value",
+        "fair_value": 46.85,
+        "change": 0.0
+      }
+    ]
+  }
+}

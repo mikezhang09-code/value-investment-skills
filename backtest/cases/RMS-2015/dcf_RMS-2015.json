@@ -1,0 +1,167 @@
+{
+ "ticker": "RMS",
+ "validation": "validation_RMS-2015.json",
+ "owner_earnings": 887.6564,
+ "treasury": {
+  "as_of": "2014-12-31",
+  "cash": 1421.6,
+  "short_term_investments": 30.2,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": 0,
+  "subsequent_cash_events": [
+   {
+    "label": "interim dividend EUR 1.50 per share on the 2014 result, paid 5 March 2015 (DDR14 p.22), before the 22 Apr 2015 price date; 1.50 x 104.401667m shares outstanding net of treasury at 31 Dec 2014",
+    "amount": -156.6
+   }
+  ]
+ },
+ "diluted_shares": 105.141035,
+ "price": 338.95,
+ "currency": "EUR",
+ "price_note": "Euronext Paris close 2015-04-22 EUR 338.95, actual unadjusted (via Mike)",
+ "discount_rate": 0.08,
+ "discount_rate_reason": "EUR base (case's own as-of yields) = 10% + (Bund 10y 0.09% - US 10y 1.92%, 22 Apr 2015) = 8.17%, rounded 8.0%, at the 8% floor -> 8.0%; Step 3b from data: variability 0 (no operating-profit fall >15% and no loss in FY2005-14), leverage 0 (net cash 1,295), cyclical 0 -> 8.0% before the moat add-on. The moat add-on (+0.5 narrow, +1.0 none; wide 0) is added after blind scoring, cap +2.0 total; moat add-on: blind score 26/30 wide -> +0; r stays 8.0%",
+ "terminal_growth_cap": 0.0009,
+ "terminal_growth_cap_reason": "min(r - 7 points = 1.0%, Bund 10-year 0.09% on 22 Apr 2015) - the local yield binds (the 2026 rate table's 1.0% applies to live work only); unchanged by any moat add-on",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "wide",
+  "net_debt_ebitda": -0.9,
+  "cyclical": false,
+  "window": "FY2005-FY2014"
+ },
+ "reinvestment": {
+  "ronic": 0.5215,
+  "terminal_ronic": 0.12,
+  "basis": "lower of 5-yr average organic ROIC 52.1% (FY2009-13: 33.2% / 48.0% / 59.0% / 59.7% / 60.8%) and incremental 145.8% (FY2008->13), tax at the 3-year component average 32.43%; below the 60% cap. FY2014 organic capital not reachable. Terminal RONIC set by the blind moat class: wide r + 4 = 12.0%, narrow r + 2 = 10.0% (none: r = 8.0%; each moves with any moat add-on to r), all below the years 1-10 RONIC; the session finalises it; FINAL (blind moat 26/30 wide): terminal r + 4 = 12.0%"
+ },
+ "bridge": [
+  {
+   "label": "Investments in associates (carrying value, 31 Dec 2013)",
+   "amount": 44.5,
+   "reason": "equity-accounted companies outside organic capital; share of their result is below operating income (2013 +2.0); 31 Dec 2014 value in tome 2, not reached"
+  },
+  {
+   "label": "Non-controlling interests (carrying value, 31 Dec 2013)",
+   "amount": -15.6,
+   "reason": "recurring operating income includes the minority share (2013 NCI share of net income 8.6, about 1%); carried at book; 31 Dec 2014 value not reached"
+  }
+ ],
+ "bridge_note": "investment property (94.1 at end 2013) not added: its rental income is inside operating income; non-current financial assets (59.1) not added; loans and deposits (41.8 at end 2013, store lease deposits) are operating and are taken OUT of the issuer's restated net cash to reach the template net cash (notes.treasury); pension liabilities (88.5) not deducted, as in the other cases",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0646,
+   "g2": 0.0388,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1146,
+   "g2": 0.0688,
+   "tg": 0.0009,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1446,
+   "g2": 0.0868,
+   "tg": 0.0009,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0884,
+   "g2": 0.053,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1384,
+   "g2": 0.083,
+   "tg": 0.0009,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0009,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.13836956636054898,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "France",
+    "weight": 0.1598,
+    "cagr": 0.0917,
+    "cagr_used": 0.0917
+   },
+   {
+    "name": "Europe (excl. France)",
+    "weight": 0.1558,
+    "cagr": 0.1264,
+    "cagr_used": 0.1264
+   },
+   {
+    "name": "Japan",
+    "weight": 0.1368,
+    "cagr": 0.0087,
+    "cagr_used": 0.0087
+   },
+   {
+    "name": "Asia-Pacific (excl. Japan)",
+    "weight": 0.3766,
+    "cagr": 0.2025,
+    "cagr_used": 0.2025
+   },
+   {
+    "name": "Americas",
+    "weight": 0.1618,
+    "cagr": 0.1527,
+    "cagr_used": 0.1527
+   },
+   {
+    "name": "Other",
+    "weight": 0.0092,
+    "cagr": 0.2002,
+    "cagr_used": 0.2002
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.2293,
+  "g1": 0.13836956636054898,
+  "window": "FY2011-FY2014 (3-year revenue CAGR by geographic operating segment)",
+  "sources": "H12 (FY2011 segment revenue), DDR14 p.59 (FY2014 revenue by area), H14 (FY2013 segment recurring operating income for the weights)",
+  "excluded": "holding line (no revenue; recurring operating income -83.7 in 2013); weights are FY2013 segment profit because FY2014 segment profit is in DDR14 tome 2, not reached",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: recurring operating income 5-yr CAGR FY2009-14 (462.9 -> 1,299.3) 22.9% -> g1 = half = 11.5%; R1: driver growth 13.8%, cap min(15%, 22.9% + 5) = 15% -> g1 13.8%"
+}

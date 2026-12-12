@@ -4919,5 +4919,1073 @@
   "entered_at": "2026-12-12T13:08:56Z",
   "entered_by": "blind outcome agent (CSCO-2003)",
   "notes": "End price: 117.58 = CSCO Nasdaq close on Fri 2026-12-11 (unadjusted; no split or ex-dividend between Oct 2 2026 and Dec 11 2026, so adj = raw). Source 1: Twelve Data historical table, top row dated Dec 11, 2026: O 115.15 H 120.42 L 114.66 C 117.58 Vol 26,812,400; Dec 10, 2026 C 116.08. Source 2: Yahoo Finance AU quote page: 'At close: 11 December at 4:00:01 pm GMT-5', price 117.58, previous close 116.08 (page shows day/month without year; the 116.08 previous close matches the Dec 10, 2026 close on Twelve Data and on QuiverQuant's table dated Dec 10, 2026, so the year is 2026). Stale pages seen and not used: StockAnalysis history (latest Nov 27, 2026, close 97.04), Yahoo US history (latest Nov 13, 2026), Investing.com (latest Oct 2, 2026), FinancialContent quote (Dec 10, 2026 close 116.08), Google Finance (Sep 30, 2026). Digrin monthly page showed $118.68 for December 2026 (monthly figure, not a dated close; not used). Splits: none after 2003-09-16. Last split 2-for-1 ex 2000-03-23 (companiesmarketcap stock-splits page; Cisco investor-relations split table: record 2000-02-22, distribution 2000-03-22). Dividends: 63 quarterly cash dividends, ex-dates 2011-03-29 through 2026-10-02, simple sum 18.38 USD/share. Primary list: pinklion.xyz (64 rows incl. a declared 0.42 with ex-date 2027-01-04, excluded as after end date). Per-payment rows identical on companiesmarketcap.com (latest 2026-10-02); its yearly totals 2011 0.18, 2012 0.50, 2013 0.51, 2014 0.74, 2015 0.82, 2016 0.99, 2017 1.13, 2018 1.28, 2019 1.38, 2020 1.43, 2021 1.47, 2022 1.51, 2023 1.55, 2024 1.59, 2025 1.63, 2026 1.67 all match the component sums. StockAnalysis dividend page (data updated Oct 2, 2026) matches all 21 rows from 2021-10-04 to 2026-10-02. 2012 has five ex-dates and 2013 three: the $0.14 dividend with ex-date 2012-11-27 (record 2012-11-29, paid 2012-12-19 per Cisco's 2012-11-15 release) took the place of the usual early-January payment, so there was no January 2013 ex-date; it is a regular quarterly dividend, not a special one. No special dividends or spin-offs found (pinklion marks the first 2011 payment 'Other', all others 'Quarterly'; no source labels any payout special). Uncertain: companiesmarketcap labels its dates only 'Date' (they match pinklion/stockanalysis ex-dates); neither end-price page is an official Nasdaq page."
+ },
+ "COST-2013": {
+  "start_date": "2013-10-22",
+  "end_date": "2026-12-11",
+  "price_start": 117.81,
+  "price_end": 1048.88,
+  "currency": "USD",
+  "dividends_per_share": 107.21,
+  "split_factor": 1.0,
+  "dividend_count": 58,
+  "splits": [],
+  "price_end_sources": [
+   "https://finance.yahoo.com/quote/Cost/ (At close: December 11 4:00:01 PM EST, 1,048.88, -17.44, prev close 1,066.32)",
+   "https://www.foxbusiness.com/quote?stockTicker=cost (1,048.88, Dec 11 2026 4:00 PM, open 1,072.01, range 1,048.02-1,072.98)",
+   "https://uk.marketscreener.com/quote/stock/COSTCO-WHOLESALE-CORPORAT-4866/ (last close US$1,048.88 on 11/12/2026, -1.64%; 10/12/26 close 1,066.32)"
+  ],
+  "components": [
+   {
+    "ex_date": "2013-11-13",
+    "amount": 0.31,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2014-02-12",
+    "amount": 0.31,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2014-05-14",
+    "amount": 0.355,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2014-07-09",
+    "amount": 0.355,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2014-11-12",
+    "amount": 0.355,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2015-02-05",
+    "amount": 5.0,
+    "type": "special",
+    "source": "Costco 8-K 30 Jan 2015 https://www.sec.gov/Archives/edgar/data/0000909832/000119312515027733/d861654dex992.htm: $5.00 special, record 9 Feb 2015, payable 27 Feb 2015; ex-date 5 Feb 2015 (T+3) per https://www.companiesmarketcap.com/costco/dividends/"
+   },
+   {
+    "ex_date": "2015-02-11",
+    "amount": 0.355,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2015-04-29",
+    "amount": 0.4,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2015-08-12",
+    "amount": 0.4,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2015-11-10",
+    "amount": 0.4,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2016-02-10",
+    "amount": 0.4,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2016-04-27",
+    "amount": 0.45,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2016-08-10",
+    "amount": 0.45,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2016-11-02",
+    "amount": 0.45,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2017-02-08",
+    "amount": 0.45,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2017-05-08",
+    "amount": 7.0,
+    "type": "special",
+    "source": "Costco 8-K 25 Apr 2017 https://www.sec.gov/Archives/edgar/data/0000909832/000119312517139196/d323475dex991.htm: $7.00 special, record 10 May 2017, payable 26 May 2017; ex-date 8 May 2017 (T+3) per https://www.companiesmarketcap.com/costco/dividends/"
+   },
+   {
+    "ex_date": "2017-05-10",
+    "amount": 0.5,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2017-08-16",
+    "amount": 0.5,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2017-11-16",
+    "amount": 0.5,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2018-02-15",
+    "amount": 0.5,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2018-05-10",
+    "amount": 0.57,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2018-08-30",
+    "amount": 0.57,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2018-11-08",
+    "amount": 0.57,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2019-02-07",
+    "amount": 0.57,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2019-05-09",
+    "amount": 0.65,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2019-08-29",
+    "amount": 0.65,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2019-10-31",
+    "amount": 0.65,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2020-02-06",
+    "amount": 0.65,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2020-04-30",
+    "amount": 0.7,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2020-07-30",
+    "amount": 0.7,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2020-10-29",
+    "amount": 0.7,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2020-12-01",
+    "amount": 10.0,
+    "type": "special",
+    "source": "Costco 8-K 16 Nov 2020 https://www.sec.gov/Archives/edgar/data/909832/000119312520296223/d54011dex991.htm: $10 special, record 2 Dec 2020, payable 11 Dec 2020; ex-date 1 Dec 2020 (T+2) per https://www.companiesmarketcap.com/costco/dividends/"
+   },
+   {
+    "ex_date": "2021-02-04",
+    "amount": 0.7,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2021-04-29",
+    "amount": 0.79,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2021-07-29",
+    "amount": 0.79,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2021-10-28",
+    "amount": 0.79,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+   },
+   {
+    "ex_date": "2022-02-03",
+    "amount": 0.79,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2022-04-28",
+    "amount": 0.9,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2022-07-28",
+    "amount": 0.9,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2022-10-27",
+    "amount": 0.9,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2023-02-02",
+    "amount": 0.9,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2023-05-04",
+    "amount": 1.02,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2023-08-24",
+    "amount": 1.02,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2023-11-02",
+    "amount": 1.02,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2023-12-27",
+    "amount": 15.0,
+    "type": "special",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends (ex 27 Dec 2023, paid 12 Jan 2024, Special); https://stockanalysis.com/stocks/cost/dividend (record 28 Dec 2023); https://www.companiesmarketcap.com/costco/dividends/"
+   },
+   {
+    "ex_date": "2024-02-01",
+    "amount": 1.02,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2024-04-25",
+    "amount": 1.16,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2024-07-26",
+    "amount": 1.16,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2024-11-01",
+    "amount": 1.16,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2025-02-07",
+    "amount": 1.16,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2025-05-02",
+    "amount": 1.3,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2025-08-01",
+    "amount": 1.3,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2025-10-31",
+    "amount": 1.3,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2026-01-30",
+    "amount": 1.3,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2026-05-01",
+    "amount": 1.47,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2026-07-24",
+    "amount": 1.47,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2026-10-30",
+    "amount": 1.47,
+    "type": "regular quarterly",
+    "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+   },
+   {
+    "ex_date": "2026-11-24",
+    "amount": 30.0,
+    "type": "special",
+    "source": "Costco 8-K 10 Nov 2026 https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000134/costex9918-k111026.htm: $30 special, record 24 Nov 2026, payable 4 Dec 2026; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends (ex 24 Nov 2026, Special); https://www.companiesmarketcap.com/costco/dividends/"
+   }
+  ],
+  "entered_at": "2026-12-12T15:11:08+00:00",
+  "entered_by": "outcome agent, separate from the valuation",
+  "notes": "Nasdaq COST, unadjusted close 11 Dec 2026 = $1,048.88 (Yahoo, Fox Business and MarketScreener agree; prior close 1,066.32). Dividends: 53 regular quarterly dividends (ex 13 Nov 2013 to 30 Oct 2026; the 7 Aug 2013 $0.31 went ex before the 22 Oct 2013 start and is excluded) plus 5 special dividends ($5 Feb 2015, $7 May 2017, $10 Dec 2020, $15 Dec 2023, $30 Nov 2026) = 58 payments, all gross USD by ex-date. Regular amounts and ex-dates from Trendlyne (exact $0.355 for the 2014-15 rate; CompaniesMarketCap rounds it to $0.36), matched row for row with CompaniesMarketCap 2013-2026 and with HL and StockAnalysis from Feb 2022. Count check: 4 regular per calendar year 2014-2026, 1 in Oct-Dec 2013. Specials confirmed from Costco 8-K press releases (amount, record and pay dates); ex-dates for 2015/2017/2020 as listed by CompaniesMarketCap, consistent with T+3/T+2 settlement relative to the record dates; the $30 special (declared 10 Nov 2026, record and ex 24 Nov 2026, paid 4 Dec 2026) is inside the window. Costco's issuer dividend-history table (investor.costco.com, Mergent data) did not load, but its split table lists the last split as 2-for-1 on 13 Jan 2000, so no split or consolidation after the start date; split_factor 1.0. No non-cash distributions."
+ },
+ "MCO-2014": {
+  "start_date": "2014-03-05",
+  "end_date": "2026-12-11",
+  "price_start": 82.01,
+  "price_end": 474.99,
+  "currency": "USD",
+  "dividends_per_share": 30.84,
+  "split_factor": 1.0,
+  "dividend_count": 51,
+  "splits": [],
+  "price_end_sources": [
+   "https://markets.financialcontent.com/wss/quote?Symbol=ny%3Amco (Official Closing Price 474.99, Dec 11 2026; prev close 476.13; range 472.05-482.71)",
+   "https://au.finance.yahoo.com/quote/MCO (474.99, At close 11 December 4:00:02 pm GMT-5; prev close 476.13)",
+   "https://pro.stockalarm.io/quote/MCO/historical-prices (Fri 2026-12-11 O 473.99 H 482.71 L 472.05 C 474.99)"
+  ],
+  "components": [
+   {
+    "ex_date": "2014-05-16",
+    "amount": 0.28,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2014-08-18",
+    "amount": 0.28,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2014-11-18",
+    "amount": 0.28,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2015-02-18",
+    "amount": 0.34,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2015-05-18",
+    "amount": 0.34,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2015-08-18",
+    "amount": 0.34,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2015-11-18",
+    "amount": 0.34,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2016-02-17",
+    "amount": 0.37,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2016-05-18",
+    "amount": 0.37,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2016-08-18",
+    "amount": 0.37,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2016-11-17",
+    "amount": 0.37,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2017-02-15",
+    "amount": 0.38,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2017-05-18",
+    "amount": 0.38,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2017-08-18",
+    "amount": 0.38,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2017-11-20",
+    "amount": 0.38,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2018-02-16",
+    "amount": 0.44,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2018-05-18",
+    "amount": 0.44,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2018-08-17",
+    "amount": 0.44,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2018-11-20",
+    "amount": 0.44,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2019-02-22",
+    "amount": 0.5,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2019-05-17",
+    "amount": 0.5,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2019-08-19",
+    "amount": 0.5,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2019-11-20",
+    "amount": 0.5,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2020-02-24",
+    "amount": 0.56,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2020-05-19",
+    "amount": 0.56,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2020-08-19",
+    "amount": 0.56,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2020-11-20",
+    "amount": 0.56,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2021-02-24",
+    "amount": 0.62,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2021-05-19",
+    "amount": 0.62,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2021-08-19",
+    "amount": 0.62,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2021-11-22",
+    "amount": 0.62,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2022-02-24",
+    "amount": 0.7,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2022-05-19",
+    "amount": 0.7,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2022-08-18",
+    "amount": 0.7,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2022-11-22",
+    "amount": 0.7,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+   },
+   {
+    "ex_date": "2023-02-23",
+    "amount": 0.77,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2023-05-18",
+    "amount": 0.77,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2023-08-17",
+    "amount": 0.77,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2023-11-22",
+    "amount": 0.77,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2024-02-22",
+    "amount": 0.85,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2024-05-16",
+    "amount": 0.85,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2024-08-16",
+    "amount": 0.85,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2024-11-22",
+    "amount": 0.85,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2025-02-25",
+    "amount": 0.94,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2025-05-16",
+    "amount": 0.94,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2025-08-15",
+    "amount": 0.94,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2025-11-21",
+    "amount": 0.94,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2026-03-02",
+    "amount": 1.03,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2026-05-15",
+    "amount": 1.03,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2026-08-14",
+    "amount": 1.03,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   },
+   {
+    "ex_date": "2026-11-20",
+    "amount": 1.03,
+    "type": "regular quarterly",
+    "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+   }
+  ],
+  "entered_at": "2026-12-12T15:11:08+00:00",
+  "entered_by": "outcome agent, separate from the valuation",
+  "notes": "NYSE MCO, unadjusted close 11 Dec 2026 = $474.99 (FinancialContent official close, Yahoo AU and StockAlarm daily history agree; prior close 476.13). Dividends: 51 regular quarterly cash dividends, ex 16 May 2014 to 20 Nov 2026, gross USD. The Q1 2014 $0.28 dividend went ex 18 Feb 2014, before the 5 Mar 2014 start, and is excluded. Amounts and ex-dates from CompaniesMarketCap; per-quarter amounts and annual totals match PinkLion (2014 $1.12, 2015 $1.36, 2016 $1.48, 2017 $1.52, 2018 $1.76, 2019 $2.00, 2020 $2.24, 2021 $2.48, 2022 $2.80, 2023 $3.08, 2024 $3.40, 2025 $3.76, 2026 $4.12) and ChartRow (same annual totals, 4 payments each year; identical ex-dates Feb 2023-Nov 2026). Count check: 3 in Mar-Dec 2014, 4 per year 2015-2026. The Q1 2026 ex-date is 2 Mar 2026 (later than the usual mid-Feb), as listed by both CompaniesMarketCap and ChartRow. Moody's issuer IR dividend page was not read directly. No special dividends, no splits (Moody's last split was 2-for-1 in May 2005, before the start), no spin-offs or non-cash distributions in the window; split_factor 1.0."
+ },
+ "ASML-2016": {
+  "start_date": "2016-02-11",
+  "end_date": "2026-12-11",
+  "price_start": 72.06,
+  "price_end": 1214.8,
+  "currency": "EUR",
+  "dividends_per_share": 45.96,
+  "split_factor": 1.0,
+  "dividend_count": 28,
+  "splits": [],
+  "price_end_sources": [
+   "https://nl.marketscreener.com/koers/aandeel/ASML-HOLDING-N-V-12002973/ (Euronext Amsterdam, EUR 1.214,80 +2,51% on 11-12-2026, market closed; 10-12-26 close 1.185,00)",
+   "https://www.debelegger.nl/en/stock/ASML.AS (EUR 1,214.80 close, +2.5%, Euronext Amsterdam, price as of Dec 11 17:39)",
+   "https://twelvedata.com/markets/890108/stock/euronext/asml/historical-data (XAMS EUR, Dec 11 2026 close shown rounded as 1.21K, volume 752,481)"
+  ],
+  "components": [
+   {
+    "ex_date": "2016-05-03",
+    "amount": 1.05,
+    "type": "final FY2015",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+   },
+   {
+    "ex_date": "2017-04-28",
+    "amount": 1.2,
+    "type": "final FY2016",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+   },
+   {
+    "ex_date": "2018-04-27",
+    "amount": 1.4,
+    "type": "final FY2017",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+   },
+   {
+    "ex_date": "2019-04-26",
+    "amount": 2.1,
+    "type": "final FY2018",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+   },
+   {
+    "ex_date": "2019-11-04",
+    "amount": 1.05,
+    "type": "interim FY2019",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+   },
+   {
+    "ex_date": "2020-04-24",
+    "amount": 1.35,
+    "type": "final FY2019",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+   },
+   {
+    "ex_date": "2020-11-02",
+    "amount": 1.2,
+    "type": "interim FY2020",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+   },
+   {
+    "ex_date": "2021-05-03",
+    "amount": 1.55,
+    "type": "final FY2020",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year)"
+   },
+   {
+    "ex_date": "2021-11-02",
+    "amount": 1.8,
+    "type": "interim FY2021",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/"
+   },
+   {
+    "ex_date": "2022-05-03",
+    "amount": 3.7,
+    "type": "final FY2021",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2022-08-04",
+    "amount": 1.37,
+    "type": "interim FY2022",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2022-11-03",
+    "amount": 1.37,
+    "type": "interim FY2022",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2023-02-06",
+    "amount": 1.37,
+    "type": "interim FY2022",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2023-04-28",
+    "amount": 1.69,
+    "type": "final FY2022",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2023-08-01",
+    "amount": 1.45,
+    "type": "interim FY2023",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2023-11-01",
+    "amount": 1.45,
+    "type": "interim FY2023",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2024-02-05",
+    "amount": 1.45,
+    "type": "interim FY2023",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2024-04-26",
+    "amount": 1.75,
+    "type": "final FY2023",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2024-07-29",
+    "amount": 1.52,
+    "type": "interim FY2024",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2024-10-29",
+    "amount": 1.52,
+    "type": "interim FY2024",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2025-02-10",
+    "amount": 1.52,
+    "type": "interim FY2024",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2025-04-25",
+    "amount": 1.84,
+    "type": "final FY2024",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2025-07-28",
+    "amount": 1.6,
+    "type": "interim FY2025",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2025-10-28",
+    "amount": 1.6,
+    "type": "interim FY2025",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2026-02-09",
+    "amount": 1.6,
+    "type": "interim FY2025",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2026-04-24",
+    "amount": 2.7,
+    "type": "final FY2025",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2026-07-27",
+    "amount": 1.88,
+    "type": "interim FY2026",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends"
+   },
+   {
+    "ex_date": "2026-10-26",
+    "amount": 1.88,
+    "type": "interim FY2026",
+    "source": "https://fintel.io/sd/de/asme (EUR, Euronext ex-date) ; https://www.dividendmax.com/netherlands/euronext-amsterdam/electronic-and-electrical-equipment/asml-holding-nv/dividends (amount by ex-year) ; https://stockanalysis.com/quote/ams/ASML/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/a/asml-holding-nv-eur0.09-b929f46/dividends ; https://investor.asml.com/investor-resources/capital-return-and-financing (EUR 1.88 interim, Euronext ex 26 Oct 2026, record 27 Oct, paid 4 Nov 2026)"
+   }
+  ],
+  "entered_at": "2026-12-12T15:11:08+00:00",
+  "entered_by": "outcome agent, separate from the valuation",
+  "notes": "Euronext Amsterdam ASML (EUR), not the Nasdaq USD line. Unadjusted close 11 Dec 2026 = EUR 1,214.80 (MarketScreener and DeBelegger agree; Twelve Data's XAMS history shows 1.21K, consistent; prior close 1,185.00 gives +2.51%). Dividends: 28 cash dividends, gross EUR, by Euronext ex-date, 3 May 2016 to 26 Oct 2026: annual final only in 2016-2018; final + one interim in 2019-2021; from Aug 2022 quarterly (3 interims + final per year). Count per ex-year: 2016 1, 2017 1, 2018 1, 2019 2, 2020 2, 2021 2, 2022 3, 2023-2026 4 each. Amounts and ex-dates from Fintel (EUR rows; its one USD row for the Nasdaq line ignored) for 2016-Oct 2025; DividendMax per-year amounts match every row 2016-2026; StockAnalysis (AMS) and HL match Nov 2021/May 2022 onward incl. 2026 (EUR 1.60 Feb, 2.70 final Apr, 1.88 Jul, 1.88 Oct); ASML IR page confirms the 26 Oct 2026 EUR 1.88 interim and annual totals 2022-2025 (5.8, 6.1, 6.4, 7.5 matching the rows by fiscal year). The FY2015 final dividend EUR 1.05 went ex 3 May 2016, after the 11 Feb 2016 start, so it is included. No splits, share consolidations or synthetic buyback/capital repayment after the start date (the last share consolidation accompanied the 2012 synthetic buyback; ASML IR page mentions none since); no special or non-cash distributions. split_factor 1.0."
+ },
+ "RMS-2015": {
+  "start_date": "2015-04-22",
+  "end_date": "2026-12-11",
+  "price_start": 338.95,
+  "price_end": 1230.0,
+  "currency": "EUR",
+  "dividends_per_share": 126.3,
+  "split_factor": 1.0,
+  "dividend_count": 27,
+  "splits": [],
+  "price_end_sources": [
+   "https://www.abcbourse.com/cotation/RMSp (dernier cours 1 230,00 EUR, 11/12/2026 17:39:36, -0,36 %, clôture veille 1 234,50, ouv. 1 202,00, haut 1 235,50, bas 1 185,50)",
+   "https://www.zonebourse.com/cours/action/HERMES-INTERNATIONAL-4657/valorisation/ (1 230,00 EUR -0,36 %, Marché fermé Euronext Paris 17:55 11/12/2026)",
+   "https://www.etoro.com/fr/markets/rms.pa/stats (1,230.00 EUR, -4.50 / -0.36%, range 1185-1235.5, delayed Euronext)"
+  ],
+  "components": [
+   {
+    "ex_date": "2015-06-04",
+    "amount": 1.45,
+    "type": "balance (solde) of ordinary FY2014",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html"
+   },
+   {
+    "ex_date": "2015-06-04",
+    "amount": 5.0,
+    "type": "exceptional (special)",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; Voted at 2 Jun 2015 AGM; Hermès release 25 Mar 2015 https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2015/03/FCCNS133383_20150325.pdf (FY2014 ordinary EUR 2.95 less EUR 1.50 interim paid 5 Mar 2015, plus EUR 5 exceptional)"
+   },
+   {
+    "ex_date": "2016-02-24",
+    "amount": 1.5,
+    "type": "interim (acompte) FY2015",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html"
+   },
+   {
+    "ex_date": "2016-06-02",
+    "amount": 1.85,
+    "type": "balance (solde) FY2015",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; Hermès release 23 Mar 2016 https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2016/03/FCCNS142969_20160323.pdf (EUR 3.35 less EUR 1.50 interim paid 26 Feb 2016)"
+   },
+   {
+    "ex_date": "2017-02-22",
+    "amount": 1.5,
+    "type": "interim (acompte) FY2016",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+   },
+   {
+    "ex_date": "2017-06-08",
+    "amount": 2.25,
+    "type": "balance (solde) FY2016",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+   },
+   {
+    "ex_date": "2018-02-20",
+    "amount": 1.5,
+    "type": "interim (acompte) FY2017",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+   },
+   {
+    "ex_date": "2018-06-07",
+    "amount": 2.6,
+    "type": "balance (solde) FY2017",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends (Investing.com shows the 2018 balance and exceptional combined as 7.60)"
+   },
+   {
+    "ex_date": "2018-06-07",
+    "amount": 5.0,
+    "type": "exceptional (special)",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends (Investing.com shows the 2018 balance and exceptional combined as 7.60)"
+   },
+   {
+    "ex_date": "2019-02-20",
+    "amount": 1.5,
+    "type": "interim (acompte) FY2018",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+   },
+   {
+    "ex_date": "2019-06-07",
+    "amount": 3.05,
+    "type": "balance (solde) FY2018",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+   },
+   {
+    "ex_date": "2020-03-03",
+    "amount": 1.5,
+    "type": "interim (acompte) FY2019",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+   },
+   {
+    "ex_date": "2020-04-28",
+    "amount": 3.05,
+    "type": "balance (solde) FY2019",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+   },
+   {
+    "ex_date": "2021-03-02",
+    "amount": 1.5,
+    "type": "interim (acompte) FY2020",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+   },
+   {
+    "ex_date": "2021-05-06",
+    "amount": 3.05,
+    "type": "balance (solde) FY2020",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   },
+   {
+    "ex_date": "2022-02-21",
+    "amount": 2.5,
+    "type": "interim (acompte) FY2021",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   },
+   {
+    "ex_date": "2022-04-25",
+    "amount": 5.5,
+    "type": "balance (solde) FY2021",
+    "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   },
+   {
+    "ex_date": "2023-02-20",
+    "amount": 3.5,
+    "type": "interim (acompte) FY2022",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   },
+   {
+    "ex_date": "2023-04-25",
+    "amount": 9.5,
+    "type": "balance (solde) FY2022",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   },
+   {
+    "ex_date": "2024-02-13",
+    "amount": 3.5,
+    "type": "interim (acompte) FY2023",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   },
+   {
+    "ex_date": "2024-05-02",
+    "amount": 11.5,
+    "type": "balance (solde) FY2023",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/ (Ideal-Investisseur, StockAnalysis and Investing.com show balance and exceptional combined: 21.50 in 2024, 22.50 in 2025)"
+   },
+   {
+    "ex_date": "2024-05-02",
+    "amount": 10.0,
+    "type": "exceptional (special)",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/ (Ideal-Investisseur, StockAnalysis and Investing.com show balance and exceptional combined: 21.50 in 2024, 22.50 in 2025)"
+   },
+   {
+    "ex_date": "2025-02-17",
+    "amount": 3.5,
+    "type": "interim (acompte) FY2024",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   },
+   {
+    "ex_date": "2025-05-05",
+    "amount": 12.5,
+    "type": "balance (solde) FY2024",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/ (Ideal-Investisseur, StockAnalysis and Investing.com show balance and exceptional combined: 21.50 in 2024, 22.50 in 2025)"
+   },
+   {
+    "ex_date": "2025-05-05",
+    "amount": 10.0,
+    "type": "exceptional (special)",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/ (Ideal-Investisseur, StockAnalysis and Investing.com show balance and exceptional combined: 21.50 in 2024, 22.50 in 2025)"
+   },
+   {
+    "ex_date": "2026-02-16",
+    "amount": 5.0,
+    "type": "interim (acompte) FY2025",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   },
+   {
+    "ex_date": "2026-04-21",
+    "amount": 13.0,
+    "type": "balance (solde) FY2025",
+    "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+   }
+  ],
+  "entered_at": "2026-12-12T15:11:08+00:00",
+  "entered_by": "outcome agent, separate from the valuation",
+  "notes": "Euronext Paris RMS (EUR). Unadjusted close 11 Dec 2026 = EUR 1,230.00 (abcbourse, Zonebourse and eToro agree: -0.36% from 1,234.50, range 1,185.50-1,235.50). A MarketScreener copy showing 1,217.00 for 11 Dec was an intraday snapshot taken 11:47 UTC and was not used; Zonebourse also shows an after-hours indication of 1,219.00 at 21:30, not the official close. Dividends: 27 cash payments, gross EUR, by ex-date 4 Jun 2015 to 21 Apr 2026: interim (acompte, Feb/Mar) and balance (solde, Apr-Jun) each year from 2016, plus exceptional EUR 5.00 (ex 4 Jun 2015), EUR 5.00 (ex 7 Jun 2018), EUR 10.00 (ex 2 May 2024) and EUR 10.00 (ex 5 May 2025). The FY2014 interim of EUR 1.50 went ex 3 Mar 2015, before the 22 Apr 2015 start, and is excluded; the 2015 balance EUR 1.45 and the 2015 exceptional EUR 5.00 (voted at the 2 Jun 2015 AGM) went ex 4 Jun 2015 and are included. Count per ex-year: 2015 2, 2016-2017 2 each, 2018 3, 2019-2023 2 each, 2024 3, 2025 3, 2026 2 (the FY2026 interim will go ex in Feb 2027, outside the window). Sources: Tradingsat (2014-2023, typed acompte/solde/exceptionnel), Investing.com (Feb 2017-Apr 2026), HL (Feb 2022-Apr 2026, typed Interim/Final/Extra), Ideal-Investisseur and StockAnalysis (2021/2022-2026); 2015 and 2016 amounts also confirmed by Hermès's own AMF-filed results releases (FY2014 EUR 2.95 + EUR 5 exceptional; FY2015 EUR 3.35, interim 1.50 each). Annual totals by fiscal year reconcile (e.g. FY2023 3.50+11.50=15 ordinary + 10 exceptional; FY2024 3.50+12.50=16 + 10; FY2025 5.00+13.00=18). The Hermès issuer dividend-history page was not reached; the AMF releases stand in for 2015-2016. No splits (last split 3-for-1 in 2006, before the start), no free-share allotments to shareholders and no in-kind distributions found in the window; split_factor 1.0."
  }
 }

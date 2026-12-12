@@ -1,0 +1,327 @@
+{
+  "start_date": "2014-03-05",
+  "end_date": "2026-12-11",
+  "price_start": 82.01,
+  "price_end": 474.99,
+  "currency": "USD",
+  "dividends_per_share": 30.84,
+  "split_factor": 1.0,
+  "dividend_count": 51,
+  "splits": [],
+  "price_end_sources": [
+    "https://markets.financialcontent.com/wss/quote?Symbol=ny%3Amco (Official Closing Price 474.99, Dec 11 2026; prev close 476.13; range 472.05-482.71)",
+    "https://au.finance.yahoo.com/quote/MCO (474.99, At close 11 December 4:00:02 pm GMT-5; prev close 476.13)",
+    "https://pro.stockalarm.io/quote/MCO/historical-prices (Fri 2026-12-11 O 473.99 H 482.71 L 472.05 C 474.99)"
+  ],
+  "components": [
+    {
+      "ex_date": "2014-05-16",
+      "amount": 0.28,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2014-08-18",
+      "amount": 0.28,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2014-11-18",
+      "amount": 0.28,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2015-02-18",
+      "amount": 0.34,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2015-05-18",
+      "amount": 0.34,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2015-08-18",
+      "amount": 0.34,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2015-11-18",
+      "amount": 0.34,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2016-02-17",
+      "amount": 0.37,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2016-05-18",
+      "amount": 0.37,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2016-08-18",
+      "amount": 0.37,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2016-11-17",
+      "amount": 0.37,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2017-02-15",
+      "amount": 0.38,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2017-05-18",
+      "amount": 0.38,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2017-08-18",
+      "amount": 0.38,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2017-11-20",
+      "amount": 0.38,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2018-02-16",
+      "amount": 0.44,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2018-05-18",
+      "amount": 0.44,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2018-08-17",
+      "amount": 0.44,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2018-11-20",
+      "amount": 0.44,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2019-02-22",
+      "amount": 0.5,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2019-05-17",
+      "amount": 0.5,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2019-08-19",
+      "amount": 0.5,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2019-11-20",
+      "amount": 0.5,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2020-02-24",
+      "amount": 0.56,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2020-05-19",
+      "amount": 0.56,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2020-08-19",
+      "amount": 0.56,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2020-11-20",
+      "amount": 0.56,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2021-02-24",
+      "amount": 0.62,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2021-05-19",
+      "amount": 0.62,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2021-08-19",
+      "amount": 0.62,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2021-11-22",
+      "amount": 0.62,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2022-02-24",
+      "amount": 0.7,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2022-05-19",
+      "amount": 0.7,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2022-08-18",
+      "amount": 0.7,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2022-11-22",
+      "amount": 0.7,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends annual totals)"
+    },
+    {
+      "ex_date": "2023-02-23",
+      "amount": 0.77,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2023-05-18",
+      "amount": 0.77,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2023-08-17",
+      "amount": 0.77,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2023-11-22",
+      "amount": 0.77,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2024-02-22",
+      "amount": 0.85,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2024-05-16",
+      "amount": 0.85,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2024-08-16",
+      "amount": 0.85,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2024-11-22",
+      "amount": 0.85,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2025-02-25",
+      "amount": 0.94,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2025-05-16",
+      "amount": 0.94,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2025-08-15",
+      "amount": 0.94,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2025-11-21",
+      "amount": 0.94,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2026-03-02",
+      "amount": 1.03,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2026-05-15",
+      "amount": 1.03,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2026-08-14",
+      "amount": 1.03,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    },
+    {
+      "ex_date": "2026-11-20",
+      "amount": 1.03,
+      "type": "regular quarterly",
+      "source": "https://www.companiesmarketcap.com/moodys/dividends/ (cross-checked https://pinklion.xyz/dividend-history/MCO per-quarter amounts and annual totals; https://chartrow.com/quote/mco/dividends ex-dates)"
+    }
+  ],
+  "entered_at": "2026-12-12T15:11:08+00:00",
+  "entered_by": "outcome agent, separate from the valuation",
+  "notes": "NYSE MCO, unadjusted close 11 Dec 2026 = $474.99 (FinancialContent official close, Yahoo AU and StockAlarm daily history agree; prior close 476.13). Dividends: 51 regular quarterly cash dividends, ex 16 May 2014 to 20 Nov 2026, gross USD. The Q1 2014 $0.28 dividend went ex 18 Feb 2014, before the 5 Mar 2014 start, and is excluded. Amounts and ex-dates from CompaniesMarketCap; per-quarter amounts and annual totals match PinkLion (2014 $1.12, 2015 $1.36, 2016 $1.48, 2017 $1.52, 2018 $1.76, 2019 $2.00, 2020 $2.24, 2021 $2.48, 2022 $2.80, 2023 $3.08, 2024 $3.40, 2025 $3.76, 2026 $4.12) and ChartRow (same annual totals, 4 payments each year; identical ex-dates Feb 2023-Nov 2026). Count check: 3 in Mar-Dec 2014, 4 per year 2015-2026. The Q1 2026 ex-date is 2 Mar 2026 (later than the usual mid-Feb), as listed by both CompaniesMarketCap and ChartRow. Moody's issuer IR dividend page was not read directly. No special dividends, no splits (Moody's last split was 2-for-1 in May 2005, before the start), no spin-offs or non-cash distributions in the window; split_factor 1.0."
+}

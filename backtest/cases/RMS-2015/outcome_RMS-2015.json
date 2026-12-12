@@ -1,0 +1,183 @@
+{
+  "start_date": "2015-04-22",
+  "end_date": "2026-12-11",
+  "price_start": 338.95,
+  "price_end": 1230.0,
+  "currency": "EUR",
+  "dividends_per_share": 126.3,
+  "split_factor": 1.0,
+  "dividend_count": 27,
+  "splits": [],
+  "price_end_sources": [
+    "https://www.abcbourse.com/cotation/RMSp (dernier cours 1 230,00 EUR, 11/12/2026 17:39:36, -0,36 %, cl\u00f4ture veille 1 234,50, ouv. 1 202,00, haut 1 235,50, bas 1 185,50)",
+    "https://www.zonebourse.com/cours/action/HERMES-INTERNATIONAL-4657/valorisation/ (1 230,00 EUR -0,36 %, March\u00e9 ferm\u00e9 Euronext Paris 17:55 11/12/2026)",
+    "https://www.etoro.com/fr/markets/rms.pa/stats (1,230.00 EUR, -4.50 / -0.36%, range 1185-1235.5, delayed Euronext)"
+  ],
+  "components": [
+    {
+      "ex_date": "2015-06-04",
+      "amount": 1.45,
+      "type": "balance (solde) of ordinary FY2014",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html"
+    },
+    {
+      "ex_date": "2015-06-04",
+      "amount": 5.0,
+      "type": "exceptional (special)",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; Voted at 2 Jun 2015 AGM; Herm\u00e8s release 25 Mar 2015 https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2015/03/FCCNS133383_20150325.pdf (FY2014 ordinary EUR 2.95 less EUR 1.50 interim paid 5 Mar 2015, plus EUR 5 exceptional)"
+    },
+    {
+      "ex_date": "2016-02-24",
+      "amount": 1.5,
+      "type": "interim (acompte) FY2015",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html"
+    },
+    {
+      "ex_date": "2016-06-02",
+      "amount": 1.85,
+      "type": "balance (solde) FY2015",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; Herm\u00e8s release 23 Mar 2016 https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2016/03/FCCNS142969_20160323.pdf (EUR 3.35 less EUR 1.50 interim paid 26 Feb 2016)"
+    },
+    {
+      "ex_date": "2017-02-22",
+      "amount": 1.5,
+      "type": "interim (acompte) FY2016",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+    },
+    {
+      "ex_date": "2017-06-08",
+      "amount": 2.25,
+      "type": "balance (solde) FY2016",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+    },
+    {
+      "ex_date": "2018-02-20",
+      "amount": 1.5,
+      "type": "interim (acompte) FY2017",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+    },
+    {
+      "ex_date": "2018-06-07",
+      "amount": 2.6,
+      "type": "balance (solde) FY2017",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends (Investing.com shows the 2018 balance and exceptional combined as 7.60)"
+    },
+    {
+      "ex_date": "2018-06-07",
+      "amount": 5.0,
+      "type": "exceptional (special)",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends (Investing.com shows the 2018 balance and exceptional combined as 7.60)"
+    },
+    {
+      "ex_date": "2019-02-20",
+      "amount": 1.5,
+      "type": "interim (acompte) FY2018",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+    },
+    {
+      "ex_date": "2019-06-07",
+      "amount": 3.05,
+      "type": "balance (solde) FY2018",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+    },
+    {
+      "ex_date": "2020-03-03",
+      "amount": 1.5,
+      "type": "interim (acompte) FY2019",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+    },
+    {
+      "ex_date": "2020-04-28",
+      "amount": 3.05,
+      "type": "balance (solde) FY2019",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+    },
+    {
+      "ex_date": "2021-03-02",
+      "amount": 1.5,
+      "type": "interim (acompte) FY2020",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends"
+    },
+    {
+      "ex_date": "2021-05-06",
+      "amount": 3.05,
+      "type": "balance (solde) FY2020",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    },
+    {
+      "ex_date": "2022-02-21",
+      "amount": 2.5,
+      "type": "interim (acompte) FY2021",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    },
+    {
+      "ex_date": "2022-04-25",
+      "amount": 5.5,
+      "type": "balance (solde) FY2021",
+      "source": "https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    },
+    {
+      "ex_date": "2023-02-20",
+      "amount": 3.5,
+      "type": "interim (acompte) FY2022",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    },
+    {
+      "ex_date": "2023-04-25",
+      "amount": 9.5,
+      "type": "balance (solde) FY2022",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.tradingsat.com/hermes-intl-FR0000052292/dividende.html ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    },
+    {
+      "ex_date": "2024-02-13",
+      "amount": 3.5,
+      "type": "interim (acompte) FY2023",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    },
+    {
+      "ex_date": "2024-05-02",
+      "amount": 11.5,
+      "type": "balance (solde) FY2023",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/ (Ideal-Investisseur, StockAnalysis and Investing.com show balance and exceptional combined: 21.50 in 2024, 22.50 in 2025)"
+    },
+    {
+      "ex_date": "2024-05-02",
+      "amount": 10.0,
+      "type": "exceptional (special)",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/ (Ideal-Investisseur, StockAnalysis and Investing.com show balance and exceptional combined: 21.50 in 2024, 22.50 in 2025)"
+    },
+    {
+      "ex_date": "2025-02-17",
+      "amount": 3.5,
+      "type": "interim (acompte) FY2024",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    },
+    {
+      "ex_date": "2025-05-05",
+      "amount": 12.5,
+      "type": "balance (solde) FY2024",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/ (Ideal-Investisseur, StockAnalysis and Investing.com show balance and exceptional combined: 21.50 in 2024, 22.50 in 2025)"
+    },
+    {
+      "ex_date": "2025-05-05",
+      "amount": 10.0,
+      "type": "exceptional (special)",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/ (Ideal-Investisseur, StockAnalysis and Investing.com show balance and exceptional combined: 21.50 in 2024, 22.50 in 2025)"
+    },
+    {
+      "ex_date": "2026-02-16",
+      "amount": 5.0,
+      "type": "interim (acompte) FY2025",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    },
+    {
+      "ex_date": "2026-04-21",
+      "amount": 13.0,
+      "type": "balance (solde) FY2025",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/h/hermes-international-npv-5253973/dividends ; https://ng.investing.com/equities/hermes-international-dividends ; https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-dividende.html ; https://stockanalysis.com/quote/epa/RMS/dividend/"
+    }
+  ],
+  "entered_at": "2026-12-12T15:11:08+00:00",
+  "entered_by": "outcome agent, separate from the valuation",
+  "notes": "Euronext Paris RMS (EUR). Unadjusted close 11 Dec 2026 = EUR 1,230.00 (abcbourse, Zonebourse and eToro agree: -0.36% from 1,234.50, range 1,185.50-1,235.50). A MarketScreener copy showing 1,217.00 for 11 Dec was an intraday snapshot taken 11:47 UTC and was not used; Zonebourse also shows an after-hours indication of 1,219.00 at 21:30, not the official close. Dividends: 27 cash payments, gross EUR, by ex-date 4 Jun 2015 to 21 Apr 2026: interim (acompte, Feb/Mar) and balance (solde, Apr-Jun) each year from 2016, plus exceptional EUR 5.00 (ex 4 Jun 2015), EUR 5.00 (ex 7 Jun 2018), EUR 10.00 (ex 2 May 2024) and EUR 10.00 (ex 5 May 2025). The FY2014 interim of EUR 1.50 went ex 3 Mar 2015, before the 22 Apr 2015 start, and is excluded; the 2015 balance EUR 1.45 and the 2015 exceptional EUR 5.00 (voted at the 2 Jun 2015 AGM) went ex 4 Jun 2015 and are included. Count per ex-year: 2015 2, 2016-2017 2 each, 2018 3, 2019-2023 2 each, 2024 3, 2025 3, 2026 2 (the FY2026 interim will go ex in Feb 2027, outside the window). Sources: Tradingsat (2014-2023, typed acompte/solde/exceptionnel), Investing.com (Feb 2017-Apr 2026), HL (Feb 2022-Apr 2026, typed Interim/Final/Extra), Ideal-Investisseur and StockAnalysis (2021/2022-2026); 2015 and 2016 amounts also confirmed by Herm\u00e8s's own AMF-filed results releases (FY2014 EUR 2.95 + EUR 5 exceptional; FY2015 EUR 3.35, interim 1.50 each). Annual totals by fiscal year reconcile (e.g. FY2023 3.50+11.50=15 ordinary + 10 exceptional; FY2024 3.50+12.50=16 + 10; FY2025 5.00+13.00=18). The Herm\u00e8s issuer dividend-history page was not reached; the AMF releases stand in for 2015-2016. No splits (last split 3-for-1 in 2006, before the start), no free-share allotments to shareholders and no in-kind distributions found in the window; split_factor 1.0."
+}
