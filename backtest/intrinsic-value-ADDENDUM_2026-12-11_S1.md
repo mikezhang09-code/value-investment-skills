@@ -214,3 +214,8 @@ admitted: 0 of 0 scored. Two traps (WMT, DGE) missed wide by one moat point; PFE
   **Reserves used up.** S1 result: no trap and no winner was admitted, so S1 is not shown at any k (k = 2, 3, 4 all FAIL on
   zero counted eligible cases); the compounder track decision stays DO NOT ADOPT and R1 NOT YET SHOWN. All 14 traps failed
   eligibility (A2 PASS, no false positive), but the gate admitted no miss either (A4 FAIL).
+- **2026-12-12 (correction)** — The line above ("S1 is not shown at any k") is premature. S1 has **zero counted cases so
+  far**: no trap reached the price test, and the four winners registered on 2026-12-11 (COST-2013, MCO-2014, ASML-2016,
+  RMS-2015) are still PENDING_DATA. They are part of the registered test and are now being run, in the registered order
+  of the table above. Even if they signal, the trap side of S1 is untested (no trap passed eligibility), so any pass is
+  provisional and must still hold on at least two further cases not yet valued.
