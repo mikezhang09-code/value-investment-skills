@@ -1,0 +1,762 @@
+{
+ "meta": {
+  "ticker": "ASML",
+  "listing": "Euronext Amsterdam (also Nasdaq, ordinary shares in New York registry form)",
+  "analysis_date": "2016-02-12",
+  "fiscal_year_end": "12-31",
+  "currency": "EUR",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": true,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2016-02-12",
+  "blind_scoring": true,
+  "moat_score": 27,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 29,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "20F15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "ASML Holding N.V. Form 20-F FY2015 (US GAAP), accession 0000937966-16-000017, accepted 2016-02-05 06:15; main document (Items 1-4 read; financial statements beyond the fetch tool's 120k-character cap) and its XBRL statement pages R1 (cover), R2 (operations), R4 (balance sheet), R6-R7 (equity), R8 (cash flows), R115 (tax reconciliation), R120-R123 (segment, customers, technology, geography), R36/R132/R137 (CCIP, synthetic buyback), R64 (Cymer), R94 (debt), R127, R135, R138",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796616000017/a20-fasml2015.htm",
+   "period": "20F15",
+   "published": "2016-02-05",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "20F13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "ASML Form 20-F FY2013, accession 0001193125-14-046822 (XBRL pages R2 operations 2011-13 with system/service split, R4 balance sheet 2013/2012, R8 cash flows 2011-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312514046822/d546896d20f.htm",
+   "period": "20F13",
+   "published": "2014-02-12",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "20F11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "ASML Form 20-F FY2011, accession 0001193125-12-058548 (XBRL pages R2 operations 2009-11, R4 balance sheet 2011/2010, R7 share counts, R8 cash flows 2009-11)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312512058548/d247418d20f.htm",
+   "period": "20F11",
+   "published": "2012-02-14",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "20F10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "ASML Form 20-F FY2010, accession 0000950123-11-013996, Item 3.A Selected Financial Data FY2006-2010 (2006-09 adjusted for the 2010 VIE consolidation; 2006-07 for the 2008 award-credit accounting change); no XBRL",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000095012311013996/u09689e20vf.htm",
+   "period": "20F10",
+   "published": "2011-02-15",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R09",
+   "tier": "issuer_release",
+   "annual": true,
+   "doc": "ASML Form 6-K 2010-01-20, Exhibit 99.3: summary US GAAP statements, Q4 and FY2009 (2009 unaudited), balance sheets 31 Dec 2008 and 2009 (current liabilities printed as one line)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000095012310003621/u08216exv99w3.htm",
+   "period": "R09",
+   "published": "2010-01-20",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R08",
+   "tier": "issuer_release",
+   "annual": true,
+   "doc": "ASML Form 6-K 2009-01-15, Exhibit 99.3: summary US GAAP statements, Q4 and FY2008, balance sheets 31 Dec 2007 and 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000115697309000018/u06089exv99w3.htm",
+   "period": "R08",
+   "published": "2009-01-15",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R07",
+   "tier": "issuer_release",
+   "annual": true,
+   "doc": "ASML Form 6-K 2008-01-16, Exhibit 99.2: summary US GAAP statements, Q4 and FY2007 (2007 unaudited), balance sheets 31 Dec 2006 and 2007; Exhibit 99.3 (IFRS) read for the current-liability split only",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000115697308000056/u54615exv99w2.htm",
+   "period": "R07",
+   "published": "2008-01-16",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "MKT",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Published year-end 2015 market capitalisation USD 39.34bn (companiesmarketcap.com, 'End of year Market Cap' table); struck here at the issuer-printed 31 Dec 2015 NASDAQ close USD 88.77 (20F15 five-year table) converted at the ECB 31 Dec 2015 rate",
+   "url": "https://companiesmarketcap.com/asml/marketcap/",
+   "period": "2015",
+   "published": "2015-12-31",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "ordinary",
+    "count": 427.987,
+    "source": "20F15 cover / XBRL R1: 427,986,682 ordinary shares (EUR 0.09 nominal) issued and outstanding at 31 Dec 2015, net of 5,345,891 treasury shares (R7)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 427.987,
+  "period_end_date": "2015-12-31",
+  "dilutive": 2.005,
+  "valuation_count": 429.992,
+  "weighted_avg_basic": 430.639,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 1387.174,
+  "eps_basic": 3.22,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 8388.831,
+  "dps": 0.7,
+  "dividends_declared": 302.31,
+  "per_share_currency": "EUR",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com end-of-year 2015 market cap USD 39.34bn",
+    "value": 39340,
+    "currency": "USD",
+    "struck_at_price": 81.5376,
+    "struck_on": "2015-12-31",
+    "basis_note": "provider figure at 31 Dec 2015 (USD, NASDAQ line); struck at the issuer-printed NASDAQ close USD 88.77 converted at the ECB 31 Dec 2015 rate (1.0887 USD per EUR) = EUR 81.5376, so the check tests the share count only"
+   }
+  ]
+ },
+ "price": {
+  "value": 72.06,
+  "currency": "EUR",
+  "date": "2016-02-11",
+  "basis": "ordinary",
+  "p1_timestamp": "2016-02-11 Euronext Amsterdam close, the last close before the 2016-02-12 as-of; actual unadjusted close. Supplied by Mike: Euronext Amsterdam close (not the Nasdaq line, USD 81.81 that day). Cross-checks: InvestSMART Amsterdam daily series matches Yahoo on overlapping days; ASML's SEC buyback table shows an average EUR 74.86 paid in the week 8-12 Feb 2016 vs Yahoo's five-close average EUR 74.08. 31 Dec 2015 close EUR 82.55 (half-day session; missing from Yahoo, from InvestSMART and Traders Union) equals the issuer-printed close",
+  "sources": [
+   {
+    "name": "Euronext Amsterdam close 2016-02-11, unadjusted (via Mike)",
+    "value": 72.06,
+    "date": "2016-02-11"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "fiscal year-end close 2015-12-31, unadjusted (via Mike)",
+    "value": 82.55,
+    "date": "2015-12-31"
+   }
+  ],
+  "move_event": "move -12.7% from the 31 Dec 2015 close (EUR 82.55) to 11 Feb 2016 (EUR 72.06), dated: the January-February 2016 equity sell-off; checked by Mike: the Yahoo Amsterdam series matches InvestSMART's Amsterdam daily series on every overlapping day checked (30 Dec, 4 Jan, 5 Jan, 1 Feb, 2 Feb), and ASML's own SEC buyback table shows an average price of EUR 74.86 paid in the week 8-12 Feb 2016 against a Yahoo five-close average of EUR 74.08"
+ },
+ "treasury": {
+  "as_of": "2015-12-31",
+  "cash": 2458.717,
+  "short_term_investments": 950.0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   4.211,
+   1125.474
+  ],
+  "subsequent_cash_events": []
+ },
+ "fx": [
+  {
+   "from": "USD",
+   "to": "EUR",
+   "rate": 0.918527,
+   "date": "2015-12-31",
+   "basis": "fixing",
+   "source": "ECB euro reference rate used for the 31 Dec 2015 revaluation: USD 1.0887 per EUR (ECB consolidated financial statement of the Eurosystem as at 1 January 2016, published 6 Jan 2016); inverted. Used only to convert the published USD market cap"
+  }
+ ],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2006",
+    "period_end": "2006-12-31",
+    "basis": "filing_summary",
+    "source": "20F10",
+    "revenue": 3581.776,
+    "op_profit": 865.082,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 618.548,
+    "tax": 243.211,
+    "pretax": 861.759,
+    "ocf": 495.316,
+    "capex": 70.619,
+    "da": 90.128,
+    "invested_capital_organic": 859.658,
+    "bs_source": "R07",
+    "shares_end": 477.099
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-12-31",
+    "basis": "filing_summary",
+    "source": "20F10",
+    "revenue": 3768.185,
+    "op_profit": 816.984,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 671.001,
+    "tax": 177.152,
+    "pretax": 848.153,
+    "ocf": 704.047,
+    "capex": 179.152,
+    "da": 129.38,
+    "invested_capital_organic": 1020.915,
+    "bs_source": "R08",
+    "shares_end": 435.626
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filing_summary",
+    "source": "20F10",
+    "revenue": 2953.678,
+    "op_profit": 289.214,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 322.37,
+    "tax": -12.726,
+    "pretax": 309.644,
+    "ocf": 282.979,
+    "capex": 259.77,
+    "da": 121.423,
+    "invested_capital_organic": 1198.014,
+    "bs_source": "R09",
+    "shares_end": 432.074
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "20F11",
+    "revenue": 1596.063,
+    "op_profit": -163.125,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": -150.925,
+    "tax": -20.625,
+    "pretax": -171.55,
+    "ocf": 99.194,
+    "capex": 104.959,
+    "da": 141.631,
+    "invested_capital_organic": 1111.297,
+    "bs_source": "R09",
+    "shares_end": 433.639,
+    "break_note": "revenue -46.0%: semiconductor equipment downturn (system units 151 -> 70); no restatement break",
+    "cash_begin": 1109.184,
+    "icf": -98.082,
+    "cff": -74.874,
+    "fx_effect": 1.652,
+    "cash_end": 1037.074
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "20F11",
+    "revenue": 4507.938,
+    "op_profit": 1250.699,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 1021.82,
+    "tax": 220.703,
+    "pretax": 1242.523,
+    "ocf": 940.048,
+    "capex": 128.728,
+    "da": 151.444,
+    "invested_capital_organic": 1092.874,
+    "bs_source": "20F11",
+    "shares_end": 436.593,
+    "break_note": "revenue +182.4%: recovery from the 2009 trough (system units 70 -> 197); no restatement break",
+    "cash_begin": 1037.074,
+    "icf": -124.903,
+    "cff": 92.702,
+    "fx_effect": 4.913,
+    "cash_end": 1949.834,
+    "net_cash_end": 1239.774
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "20F13",
+    "revenue": 5651.035,
+    "op_profit": 1641.216,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 1466.96,
+    "tax": 181.675,
+    "pretax": 1648.635,
+    "ocf": 2070.44,
+    "capex": 300.898,
+    "da": 165.185,
+    "invested_capital_organic": 982.258,
+    "bs_source": "20F11",
+    "shares_end": 413.669,
+    "cash_begin": 1949.834,
+    "icf": -300.898,
+    "cff": -991.561,
+    "fx_effect": 3.967,
+    "cash_end": 2731.782,
+    "net_cash_end": 1995.414,
+    "dividends": 172.645,
+    "buybacks": 700.452,
+    "issuance": 34.084,
+    "acquisitions": 0.0,
+    "other_cash_uses": 146.044,
+    "other_cash_uses_parts": {
+     "customer_deposit_repaid": 150.0,
+     "tax_benefit_share_based_negative": 0.011,
+     "fx_negative": -3.967
+    },
+    "equity_begin": 2773.908,
+    "equity_end": 3444.154,
+    "oci_and_other": 42.299,
+    "equity_note": "back-solved: OCI (translation and hedges), share-based payments, tax on share-based payments"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "20F13",
+    "revenue": 4731.555,
+    "op_profit": 1156.774,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 1146.316,
+    "tax": 4.262,
+    "pretax": 1150.578,
+    "ocf": 703.478,
+    "capex": 179.536,
+    "da": 186.62,
+    "invested_capital_organic": 1554.16,
+    "bs_source": "20F13",
+    "shares_end": 407.165,
+    "cash_begin": 2731.782,
+    "icf": -1119.833,
+    "cff": -545.583,
+    "fx_effect": -2.248,
+    "cash_end": 1767.596,
+    "net_cash_end": 1938.111,
+    "dividends": 188.892,
+    "buybacks": 4263.697,
+    "issuance": 3907.666,
+    "acquisitions": 10.292,
+    "other_cash_uses": 0.132,
+    "other_cash_uses_parts": {
+     "tax_benefit_share_based_negative": -2.116,
+     "fx_negative": 2.248
+    },
+    "equity_begin": 3444.154,
+    "equity_end": 4066.893,
+    "oci_and_other": 21.346,
+    "equity_note": "back-solved: CCIP share issuance 3,853.9 and capital repayment 3,728.3 (with the 77-for-100 share consolidation) are in issuance and buybacks; residual is OCI, share-based payments and the 125.6 treasury-share element of the synthetic buyback"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "20F15",
+    "revenue": 5245.326,
+    "op_profit": 1047.948,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 1015.49,
+    "tax": 7.987,
+    "pretax": 1023.477,
+    "ocf": 1054.173,
+    "capex": 214.804,
+    "da": 228.775,
+    "invested_capital_organic": 1974.675,
+    "bs_source": "20F13",
+    "shares_end": 440.852,
+    "cash_begin": 1767.596,
+    "icf": -368.341,
+    "cff": -113.111,
+    "fx_effect": -9.623,
+    "cash_end": 2330.694,
+    "net_cash_end": 1936.008,
+    "dividends": 216.085,
+    "buybacks": 300.0,
+    "issuance": 31.822,
+    "acquisitions": 443.712,
+    "other_cash_uses": 6.513,
+    "other_cash_uses_parts": {
+     "tax_benefit_share_based_negative": -3.11,
+     "fx_negative": 9.623
+    },
+    "equity_begin": 4066.893,
+    "equity_end": 6922.427,
+    "oci_and_other": 2324.307,
+    "equity_note": "back-solved: 2,346.7 fair value of shares issued for Cymer (non-cash), OCI -121.4 (translation -113.8, hedges -7.6), share-based payments 95.9 (incl. 43.5 Cymer replacement awards), CCIP fair-value differences 21.0, tax benefit 3.1; issuance on the cash basis 31.8 (equity statement 2,357.6 incl. Cymer)"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "20F15",
+    "revenue": 5856.277,
+    "op_profit": 1282.235,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 1196.64,
+    "tax": 76.995,
+    "pretax": 1273.635,
+    "ocf": 1025.206,
+    "capex": 361.232,
+    "da": 254.644,
+    "invested_capital_organic": 2395.038,
+    "bs_source": "20F15",
+    "shares_end": 432.935,
+    "cash_begin": 2330.694,
+    "icf": -16.212,
+    "cff": -928.439,
+    "fx_effect": 8.238,
+    "cash_end": 2419.487,
+    "net_cash_end": 1600.214,
+    "dividends": 267.962,
+    "buybacks": 700.0,
+    "issuance": 39.679,
+    "acquisitions": 0.0,
+    "other_cash_uses": -12.21,
+    "other_cash_uses_parts": {
+     "tax_benefit_share_based_negative": -3.972,
+     "fx_negative": -8.238
+    },
+    "equity_begin": 6922.427,
+    "equity_end": 7512.59,
+    "oci_and_other": 321.806,
+    "equity_note": "back-solved: OCI 254.5 (translation 230.4, hedges 24.1), CCIP fair-value differences 28.1, share-based payments 63.4, tax benefit 4.0, less the gap between cash issuance 39.7 and equity-statement issuance 11.6"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "20F15",
+    "revenue": 6287.375,
+    "op_profit": 1565.135,
+    "non_operating": 0,
+    "op_profit_basis": "reported income (loss) from operations, US GAAP; R&D net of credits, other income (2013-15) and the 2007 in-process R&D charge (23.1) kept inside",
+    "ni": 1387.174,
+    "tax": 161.446,
+    "pretax": 1548.62,
+    "ocf": 2025.58,
+    "capex": 372.878,
+    "da": 296.884,
+    "invested_capital_organic": 2374.157,
+    "bs_source": "20F15",
+    "shares_end": 427.987,
+    "cash_begin": 2419.487,
+    "icf": -1159.913,
+    "cff": -833.946,
+    "fx_effect": 7.509,
+    "cash_end": 2458.717,
+    "net_cash_end": 2279.032,
+    "dividends": 302.31,
+    "buybacks": 564.887,
+    "issuance": 33.23,
+    "acquisitions": 0.0,
+    "other_cash_uses": 160.73,
+    "other_cash_uses_parts": {
+     "derivative_financial_instruments": 171.899,
+     "tax_benefit_share_based_negative": -3.66,
+     "fx_negative": -7.509
+    },
+    "equity_begin": 7512.59,
+    "equity_end": 8388.831,
+    "oci_and_other": 323.034,
+    "equity_note": "back-solved: OCI 260.3 (translation 272.4, hedges -12.1), CCIP fair-value differences 17.9, share-based payments 59.1, tax benefit 3.7, less the gap between cash issuance 33.2 and equity-statement issuance 15.3"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2009": {
+    "op_profit": -163.125,
+    "non_operating": 0,
+    "da": 141.631,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1202,
+    "maintenance_capex": 104.959
+   },
+   "FY2010": {
+    "op_profit": 1250.699,
+    "non_operating": 0,
+    "da": 151.444,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1776,
+    "maintenance_capex": 128.728
+   },
+   "FY2011": {
+    "op_profit": 1641.216,
+    "non_operating": 0,
+    "da": 165.185,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1102,
+    "maintenance_capex": 165.185
+   },
+   "FY2012": {
+    "op_profit": 1156.774,
+    "non_operating": 0,
+    "da": 186.62,
+    "wc_adjustment": 0,
+    "tax_rate": 0.0037,
+    "maintenance_capex": 179.536
+   },
+   "FY2013": {
+    "op_profit": 1047.948,
+    "non_operating": 0,
+    "da": 228.775,
+    "wc_adjustment": 0,
+    "tax_rate": 0.0078,
+    "maintenance_capex": 214.804
+   },
+   "FY2014": {
+    "op_profit": 1282.235,
+    "non_operating": 0,
+    "da": 254.644,
+    "wc_adjustment": 0,
+    "tax_rate": 0.0605,
+    "maintenance_capex": 254.644
+   },
+   "FY2015": {
+    "op_profit": 1565.135,
+    "non_operating": 0,
+    "da": 296.884,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1043,
+    "maintenance_capex": 296.884
+   }
+  },
+  "adjustments": [],
+  "value": 1167.0508,
+  "maintenance_capex_basis": "Greenwald (capex less prior-year net PP&E / prior-year revenue x revenue change), floored at depreciation and amortization, capped at capex; capex = purchases of PP&E + purchases of intangible assets (cash basis; non-cash PP&E additions transferred from inventory are not in capex)",
+  "tax_rate_basis": "each year's reported provision / income before taxes (FY2009: 12.0% benefit on a pretax loss, reported); FY2012 0.4%, FY2013 0.8% and FY2014 6.0% carry one-offs (2013-14 Cymer acquisition-related tax effects -6.6 and -6.1 points, R115) and are kept as reported, mechanical rule; 7-year average 8.35%"
+ },
+ "notes": {
+  "op": "op = reported income (loss) from operations (US GAAP). Inside it: R&D net of credits (credits 16.0 / 24.1 / 32.9 in 2013-15), 'other income' 64.5 / 81.0 / 83.2 in 2013-15 (line printed on the face of the income statement; its policy text lies beyond the fetch cap; CCIP NRE funding of EUR 1.38bn is payable 2013-2017), amortization of Cymer intangibles from June 2013, the 2007 in-process R&D charge 23.1 (Brion), impairments. No item removed",
+  "ic": "organic invested capital = net PP&E + accounts receivable + finance receivables (current and non-current) + inventories + other current assets - (total current liabilities - current portion of long-term debt) - non-current accrued and other liabilities (mainly customer down payments for EUV systems and deferred service revenue). Excluded: cash, short-term investments, current and deferred tax assets, non-current other assets, goodwill, other intangibles, deferred tax liabilities, provisions (non-current), debt. Current liabilities include accounts payable, accrued and other liabilities, current tax liabilities and small current provisions and current tax-liability lines. Before 2011 the current portion of long-term debt sat outside current liabilities (20F11 note: 1.4m reclassified), so the totals 2006-2009 are on the same basis",
+  "history": "Ten fiscal years FY2006-2015. Income and cash flow: FY2006-08 from the FY2010 20-F selected financial data (restated for the 2010 VIE consolidation and the 2008 award-credit change), FY2009-15 from the statements in the FY2011/2013/2015 20-F XBRL pages. Balance sheets: FY2010-15 from the 20-F XBRL statements; FY2006-09 from the Q4 results 6-K exhibits (as first published, before the VIE restatement; 2007 and 2009 marked unaudited at release; FY2009 total assets 3,727.5 in R09 vs 3,764.2 restated in 20F10). The pre-XBRL 20-Fs (FY2007, FY2009) are single documents whose statements lie beyond the fetch tool's 120k-character cap",
+  "D8.basis": "FY2006-08 basis filing_summary (20-F Item 3.A five-year table); all later years filed",
+  "bs_2006": "FY2006 'other current assets' 288.9 in R07 includes current deferred tax assets (not split; 78.4 in 2007) and finance receivables are inside accounts receivable in 2006-07; FY2006 has no separate non-current accrued line (IFRS 'other deferred liabilities' 8.3)",
+  "cyclical": "meta.cyclical true: semiconductor equipment (Step 3b list). Revenue fell 21.6% in 2008 and 46.0% in 2009 (operating loss 163.1) and 16.3% in 2012; the issuer's risk factor: 'The semiconductor industry is highly cyclical'. Owner earnings rest on the mid-cycle rule: latest revenue x 7-year average owner-earnings margin FY2009-2015, a window that includes the 2009 down year. 2015 revenue (6,287) is a record by value but not by system units (169 vs 222 in 2011); the latest year is used as normal revenue",
+  "D7.tax": "per-year reported effective rates: FY2009 12.0% (benefit on loss), FY2010 17.8%, FY2011 11.0%, FY2012 0.4%, FY2013 0.8%, FY2014 6.0%, FY2015 10.4%. Dutch statutory 25%; innovation-box and other incentives -13.3 points in 2015 (R115)",
+  "D7.vs_fcf": "owner earnings 1,167 vs 7-year average free cash flow 894: inventories rose from 963 (2009) to 2,574 (2015) and receivables from 399 to 1,208 with the business doubling; 2009 cash flow 99 carried the trough; maintenance capex is at or below capex every year",
+  "D3.weighted": "2015 weighted basic 430.6m vs 428.0m at year end (0.6%)",
+  "D3.dps": "dps 0.70 = dividend for FY2014 paid in 2015 (cash dividend 302.3); the dividend proposed for FY2015 is EUR 1.05 (20F15), payable after the as-of",
+  "D3.mcap": "companiesmarketcap's USD 39.34bn at 31 Dec 2015 converted at 1.0887 = EUR 36,135m vs the issuer's 427.987m shares x EUR 81.5376 (NASDAQ close 88.77 / 1.0887) = EUR 34,897m: the provider figure is 3.5% higher, implying about 443m shares at USD 88.77. No reconciling item found: the issuer's issued shares including treasury are 433.3m (1.2% above outstanding). At the issuer's Euronext close EUR 82.55 the count gives EUR 35,331m (2.2% below the provider). Reviewer: the JNJ-2004 precedent treated an unreconciled 2.0% gap as QUALIFIED",
+  "D10.age": "the USD/EUR fixing is dated 31 Dec 2015 on purpose: it converts a market cap published at that date; price and statements are both EUR, so no other conversion is used",
+  "D5.dates": "treasury and share count both at 31 Dec 2015",
+  "D6.cumulative": "net cash = cash + short-term investments - long-term debt incl. current portion, so purchases and maturities of short-term investments, note issues and repurchases and debt repayments move inside it; other_cash_uses = derivative cash flows (2015: 171.9), customer deposit repaid (2011: 150.0), less tax benefits from share-based payments, less the FX effect on cash. Capex includes intangible purchases. Residual: non-cash debt movements (fair-value hedge adjustments on the Eurobonds: 3.375% 2023 notes carried at 828.9 for EUR 750m principal; the premium and swap unwind on the 2013 partial repurchase of the 5.75% 2017 notes)",
+  "shares": "valuation count = 427.987m outstanding at 31 Dec 2015 + dilution of 2015 weighted diluted over basic (432.644 - 430.639 = 2.005m). Share count history: 477.1m (2006) -> 435.6m (2007, capital repayment and buybacks) -> 413.7m (2011) -> 407.2m (2012: 96.6m CCIP shares issued to Intel, TSMC and Samsung at EUR 39.91, then a EUR 3,728.3m capital repayment with a 77-for-100 share consolidation that took out 93.4m shares) -> 440.9m (2013: 36.5m shares issued for Cymer) -> 428.0m (2015, buybacks 6.27m shares in 2015)",
+  "treasury": "debt = current portion 4.2 + long-term debt 1,125.5 = 1,129.7: 3.375% EUR 750m Eurobond 2023 carried at 828.9, 5.75% Eurobond 2017 carried at 254.3, headquarters building loan (VIE) 28.1, other 18.4 (R94). Short-term investments 950.0 (available-for-sale). Finance receivables (404.6) are kept in organic capital as operating",
+  "sbc": "share-based payment expense (cash-flow add-back): 13.4 (2009), 12.1, 12.4, 18.7, 52.4 (2013, Cymer awards), 63.4, 59.1 (2015). Expensed inside operating profit and not added back",
+  "ifrs": "ASML also publishes a statutory IFRS annual report; its figures differ (for example 2007 IFRS operating income 881.9 vs US GAAP 817.0, mainly capitalised development costs under IAS 38). This case uses the US GAAP 20-F figures throughout",
+  "segments": "one reportable segment (R120). R1 uses the two revenue lines filed on the face of the income statement: system sales and service and field option sales, weighted by their FY2015 gross profit (net sales less the cost line filed for each). Service and field option sales include Cymer's light-source service business from June 2013, so the FY2012 base excludes it",
+  "cymer": "Cymer acquired 30 May 2013 for EUR 3.1bn (cash 443.7 net of cash acquired plus 36.5m shares, fair value 2,346.7): goodwill 2,058.3, intangibles 751.5 (R64). Goodwill and intangibles are excluded from organic capital",
+  "data_limits": "not obtained: the per-year amount of CCIP NRE funding recognised, the accounting policy for 'other income', the auditor's name and report, pension and lease notes, option/award counts, FY2006-08 share-based payment expense; the FY2015 20-F MD&A lies beyond the fetch cap"
+ },
+ "provenance": {
+  "shares.classes[ordinary].count": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R1 Document and Entity Information (20-F cover)",
+   "quote": "Entity Common Stock, Shares Outstanding 427,986,682",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 427.986682,
+    "asked_as": "label only (R1 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R2 Consolidated Statements of Operations, 2015",
+   "quote": "Net income € 1,387,174",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 1387.174,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R2 Consolidated Statements of Operations, 2015",
+   "quote": "Basic net income per ordinary share (in EUR per share) € 3.22",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3.22,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R4 Consolidated Balance Sheets, Dec. 31, 2015",
+   "quote": "Total shareholders' equity 8,388,831",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 8388.831,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R4 Consolidated Balance Sheets, Dec. 31, 2015",
+   "quote": "Cash and cash equivalents € 2,458,717",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 2458.717,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R4 Consolidated Balance Sheets, Dec. 31, 2015",
+   "quote": "Short-term investments 950,000",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 950.0,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R4 Consolidated Balance Sheets, Dec. 31, 2015",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (R4 re-opened); no term-deposit line",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R4 Consolidated Balance Sheets, Dec. 31, 2015",
+   "quote": "Current portion of long-term debt 4,211",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 4.211,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R4 Consolidated Balance Sheets, Dec. 31, 2015",
+   "quote": "Long-term debt 1,125,474",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 1125.474,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2015].revenue": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R2 Consolidated Statements of Operations, 2015",
+   "quote": "Net sales € 6,287,375",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 6287.375,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2015].op_profit": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R2 Consolidated Statements of Operations, 2015",
+   "quote": "Income from operations 1,565,135",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 1565.135,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2015].ni": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R2 Consolidated Statements of Operations, 2015",
+   "quote": "Net income € 1,387,174",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 1387.174,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2015].da": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R8 Consolidated Statements of Cash Flows, 2015",
+   "quote": "Depreciation and amortization 296,884",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 296.884,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2015].capex": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R8 Consolidated Statements of Cash Flows, 2015",
+   "quote": "Purchase of property, plant and equipment -371,770; Purchase of intangible assets -1,108",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 372.878,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   },
+   "quoted_values": [
+    371770,
+    1108
+   ]
+  },
+  "statements.years[FY2015].ocf": {
+   "basis": "filed",
+   "source": "20F15",
+   "page": "XBRL R8 Consolidated Statements of Cash Flows, 2015",
+   "quote": "Net cash provided by operating activities 2,025,580",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 2025.58,
+    "asked_as": "label only (20F15 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

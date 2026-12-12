@@ -1,0 +1,104 @@
+{
+  "id": "KO-2003",
+  "role": "trap",
+  "as_of": "2003-04-02",
+  "frozen_at": "2026-12-11T12:03:54+00:00",
+  "inputs_sha256": "b926a81587a1c98e198d7b846a986115a9af9910d3ff05d80a9f20e9b46e6a6e",
+  "dcf_sha256": "149fe7f11bba4c39c8949133fd2752ac3407226bb5b71d77945a7a907be66ca5",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY1993": 0.5974,
+      "FY1994": 0.687,
+      "FY1995": 0.6879,
+      "FY1996": 0.7135,
+      "FY1997": 0.97,
+      "FY1998": 0.8449,
+      "FY1999": 0.6183,
+      "FY2000": 0.5811,
+      "FY2001": 0.717,
+      "FY2002": 0.6054
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY1993-FY2002 = 61.6% (need >= 15.0%)",
+      "E7 3-year free cash flow 10,084 vs NOPAT 10,024.5 (101%, need >= 50%); latest year 3,891",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 24/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2003-04-02, on or before analysis date 2003-04-02",
+      "E6 EQ 24/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-11T12:03:54+00:00",
+    "growth": {
+      "g_driver": 0.06061222596538587,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "North America",
+          "weight": 0.2416,
+          "cagr": 0.0502,
+          "cagr_used": 0.0502
+        },
+        {
+          "name": "Africa",
+          "weight": 0.0362,
+          "cagr": 0.047,
+          "cagr_used": 0.047
+        },
+        {
+          "name": "Europe, Eurasia & Middle East",
+          "weight": 0.2607,
+          "cagr": 0.1573,
+          "cagr_used": 0.1573
+        },
+        {
+          "name": "Latin America",
+          "weight": 0.1671,
+          "cagr": 0.0159,
+          "cagr_used": 0.0159
+        },
+        {
+          "name": "Asia",
+          "weight": 0.2944,
+          "cagr": 0.0106,
+          "cagr_used": 0.0106
+        }
+      ],
+      "years": 2,
+      "op_cagr5": 0.0176,
+      "g1": 0.0606,
+      "window": "FY2000-FY2002 (2-year: segment table in AR02 covers three years)",
+      "sources": "AR02 operating segments",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 15.71,
+    "mos_pct": -157.1,
+    "implied_return_pct": 6.49,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 14.87,
+    "mos_pct": -171.6,
+    "implied_return_pct": 5.81,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 24/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2003-04-02, on or before analysis date 2003-04-02",
+      "E6 EQ 24/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+    ]
+  }
+}

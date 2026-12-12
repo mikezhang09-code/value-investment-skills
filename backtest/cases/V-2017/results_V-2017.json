@@ -1,0 +1,97 @@
+{
+  "id": "V-2017",
+  "role": "winner",
+  "as_of": "2017-11-24",
+  "frozen_at": "2026-12-10T14:45:11+00:00",
+  "inputs_sha256": "8301c7874599c56b4756bfd9d9440875b710435eef66a2b4c297830ee1ce0c50",
+  "dcf_sha256": "43f2cee90de06c50903232a5058865395954459e49216c8904c8ed538cf63d6e",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": true,
+    "cap_years": 10,
+    "roic_streak_years": 5,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2008": 0.0655,
+      "FY2009": 0.2073,
+      "FY2010": 0.254,
+      "FY2011": 0.297,
+      "FY2012": 0.1224,
+      "FY2013": 0.419,
+      "FY2014": 0.4387,
+      "FY2015": 0.5156,
+      "FY2016": 0.1975,
+      "FY2017": 0.2948
+    },
+    "passed": [
+      "E1 moat 26/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2017-11-24, on or before analysis date 2017-11-24",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 8 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2008-FY2017 = 48.8% (need >= 15.0%)",
+      "E6 EQ 33/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 19,722 vs NOPAT 19,764.4 (100%, need >= 50%); latest year 8,501",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-10T14:45:11+00:00",
+    "growth": {
+      "g_driver": 0.13062283444585554,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Visa (single reportable segment), net operating revenues",
+          "weight": 1.0,
+          "cagr": 0.1306,
+          "cagr_used": 0.1306
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.4152,
+      "g1": 0.1306,
+      "window": "FY2014-FY2017 (3-year)",
+      "sources": "10-K FY2017 XBRL R4 (FY2017 net operating revenues); 10-K FY2015 XBRL R4 (FY2014)",
+      "excluded": "none: Visa reports one segment, so R1's driver growth is total net revenue growth (FY2016-17 include Visa Europe, acquired June 2016)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 51.74,
+    "mos_pct": -114.2,
+    "implied_return_pct": 7.03,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 55.72,
+    "mos_pct": -98.9,
+    "implied_return_pct": 7.5,
+    "signal": false
+  },
+  "track": {
+    "eligible": true,
+    "cap_years": 10,
+    "fair_value": 55.72,
+    "mos_pct": -98.9,
+    "implied_return_pct": 7.5,
+    "signal": false,
+    "signal_kind": null,
+    "step_table": [
+      {
+        "step": "current method (10 years, lower-of)",
+        "fair_value": 55.72
+      },
+      {
+        "step": "+ C1 advantage period 10 years (lower-of kept)",
+        "fair_value": 55.72,
+        "change": 0.0
+      },
+      {
+        "step": "+ C2 probability-weighted fair value",
+        "fair_value": 55.72,
+        "change": 0.0
+      }
+    ]
+  }
+}

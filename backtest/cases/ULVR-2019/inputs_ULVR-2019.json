@@ -1,0 +1,747 @@
+{
+ "meta": {
+  "ticker": "ULVR",
+  "listing": "LSE",
+  "analysis_date": "2019-03-18",
+  "fiscal_year_end": "12-31",
+  "currency": "EUR",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2019-03-18",
+  "blind_scoring": true,
+  "moat_score": 21,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 26,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "R18",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Unilever 2018 full year results (Form 6-K, Exhibit 99), with 2017 comparatives; segment, non-underlying items, cash flow, balance sheet, net debt",
+   "url": "https://sec.gov/Archives/edgar/data/217410/000165495419000903/a6064o.htm",
+   "period": "R18",
+   "published": "2019-01-31",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "AR18",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Unilever Annual Report and Accounts 2018 / Form 20-F 2018 (strategic report and KPI pages read; financial notes not reachable by the fetch tool)",
+   "url": "https://www.sec.gov/Archives/edgar/data/217410/000119312519070426/d641532d20f.htm",
+   "period": "AR18",
+   "published": "2019-03-11",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Unilever 2017 full year results (Form 6-K), with 2016 comparatives",
+   "url": "https://sec.gov/Archives/edgar/data/217410/000165495418000934/a5620d.htm",
+   "period": "R17",
+   "published": "2018-02-01",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R16",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Unilever 2016 full year results (Form 6-K), with 2015 comparatives",
+   "url": "https://www.sec.gov/Archives/edgar/data/217410/000165495417000504/a1484v.htm",
+   "period": "R16",
+   "published": "2017-01-26",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R14",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Unilever 2014 full year results (Form 6-K), with 2013 comparatives",
+   "url": "https://www.sec.gov/Archives/edgar/data/217410/000119163815000067/ulvr201501206k.htm",
+   "period": "R14",
+   "published": "2015-01-20",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Unilever 2013 full year results (Form 6-K), with 2012 restated (IAS 19R)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000217410/000119163814000077/ulvr201401216k.htm",
+   "period": "R13",
+   "published": "2014-01-21",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Unilever 2012 full year results (Form 6-K), with 2011 comparatives",
+   "url": "https://www.sec.gov/Archives/edgar/data/217410/000119163813000083/ulvr201301236k.htm",
+   "period": "R12",
+   "published": "2013-01-23",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "R10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Unilever 2010 full year results (Form 6-K), with 2009 comparatives",
+   "url": "https://www.sec.gov/Archives/edgar/data/217410/000095012311009030/u10475e6vk.htm",
+   "period": "R10",
+   "published": "2011-02-03",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "CH18",
+   "tier": "issuer_release",
+   "annual": true,
+   "doc": "Unilever Charts 2018 (issuer fact book accompanying the Annual Report and Accounts 2018; publication date not printed, taken as the ARA date 11 Mar 2019)",
+   "url": "https://unilever.com/files/origin/74537d17723ff8e5055ddf049b17311098557a41.pdf/Unilever-charts-2018.pdf",
+   "period": "CH18",
+   "published": "2019-03-11",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "combined",
+    "count": 2614.2,
+    "source": "R18 / AR18, 31 Dec 2018: shares outstanding net of treasury, PLC and NV combined (Unilever PLC ordinary 3 1/9p shares and Unilever N.V. ordinary EUR 0.16 shares, one combined share unit each; 20-F cover page: 1,187,191,284 PLC ordinary shares outstanding)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 2614.2,
+  "period_end_date": "2018-12-31",
+  "dilutive": 11.4,
+  "valuation_count": 2625.6,
+  "weighted_avg_basic": 2683.4,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 9389,
+  "eps_basic": 3.5,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 11572,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "EUR",
+  "published_market_caps": [
+   {
+    "source": "Unilever Charts 2018: 'COMBINED MARKET CAPITALISATION AT 31 DECEMBER' EUR 121,850m",
+    "value": 121850,
+    "currency": "EUR",
+    "struck_at_price": 41.09,
+    "struck_on": "2018-12-31",
+    "basis_note": "issuer-published combined PLC + NV value at 31 Dec 2018 (PLC 41.09 GBP in London, NV 47.42 EUR in Amsterdam). The check converts it at the 15 Mar 2019 rate and strikes it at the PLC price only, so a few per cent of gap is the GBP move from 31 Dec (0.8945 per EUR) to 15 Mar (0.85415) and the NV premium to PLC, not the share count"
+   }
+  ]
+ },
+ "price": {
+  "value": 42.54,
+  "currency": "GBP",
+  "date": "2019-03-15",
+  "basis": "ordinary",
+  "p1_timestamp": "Friday 15 Mar 2019 LSE close of ULVR (last close before the Monday 2019-03-18 as-of; 2018 ARA/20-F published 2019-03-11). Supplied by Mike: 4,254p actual traded price. Vendor series (Yahoo) restate all pre-2025 prices by about x1.06933 for the Dec 2025 Magnum ice cream demerger (1 TMICC per 5 ULVR) and the 8-for-9 share consolidation, so the raw vendor close 4,548.93p is not used. Cross-checks: 31 Dec 2018 close 4,109p (Motley Fool review; vendor 4,393.86 / 1.06933 = 4,109.0); AR18 states the PLC share price fell 0.42% in 2018",
+  "sources": [
+   {
+    "name": "LSE close 15 Mar 2019, unrestated (via Mike)",
+    "value": 42.54,
+    "date": "2019-03-15"
+   },
+   {
+    "name": "Yahoo ULVR.L close 4,548.9341p divided by the 1.06933 demerger/consolidation factor (via Mike)",
+    "value": 42.54,
+    "date": "2019-03-15"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2018-12-31",
+  "cash": 3230,
+  "short_term_investments": 874,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   3235,
+   21650
+  ],
+  "subsequent_cash_events": []
+ },
+ "fx": [
+  {
+   "from": "GBP",
+   "to": "EUR",
+   "rate": 1.170755,
+   "date": "2019-03-15",
+   "basis": "fixing",
+   "source": "ECB euro reference rate 15 Mar 2019: EUR 1 = GBP 0.85415 (Banca d'Italia reference-rate page); inverted"
+  }
+ ],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "R10",
+    "revenue": 39823,
+    "op_profit": 4991,
+    "non_operating": 0,
+    "tax": 1257,
+    "ni": 3370,
+    "ocf": 5774,
+    "capex": 1258,
+    "da": 1032,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 4751,
+    "bs_source": "R10",
+    "op_profit_ifrs": 5020
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "R10",
+    "revenue": 44262,
+    "op_profit": 6031,
+    "non_operating": 0,
+    "tax": 1534,
+    "ni": 4244,
+    "ocf": 5490,
+    "capex": 1701,
+    "da": 993,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 5433,
+    "bs_source": "R10",
+    "op_profit_ifrs": 6339
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "R12",
+    "revenue": 46467,
+    "op_profit": 6289,
+    "non_operating": 0,
+    "tax": 1622,
+    "ni": 4252,
+    "ocf": 5452,
+    "capex": 1974,
+    "da": 1029,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 6192,
+    "bs_source": "R12",
+    "op_profit_ifrs": 6433
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "R13",
+    "revenue": 51324,
+    "op_profit": 7050,
+    "non_operating": 0,
+    "tax": 1697,
+    "ni": 4368,
+    "ocf": 6836,
+    "capex": 2143,
+    "da": 1199,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 5520,
+    "bs_source": "R12",
+    "op_profit_ifrs": 6977
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "R14",
+    "revenue": 49797,
+    "op_profit": 7016,
+    "non_operating": 0,
+    "tax": 1851,
+    "ni": 4842,
+    "ocf": 6294,
+    "capex": 2027,
+    "da": 1151,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 5123,
+    "bs_source": "R13",
+    "op_profit_ifrs": 7517
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "R14",
+    "revenue": 48436,
+    "op_profit": 7020,
+    "non_operating": 0,
+    "tax": 2131,
+    "ni": 5171,
+    "ocf": 5543,
+    "capex": 2045,
+    "da": 1432,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 5982,
+    "bs_source": "R14",
+    "op_profit_ifrs": 7980,
+    "net_cash_end": -9900,
+    "cash_begin": 2044,
+    "icf": -341,
+    "cff": -5190,
+    "fx_effect": -146,
+    "cash_end": 1910,
+    "dividends": 3189,
+    "buybacks": 0,
+    "issuance": 0,
+    "acquisitions": -1428,
+    "other_cash_uses": 1182,
+    "other_cash_uses_parts": {
+     "interest_received_negative": -123,
+     "other_investing_negative": -153,
+     "interest_and_preference_dividends_paid": 521,
+     "treasury_and_other_equity_movements": 467,
+     "other_financing": 324,
+     "preference_share_buyback": 0,
+     "fx_negative": 146
+    }
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "R16",
+    "revenue": 53272,
+    "op_profit": 7865,
+    "non_operating": 0,
+    "tax": 1961,
+    "ni": 4909,
+    "ocf": 7330,
+    "capex": 2074,
+    "da": 1370,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 5282,
+    "bs_source": "R16",
+    "op_profit_ifrs": 7515,
+    "net_cash_end": -11505,
+    "cash_begin": 1910,
+    "icf": -3539,
+    "cff": -3032,
+    "fx_effect": -541,
+    "cash_end": 2128,
+    "dividends": 3331,
+    "buybacks": 0,
+    "issuance": 0,
+    "acquisitions": 1698,
+    "other_cash_uses": 1536,
+    "other_cash_uses_parts": {
+     "interest_received_negative": -119,
+     "other_investing_negative": -114,
+     "interest_and_preference_dividends_paid": 579,
+     "treasury_and_other_equity_movements": 276,
+     "other_financing": 373,
+     "preference_share_buyback": 0,
+     "fx_negative": 541
+    }
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "R17",
+    "revenue": 52713,
+    "op_profit": 8046,
+    "non_operating": 0,
+    "tax": 1922,
+    "ni": 5184,
+    "ocf": 7047,
+    "capex": 1878,
+    "da": 1464,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 6338,
+    "bs_source": "R16",
+    "op_profit_ifrs": 7801,
+    "net_cash_end": -12614,
+    "cash_begin": 2128,
+    "icf": -3188,
+    "cff": -3073,
+    "fx_effect": 284,
+    "cash_end": 3198,
+    "dividends": 3609,
+    "buybacks": 0,
+    "issuance": 0,
+    "acquisitions": 1701,
+    "other_cash_uses": 560,
+    "other_cash_uses_parts": {
+     "interest_received_negative": -105,
+     "other_investing_negative": -286,
+     "interest_and_preference_dividends_paid": 472,
+     "treasury_and_other_equity_movements": 257,
+     "other_financing": 506,
+     "preference_share_buyback": 0,
+     "fx_negative": -284
+    },
+    "equity_begin": 15439,
+    "equity_end": 16354,
+    "oci_and_other": -660,
+    "equity_note": "back-solved: currency translation and other OCI, pension remeasurements, share-based payments, treasury-share purchases for employee plans, dividends declared vs paid timing"
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-12-31",
+    "basis": "filed",
+    "source": "R18",
+    "revenue": 53715,
+    "op_profit": 8762,
+    "non_operating": 0,
+    "tax": 1667,
+    "ni": 6053,
+    "ocf": 7292,
+    "capex": 1621,
+    "da": 1538,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 5081,
+    "bs_source": "R18",
+    "op_profit_ifrs": 8857,
+    "net_cash_end": -20343,
+    "cash_begin": 3198,
+    "icf": -5879,
+    "cff": -1433,
+    "fx_effect": -9,
+    "cash_end": 3169,
+    "dividends": 3916,
+    "buybacks": 5014,
+    "issuance": 0,
+    "acquisitions": 4335,
+    "other_cash_uses": 1363,
+    "other_cash_uses_parts": {
+     "interest_received_negative": -154,
+     "other_investing_negative": 77,
+     "interest_and_preference_dividends_paid": 470,
+     "treasury_and_other_equity_movements": 204,
+     "other_financing": 309,
+     "preference_share_buyback": 448,
+     "fx_negative": 9
+    },
+    "equity_begin": 16354,
+    "equity_end": 13629,
+    "oci_and_other": 152,
+    "equity_note": "back-solved: currency translation and other OCI, pension remeasurements, share-based payments, treasury-share purchases for employee plans, dividends declared vs paid timing"
+   },
+   {
+    "fy": "FY2018",
+    "period_end": "2018-12-31",
+    "basis": "filed",
+    "source": "R18",
+    "revenue": 50982,
+    "op_profit": 8445,
+    "non_operating": 0,
+    "tax": 2575,
+    "ni": 9389,
+    "ocf": 6753,
+    "capex": 1424,
+    "da": 1539,
+    "op_profit_basis": "operating profit after restructuring, before disposal gains, acquisition and disposal costs, impairments and one-offs (core 2011-15; underlying less restructuring otherwise)",
+    "invested_capital_organic": 5231,
+    "bs_source": "R18",
+    "op_profit_ifrs": 12535,
+    "net_cash_end": -20781,
+    "cash_begin": 3169,
+    "icf": 4644,
+    "cff": -11548,
+    "fx_effect": 72,
+    "cash_end": 3090,
+    "dividends": 4066,
+    "buybacks": 6020,
+    "issuance": 0,
+    "acquisitions": -5757,
+    "other_cash_uses": 1044,
+    "other_cash_uses_parts": {
+     "interest_received_negative": -110,
+     "other_investing_negative": -201,
+     "interest_and_preference_dividends_paid": 477,
+     "treasury_and_other_equity_movements": 257,
+     "other_financing": 693,
+     "preference_share_buyback": 0,
+     "fx_negative": -72
+    },
+    "equity_begin": 13629,
+    "equity_end": 11572,
+    "oci_and_other": -1360,
+    "equity_note": "back-solved: currency translation and other OCI, pension remeasurements, share-based payments, treasury-share purchases for employee plans, dividends declared vs paid timing, and the +393 Argentina hyperinflation restatement of opening 2018 equity"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2016": {
+    "op_profit": 8046,
+    "non_operating": 0,
+    "da": 1464,
+    "wc_adjustment": 0,
+    "tax_rate": 0.259,
+    "maintenance_capex": 1878
+   },
+   "FY2017": {
+    "op_profit": 8762,
+    "non_operating": 0,
+    "da": 1538,
+    "wc_adjustment": 0,
+    "tax_rate": 0.259,
+    "maintenance_capex": 1538
+   },
+   "FY2018": {
+    "op_profit": 8445,
+    "non_operating": 0,
+    "da": 1539,
+    "wc_adjustment": 0,
+    "tax_rate": 0.259,
+    "maintenance_capex": 1424
+   }
+  },
+  "adjustments": [
+   {
+    "label": "Acquisition and disposal costs, impairments and other one-offs (3-yr average margin, after tax)",
+    "amount": -151.4,
+    "reason": "op_profit already deducts restructuring (recurring every year, 578 / 638 / 914); the remaining non-underlying items other than disposal gains (150 / 239 / 241 in 2016-18) also recur, so their 3-year average share of turnover is deducted"
+   }
+  ],
+  "value": 5815.5802,
+  "maintenance_capex_basis": "Greenwald (net capital expenditure less PP&E / turnover x turnover growth), floored at depreciation and amortisation, capped at capex; net capex because the releases print only purchases net of disposals",
+  "tax_rate_basis": "3-year average underlying effective tax rate 26.1% / 26.0% / 25.7% = 25.9% (R17, R18)"
+ },
+ "notes": {
+  "D7.tax": "tax_rate is the underlying effective rate (25.9% average 2016-18). Reported tax / pretax differs because of the 2018 Spreads disposal gain (largely low-taxed), the 2017 US tax reform credit of 578 and tax on non-underlying items",
+  "D3.weighted": "weighted 2018 basic shares 2,683.4m vs 2,614.2m outstanding at year end: the EUR 6bn 2018 buyback (and EUR 5bn in 2017) reduced the count through the year",
+  "D5.dates": "treasury and shares both at 31 Dec 2018",
+  "D6.cumulative": "FY2014-18 free cash flow vs dividends, buybacks, acquisitions net of disposals, other cash uses and the change in net debt: remaining gap is non-cash net-debt movements (finance leases, FX translation of foreign-currency debt, fair-value changes) which the release's net-debt reconciliation shows but which do not pass through cash",
+  "D7.vs_fcf": "owner earnings use maintenance capex at or below net capex and a normalised one-off deduction; 2018 cash flow carried higher tax paid on the Spreads disposal and a working-capital outflow",
+  "op": "op = operating profit after restructuring and before disposal gains, acquisition and disposal costs, impairments and one-off items. 2011-2015 = the reported 'core operating profit'; 2009-2010 and 2016-2018 = reported 'underlying' operating profit (which excludes restructuring) less restructuring costs. op_ifrs is the IFRS operating profit line (2018 includes the 4,331 gain on selling the Spreads business; 2014 and 2013 include disposal gains).",
+  "ic": "organic invested capital = PP&E + inventories + trade and other current receivables - trade payables and other current liabilities - current tax liabilities. Cash, other current financial assets, goodwill, intangibles, JVs/associates, financial assets, pensions, provisions and assets held for sale excluded. Negative working capital (payables exceed inventories plus receivables) keeps organic capital small.",
+  "D8.basis": "each balance sheet from the release that first prints it at year end (2012 from R12, before the IAS 19R restatement: R13 restated 2012 shareholders' equity to 15,392). 2009-2011 income lines are pre-IAS 19R / IFRS 11.",
+  "structure": "Dual-listed: Unilever PLC (LSE, ULVR) and Unilever N.V. (Amsterdam) operate as one group with one set of consolidated accounts; per-share figures are per 'combined share unit' (one PLC share = one NV share economically). The PLC share is valued on group per-share figures. Reporting currency EUR.",
+  "capex": "capex = net capital expenditure (purchases less disposals of PP&E and intangibles, mainly software), the only capex line the releases print",
+  "da": "da = depreciation, amortisation and impairment as printed, except 2018 where the 208 impairment is removed; 2016 and 2017 impairment is not split out (non-underlying 'impairment and other one-off items' were 18 and 80)",
+  "spreads": "The Spreads business (margarine) was sold to KKR; the disposal completed in 2018 with a gain of 4,331 (R18). It is in 2018 turnover until the sale and in all earlier years.",
+  "segments": "2018 report has three divisions: Beauty & Personal Care, Foods & Refreshment, Home Care. Earlier reports had four categories: Personal Care, Foods, Refreshment, Home Care. R18 restated 2017 divisions equal the R17 categories exactly (BPC = Personal Care 20,697 / op 4,103; F&R = Foods + Refreshment 12,512 + 9,932 = 22,444 / 2,275 + 1,341 = 3,616; Home Care 10,574 / 1,138).",
+  "gaps": "not obtained from the sources reachable here: JV and associate carrying value (share of JV/associate profit 185 in 2018), the 2016-17 impairment split in D&A, gross capex, and the PLC/NV share split; the 2018 ARA notes are beyond what the fetch tool returns",
+  "price_restatement": "see price.p1_timestamp: the outcome must apply the same Dec 2025 demerger and consolidation adjustments",
+  "D3.mcap": "Published cap is EUR 121,850m at 31 Dec 2018. At the year-end rate (EUR 1 = about GBP 0.895) it is GBP 109.0bn vs 2,614.2m x 41.09 = GBP 107.4bn (-1.4%, the NV line trading at 47.42 EUR vs PLC 45.94 EUR equivalent); the remaining gap is converting at the 15 Mar 2019 rate"
+ },
+ "provenance": {
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Consolidated income statement",
+   "quote": "Net profit attributable to shareholders' equity 9,389",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9389,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Consolidated income statement",
+   "quote": "Basic earnings per share (EUR) 3.50",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3.5,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.weighted_avg_basic": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Earnings per share note",
+   "quote": "Average number of combined share units (millions) basic 2,683.4",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2683.4,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Consolidated balance sheet",
+   "quote": "Shareholders' equity 11,572",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11572,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Consolidated balance sheet",
+   "quote": "Cash and cash equivalents 3,230",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3230,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Consolidated balance sheet",
+   "quote": "Other financial assets (current) 874",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 874,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Consolidated balance sheet",
+   "quote": "Financial liabilities (current) 3,235",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3235,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Consolidated balance sheet",
+   "quote": "Financial liabilities (non-current) 21,650",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 21650,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2018].revenue": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Income statement / cash flow statement",
+   "quote": "Turnover 50,982",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 50982,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2018].op_profit": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Income statement / cash flow statement",
+   "quote": "Underlying operating profit 9,359; restructuring (914)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8445,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   },
+   "quoted_values": [
+    9359,
+    -914
+   ]
+  },
+  "statements.years[FY2018].ni": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Income statement / cash flow statement",
+   "quote": "Net profit attributable 9,389",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9389,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2018].da": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Income statement / cash flow statement",
+   "quote": "Depreciation, amortisation and impairment 1,747; of which impairment 208",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1539,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   },
+   "quoted_values": [
+    1747,
+    -208
+   ]
+  },
+  "statements.years[FY2018].capex": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Income statement / cash flow statement",
+   "quote": "Net capital expenditure (1,424)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1424,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2018].ocf": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Income statement / cash flow statement",
+   "quote": "Net cash flow from operating activities 6,753",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6753,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.classes[combined].count": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Share numbers / net debt and shares note",
+   "quote": "shares outstanding net of treasury at 31 December 2018, combined PLC and NV: 2,614.2 million",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2614.2,
+    "asked_as": "read in the first pass from the release table; not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "R18",
+   "page": "Consolidated balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "read in the first pass; not re-read",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

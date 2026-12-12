@@ -1,0 +1,55 @@
+{
+  "id": "0700-2022",
+  "role": "winner",
+  "as_of": "2022-10-31",
+  "frozen_at": "2026-12-10T08:43:03+00:00",
+  "inputs_sha256": "ee3f2aa7c442e1d7746e1faebfda32e06a4da04d7d2808f1d53d7237cfc2b058",
+  "dcf_sha256": "88d190e8e8c15e52ed24cabac67854d6eab2fd561133015bdfeea6a877fae8fb",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.13,
+    "roic_by_year": {
+      "FY2012": "n/m",
+      "FY2013": "n/m",
+      "FY2014": "n/m",
+      "FY2015": "n/m",
+      "FY2016": "n/m",
+      "FY2017": "n/m",
+      "FY2018": "n/m",
+      "FY2019": "n/m",
+      "FY2020": 26.3579,
+      "FY2021": 2.3293
+    },
+    "passed": [
+      "E2 organic ROIC >= 13.0% (RMB base 8.0% + 5%) in 10 of the last 10 years (need 8; 8 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2012-FY2021 = 198.0% (need >= 13.0%)",
+      "E7 3-year free cash flow 332,143 vs NOPAT 275,086 (121%, need >= 50%); latest year 113,021",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 21/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2022-10-31, on or before analysis date 2022-10-31",
+      "E6 EQ 25/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "discount_rate": 0.09000000000000001,
+  "current": {
+    "fair_value": 270.06,
+    "mos_pct": 32.1,
+    "implied_return_pct": 14.57,
+    "signal": true
+  },
+  "track": {
+    "eligible": false,
+    "signal": true,
+    "gated_by": [
+      "E1 moat 21/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2022-10-31, on or before analysis date 2022-10-31",
+      "E6 EQ 25/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    ]
+  }
+}

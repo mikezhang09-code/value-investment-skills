@@ -1,0 +1,138 @@
+{
+ "ticker": "CSCO",
+ "validation": "validation_CSCO-2003.json",
+ "owner_earnings": 2093.5317,
+ "treasury": {
+  "cash": 3925,
+  "short_term_investments": 16727,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   0
+  ],
+  "issuer_liquidity": 20652
+ },
+ "diluted_shares": 7097,
+ "price": 21.29,
+ "currency": "USD",
+ "discount_rate": 0.12,
+ "discount_rate_reason": "USD base 10%; Step 3b: variability +2.0 (operating loss in FY2001; window FY1994-2003), moat narrow +0.5, leverage 0 (net cash), cyclical +1.0; total capped at +2.0",
+ "terminal_growth_cap": 0.0445,
+ "terminal_growth_cap_reason": "min(r - 7 points = 5.0%, US 10-year 4.45%, August 2003 average, Fed H.15) - the 10-year binds; above the USD table cap of 3.0% (warning, as the JNJ-2004 and MCD-1999 rule)",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": true,
+  "moat": "narrow",
+  "net_debt_ebitda": -3.19,
+  "cyclical": true,
+  "window": "FY1994-FY2003"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.14,
+  "basis": "organic invested capital is negative from FY1999 (returns not meaningful); FY1996-98 organic ROIC above 100%; house cap 60%. Terminal r + 2 for a narrow moat"
+ },
+ "bridge": [],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0436,
+   "g2": 0.0262,
+   "tg": 0.0345,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0936,
+   "g2": 0.0562,
+   "tg": 0.0445,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1236,
+   "g2": 0.0742,
+   "tg": 0.0445,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0345,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0445,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.03,
+   "g2": 0.018,
+   "tg": 0.0445,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": -0.07886764817668554,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Americas",
+    "weight": 0.5513,
+    "cagr": -0.0646,
+    "cagr_used": -0.0646
+   },
+   {
+    "name": "EMEA",
+    "weight": 0.279,
+    "cagr": -0.0968,
+    "cagr_used": -0.0968
+   },
+   {
+    "name": "Asia Pacific",
+    "weight": 0.1004,
+    "cagr": -0.1067,
+    "cagr_used": -0.1
+   },
+   {
+    "name": "Japan",
+    "weight": 0.0693,
+    "cagr": -0.0894,
+    "cagr_used": -0.0894
+   }
+  ],
+  "years": 2,
+  "op_cagr5": 0.1872,
+  "g1": 0.0,
+  "window": "FY2001-FY2003 (2-year; the FY2001 10-K reports theaters on a different basis)",
+  "sources": "AR03 theater note (net sales and standard margin)",
+  "excluded": "none (theater standard margin before unallocated expenses)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY1998-03 18.72% -> g1 = half = 9.36%; R1: theater driver growth -7.89% (negative) -> g1 0.00%"
+}

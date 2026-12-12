@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2013-10-23",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Gross margin on net sales held in a 10.52-10.83% band over FY2004-13 (10.72% FY2004, 10.81% FY2009, 10.62% FY2013) - far inside the anchor-3 +/-3 pt test, through FY2009 (comps -4%) and gasoline/FX swings. Merchandise pricing is deliberately not pushed ('not to focus in the short term on maximizing prices', MD&A FY2013), so price power shows in the membership fee: $45 -> $50 (2006) -> about $55 (Nov 2011/Jan 2012), Executive $100 -> about $110, i.e. roughly 2.9% a year vs US inflation of about 2-2.5%, absorbed with renewal rising (86% FY2005 -> about 90% US/Canada FY2013) and paid members up 22.5m (FY2006) -> 39.0m (FY2013); fee revenue 961 -> 2,286 (FY2004-13). Two fee rises in ten years, not price above inflation in most years -> between anchors 3 and 5 -> 4."
+  },
+  "customer_retention": {
+   "score": 3,
+   "basis": "files",
+   "files_only_score": 3,
+   "evidence": "Paid-membership renewal 86% (FY2005), 87% (FY2007, FY2008), 89% US/Canada and about 86% worldwide (FY2011), about 90% US/Canada and about 86% worldwide (FY2013); US and Canada are 88% of FY2013 revenue (75,493 + 17,179 of 105,156). Executive members 38% of eligible cardholders (FY2011-13), whose 2% reward (up to about $750) adds some stickiness, but there is no contractual or data switching cost. Renewal sits at the top of the anchor-3 80-90% band, below the 95% needed for 5 -> 3 (upper edge; the rising trend is credited under moat_trend)."
+  },
+  "market_share_stability": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "No market-share figures in the files (data gap -> files-only 2). Files: total revenue 48,110 -> 105,156 (FY2004-13, 9.1% CAGR), comparable sales +6-10% in 9 of 10 years (-4% FY2009, gasoline and FX), warehouses 417 -> 634; 10-K names Sam's Club and BJ's among 800+ club locations in the US and Canada. General knowledge (company reports to 2013): in the US warehouse-club channel Costco's US sales (about $38-40bn in FY2004 vs Sam's Club about $37bn and BJ's about $7bn) grew to about $75bn by FY2013 vs Sam's about $56-57bn and BJ's about $12bn, i.e. roughly 46% -> 52% of the channel; and comps well above US retail sales growth imply gains in broader retail too, though Costco is only a few percent of total US retail. Holds above 40% of a defined market and gained -> 5 (channel definition and shares are approximate)."
+  },
+  "returns_on_capital": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Organic invested capital (net PP&E + receivables + inventory + other current assets - non-debt current liabilities) 5,560 (FY2004) -> 10,340 (FY2013); NOPAT at each year's effective tax rate on operating income gives ROIC 15.7% (FY2004), 14.5% (FY2007), 13.6% (FY2009 low), 16.2% (FY2010), 16.8% (FY2011), 18.8% (FY2012), 19.9% (FY2013); 10-year average about 16.5%. Goodwill is immaterial, so including acquired capital changes little; most warehouses are owned (PP&E 13,881), so excluding operating leases flatters little. Against an assumed ~8-9% USD cost of equity (10-year Treasury 2.66% week to 18 Oct 2013, H15, plus an equity premium), the spread is about 5-11 pts, above 10 only in FY2012-13. No peer ROIC in the files to test the peer-median condition -> 4."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: $105bn revenue through 634 warehouses with about 3,700 SKUs each, operating 'profitably at significantly lower gross margins than traditional wholesalers' (gross margin about 10.6% of net sales); membership fees 2,286 equal 75% of operating income 3,053, so merchandise is sold near cost - a scale-purchasing and low-cost position that deters entry, but the files carry no entrant history -> files-only 3. General knowledge: the US club format consolidated to three players by the mid-1990s (Price/Costco merger 1993, Pace absorbed by Sam's, Kmart exit) and no new warehouse-club entrant has won meaningful share since, despite Costco's mid-to-high-teens ROIC; Costco itself entered Mexico, UK, Japan, Korea, Taiwan and Australia. Against that, the barrier is scale and cost (not network, regulation or switching cost), and Amazon (named as a competitor in the 10-K) with its paid Prime membership is a credible new rival in general merchandise -> 4, not 5."
+  },
+  "moat_trend": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Operating margin 2.49% (FY2009) -> 2.66% -> 2.74% -> 2.78% -> 2.90% (FY2013), rising four years running; ROIC 13.6% -> 19.9% over the same years; renewal rate 86-87% (FY2005-08) -> 89% (FY2011) -> about 90% US/Canada (FY2013); paid members 30.6m -> 39.0m and Executive penetration 38% (FY2011-13); warehouses 527 -> 634. The non-cyclical causes are the 2011-12 fee rise, Executive mix and rising renewal. But part of the margin rise is recovery from the FY2009 trough, and the FY2013 margin is only back to the FY2004 level (2.88%); gross margin is flat. Rising for 3+ years with a partly non-cyclical cause -> between 3 and 5 -> 4."
+  },
+  "total": 24,
+  "files_only_total": 20,
+  "class": "wide (24-30)",
+  "files_only_class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "FY2013 NI 2,039 includes a 62 non-recurring tax benefit (ESOP dividend deduction; tax rate 32.4% vs 35-36% in FY2010-12): normalized NI about 1,977, a gap of about 3% (<10% band: reported is a reliable proxy). No adjusted or non-GAAP earnings measure in the FY2013 10-K. FY2012 was a 53-week year (about 2% extra). Earlier one-offs were disclosed and bridged by management: FY2005 tax settlements and benefits (net income ex-items 998.3 vs reported 1,063, about 6%), FY2007 unusual items 188.8 pretax / 119.5 after tax (about 10% of NI) including corrections of a sales-returns reserve and the deferred-membership method plus employee tax costs from the stock-option grant review; FY2008 LIFO 32.3 and litigation 15.9 left in. Current year clean; a 2005-07 history of corrections and reserve true-ups -> 4."
+  },
+  "class2": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Period-end shares about 462.6m (FY2004) -> 436.8m (FY2013), -5.6%; weighted diluted 457.6m (FY2007) -> 440.5m (FY2013). Per-share growth exceeds aggregate: revenue 9.1% CAGR aggregate vs about 9.8% per share, NI 882 -> 2,039 (9.8%) vs about 10.4% per share; diluted EPS 4.63 (FY2013). Buybacks 1.44bn (FY2006), 1.98bn at $54.39 (FY2007), 641 at $71.74 (FY2011), 617 at $84.75 (FY2012), 34 (FY2013); FY2011-13 repurchases roughly offset RSU vesting (period-end 434.3m -> 436.8m). Diluted/basic gap 1.1% (FY2013); RSUs outstanding 10.08m (2.3%), residual zero-coupon converts at $22.71. FY2013 $7.00 special dividend (3,049) funded mostly with $3.5bn of new notes: long-term debt 1,381 -> 4,998, net cash 3,472 -> 1,126 - visible, still net cash. Price paid vs intrinsic value not testable from files -> 4."
+  },
+  "class3": {
+   "score": 5,
+   "unverified": false,
+   "evidence": "No investment portfolio beyond treasury: short-term investments 1,480 in government and agency securities (FY2013), 'interest income and other, net' 97 (3% of pretax 3,051), all below operating income. JV equity earnings (Costco Mexico) sat below operating income before its FY2011 consolidation; no strategic stakes, no fair-value gains in operating profit -> 5."
+  },
+  "class4": {
+   "score": 5,
+   "unverified": false,
+   "evidence": "OCF/NI 2.38 (FY2004), 1.68 (FY2005), 1.72 (FY2008), 1.93, 2.13, 2.19, 1.79, 1.69 (FY2009-13); five-year average 1.95. Receivables about 4 days of revenue (2.5 FY2004 -> 4.2 FY2013, +1.7 days in ten years); inventory 29-32 days of merchandise cost throughout; accounts payable/inventory 0.99 -> 1.00, so suppliers fund inventory consistently rather than through a recent stretch. Retail membership base of 71.2m cardholders, no customer concentration. Membership fees are prepaid and deferred (1,167). All indicators in the healthy column -> 5."
+  },
+  "class5": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "SBC 166 (FY2008) -> 285 (FY2013), 0.23-0.27% of revenue (normal band) but about 14% of FY2013 NI; expensed in SG&A with no non-GAAP add-back. Mainly RSUs (4.19m granted FY2013 at $90.99 fair value; 10.08m outstanding, plus 0.73m added for the special dividend); buybacks in FY2011-13 largely absorbed vesting rather than shrinking the count. FY2006-07 special-committee review of historical option-grant practices led to a repricing charge (about $70 pretax expected) and employee tax costs (47.3) -> honest current treatment with a past grant-practice issue -> 4."
+  },
+  "class6": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "Related-party transactions not recorded in the evidence file (proxy not read); missing evidence scores 3 per rule. Widely held US company with no controlling shareholder; minority partners in Taiwan and Korea (NCI 179)."
+  },
+  "class7": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Long-term debt 4,998 against cash 4,644 and short-term investments 1,480: net cash 1,126 (FY2013). Retirement plans are defined-contribution only (no DB deficit). Operating leases are not capitalised and contractual obligations total 15,062 including leases, debt, interest and purchase commitments, with no lease split in the file (gap); most warehouses are owned (net PP&E 13,881), limiting lease exposure. Undistributed foreign earnings of 3,619 carry a tax-on-repatriation question; unrecognized tax benefits 46 -> 4."
+  },
+  "class8": {
+   "score": 5,
+   "unverified": false,
+   "evidence": "No material acquisitions; goodwill is not separately material on the face. Growth is organic: warehouses 417 -> 634 (FY2004-13), comps +6-10% in 9 of 10 years. The one inorganic step is the FY2011 consolidation of the 50%-owned Costco Mexico JV (about +3% revenue, no effect on attributable NI) and the FY2012 buyout of the partner for 789 (534 charged to equity, an equity transaction). Segment growth FY2011-13 like-for-like: US 64,904 -> 75,493, Canada 14,020 -> 17,179, Other International 9,991 -> 12,484 -> 5."
+  },
+  "total": 34,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 34/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 (three needed) and the composite 34/40 is well above the 24/40 floor. Class 6 is unverified at 3. Normalization is minor: remove the 62 FY2013 tax benefit (normalized NI about 1,977) and note FY2012's 53rd week."
+ },
+ "hindsight_caveat": "Scored blind from the evidence file (Costco 10-Ks FY2005-FY2013, Q1 10-Qs FY2005-09, the FY2008 results release, H.15 yields of 21 Oct 2013 - all published by 23 October 2013) plus pre-cutoff general knowledge only; no share price, results, events, management changes or commentary after 23 October 2013 were used. General-knowledge items are market share in the US warehouse-club channel (approximate Sam's Club and BJ's sales figures) and entry history (club consolidation in the 1990s, Amazon as an emerging rival); they carry files-only scores, giving a files-only moat total of 20 (narrow) against 24 (wide, at the boundary) with general knowledge. ROIC uses each year's effective tax rate on operating income and an assumed ~8-9% USD cost of equity; no peer data were available. Data breaks: FY2006 and FY2012 are 53-week years; FY2004-07 lack D&A and capex (FY2006-07 OCF too); FY2009-10 are on the SFAS 160 recast; Costco Mexico is consolidated from FY2011 (warehouse count and Other International revenue step up); FY2007 includes 188.8 of pretax unusual items kept inside operating income; the impaired-asset line was folded into SG&A in the FY2013 10-K; FY2013 capital structure changed with the debt-funded special dividend. The scorer cannot fully exclude unconscious hindsight about Costco's later history."
+}

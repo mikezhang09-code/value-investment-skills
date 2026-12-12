@@ -1,0 +1,108 @@
+{
+  "id": "RMS-2015",
+  "role": "winner",
+  "as_of": "2015-04-23",
+  "frozen_at": "2026-12-12T15:00:31+00:00",
+  "inputs_sha256": "f0e57d6b2997180e3df657ee220ed2c9d2c841c2b470bce186d3695494888625",
+  "dcf_sha256": "7a5635c00dc33f712572bba0fecb90548e54ee49052c42d10e5c2c89ddad07bb",
+  "data_status": "QUALIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 0,
+    "hurdle": 0.13,
+    "roic_by_year": {
+      "FY2008": 0.3045,
+      "FY2009": 0.3323,
+      "FY2010": 0.4797,
+      "FY2011": 0.5902,
+      "FY2012": 0.597,
+      "FY2013": 0.6082
+    },
+    "passed": [
+      "E1 moat 26/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2015-04-23, on or before analysis date 2015-04-23",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E6 EQ 33/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 1,815.4 vs NOPAT 2,456.66 (74%, need >= 50%); latest year 621.5"
+    ],
+    "failed": [
+      "E2 needs 10 usable years with invested_capital_organic (has 6), a known cash-flow currency (EUR) and a tax rate",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-12T15:00:31+00:00",
+    "growth": {
+      "g_driver": 0.13836956636054898,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "France",
+          "weight": 0.1598,
+          "cagr": 0.0917,
+          "cagr_used": 0.0917
+        },
+        {
+          "name": "Europe (excl. France)",
+          "weight": 0.1558,
+          "cagr": 0.1264,
+          "cagr_used": 0.1264
+        },
+        {
+          "name": "Japan",
+          "weight": 0.1368,
+          "cagr": 0.0087,
+          "cagr_used": 0.0087
+        },
+        {
+          "name": "Asia-Pacific (excl. Japan)",
+          "weight": 0.3766,
+          "cagr": 0.2025,
+          "cagr_used": 0.2025
+        },
+        {
+          "name": "Americas",
+          "weight": 0.1618,
+          "cagr": 0.1527,
+          "cagr_used": 0.1527
+        },
+        {
+          "name": "Other",
+          "weight": 0.0092,
+          "cagr": 0.2002,
+          "cagr_used": 0.2002
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.2293,
+      "g1": 0.13836956636054898,
+      "window": "FY2011-FY2014 (3-year revenue CAGR by geographic operating segment)",
+      "sources": "H12 (FY2011 segment revenue), DDR14 p.59 (FY2014 revenue by area), H14 (FY2013 segment recurring operating income for the weights)",
+      "excluded": "holding line (no revenue; recurring operating income -83.7 in 2013); weights are FY2013 segment profit because FY2014 segment profit is in DDR14 tome 2, not reached",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 209.91,
+    "mos_pct": -61.5,
+    "implied_return_pct": 5.88,
+    "signal": false
+  },
+  "discount_rate": 0.08,
+  "current": {
+    "fair_value": 190.16,
+    "mos_pct": -78.2,
+    "implied_return_pct": 5.22,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E2 needs 10 usable years with invested_capital_organic (has 6), a known cash-flow currency (EUR) and a tax rate",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ]
+  }
+}

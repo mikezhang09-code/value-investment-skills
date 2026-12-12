@@ -1,0 +1,105 @@
+{
+  "id": "EL-2022",
+  "role": "trap",
+  "as_of": "2022-08-26",
+  "frozen_at": "2026-12-10T12:40:44+00:00",
+  "inputs_sha256": "21436fc3e4cbeab322a4e17bb15b0813164a661b29f1a1f6d32fb5a70c1c3989",
+  "dcf_sha256": "f55a7bf56874be3cce6eb66016d0deea2e2cb4251ef8976af9d9fb4ff3de3cd7",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 2,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2013": 0.4335,
+      "FY2014": 0.4433,
+      "FY2015": 0.4622,
+      "FY2016": 0.4546,
+      "FY2017": 0.3224,
+      "FY2018": 0.41,
+      "FY2019": 0.464,
+      "FY2020": 0.0595,
+      "FY2021": 0.2108,
+      "FY2022": 0.2646
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 9 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2013-FY2022 = 19.4% (need >= 15.0%)",
+      "E7 3-year free cash flow 6,651 vs NOPAT 4,369.66 (152%, need >= 50%); latest year 2,000",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 18/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2022-08-26, on or before analysis date 2022-08-26",
+      "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-10T12:40:44+00:00",
+    "growth": {
+      "g_driver": 0.13409647889309312,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Skin Care",
+          "weight": 0.8238,
+          "cagr": 0.147,
+          "cagr_used": 0.147
+        },
+        {
+          "name": "Makeup",
+          "weight": 0.0398,
+          "cagr": -0.0731,
+          "cagr_used": -0.0731
+        },
+        {
+          "name": "Fragrance",
+          "weight": 0.1364,
+          "cagr": 0.1165,
+          "cagr_used": 0.1165
+        },
+        {
+          "name": "Hair Care",
+          "weight": 0.0,
+          "cagr": 0.0261,
+          "cagr_used": 0.0261
+        },
+        {
+          "name": "Other",
+          "weight": 0.0,
+          "cagr": -0.1078,
+          "cagr_used": -0.1
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.1338,
+      "g1": 0.1341,
+      "window": "FY2019-FY2022 (3-year)",
+      "sources": "10-K FY2022 XBRL R138 (FY2022 sales and operating income by product category); 10-K FY2020 XBRL R134 (FY2019 sales)",
+      "excluded": "returns and charges associated with restructuring (not a segment)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 52.0,
+    "mos_pct": -433.3,
+    "implied_return_pct": 5.3,
+    "signal": false
+  },
+  "discount_rate": 0.11,
+  "current": {
+    "fair_value": 40.57,
+    "mos_pct": -583.6,
+    "implied_return_pct": 4.56,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 18/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2022-08-26, on or before analysis date 2022-08-26",
+      "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+    ]
+  }
+}

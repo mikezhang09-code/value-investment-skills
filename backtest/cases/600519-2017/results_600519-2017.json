@@ -1,0 +1,97 @@
+{
+  "id": "600519-2017",
+  "role": "winner",
+  "as_of": "2017-04-22",
+  "frozen_at": "2026-12-10T16:21:13+00:00",
+  "inputs_sha256": "8eff602040afa1b035d535a18e428fd4884f11a236df02987e645be9f290b1aa",
+  "dcf_sha256": "32a4e364eb38a4edcb733bce7aac545952dbe26cd5f12112b0cf7f6f19ce0d3f",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": true,
+    "cap_years": 10,
+    "roic_streak_years": 10,
+    "hurdle": 0.13,
+    "roic_by_year": {
+      "FY2007": 0.9413,
+      "FY2008": 1.2515,
+      "FY2009": 0.9199,
+      "FY2010": 0.9235,
+      "FY2011": 1.39,
+      "FY2012": 1.0932,
+      "FY2013": 0.762,
+      "FY2014": 0.5157,
+      "FY2015": 0.4625,
+      "FY2016": 0.9741
+    },
+    "passed": [
+      "E1 moat 24/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2017-04-22, on or before analysis date 2017-04-22",
+      "E2 organic ROIC >= 13.0% (RMB base 8.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2007-FY2016 = 98.2% (need >= 13.0%)",
+      "E6 EQ 34/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 60,008.4 vs NOPAT 48,657.5 (123%, need >= 50%); latest year 36,432.1",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-10T16:21:13+00:00",
+    "growth": {
+      "g_driver": 0.07916412942882878,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Liquor (营业收入; 茅台酒 ~94% of it)",
+          "weight": 1.0,
+          "cagr": 0.0792,
+          "cagr_used": 0.0792
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.1401,
+      "g1": 0.0792,
+      "window": "FY2013-FY2016 (3-year)",
+      "sources": "AR16 and AR14 income statements (营业收入)",
+      "excluded": "product-line split (茅台酒 / 系列酒) not used: the FY2013 product split is not in hand; R1 falls back to total liquor revenue as one driver, as for one-segment issuers (V-2017)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 215.48,
+    "mos_pct": -85.9,
+    "implied_return_pct": 7.42,
+    "signal": false
+  },
+  "discount_rate": 0.11,
+  "current": {
+    "fair_value": 208.09,
+    "mos_pct": -92.5,
+    "implied_return_pct": 7.2,
+    "signal": false
+  },
+  "track": {
+    "eligible": true,
+    "cap_years": 10,
+    "fair_value": 208.09,
+    "mos_pct": -92.5,
+    "implied_return_pct": 7.2,
+    "signal": false,
+    "signal_kind": null,
+    "step_table": [
+      {
+        "step": "current method (10 years, lower-of)",
+        "fair_value": 208.09
+      },
+      {
+        "step": "+ C1 advantage period 10 years (lower-of kept)",
+        "fair_value": 208.09,
+        "change": 0.0
+      },
+      {
+        "step": "+ C2 probability-weighted fair value",
+        "fair_value": 208.09,
+        "change": 0.0
+      }
+    ]
+  }
+}

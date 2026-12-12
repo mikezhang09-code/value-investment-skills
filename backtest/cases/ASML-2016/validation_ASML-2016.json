@@ -1,0 +1,324 @@
+{
+  "ticker": "ASML",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 30,
+    "NOTE": 3,
+    "FLAG": 3,
+    "SKIP": 3,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 1167.0508,
+    "owner_earnings_alternative": null,
+    "valuation_count": 429.992,
+    "net_debt": -2279.032,
+    "price": 72.06,
+    "price_currency": "EUR",
+    "price_in_reporting_currency": 72.06,
+    "reporting_currency": "EUR",
+    "unit": "millions",
+    "ordinary_share_count": 427.987,
+    "usable_history": [
+      "FY2006",
+      "FY2007",
+      "FY2008",
+      "FY2009",
+      "FY2010",
+      "FY2011",
+      "FY2012",
+      "FY2013",
+      "FY2014",
+      "FY2015"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2006-FY2015",
+      "tax_rate_used": 0.0835,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.6586,
+      "organic_incremental": 0.4237,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": true,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 6,
+      "hurdle": 0.13,
+      "roic_by_year": {
+        "FY2006": 0.9223,
+        "FY2007": 0.7334,
+        "FY2008": 0.2213,
+        "FY2009": -0.1345,
+        "FY2010": 1.0489,
+        "FY2011": 1.5314,
+        "FY2012": 0.6822,
+        "FY2013": 0.4864,
+        "FY2014": 0.4907,
+        "FY2015": 0.6042
+      },
+      "passed": [
+        "E1 moat 27/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2016-02-12, on or before analysis date 2016-02-12",
+        "E2 organic ROIC >= 13.0% (EUR base 8.0% + 5%) in 9 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E5 incremental organic ROIC FY2006-FY2015 = 42.4% (need >= 13.0%)",
+        "E6 EQ 29/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+        "E7 3-year free cash flow 3,156.05 vs NOPAT 3,570.17 (88%, need >= 50%); latest year 1,652.7",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E3 10 years, operating loss year: True, operating-profit falls > 15%: 3 (max 1)",
+        "E4 meta.cyclical = True (must be stated false)"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "15 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency EUR, price currency EUR"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 427.987 vs period-end count 427.987 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 429.992 vs period-end 427.987 + dilution 2.005"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 1,387.17 − senior 0) ÷ EPS 3.22 = 430.799 vs weighted average 430.639 (gap 0.04%); passes at ±0.155% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.62%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "DPS × shares vs dividends declared: 301.447 vs 302.31 (gap 0.29%)"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "NOTE",
+      "affects": "share count",
+      "detail": "shares × 81.5376 (price the cap was struck at, 2015-12-31) vs published market cap (companiesmarketcap.com end-of-year 2015 market cap USD 39.34bn): 34,897 vs 36,134.9 (gap 3.43%) — companiesmarketcap's USD 39.34bn at 31 Dec 2015 converted at 1.0887 = EUR 36,135m vs the issuer's 427.987m shares x EUR 81.5376 (NASDAQ close 88.77 / 1.0887) = EUR 34,897m: the provider figure is 3.5% higher, implying about 443m shares at USD 88.77. No reconciling item found: the issuer's issued shares including treasury are 433.3m (1.2% above outstanding). At the issuer's Euronext close EUR 82.55 the count gives EUR 35,331m (2.2% below the provider). Reviewer: the JNJ-2004 precedent treated an unreconciled 2.0% gap as QUALIFIED"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: 2016-02-11 Euronext Amsterdam close, the last close before the 2016-02-12 as-of; actual unadjusted close. Supplied by Mike: Euronext Amsterdam close (not the Nasdaq line, USD 81.81 that day). Cross-checks: InvestSMART Amsterdam daily series matches Yahoo on overlapping days; ASML's SEC buyback table shows an average EUR 74.86 paid in the week 8-12 Feb 2016 vs Yahoo's five-close average EUR 74.08. 31 Dec 2015 close EUR 82.55 (half-day session; missing from Yahoo, from InvestSMART and Traders Union) equals the issuer-printed close"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 1 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "NOTE",
+      "affects": "price",
+      "detail": "move -12.7% vs 82.55 — move -12.7% from the 31 Dec 2015 close (EUR 82.55) to 11 Feb 2016 (EUR 72.06), dated: the January-February 2016 equity sell-off; checked by Mike: the Yahoo Amsterdam series matches InvestSMART's Amsterdam daily series on every overlapping day checked (30 Dec, 4 Jan, 5 Jan, 1 Feb, 2 Feb), and ASML's own SEC buyback table shows an average price of EUR 74.86 paid in the week 8-12 Feb 2016 against a Yahoo five-close average of EUR 74.08"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (Euronext Amsterdam close 2016-02-11, unadjusted (via Mike)) — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 3,408.72 − debt 1,129.68 + subsequent events 0 = net cash 2,279.03; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2015-12-31"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2006', 'FY2007', 'FY2008', 'FY2009', 'FY2010', 'FY2011', 'FY2012', 'FY2013', 'FY2014', 'FY2015']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2009",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2009 cash roll-forward: 1,037.07 vs 1,037.07 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2010",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2010 cash roll-forward: 1,949.83 vs 1,949.83 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2011",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2011 cash roll-forward: 2,731.78 vs 2,731.78 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2011",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2011 equity roll-forward: 3,444.15 vs 3,444.15 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2012",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2012 cash roll-forward: 1,767.6 vs 1,767.6 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2012",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2012 equity roll-forward: 4,066.89 vs 4,066.89 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2013",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2013 cash roll-forward: 2,330.69 vs 2,330.69 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2013",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2013 equity roll-forward: 6,922.43 vs 6,922.43 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2014",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2014 cash roll-forward: 2,419.49 vs 2,419.49 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2014",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2014 equity roll-forward: 7,512.59 vs 7,512.59 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 cash roll-forward: 2,458.72 vs 2,458.72 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 equity roll-forward: 8,388.83 vs 8,388.83 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "5-year free cash flow 5,449.53 vs distributions, acquisitions and change in net cash 5,424.92: 5,474.14 vs 5,449.53 (gap 0.45%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 1,167.05 vs computed (latest revenue 6,287.38 × 7-year average owner-earnings margin) 1,167.05 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "NOTE",
+      "affects": "owner earnings",
+      "detail": "owner earnings 1,167.05 vs average free cash flow 893.583 over the same years — owner earnings 1,167 vs 7-year average free cash flow 894: inventories rose from 963 (2009) to 2,574 (2015) and receivables from 399 to 1,208 with the business doubling; 2009 cash flow 99 carried the trough; maintenance capex is at or below capex every year"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "FLAG",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical is true: owner earnings must rest on a mid-cycle base (at least 7 years with a down year), and the rate build carries the +1.0 cyclical add-on"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "PASS",
+      "affects": "currency conversion",
+      "detail": "1 dated fixing(s)"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E3 10 years, operating loss year: True, operating-profit falls > 15%: 3 (max 1); E4 meta.cyclical = True (must be stated false)"
+    }
+  ],
+  "inputs_file": "inputs_ASML-2016.json",
+  "inputs_sha256": "cd84e51ef55041cf4288900a08ccbac4b2939ca8935dc8d3f1e2b399a2a2dce6"
+}

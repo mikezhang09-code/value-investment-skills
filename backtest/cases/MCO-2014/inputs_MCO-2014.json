@@ -1,0 +1,772 @@
+{
+ "meta": {
+  "ticker": "MCO",
+  "listing": "NYSE",
+  "analysis_date": "2014-03-06",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2014-03-06",
+  "blind_scoring": true,
+  "moat_score": 24,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 32,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Moody's Corporation Form 10-K FY2013 (d665999d10k.htm: cover, business, competition, regulation, risk factors; main document beyond 120k characters not reachable) and its XBRL viewer pages R2 (operations), R4 (balance sheet), R5 (parenthetical), R6 (cash flows), R7 (equity), R46/R121 (segments), R65 (acquisitions), R77 (balance-sheet captions), R95/R97 (stock compensation, options), R109 (debt), R117 (dividends), R120 (contingencies), R126 (other non-operating)",
+   "url": "https://sec.gov/Archives/edgar/data/1059556/000119312514070371/0001193125-14-070371-index.html",
+   "period": "10K13",
+   "published": "2014-02-27",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "PR13",
+   "tier": "issuer_release",
+   "annual": false,
+   "doc": "Moody's Q4 and full-year 2013 results release, Form 8-K Exhibit 99.1 (transaction/relationship revenue split, geography, non-GAAP measures, 2014 guidance, buybacks, dividend)",
+   "url": "https://sec.gov/Archives/edgar/data/1059556/000115752314000491/0001157523-14-000491.txt",
+   "period": "PR13",
+   "published": "2014-02-07",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Moody's Form 10-K FY2012, XBRL pages R5 (balance sheet 2012/2011), R7 (cash flows 2012-2010), R123 (segments 2012-2010)",
+   "url": "https://sec.gov/Archives/edgar/data/1059556/000119312513074571/0001193125-13-074571-index.html",
+   "period": "10K12",
+   "published": "2013-02-26",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Moody's Form 10-K FY2010, XBRL pages R2.xml (operations 2010-2008), R3.xml (balance sheet 2010/2009), R5.xml (cash flows 2010-2008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312511047974/0001193125-11-047974-index.htm",
+   "period": "10K10",
+   "published": "2011-02-28",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Moody's Form 10-K FY2009, XBRL pages R1.xml (operations 2009-2007), R2.xml (balance sheet 2009/2008), R4.xml (cash flows 2009-2007); main document pages 10-21 (risk factors: MIS transaction revenue share 2007-09)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312510043405/0001193125-10-043405-index.htm",
+   "period": "10K09",
+   "published": "2010-03-01",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K06",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Moody's Form 10-K FY2006: Item 6 selected financial data 2002-2006, MD&A segment results (gain on sale of building 160.6)",
+   "url": "https://sec.gov/Archives/edgar/data/1059556/000119312507043002/d10k.htm",
+   "period": "10K06",
+   "published": "2007-03-01",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K05",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Moody's Form 10-K FY2005: Item 6 selected financial data 2001-2005, MD&A segment results 2003-2005 (filing date as stated in the Q1 2006 10-Q)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312506041923/d10k.htm",
+   "period": "10K05",
+   "published": "2006-03-01",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10Q0509",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Moody's Form 10-Q Q3 2005: balance sheet with 31 Dec 2004 comparative",
+   "url": "https://sec.gov/Archives/edgar/data/1059556/000095012305012910/y14088e10vq.htm",
+   "period": "10Q0509",
+   "published": "2005-11-01",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10Q0603",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Moody's Form 10-Q Q1 2006: balance sheet with 31 Dec 2005 comparative",
+   "url": "https://www.sec.gov/Archives/edgar/data/1059556/000119312506095539/d10q.htm",
+   "period": "10Q0603",
+   "published": "2006-05-02",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10Q0703",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Moody's Form 10-Q Q1 2007: balance sheet with 31 Dec 2006 comparative",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001059556/000119312507100193/d10q.htm",
+   "period": "10Q0703",
+   "published": "2007-05-03",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10Q0803",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Moody's Form 10-Q Q1 2008: balance sheet with 31 Dec 2007 comparative",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001059556/000119312508108065/d10q.htm",
+   "period": "10Q0803",
+   "published": "2008-05-08",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "PR05",
+   "tier": "issuer_release",
+   "annual": false,
+   "doc": "Moody's Q4 and full-year 2005 results release, Form 8-K Exhibit 99.1 (2005/2004 income statement incl. D&A, revenue lines, stock-based compensation)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001059556/000115752306001099/a5071614ex991.txt",
+   "period": "PR05",
+   "published": "2006-02-03",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "PR06",
+   "tier": "issuer_release",
+   "annual": false,
+   "doc": "Moody's Q4 and full-year 2006 results release, Form 8-K Exhibit 99.1 (2006/2005 income statement incl. D&A and building gain, revenue lines, year-end shares)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001059556/000115752307001162/a5328152ex99-1.txt",
+   "period": "PR06",
+   "published": "2007-02-07",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "UST",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "US Treasury daily par yield curve, March 2014: 10-year 2.60% (3 Mar), 2.70% (4 Mar), 2.70% (5 Mar 2014)",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=201403",
+   "period": "UST",
+   "published": "2014-03-05",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "COVER13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Moody's Form 10-K FY2013 cover page: aggregate market value of common stock held by non-affiliates on June 30, 2013 approximately $13.4 billion; 213.7 million shares outstanding at January 31, 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001059556/000119312514070371/d665999d10k.htm",
+   "period": "2013-06-30",
+   "published": "2014-02-27",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 213.960651,
+    "source": "10K13 R5: 342,902,272 issued less 128,941,621 treasury at 31 Dec 2013"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 213.960651,
+  "period_end_date": "2013-12-31",
+  "dilutive": 4.1,
+  "valuation_count": 218.060651,
+  "weighted_avg_basic": 219.4,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 804.5,
+  "eps_basic": 3.67,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 337.0,
+  "dps": null,
+  "dividends_declared": 215.7,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com end-of-year 2013 market cap $16.78bn",
+    "value": 16780,
+    "currency": "USD",
+    "struck_at_price": 78.47,
+    "struck_on": "2013-12-31",
+    "basis_note": "provider figure at 31 Dec 2013, struck at the actual NYSE close 78.47 on 31 Dec 2013 (via Mike), so the check tests the share count only; implied 213.8m shares vs 213.96m outstanding at 31 Dec 2013. Replaces the 10-K cover's non-affiliate value ($13.4bn at 30 Jun 2013), which excludes affiliates' shares and was struck on a different count and price; kept here for reference only"
+   }
+  ],
+  "published_market_caps_reference": [
+   {
+    "source": "10-K FY2013 cover: aggregate market value of common stock held by non-affiliates on June 30, 2013, approximately $13.4 billion",
+    "value": 13400,
+    "currency": "USD",
+    "struck_at_price": null,
+    "struck_on": "2013-06-28",
+    "basis_note": "issuer-published on the non-affiliate share count at 30 Jun 2013 (a Sunday; last close Friday 28 Jun 2013), rounded to $0.1bn. struck_at_price is left for Mike's actual 28 Jun 2013 close (not fetched here). The count at 31 Dec 2013 is lower after the second-half 2013 buybacks, and affiliates' shares are excluded from the cover figure"
+   }
+  ]
+ },
+ "price": {
+  "value": 82.01,
+  "currency": "USD",
+  "date": "2014-03-05",
+  "basis": "ordinary",
+  "p1_timestamp": "2014-03-05 NYSE close, the last close before the 2014-03-06 as-of; actual unadjusted close. Supplied by Mike: Yahoo raw close equals stockspricehistory to the cent; no split near the date (last May 2005); the adjusted close (factor about 0.878) is not used",
+  "sources": [
+   {
+    "name": "NYSE close 2014-03-05, unadjusted (via Mike)",
+    "value": 82.01,
+    "date": "2014-03-05"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "fiscal year-end close 2013-12-31, unadjusted (via Mike)",
+    "value": 78.47,
+    "date": "2013-12-31"
+   }
+  ],
+  "move_event": ""
+ },
+ "treasury": {
+  "as_of": "2013-12-31",
+  "cash": 1919.5,
+  "short_term_investments": 186.8,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   2101.8
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2004",
+    "period_end": "2004-12-31",
+    "basis": "filed",
+    "source": "10K05",
+    "revenue": 1438.3,
+    "op_profit": 786.4,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 425.1,
+    "tax": 346.2,
+    "pretax": 771.3,
+    "da": 34.1,
+    "invested_capital_organic": -137.2,
+    "bs_source": "10Q0509",
+    "shares_end": 297.824,
+    "data_limit": "operating cash flow and capex not obtained (10-K cash-flow statement beyond the fetch tool's 120k-character cap; results releases print none)"
+   },
+   {
+    "fy": "FY2005",
+    "period_end": "2005-12-31",
+    "basis": "filed",
+    "source": "10K06",
+    "revenue": 1731.6,
+    "op_profit": 939.6,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 560.8,
+    "tax": 373.9,
+    "pretax": 934.7,
+    "da": 35.2,
+    "invested_capital_organic": -127.9,
+    "bs_source": "10Q0603",
+    "shares_end": 290.298,
+    "data_limit": "operating cash flow and capex not obtained (10-K cash-flow statement beyond the fetch tool's 120k-character cap; results releases print none)"
+   },
+   {
+    "fy": "FY2006",
+    "period_end": "2006-12-31",
+    "basis": "filed",
+    "source": "10K06",
+    "revenue": 2037.1,
+    "op_profit": 1259.5,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 753.9,
+    "tax": 506.6,
+    "pretax": 1260.5,
+    "da": 39.5,
+    "invested_capital_organic": -221.7,
+    "bs_source": "10Q0703",
+    "shares_end": 278.605,
+    "charges_inside_op": "gain on sale of 99 Church Street building 160.6 (reduces expenses; inside operating income)",
+    "data_limit": "operating cash flow and capex not obtained (10-K cash-flow statement beyond the fetch tool's 120k-character cap; results releases print none)"
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-12-31",
+    "basis": "filed",
+    "source": "10K09",
+    "revenue": 2259.0,
+    "op_profit": 1131.0,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 701.5,
+    "tax": 415.2,
+    "pretax": 1122.0,
+    "da": 42.9,
+    "ocf": 988.2,
+    "capex": 181.8,
+    "invested_capital_organic": -168.8,
+    "bs_source": "10Q0803",
+    "shares_end": 251.407,
+    "charges_inside_op": "restructuring 50.0 (2007 restructuring plan)"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "10K09",
+    "revenue": 1755.4,
+    "op_profit": 748.2,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 457.6,
+    "tax": 268.2,
+    "pretax": 729.8,
+    "da": 75.1,
+    "ocf": 539.7,
+    "capex": 84.4,
+    "invested_capital_organic": -12.9,
+    "bs_source": "10K09",
+    "shares_end": 235.145,
+    "charges_inside_op": "restructuring -2.5 (reversal)",
+    "revenue_note": "revenue -22.3%: structured finance collapse (credit crisis); not a split or acquisition break",
+    "net_cash_end": -1214.7
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "10K09",
+    "revenue": 1797.2,
+    "op_profit": 687.5,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 402.0,
+    "tax": 239.1,
+    "pretax": 646.2,
+    "da": 64.1,
+    "ocf": 643.8,
+    "capex": 90.7,
+    "invested_capital_organic": -102.6,
+    "bs_source": "10K09",
+    "shares_end": 236.857,
+    "charges_inside_op": "restructuring 17.5",
+    "net_cash_end": -709.8,
+    "dividends": 94.5,
+    "buybacks": 0.0,
+    "issuance": 19.8,
+    "acquisitions": 0.9,
+    "other_cash_uses": 0.1,
+    "other_cash_uses_parts": {
+     "nci_dividends": 3.7,
+     "capital_lease_payments": 1.4,
+     "excess_tax_benefits_in": -5.0
+    }
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "10K10",
+    "revenue": 2032.0,
+    "op_profit": 772.8,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 507.8,
+    "tax": 201.0,
+    "pretax": 714.4,
+    "da": 66.3,
+    "ocf": 653.3,
+    "capex": 79.0,
+    "invested_capital_organic": -74.4,
+    "bs_source": "10K10",
+    "shares_end": 230.786,
+    "charges_inside_op": "restructuring 0.1",
+    "net_cash_end": -567.3,
+    "dividends": 98.6,
+    "buybacks": 223.6,
+    "issuance": 34.7,
+    "acquisitions": 148.6,
+    "other_cash_uses": 0.8,
+    "other_cash_uses_parts": {
+     "nci_dividends": 4.8,
+     "capital_lease_payments": 1.2,
+     "debt_issuance_costs": 4.3,
+     "excess_tax_benefits_in": -7.0,
+     "fx_effect_negative": -2.5
+    }
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 2280.7,
+    "op_profit": 888.4,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 571.4,
+    "tax": 261.8,
+    "pretax": 839.8,
+    "da": 79.2,
+    "ocf": 803.3,
+    "capex": 67.7,
+    "invested_capital_organic": -176.2,
+    "bs_source": "10K12",
+    "shares_end": 222.44,
+    "net_cash_end": -469.0,
+    "dividends": 131.5,
+    "buybacks": 333.8,
+    "issuance": 46.4,
+    "acquisitions": 197.5,
+    "other_cash_uses": 5.1,
+    "other_cash_uses_parts": {
+     "nci_dividends": 5.1,
+     "contingent_consideration": 0.3,
+     "excess_tax_benefits_in": -7.4,
+     "dividends_paid_less_declared": -10.5,
+     "fx_effect_negative": 17.6
+    },
+    "cash_begin": 659.6,
+    "icf": -267.6,
+    "cff": -417.7,
+    "fx_effect": -17.6,
+    "cash_end": 760.0,
+    "equity_begin": -309.6,
+    "equity_end": -169.0,
+    "oci_and_other": -11.9,
+    "equity_note": "from the equity statement (Moody's columns): stock-based compensation 56.9, net excess tax benefit 7.2, excess of consideration over carrying value for additional KIS Pricing interest -1.9, currency translation -46.9, net actuarial losses -34.2, amortization of actuarial losses +4.4, cash flow hedges +2.6 = -11.9"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 2730.3,
+    "op_profit": 1077.4,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 690.0,
+    "tax": 324.3,
+    "pretax": 1024.0,
+    "da": 93.5,
+    "ocf": 823.1,
+    "capex": 45.0,
+    "invested_capital_organic": -175.2,
+    "bs_source": "10K13",
+    "shares_end": 223.252,
+    "charges_inside_op": "goodwill impairment 12.2 (MA)",
+    "net_cash_end": 102.1,
+    "dividends": 152.8,
+    "buybacks": 196.5,
+    "issuance": 116.6,
+    "acquisitions": 3.5,
+    "other_cash_uses": -30.3,
+    "other_cash_uses_parts": {
+     "nci_dividends": 8.3,
+     "contingent_consideration": 0.5,
+     "debt_issuance_costs": 6.3,
+     "excess_tax_benefits_in": -15.7,
+     "dividends_paid_less_declared": -9.8,
+     "fx_effect_negative": -19.9
+    },
+    "cash_begin": 760.0,
+    "icf": -50.2,
+    "cff": 202.6,
+    "fx_effect": 19.9,
+    "cash_end": 1755.4,
+    "equity_begin": -169.0,
+    "equity_end": 385.2,
+    "oci_and_other": 96.9,
+    "equity_note": "stock-based compensation 64.6, net excess tax benefit 10.3, redeemable NCI redemption-value adjustment -3.4, currency translation +34.2, net actuarial losses -14.8, amortization +5.9, hedges +0.1 = 96.9"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 2972.5,
+    "op_profit": 1234.6,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income; stock compensation, restructuring, the FY2006 building-sale gain, the FY2012 goodwill impairment and the FY2013 litigation settlement charge kept inside; interest, FX, Legacy Tax and JV income are below it",
+    "ni": 804.5,
+    "tax": 353.4,
+    "pretax": 1169.3,
+    "da": 93.4,
+    "ocf": 926.8,
+    "capex": 42.3,
+    "invested_capital_organic": -159.2,
+    "bs_source": "10K13",
+    "shares_end": 213.961,
+    "charges_inside_op": "litigation settlement charge inside operating expenses (issuer's non-GAAP EPS excludes it at $0.14 a diluted share; pre-tax amount not read)",
+    "net_cash_end": 4.5,
+    "dividends": 215.7,
+    "buybacks": 893.1,
+    "issuance": 136.0,
+    "acquisitions": 50.7,
+    "other_cash_uses": -38.6,
+    "other_cash_uses_parts": {
+     "nci_dividends": 12.2,
+     "contingent_consideration": 0.3,
+     "debt_issuance_costs": 4.1,
+     "excess_tax_benefits_in": -38.8,
+     "dividends_paid_less_declared": -18.4,
+     "fx_effect_negative": 2.0
+    },
+    "cash_begin": 1755.4,
+    "icf": -261.9,
+    "cff": -498.8,
+    "fx_effect": -2.0,
+    "cash_end": 1919.5,
+    "equity_begin": 385.2,
+    "equity_end": 337.0,
+    "oci_and_other": 120.1,
+    "equity_note": "stock-based compensation 67.2, net excess tax benefit 33.3, redeemable NCI redemption-value adjustment -7.9, currency translation -13.8, net actuarial gain +29.9, amortization +7.0, hedges +4.4 = 120.1 (dividends = declared 215.7; issuance = shares issued for stock plans, net 136.0)"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2011": {
+    "op_profit": 888.4,
+    "non_operating": 0,
+    "da": 79.2,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3117,
+    "maintenance_capex": 67.7
+   },
+   "FY2012": {
+    "op_profit": 1077.4,
+    "non_operating": 0,
+    "da": 93.5,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3167,
+    "maintenance_capex": 45.0
+   },
+   "FY2013": {
+    "op_profit": 1234.6,
+    "non_operating": 0,
+    "da": 93.4,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3022,
+    "maintenance_capex": 42.3
+   }
+  },
+  "adjustments": [],
+  "value": 859.6181,
+  "maintenance_capex_basis": "Greenwald (capex less prior-year net PP&E / prior-year revenue x revenue change), floored at depreciation and amortization, capped at capex. D&A (79.2 / 93.5 / 93.4, including amortization of acquired intangibles) exceeds capex (67.7 / 45.0 / 42.3) every year, so maintenance capex = capex. FY2011: capex 67.7 - growth capex 39.1 = 28.6; floor D&A 79.2; cap capex 67.7 -> 67.7; FY2012: capex 45.0 - growth capex 64.4 = -19.4; floor D&A 93.5; cap capex 45.0 -> 45.0; FY2013: capex 42.3 - growth capex 27.2 = 15.1; floor D&A 93.4; cap capex 42.3 -> 42.3",
+  "tax_rate_basis": "each year's provision / income before taxes as reported: 31.17% (FY2011), 31.67% (FY2012), 30.22% (FY2013); pretax includes net interest expense and Legacy Tax benefits"
+ },
+ "notes": {
+  "op": "op = reported operating income. Inside it: stock-based compensation (expensed since 2003), restructuring (2007 50.0; 2008 -2.5 reversal; 2009 17.5; 2010 0.1), the FY2006 gain on sale of the 99 Church Street building (160.6, credited to expenses), the FY2012 MA goodwill impairment (12.2) and the FY2013 litigation settlement charge. Outside it (non-operating): interest, FX, Legacy Tax Matters and joint-venture income. Without the building gain FY2006 op would be 1,098.9; the count of operating-profit falls above 15% (FY2008 only, -33.8%) is the same either way.",
+  "ic": "organic invested capital = property and equipment, net + accounts receivable, net + other current assets (as printed; separately printed current deferred tax assets excluded) - accounts payable and accrued liabilities (as printed; includes income taxes payable, accrued compensation and, in 2012-13 detail, dividends payable 65.5 and accrued interest 36.3) - deferred revenue (current) - non-current portion of deferred revenue. Excluded: cash, short-term investments, goodwill, intangible assets, deferred tax assets and liabilities, prepaid pension costs, other assets (incl. investments in joint ventures), unrecognized tax benefits, other liabilities (pension, deferred rent, legacy tax), debt. Negative in every year FY2004-2013: deferred revenue and accruals exceed receivables, PP&E and prepaids.",
+  "history": "Ten balance-sheet years FY2004-2013. FY2004-2007 balance sheets come from the comparative (31 December) column of the next year's 10-Q (the 10-K documents are beyond the fetch tool's 120k-character cap); FY2008-2013 from 10-K XBRL pages. Income statement FY2004-2006 from 10-K Item 6 and the results releases; FY2007-2013 from 10-K XBRL pages. Operating cash flow and capex for FY2004-2006 were not obtained (10-K cash flow statements beyond the fetch cap; the results releases print none): a data limit. SBC for FY2006 not obtained.",
+  "cyclical": "meta.cyclical false. Not a Step 3b industry. The 10-K says a substantial portion of MIS revenue depends on the dollar volume of rated debt issuance, which follows interest rates, refinancing, M&A and securitisation (credit-market activity), not a capital-spending cycle. Transaction revenue was 68% of MIS revenue in 2007, 49% in 2008, 50% in 2009 (10K09 risk factors) and 62% in 2013; relationship (recurring) revenue 38% of MIS, 78% of MA, 50% of the total in 2013 (PR13). Record: revenue fell 22.3% in FY2008 (structured finance collapse) and operating profit fell 10.2% (FY2007), 33.8% (FY2008) and 8.1% (FY2009); no operating loss in FY2004-2013. The Step 3b variability add-on counts the FY2008 fall.",
+  "D3.weighted": "weighted basic 219.4m vs 213.96m outstanding at 31 Dec 2013 (2.5%): 14.2m shares repurchased in 2013 for $893.1m (PR13), partly offset by 4.3m option exercises (10K13 R97)",
+  "D3.mcap": "the published figure is the 10-K cover's non-affiliate market value at 30 Jun 2013 ($13.4bn, rounded to $0.1bn). Between 30 Jun and 31 Dec 2013 the count fell with the buyback (14.2m shares repurchased in all of 2013), and shares held by affiliates are excluded from the cover figure; both make count x price lower than the cover figure by a few per cent, not higher. Struck at Mike's 28 Jun 2013 close once supplied",
+  "D5.dates": "treasury and share count both at 31 Dec 2013",
+  "D6.cumulative": "net cash = cash + short-term investments - debt (commercial paper, revolver, notes, term loan); purchases and sales of short-term investments move inside it. dividends = declared for FY2011-13 (equity statement) and paid for FY2009-10; other_cash_uses = dividends to noncontrolling interests, capital-lease payments, contingent consideration, debt issuance costs, less excess tax benefits received, plus dividends paid less declared and less the FX effect on cash (parts listed per year). Residual: non-cash debt movements (fair-value hedge adjustment on the Series 2005-1 notes, discount amortization), 2009 debt issuance costs and FX not split out",
+  "D7.vs_fcf": "owner earnings 3-year average margin basis vs free cash flow FY2011-13 average 799.4: maintenance capex equals capex, and D&A includes amortization of acquired intangibles",
+  "shares": "valuation count = 213.96m outstanding at 31 Dec 2013 (342,902,272 issued - 128,941,621 treasury) + dilution of average diluted over basic shares in 2013 (223.5 - 219.4 = 4.1). 10-K cover: 213.7m at 31 Jan 2014. Options outstanding 8.9m (weighted exercise price $45.00), exercisable 7.2m",
+  "treasury": "debt = total debt 2,101.8 (Series 2005-1 notes 310.3, Series 2007-1 notes 300.0, 2010 senior notes 497.8, 2012 senior notes 496.5, 2013 senior notes 497.2; 2008 term loan and commercial paper 0) per 10K13 R109; balance sheet: current portion 0, long-term 2,101.8. Net cash +4.5. Issuer liquidity headline not read (MD&A beyond the fetch cap)",
+  "nci_and_other_claims": "redeemable noncontrolling interest 80.0 (Copal) and noncontrolling interests 10.9 deducted in the bridge (dcf); investments in joint ventures 37.5 (carrying value) added. Not deducted: pension and retirement liabilities 171.0, unrecognized tax benefits 199.6, legacy tax 15.4 (as in the other cases)",
+  "sbc": "stock-based compensation 67.1 (2013), 64.5, 56.7 expensed inside operating income and not added back",
+  "D8.breaks": "no split inside the FY2004-13 share counts as printed (all post-split); FY2008 revenue -22.3% is the credit-crisis fall in structured-finance ratings"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R5 Consolidated Balance Sheets (Parenthetical), Dec. 31, 2013",
+   "quote": "Common stock, shares issued 342,902,272; Treasury stock, shares 128,941,621",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 213.960651,
+    "asked_as": "label only (R5 re-opened; 'Treasury stock, shares' and 'Common stock, shares issued' asked by label): 342,902,272 - 128,941,621",
+    "read_on": "2026-12-12"
+   },
+   "quoted_values": [
+    342902272,
+    -128941621
+   ]
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Statements of Operations, 2013",
+   "quote": "Net income attributable to Moody's $ 804.5",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 804.5,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Statements of Operations, 2013",
+   "quote": "Earnings per share Basic $ 3.67",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3.67,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Balance Sheets, Dec. 31, 2013",
+   "quote": "Total Moody's shareholders' equity (deficit) 337.0",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 337.0,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Balance Sheets, Dec. 31, 2013",
+   "quote": "Cash and cash equivalents $ 1,919.5",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1919.5,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Balance Sheets, Dec. 31, 2013",
+   "quote": "Short-term investments 186.8",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 186.8,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Balance Sheets, Dec. 31, 2013",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (R4 re-opened); no such line",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Balance Sheets, Dec. 31, 2013; R109 Summary of Total Indebtedness",
+   "quote": "Current portion of long-term debt 0; Long-term debt 2,101.8; Total debt $2,101.8",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2101.8,
+    "asked_as": "label only (R4 and R109 re-opened; each note and 'Total debt' asked by label)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].revenue": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Statements of Operations, 2013",
+   "quote": "Revenue $ 2,972.5",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2972.5,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].op_profit": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Statements of Operations, 2013",
+   "quote": "Operating income 1,234.6",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1234.6,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].ni": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Statements of Operations, 2013",
+   "quote": "Net income attributable to Moody's $ 804.5",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 804.5,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].da": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Statements of Operations / R6 Cash Flows, 2013",
+   "quote": "Depreciation and amortization 93.4",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 93.4,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].capex": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R6 Consolidated Statements of Cash Flows, 2013",
+   "quote": "Capital additions (42.3)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 42.3,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].ocf": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R6 Consolidated Statements of Cash Flows, 2013",
+   "quote": "Net cash provided by operating activities $ 926.8",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 926.8,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

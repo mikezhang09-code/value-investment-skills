@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2019-03-18",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: op margin after restructuring 12.5% (2009: 4,991/39,823) -> 14.1% (2013) -> 15.3% (2016) -> 16.6% (2018: 8,445/50,982), rising in 8 of 9 years; underlying operating margin 16.4/17.5/18.4% (2016-18). USG 3.7/3.1/2.9% (2016-18) and only one price/volume split (2018: volume 1.9%, price about 1.0%). No gross margin series in the files, so the anchor-3/5 gross-margin test cannot be run from files -> files-only 3 (operating margin stable-to-rising). General knowledge (Unilever results 2009-2017): underlying price growth positive in about 9 of 10 years (negative only in 2010) with underlying volume positive every year, and gross margin roughly 40-43% and drifting up; but much of the price came from emerging-market inflation and currency pass-through (58% of 2018 turnover in emerging markets, AR18), and 2018 price was only about 1% -> between anchors 3 and 5 -> 4."
+  },
+  "customer_retention": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "No retention, repeat-purchase or household-penetration data in the files (data gap -> files-only 2). General knowledge: habitual, low-ticket repeat-purchase staples (Dove, Knorr, Lipton, Hellmann's, Axe/Lynx, Omo/Persil, Rexona) sold through broad retail and, in emerging markets, millions of small outlets; repeat purchase is high but unmeasured, and switching costs to the consumer are nil (private label and challenger brands are one shelf away) -> anchor 3."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "No market-share data in the files (data gap -> files-only 2). Segment revenue 2015->2018: Beauty & Personal Care 20,074 -> 20,624, Home Care 10,159 -> 10,131, Foods & Refreshment 23,039 -> 20,227 (fall partly Spreads disposal) - flat in EUR, no share information. General knowledge: global leader or co-leader in deodorants, skin cleansing, tea, ice cream, savoury/dressings and EM laundry; share broadly held over 2009-2018 with gains in emerging markets (e.g. India) offset by losses in parts of developed-market food and spreads and to small/digital-native challengers in US personal care -> within about +/-2 pts overall, anchor 3."
+  },
+  "returns_on_capital": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Organic invested capital (PP&E + inventory + receivables - payables - current tax) is tiny because of negative working capital: 4,751 (2009) -> 5,231 (2018). NOPAT at an assumed 26% tax (underlying ETR 26.1/26.0/25.7% in 2016-18) on op: ROIC ex-goodwill 78% (2009), 94% (2012), 110% (2015), 128% (2017), 120% (2018). Including goodwill and intangibles (17,341 + 12,152 in 2018): 16.6-19.9% every year 2009-2018 (18.0% in 2018). Against an assumed ~7-8% EUR discount rate (Bund 0.08%, file), that is about 10-12 pts above the rate even including acquired intangibles, every year. No peer ROIC data in the files to test the 'above peer median in 8 of 10 years' condition -> 4, not 5."
+  },
+  "barriers_to_entry": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: EUR 51.0bn turnover across three divisions, 58% in emerging markets (AR18), op 8,445 - scale, brand portfolio and distribution reach, but no evidence on entrants. General knowledge: scale, advertising spend, retailer shelf access and deep EM distribution deter most entrants, yet digital-native and challenger brands won share in developed markets 2012-2018 (Dollar Shave Club in razors, natural/premium personal care), and Unilever's own response was to buy several of them (Dollar Shave Club and Seventh Generation 2016, Carver Korea 2017); private label pressured European spreads and food -> anchor 3, not structural enough for 5."
+  },
+  "moat_trend": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Margins rising for 4+ years: op margin after restructuring 14.5% (2014) -> 14.8% -> 15.3% -> 16.3% -> 16.6% (2018); underlying operating margin 16.4% -> 17.5% -> 18.4% (2016-18). Cause is cost programmes and portfolio mix (sale of lower-growth Spreads, completed 2018, gain 4,331), not the cycle. Against that: USG decelerated 3.7% -> 3.1% -> 2.9% (2016-18), EUR turnover fell 53,715 -> 50,982 (2017-18), and the margin gain is partly bought with rising restructuring (578 -> 638 -> 914, 2016-18). Margins rising with non-cyclical cause but no share or growth improvement -> between 3 and 5 -> 4."
+  },
+  "total": 21,
+  "files_only_total": 18,
+  "class": "narrow (18-23)",
+  "files_only_class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 2,
+   "unverified": false,
+   "evidence": "2018 NI 9,389 includes the 4,331 Spreads disposal gain (op_ifrs 12,535 vs op 8,445) plus a 122 hyperinflation monetary gain below operating profit; removing the gain and other one-offs (-241) with their tax gives normalized NI of roughly 5,800 vs reported 9,389, a gap of about 38% (>25% band: use normalized, flag prominently); 2018 EPS 3.50 vs 2.16 in 2017 is not earnings power. 2017 NI 6,053 includes disposal gains 334 and a 655 tax credit on non-underlying items (normalized ~5,500, ~10% gap). Restructuring is charged every year (897 in 2009, 589 in 2010, ~1.1-1.3% of turnover 2011-15, 578/638/914 in 2016-18) yet management's 'underlying' operating profit (9,359 in 2018, 18.4% margin) excludes it from 2016 on, whereas the 2011-15 'core' measure included it - a recurring cost treated as one-off. Items are disclosed and separable, but the headline gap and the recurring restructuring add-back -> 2."
+  },
+  "class2": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Shares outstanding 2,804.2m (2009) -> 2,614.2m (2018), -6.8%; weighted basic 2,796.3m -> 2,840m (2013-16) -> 2,683.4m (2018). Per-share CAGR exceeds aggregate 2009-18: revenue 2.8% aggregate vs 3.3% per share, op 6.0% vs 6.5%; FCF (OCF - net capex) 4,516 -> 5,329, 1.9% vs 2.3% per share - negative dilution drag. No equity issued for M&A. Buybacks 5,014 (2017) + 448 preference shares and 6,020 (2018), funded partly with debt (net debt 12,614 -> 20,781, 2016-18) and Spreads proceeds; price paid vs intrinsic value not testable from the files. Diluted vs basic 2018 2,694.8m vs 2,683.4m (0.4%) - little forward dilution -> 4."
+  },
+  "class3": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "No material investment portfolio: non-current financial assets 642 and other non-current assets 648 (2018), about 1% of a roughly EUR 60bn balance sheet. Investment income sits below operating profit and is not in op. Joint ventures and associates are excluded from organic capital but their carrying value is not in the files (gap), and the 4,331 Spreads gain is a business disposal, handled under class 1 -> 4."
+  },
+  "class4": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "OCF/NI 1.23 over 2009-18 (1.71 in 2009, 1.07 low in 2014); 2018 0.72 only because NI includes the 4,331 gain - ex-gain 6,753/5,058 = 1.34. Inventory 9.0% of turnover (2009) -> 7.4% (2017) -> 8.4% (2018). But receivables days ~31-35 through 2009-17 jumped to ~46 in 2018 (receivables 5,222 -> 6,485, +24%, on turnover -5%; IFRS 15/9 adoption in 2018 may explain part, not split in the files), and OCF fell 7,292 -> 6,753. Trade payables 8,413 -> 14,457 (+72%) vs turnover +28% over 2009-18: negative working capital partly comes from stretched supplier terms -> 3."
+  },
+  "class5": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "No share-based compensation figure in the evidence file; missing evidence scores 3 per rule. Underlying measures adjust restructuring, disposals, impairments and one-offs, with no SBC add-back evident; diluted/basic gap 0.4% in 2018."
+  },
+  "class6": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "No related-party note in the evidence file; missing evidence scores 3 per rule. (Widely held dual-listed PLC/N.V. group with no controlling shareholder; listed subsidiaries such as Hindustan Unilever carry minorities, NCI 720 in 2018.)"
+  },
+  "class7": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Reported net debt 20,781 (2018) = 2.46x op 8,445, up from 1.04-1.57x in 2012-16 (12,614 in 2016) after buybacks and acquisitions - visible, not hidden. Net pension deficit EUR 0.9bn (2018) recognised on balance sheet -> debt plus pensions ~21.7bn, ~2.6x op. Pre-IFRS 16 operating lease commitments and guarantees not in the files (gap); owned asset base (PP&E 10,347) limits likely lease exposure -> 4."
+  },
+  "class8": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Goodwill 17,341 = 150% of shareholders' equity 11,572 (2018), above 100% in 7 of 10 years (91-150%); goodwill + intangibles 29,493 = 255% of equity, so tangible equity is negative - red-flag band, though partly because buybacks cut equity 16,354 -> 11,572 (2016-18) and much goodwill is legacy. Acquisition spend net of disposals 1,698 / 1,701 / 4,335 (2015-17) against 51-54bn turnover; intangibles 8,846 -> 12,152 (2015-18); 208 impairment in 2018. Organic growth positive (USG 2.9-3.7%, 2016-18) and is most of the growth. ROIC ex-goodwill ~120% vs ~18% including acquired goodwill and intangibles: acquisitions earn far less than the base business, though still above the cost of capital -> 3."
+  },
+  "total": 26,
+  "gate_fired": false,
+  "gate_line": "Gate: 1 class <=2, composite 26/40 -> does not fire.",
+  "gate_reason": "Only class 1 scores <=2 (2018 Spreads gain and recurring restructuring excluded from 'underlying'); three or more are needed, and the composite 26/40 is above the 24/40 floor. Classes 5 and 6 are unverified at 3. Valuation should still use normalized 2018 earnings (~EUR 5.8bn NI, restructuring treated as recurring)."
+ },
+ "hindsight_caveat": "Scored blind from the evidence file (FY2009-FY2018 results releases and the 2018 annual report KPI pages, all published by 2019-03-11) plus pre-cutoff general knowledge only; no share price, results, bids, portfolio moves, management changes or other events after 18 March 2019 were used. General-knowledge items (price/volume history, gross margin, retention, market share, challenger brands) are marked and carry files-only scores; files-only moat total is 18 (narrow, at the boundary). ROIC uses an assumed 26% tax on op and an assumed ~7-8% EUR discount rate; no peer data were available. The series crosses several breaks: IAS 19R (2012 restated), pre-IFRS 11 income lines for 2009-11, IFRS 9/15 in 2018, Argentina hyperinflation from 2018, the 'core' to 'underlying less restructuring' change in 2016, and the Spreads disposal in 2018 - so 2009-18 CAGRs and the 2018 working-capital step are indicative only. The scorer cannot fully exclude unconscious hindsight about Unilever's later history."
+}

@@ -1,0 +1,742 @@
+{
+ "meta": {
+  "ticker": "COST",
+  "listing": "Nasdaq",
+  "analysis_date": "2013-10-23",
+  "fiscal_year_end": "52/53 weeks ending the Sunday nearest 31 Aug (FY2013: 2013-09-01)",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2013-10-23",
+  "blind_scoring": true,
+  "moat_score": 24,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 34,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Costco Form 10-K FY2013 (52 weeks ended 1 Sep 2013), accession 0001445305-13-002422, accepted 2013-10-16 15:39:54: main document (cover, Item 1 membership and competition, Item 6, MD&A) and XBRL financial report pages R2 (balance sheet), R3, R4 (income), R6 (equity), R7 (cash flow), R38, R45/R46/R48 (debt), R51, R57/R58 (stock-based compensation), R60/R63 (income taxes), R68 (segments)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000144530513002422/cost10k2013.htm",
+   "period": "10K13",
+   "published": "2013-10-16",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Costco Form 10-K FY2011, accession 0001193125-11-271844 (main document: Item 1, Item 6 FY2007-11, MD&A incl. Costco Mexico consolidation; XBRL R2 balance sheet FY2011/2010, R4 income and R7 cash flow FY2009-11, R77 segments FY2009-11)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312511271844/d203874d10k.htm",
+   "period": "10K11",
+   "published": "2011-10-14",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Costco Form 10-K FY2010, accession 0001193125-10-230379, filed 2010-10-18 (XBRL R2.xml balance sheet FY2010/2009; R7.xml cash flow FY2010-08)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312510230379/0001193125-10-230379-index.html",
+   "period": "10K10",
+   "published": "2010-10-18",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K08",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Costco Form 10-K FY2008, accession 0001193125-08-211709 (MD&A: taxes, membership, unusual items; statements beyond the fetch tool's cap)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508211709/d10k.htm",
+   "period": "10K08",
+   "published": "2008-10-16",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "REL08",
+   "tier": "issuer_release",
+   "annual": false,
+   "doc": "Costco press release 'Fourth Quarter and Fiscal Year 2008 Operating Results' (8-K Exhibit 99.1, accession 0001193125-08-207856, dated 8 Oct 2008): income statements FY2008 and FY2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508207856/dex991.htm",
+   "period": "REL08",
+   "published": "2008-10-08",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Costco Form 10-K FY2007, accession 0001193125-07-225805 (Item 6 FY2003-07, MD&A: taxes, OCF, unusual items, membership; statements beyond the fetch tool's cap)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507225805/d10k.htm",
+   "period": "10K07",
+   "published": "2007-10-25",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K05",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Costco Form 10-K FY2005, accession 0001193125-05-223245 (MD&A FY2003-05: taxes, OCF, tax settlement, membership; statements beyond the fetch tool's cap)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312505223245/d10k.htm",
+   "period": "10K05",
+   "published": "2005-11-10",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "Q109",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Costco Form 10-Q Q1 FY2009 (12 weeks to 23 Nov 2008), accession 0001193125-08-257118: balance sheet at 31 Aug 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508257118/d10q.htm",
+   "period": "Q109",
+   "published": "2008-12-19",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "Q108",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Costco Form 10-Q Q1 FY2008 (to 25 Nov 2007), accession 0001193125-07-270361: balance sheet at 2 Sep 2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507270361/d10q.htm",
+   "period": "Q108",
+   "published": "2007-12-21",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "Q107",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Costco Form 10-Q Q1 FY2007 (to 26 Nov 2006), accession 0001193125-06-259149: balance sheet at 3 Sep 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312506259149/d10q.htm",
+   "period": "Q107",
+   "published": "2006-12-22",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "Q106",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Costco Form 10-Q Q1 FY2006 (to 20 Nov 2005), accession 0001193125-05-246681: balance sheet at 28 Aug 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312505246681/d10q.htm",
+   "period": "Q106",
+   "published": "2005-12-21",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "Q105",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Costco Form 10-Q Q1 FY2005 (to 21 Nov 2004), accession 0001193125-04-215754: balance sheet at 29 Aug 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312504215754/d10q.htm",
+   "period": "Q105",
+   "published": "2004-12-17",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "MKT",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Published year-end 2012 market capitalisation $43.01bn (companiesmarketcap.com), struck at the 31 Dec 2012 unadjusted ('real') month-end close $98.73 (digrin)",
+   "url": "https://companiesmarketcap.com/costco/marketcap/",
+   "period": "MKT",
+   "published": "2012-12-31",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 436.839,
+    "source": "10K13 R3 balance sheet parenthetical / R6 equity statement, 1 Sep 2013 (436,839,000 shares)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 436.839,
+  "period_end_date": "2013-09-01",
+  "dilutive": 4.771,
+  "valuation_count": 441.61,
+  "weighted_avg_basic": 435.741,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 2039,
+  "eps_basic": 4.68,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 10833,
+  "dps": 8.17,
+  "dividends_declared": 3560,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com year-end 2012 market cap $43.01bn",
+    "value": 43010,
+    "currency": "USD",
+    "struck_at_price": 98.73,
+    "struck_on": "2012-12-31",
+    "basis_note": "published at 31 Dec 2012 on the count then outstanding; compared here with the 1 Sep 2013 count (436.8m); implied 435.6m shares"
+   }
+  ],
+  "cover_count": {
+   "value": 436.922037,
+   "date": "2013-10-09",
+   "source": "10K13 cover: 436,922,037 shares"
+  }
+ },
+ "price": {
+  "value": 117.81,
+  "currency": "USD",
+  "date": "2013-10-22",
+  "basis": "ordinary",
+  "p1_timestamp": "2013-10-22 Nasdaq close, the last close before the 2013-10-23 as-of; actual unadjusted close. Supplied by Mike: Yahoo raw close equals stockspricehistory to the cent; no split near the date (last 2:1 Jan 2000); the Yahoo adjusted close (factor 0.7686, dividends incl. specials) is not used",
+  "sources": [
+   {
+    "name": "Nasdaq close 2013-10-22, unadjusted (via Mike)",
+    "value": 117.81,
+    "date": "2013-10-22"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "fiscal year-end close 2013-08-30, unadjusted (via Mike)",
+    "value": 111.87,
+    "date": "2013-08-30"
+   }
+  ]
+ },
+ "treasury": {
+  "as_of": "2013-09-01",
+  "cash": 4644,
+  "short_term_investments": 1480,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   4998
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": "no issuer liquidity total used; debt = 5.5% notes 2017 1,098 + 0.65% notes 2015 1,199 + 1.125% notes 2017 1,100 + 1.70% notes 2019 1,198 + other long-term debt 403 (R45); no short-term borrowings line (R46 prints only maximum/average borrowings in Japan and the UK during the year; a $36 'amount outstanding' under the credit facilities is not a balance-sheet line and is not added)"
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2004",
+    "period_end": "2004-08-29",
+    "basis": "filed",
+    "source": "10K05 (MD&A: tax, NI, OCF), 10K07 (selected data: revenue, operating income)",
+    "weeks": 52,
+    "revenue": 48109.907,
+    "op_profit": 1385.648,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 882.393,
+    "tax": 518.231,
+    "pretax": 1400.624,
+    "ocf": 2098.783,
+    "invested_capital_organic": 5559.553,
+    "bs_source": "Q105",
+    "shares_end": 462.6,
+    "data_limit": "cash-flow statement not reached (10-K text beyond the fetch tool's 120k-character cap; no XBRL before FY2010): D&A and capex not recorded; OCF from MD&A"
+   },
+   {
+    "fy": "FY2005",
+    "period_end": "2005-08-28",
+    "basis": "filed",
+    "source": "10K05 (MD&A), 10K07 (selected data)",
+    "weeks": 52,
+    "revenue": 52952.226,
+    "op_profit": 1474.303,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 1063.092,
+    "tax": 485.87,
+    "pretax": 1548.962,
+    "ocf": 1783.177,
+    "invested_capital_organic": 5865.38,
+    "bs_source": "Q106",
+    "shares_end": 472.4,
+    "data_limit": "cash-flow statement not reached (10-K text beyond the fetch tool's 120k-character cap; no XBRL before FY2010): D&A and capex not recorded; OCF from MD&A"
+   },
+   {
+    "fy": "FY2006",
+    "period_end": "2006-09-03",
+    "basis": "filed",
+    "source": "10K07 (selected data, MD&A)",
+    "weeks": 53,
+    "revenue": 60151.227,
+    "op_profit": 1625.632,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 1103.215,
+    "tax": 648.202,
+    "pretax": 1751.417,
+    "invested_capital_organic": 6493.974,
+    "bs_source": "Q107",
+    "shares_end": 462.4,
+    "break_note": "53-week fiscal year (extra week in the fourth quarter)",
+    "data_limit": "cash-flow statement not reached (10-K text beyond the fetch tool's 120k-character cap; no XBRL before FY2010): D&A and capex not recorded; OCF only rounded in MD&A (FY2006 $1.83bn, FY2007 $2.08bn), not recorded"
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-09-02",
+    "basis": "filed",
+    "source": "10K07 (selected data, MD&A); REL08 (income statement)",
+    "weeks": 52,
+    "revenue": 64400.155,
+    "op_profit": 1608.586,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 1082.772,
+    "tax": 627.219,
+    "pretax": 1709.991,
+    "invested_capital_organic": 7020.397,
+    "bs_source": "Q108",
+    "shares_end": 437.0,
+    "charges_inside_op": "unusual items 188.8 pretax in operating income (sales-returns reserve 94.3, employee tax consequences on stock options 47.3, deferred-membership method change 56.2 in membership fees, excise tax refund +9.0); 119.5 after tax",
+    "data_limit": "cash-flow statement not reached (10-K text beyond the fetch tool's 120k-character cap; no XBRL before FY2010): D&A and capex not recorded; OCF only rounded in MD&A (FY2006 $1.83bn, FY2007 $2.08bn), not recorded"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-08-31",
+    "basis": "filed",
+    "source": "REL08 (income statement); 10K10 XBRL cash-flow statement (FY2008 column, recast for SFAS 160)",
+    "weeks": 52,
+    "revenue": 72483.02,
+    "op_profit": 1968.835,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 1282.725,
+    "tax": 716.249,
+    "pretax": 1998.974,
+    "ocf": 2206,
+    "capex": 1599,
+    "da": 653,
+    "invested_capital_organic": 7808,
+    "bs_source": "Q109",
+    "ocf_note": "OCF 2,206 as recast in the FY2010 10-K (SFAS 160); FY2008 10-K MD&A printed $2.18 billion",
+    "net_cash_end": 929
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-08-30",
+    "basis": "filed",
+    "source": "10K11 (income and cash flow, FY2009 column)",
+    "weeks": 52,
+    "revenue": 71422,
+    "op_profit": 1777,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 1086,
+    "tax": 628,
+    "pretax": 1727,
+    "ocf": 2092,
+    "capex": 1250,
+    "da": 728,
+    "invested_capital_organic": 8325,
+    "bs_source": "10K10",
+    "break_note_bs": "balance sheet from the FY2010 10-K (XBRL R2.xml)",
+    "net_cash_end": 1501,
+    "dividends": 296,
+    "buybacks": 69,
+    "issuance": 71,
+    "other_cash_uses": 53,
+    "other_cash_uses_parts": {
+     "other_investing_excl_short_term_investments": 8,
+     "change_in_bank_checks_outstanding": 22,
+     "nci_distributions": 9,
+     "fx_on_cash": 14
+    }
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-08-29",
+    "basis": "filed",
+    "source": "10K11 (income and cash flow)",
+    "weeks": 52,
+    "revenue": 77946,
+    "op_profit": 2077,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 1303,
+    "tax": 731,
+    "pretax": 2054,
+    "ocf": 2780,
+    "capex": 1055,
+    "da": 795,
+    "invested_capital_organic": 8236,
+    "bs_source": "10K11",
+    "shares_end": 433.51,
+    "net_cash_end": 2582,
+    "dividends": 338,
+    "buybacks": 551,
+    "issuance": 203,
+    "other_cash_uses": -50,
+    "other_cash_uses_parts": {
+     "other_investing_excl_short_term_investments": 4,
+     "change_in_bank_checks_outstanding": -5,
+     "other_financing": -38,
+     "fx_on_cash": -11
+    }
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-08-28",
+    "basis": "filed",
+    "source": "10K13 (income, cash flow, equity statement, FY2011 column); 10K11",
+    "weeks": 52,
+    "revenue": 88915,
+    "op_profit": 2439,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 1462,
+    "tax": 841,
+    "pretax": 2383,
+    "ocf": 3198,
+    "capex": 1290,
+    "da": 855,
+    "invested_capital_organic": 9375,
+    "bs_source": "10K11",
+    "shares_end": 434.266,
+    "break_note": "Costco Mexico (50% joint venture, previously equity method) consolidated from the start of fiscal 2011 under a new accounting standard: added about 3% to total assets, liabilities and revenue; no effect on net income attributable",
+    "cash_begin": 3214,
+    "icf": -1180,
+    "cff": -1277,
+    "fx_effect": 54,
+    "cash_end": 4009,
+    "dividends": 389,
+    "buybacks": 641,
+    "issuance": 334,
+    "equity_begin": 10829,
+    "equity_end": 12002,
+    "oci_and_other": 407,
+    "equity_note": "Costco stockholders' equity (10K13 statement of equity): issuance = stock options exercised incl. tax effects 332 + note conversions 2; oci_and_other = foreign-currency translation and other 251 + stock-based compensation 207 - release of vested RSUs incl. tax effects 51; dividends and buybacks as declared/settled in equity (cash paid 389 and 624)",
+    "net_cash_end": 3460,
+    "other_cash_uses": 331,
+    "other_cash_uses_parts": {
+     "other_investing_excl_short_term_investments (incl. +165 cash from initial consolidation of Costco Mexico)": -170,
+     "change_in_bank_checks_outstanding": 514,
+     "nci_investment": -9,
+     "other_financing": 2,
+     "fx_on_cash": -54,
+     "equity_basis_vs_cash_basis (repurchases 641 vs 624; issuance 334 vs 269)": 48
+    }
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-09-02",
+    "basis": "filed",
+    "source": "10K13",
+    "weeks": 53,
+    "revenue": 99137,
+    "op_profit": 2759,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 1709,
+    "tax": 1000,
+    "pretax": 2767,
+    "ocf": 3057,
+    "capex": 1480,
+    "da": 908,
+    "invested_capital_organic": 9374,
+    "bs_source": "10K13",
+    "shares_end": 432.35,
+    "break_note": "53-week fiscal year (extra week in the fourth quarter)",
+    "cash_begin": 4009,
+    "icf": -1236,
+    "cff": -2281,
+    "fx_effect": -21,
+    "cash_end": 3528,
+    "dividends": 446,
+    "buybacks": 617,
+    "issuance": 144,
+    "equity_begin": 12002,
+    "equity_end": 12361,
+    "oci_and_other": -431,
+    "acquisitions": 789,
+    "equity_note": "issuance = options exercised 142 + note conversions 2; oci_and_other = translation and other -62 + stock-based compensation 241 - vested RSUs 76 - purchase of the noncontrolling interest in Costco Mexico charged to Costco equity 534 (total price 789, of which 255 against NCI)",
+    "net_cash_end": 3472,
+    "other_cash_uses": -165,
+    "other_cash_uses_parts": {
+     "other_investing": 11,
+     "change_in_bank_checks_outstanding": -457,
+     "nci_distributions": 161,
+     "other_financing": 6,
+     "fx_on_cash": 21,
+     "equity_basis_vs_cash_basis (repurchases 617 vs 632; issuance 144 vs 66)": 93
+    }
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-09-01",
+    "basis": "filed",
+    "source": "10K13",
+    "weeks": 52,
+    "revenue": 105156,
+    "op_profit": 3053,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (merchandise costs, SG&A incl. stock-based compensation, preopening, and provision for impaired assets and closing costs inside; membership fees inside revenue)",
+    "ni": 2039,
+    "tax": 990,
+    "pretax": 3051,
+    "ocf": 3437,
+    "capex": 2083,
+    "da": 946,
+    "invested_capital_organic": 10340,
+    "bs_source": "10K13",
+    "shares_end": 436.839,
+    "cash_begin": 3528,
+    "icf": -2251,
+    "cff": 44,
+    "fx_effect": -114,
+    "cash_end": 4644,
+    "dividends": 3560,
+    "buybacks": 34,
+    "issuance": 105,
+    "equity_begin": 12361,
+    "equity_end": 10833,
+    "oci_and_other": -78,
+    "equity_note": "dividends declared 3,560 = $8.17 a share incl. the $7.00 special dividend (paid 18 Dec 2012, 3,049); issuance = options exercised 75 + conversion of 3.5% zero coupon notes 30; oci_and_other = translation and other -278 + stock-based compensation 285 - vested RSUs 85",
+    "net_cash_end": 1126,
+    "other_cash_uses": 318,
+    "other_cash_uses_parts": {
+     "other_investing": -19,
+     "change_in_bank_checks_outstanding": 70,
+     "nci_distributions": 22,
+     "other_financing": 16,
+     "fx_on_cash": 114,
+     "equity_basis_vs_cash_basis (repurchases 34 vs 36; issuance 105 vs -8 net of minimum tax withholding)": 115
+    }
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2011": {
+    "op_profit": 2439,
+    "non_operating": 0,
+    "da": 855,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3529,
+    "maintenance_capex": 855
+   },
+   "FY2012": {
+    "op_profit": 2759,
+    "non_operating": 0,
+    "da": 908,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3614,
+    "maintenance_capex": 908
+   },
+   "FY2013": {
+    "op_profit": 3053,
+    "non_operating": 0,
+    "da": 946,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3448,
+    "maintenance_capex": 1296.1
+   }
+  },
+  "adjustments": [],
+  "value": 1795.2186,
+  "maintenance_capex_basis": "Greenwald: capex less (prior-year net PP&E / prior-year total revenue) x revenue change, floored at D&A, capped at capex. FY2011 growth capex 1,592 > capex 1,290 (revenue change includes the Costco Mexico consolidation) and FY2012 growth capex 1,429 (53-week year) leave capex less growth below D&A, so the D&A floor applies (855, 908); FY2013: 2,083 - 787 = 1,296",
+  "tax_rate_basis": "each year's provision / pretax income as reported (FY2011 35.3%, FY2012 36.1%); FY2013 34.5% = (990 + 62) / 3,051, adding back the 62 non-recurring benefit from the ESOP dividend deduction on the special dividend (reported 32.4%)"
+ },
+ "notes": {
+  "op": "Operating profit = reported operating income. Inside: merchandise costs (incl. LIFO), SG&A incl. stock-based compensation, preopening expenses, provision for impaired assets and closing costs (a separate line to FY2011, folded into SG&A in the FY2013 10-K; operating income unchanged). Membership fees are part of total revenue. Interest expense and 'interest income and other, net' (incl. equity earnings of joint ventures before FY2011 and, before FY2009, minority interest) are below operating income, so non_operating = 0. FY2007 includes 188.8 of pretax unusual items (sales-returns reserve, employee tax consequences of the stock-option review, deferred-membership method change, excise tax refund; 119.5 after tax) - kept inside (MCD-1999 convention)",
+  "ic": "organic invested capital = net property and equipment + receivables, net + merchandise inventories + deferred income taxes and other current assets - (total current liabilities - short-term borrowings - current portion of long-term debt), i.e. less accounts payable, accrued salaries and benefits, accrued member rewards (separate from FY2012), accrued sales and other taxes, deferred membership fees and other current liabilities (incl. income taxes payable). Cash, short-term investments, other (non-current) assets, deferred income taxes and other non-current liabilities, goodwill and debt excluded. The current deferred-tax asset is inside 'deferred income taxes and other current assets' and cannot be split out every year, so it is included. Same definition every year",
+  "history": "ten fiscal years FY2004-FY2013, all with a balance sheet: FY2012-13 from the FY2013 10-K, FY2010-11 from the FY2011 10-K, FY2009 from the FY2010 10-K XBRL, FY2004-08 from the prior year-end column of each following Q1 10-Q (each 10-K's text runs past the fetch tool's 120k-character cap before Item 8, and there is no XBRL before FY2010). FY2004-07 D&A and capex not obtained (cash-flow statements out of reach); OCF from MD&A for FY2004-05. 53-week years: FY2006 and FY2012",
+  "cyclical": "meta.cyclical false: membership warehouse retailer (food, sundries, hardlines, gasoline, ancillary); not on the Step 3b list and revenue does not follow a capital-spending cycle; operating profit fell only once in FY2004-13 (FY2009 -9.7%, under the 15% threshold); FY2009 total revenue -1.5% with comparable sales -4% (gasoline prices and FX)",
+  "D7.tax": "FY2013 normal rate 34.5% excludes the 62 non-recurring tax benefit (ESOP dividend deduction on the $7.00 special dividend paid on 22.6m shares held by the 401(k) plan; R60, R63); within 5 points of the reported 32.4%. FY2011-12 as reported",
+  "D3.mcap": "published year-end 2012 cap 43.01bn / 98.73 = 435.6m shares vs 436.84m at 1 Sep 2013 (0.3%); shares changed little in FY2013 (repurchases 0.36m, options/RSUs/notes +4.8m)",
+  "D3.weighted": "weighted average basic 435.741m vs period-end 436.839m (0.25%)",
+  "D5.dates": "cash, debt and share count all at 1 Sep 2013",
+  "D6.cumulative": "net cash = cash + short-term investments - short-term borrowings - current portion of long-term debt - long-term debt, so investment purchases and debt flows sit inside it. FY2011-13 dividends, buybacks and issuance are on the equity-statement basis (needed for the equity roll-forward); the cash-basis differences are in other_cash_uses. Other uses: change in bank checks outstanding, NCI distributions/investment, other investing and financing, FX on cash. FY2011 also carries the initial consolidation of Costco Mexico (its cash +165 in investing and its balance-sheet cash/debt, not separated); FY2012 acquisitions = 789 purchase of the Mexico noncontrolling interest",
+  "shares": "valuation count = 436.839m outstanding at 1 Sep 2013 + dilution of average diluted over basic shares (440.512 - 435.741 = 4.771m; RSUs 10.081m outstanding and remaining options). Cover count 436,922,037 at 9 Oct 2013",
+  "treasury": "cash 4,644 + short-term investments 1,480 - long-term debt 4,998 (no current portion, no short-term borrowings line) = net cash 1,126. The $3.5bn senior notes issued 7 Dec 2012 (0.65% 2015 $1.2bn, 1.125% 2017 $1.1bn, 1.70% 2019 $1.2bn) financed most of the $7.00 special dividend (paid 18 Dec 2012, 3,049)",
+  "nci": "noncontrolling interests 179 at 1 Sep 2013 (Taiwan and Korea minority partners after the July 2012 purchase of the 50% partner's interest in Costco Mexico for 789); deducted in the bridge at carrying value",
+  "special_dividend": "$7.00 special cash dividend declared 28 Nov 2012, paid 18 Dec 2012 (3,049); FY2013 dividends declared $8.17 a share (regular 0.275, 0.275, 0.31, 0.31 + 7.00); RSUs outstanding increased by 732k units for the special dividend (R57)",
+  "segments": "three geographic segments (United States Operations incl. Puerto Rico; Canadian Operations; Other International Operations: Mexico, UK, Japan, Korea, Taiwan, Australia), unchanged in definition FY2009-13; Other International includes Mexico only from FY2011 (consolidation), so the FY2010-13 Other International CAGR includes the consolidation step"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R3 Consolidated Balance Sheets (Parenthetical)",
+   "quote": "Common stock, shares outstanding 436,839,000",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 436.839,
+    "asked_as": "label only (R3 re-opened; shares outstanding at Sep. 01, 2013 asked for)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Statements of Income",
+   "quote": "Net income attributable to Costco 2,039",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2039,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Statements of Income",
+   "quote": "Net income per common share attributable to Costco, Basic 4.68",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4.68,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Balance Sheets",
+   "quote": "Total Costco stockholders' equity 10,833",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10833,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Balance Sheets",
+   "quote": "Cash and cash equivalents 4,644",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4644,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Balance Sheets",
+   "quote": "Short-term investments 1,480",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1480,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Balance Sheets",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (R2 re-opened); no such line",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R2 Consolidated Balance Sheets; R45 debt detail",
+   "quote": "Long-term debt, excluding current portion 4,998 (R45: total long-term debt 4,998, less current portion 0; no short-term borrowings line on the balance sheet)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4998,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].revenue": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Statements of Income",
+   "quote": "Total revenue 105,156",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 105156,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].op_profit": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Statements of Income",
+   "quote": "Operating income 3,053",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3053,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].ni": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R4 Consolidated Statements of Income",
+   "quote": "Net income attributable to Costco 2,039",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2039,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].da": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R7 Consolidated Statements of Cash Flows",
+   "quote": "Depreciation and amortization 946",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 946,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].capex": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R7 Consolidated Statements of Cash Flows",
+   "quote": "Additions to property and equipment (2,083)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2083,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2013].ocf": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "R7 Consolidated Statements of Cash Flows",
+   "quote": "Net cash provided by operating activities 3,437",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3437,
+    "asked_as": "label only (10K13 XBRL page re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

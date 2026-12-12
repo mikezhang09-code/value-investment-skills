@@ -1,0 +1,695 @@
+{
+ "meta": {
+  "ticker": "CSCO",
+  "listing": "Nasdaq",
+  "analysis_date": "2003-09-17",
+  "fiscal_year_end": "07-26",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": true,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2003-09-17",
+  "blind_scoring": true,
+  "moat_score": 22,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 25,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "AR03",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Cisco Systems Form 10-K FY2003, Exhibit 13.1 (consolidated statements FY2001-2003, selected financial data, MD&A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312503047374/dex131.htm",
+   "period": "AR03",
+   "published": "2003-09-10",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K03",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Cisco Systems Form 10-K FY2003 (cover: 6,953,996,891 shares at 8 Sep 2003; business, competition)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312503047374/d10k.htm",
+   "period": "10K03",
+   "published": "2003-09-10",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "Q303",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Cisco Systems Form 10-Q Q3 FY2003 (SFAS 123 pro forma option expense)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000101287003002696/d10q.htm",
+   "period": "Q303",
+   "published": "2003-05-16",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "AR01",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Cisco Systems FY2001 annual report (10-K Exhibit 13, f75710ex13.txt), accession 0001095811-01-505065; filed October 2001 (day not recorded, end of month used)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000109581101505065/f75710ex13.txt",
+   "period": "AR01",
+   "published": "2001-10-31",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K00",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Cisco Systems Form 10-K FY2000 (f65797e10-k.txt), accession 0001095811-00-003692: FY1998-2000 income restated for poolings, FY1999 balance sheet; filed October 2000 (day not recorded, end of month used)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000109581100003692/f65797e10-k.txt",
+   "period": "10K00",
+   "published": "2000-10-31",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "AR98",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Cisco Systems FY1998 annual report (10-K Exhibit 13.01), accession 0000891618-98-004310",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/0000891618-98-004310.txt",
+   "period": "AR98",
+   "published": "1998-09-25",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "AR97",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Cisco Systems Form 10-K FY1997 (financial exhibit), accession 0000891618-97-004205; filed October 1997 (day not recorded, end of month used)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/0000891618-97-004205.txt",
+   "period": "AR97",
+   "published": "1997-10-31",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "AR96",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Cisco Systems Form 10-K FY1996, accession 0000950149-96-001640; filed October 1996 (day not recorded, end of month used)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/0000950149-96-001640.txt",
+   "period": "AR96",
+   "published": "1996-10-31",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "MKT",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Published year-end 2002 market capitalisation $95.15bn (companiesmarketcap.com), struck at the 31 Dec 2002 close $13.10 (unadjusted month-end close, digrin)",
+   "url": "https://companiesmarketcap.com/cisco/marketcap/",
+   "period": "2002",
+   "published": "2002-12-31",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 6998,
+    "source": "AR03 balance sheet, 26 Jul 2003"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 6998,
+  "period_end_date": "2003-07-26",
+  "dilutive": 99,
+  "valuation_count": 7097,
+  "weighted_avg_basic": 7124,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 3578,
+  "eps_basic": 0.5,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 28029,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com year-end 2002 market cap $95.15bn",
+    "value": 95150,
+    "currency": "USD",
+    "struck_at_price": 13.1,
+    "struck_on": "2002-12-31",
+    "basis_note": "published at 31 Dec 2002 on the share count then outstanding; struck here on the 26 Jul 2003 count, which is lower after the FY2003 buyback"
+   }
+  ]
+ },
+ "price": {
+  "value": 21.29,
+  "currency": "USD",
+  "date": "2003-09-16",
+  "basis": "ordinary",
+  "p1_timestamp": "Tuesday 16 Sep 2003 Nasdaq close $21.29 (O 20.42 / H 21.42 / L 20.31, volume about 67.88m; prior close 20.39); last close before the 2003-09-17 as-of; FY2003 10-K filed 2003-09-10. Supplied by Mike: Yahoo raw close and stockspricehistory agree (Yahoo adjusted close 13.5977 is dividend-adjusted and not used)",
+  "sources": [
+   {
+    "name": "Yahoo Finance raw close via Mike",
+    "value": 21.29,
+    "date": "2003-09-16"
+   },
+   {
+    "name": "stockspricehistory via Mike",
+    "value": 21.29,
+    "date": "2003-09-16"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "25 Jul 2003 Nasdaq close (fiscal year end), Mike",
+    "value": 19.08,
+    "date": "2003-07-25"
+   }
+  ],
+  "move_event": "close rose from 19.08 at fiscal year end to 21.29; two independent sources agree to the cent"
+ },
+ "treasury": {
+  "as_of": "2003-07-26",
+  "cash": 3925,
+  "short_term_investments": 16727,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   0
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": 20652,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY1994",
+    "period_end": "1994-07-31",
+    "basis": "filed",
+    "source": "AR96",
+    "revenue": 1334.436,
+    "op_profit": 500.17,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 322.981,
+    "tax": 199.519,
+    "pretax": 522.5,
+    "ocf": 328.322,
+    "capex": 69.831,
+    "da": 36.293
+   },
+   {
+    "fy": "FY1995",
+    "period_end": "1995-07-30",
+    "basis": "filed",
+    "source": "AR97",
+    "revenue": 2232.652,
+    "op_profit": 697.963,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 456.489,
+    "tax": 281.488,
+    "pretax": 737.977,
+    "ocf": 442.833,
+    "capex": 151.828,
+    "da": 74.961,
+    "charges_inside_op": "purchased R&D 95.8",
+    "break_note": "revenue +67%: organic growth plus acquisitions (Kalpana, Grand Junction, LightStream); no split or restatement break"
+   },
+   {
+    "fy": "FY1996",
+    "period_end": "1996-07-28",
+    "basis": "filed",
+    "source": "AR97",
+    "revenue": 4096.007,
+    "op_profit": 1400.806,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 913.324,
+    "tax": 551.501,
+    "pretax": 1464.825,
+    "ocf": 1062.726,
+    "capex": 282.84,
+    "da": 132.594,
+    "invested_capital_organic": 581.591,
+    "bs_source": "AR96",
+    "break_note": "revenue +83%: organic growth plus StrataCom pooling (FY1996 statements pooled); no split break"
+   },
+   {
+    "fy": "FY1997",
+    "period_end": "1997-07-26",
+    "basis": "filed",
+    "source": "AR98",
+    "revenue": 6440.171,
+    "op_profit": 1627.294,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 1048.679,
+    "tax": 840.193,
+    "pretax": 1888.872,
+    "ocf": 1442.123,
+    "capex": 330.297,
+    "da": 212.2,
+    "charges_inside_op": "purchased R&D 508.4",
+    "invested_capital_organic": 859.792,
+    "bs_source": "AR98",
+    "break_note": "revenue +57%: growth plus acquisitions; FY1994-1997 as first reported, FY1998 on the FY2000 10-K's restated (pooled) basis"
+   },
+   {
+    "fy": "FY1998",
+    "period_end": "1998-07-25",
+    "basis": "filed",
+    "source": "10K00",
+    "revenue": 8489,
+    "op_profit": 2070,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 1331,
+    "tax": 940,
+    "pretax": 2271,
+    "ocf": 2865,
+    "capex": 429,
+    "da": 329,
+    "charges_inside_op": "IPR&D 594",
+    "invested_capital_organic": 553.887,
+    "bs_source": "AR98 (as originally reported)"
+   },
+   {
+    "fy": "FY1999",
+    "period_end": "1999-07-31",
+    "basis": "filed",
+    "source": "10K00 (income), AR01 (cash flow)",
+    "revenue": 12173,
+    "op_profit": 2873,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 2023,
+    "tax": 1180,
+    "pretax": 3203,
+    "ocf": 4325,
+    "capex": 602,
+    "da": 489,
+    "charges_inside_op": "IPR&D 471; amortization 61",
+    "invested_capital_organic": -134,
+    "bs_source": "10K00"
+   },
+   {
+    "fy": "FY2000",
+    "period_end": "2000-07-29",
+    "basis": "filed",
+    "source": "10K00 (income), AR01 (cash flow)",
+    "revenue": 18928,
+    "op_profit": 3235,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 2668,
+    "tax": 1675,
+    "pretax": 4343,
+    "ocf": 6141,
+    "capex": 1086,
+    "da": 863,
+    "charges_inside_op": "IPR&D 1,373; amortization 291",
+    "invested_capital_organic": 136,
+    "bs_source": "AR01",
+    "break_note": "revenue +55%: growth plus many pooled acquisitions; FY1998-2000 restated for poolings in the FY2000 10-K"
+   },
+   {
+    "fy": "FY2001",
+    "period_end": "2001-07-28",
+    "basis": "filed",
+    "source": "AR01 (income), AR03 (cash flow)",
+    "revenue": 22293,
+    "op_profit": -2004,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": -1014,
+    "tax": 140,
+    "pretax": -874,
+    "ocf": 6392,
+    "capex": 2271,
+    "da": 2236,
+    "charges_inside_op": "restructuring 1,170; excess inventory 2,249 less 187 benefit (in cost of sales); IPR&D 855; amortization 1,055",
+    "invested_capital_organic": -1405,
+    "bs_source": "AR01",
+    "net_cash_end": 18517,
+    "cash_begin": 4234,
+    "icf": -7003,
+    "cff": 1250,
+    "fx_effect": 0,
+    "cash_end": 4873,
+    "dividends": 0,
+    "buybacks": 0,
+    "issuance": 1262,
+    "equity_begin": 26497,
+    "equity_end": 27120,
+    "oci_and_other": 375,
+    "equity_note": "back-solved: tax benefits from employee stock options (1,397 in the cash flow), stock issued for purchase acquisitions, unrealized investment losses in OCI and other"
+   },
+   {
+    "fy": "FY2002",
+    "period_end": "2002-07-27",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 18915,
+    "op_profit": 2919,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 1893,
+    "tax": 817,
+    "pretax": 2710,
+    "ocf": 6587,
+    "capex": 2641,
+    "da": 1957,
+    "charges_inside_op": "IPR&D 65; amortization of purchased intangibles 699; excess inventory benefit 525 in cost of sales",
+    "invested_capital_organic": -2192,
+    "bs_source": "AR03",
+    "net_cash_end": 21456,
+    "cash_begin": 4873,
+    "icf": -807,
+    "cff": -1169,
+    "fx_effect": 0,
+    "cash_end": 9484,
+    "dividends": 0,
+    "buybacks": 1854,
+    "issuance": 655,
+    "acquisitions": -16,
+    "other_cash_uses": -716,
+    "other_cash_uses_parts": {
+     "lease_receivables": -380,
+     "privately_held_investments": 58,
+     "lease_deposits": -320,
+     "minority_interest_Cisco_KK": 115,
+     "other_investing": -159,
+     "other_financing": -30
+    },
+    "equity_begin": 27120,
+    "equity_end": 28656,
+    "oci_and_other": 842,
+    "equity_note": "back-solved: tax benefits from employee stock options, stock issued for purchase acquisitions, OCI (unrealized investment gains and translation) and other"
+   },
+   {
+    "fy": "FY2003",
+    "period_end": "2003-07-26",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 18878,
+    "op_profit": 4882,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating income (loss); IPR&D, amortization, FY2001 restructuring and inventory charges kept inside",
+    "ni": 3578,
+    "tax": 1435,
+    "pretax": 5013,
+    "ocf": 5240,
+    "capex": 717,
+    "da": 1591,
+    "charges_inside_op": "IPR&D 4; amortization of purchased intangibles 394",
+    "invested_capital_organic": -2260,
+    "bs_source": "AR03",
+    "net_cash_end": 20652,
+    "cash_begin": 9484,
+    "icf": -5436,
+    "cff": -5363,
+    "fx_effect": 0,
+    "cash_end": 3925,
+    "dividends": 0,
+    "buybacks": 5984,
+    "issuance": 578,
+    "acquisitions": -33,
+    "other_cash_uses": 66,
+    "other_cash_uses_parts": {
+     "lease_receivables": -79,
+     "privately_held_investments": 223,
+     "lease_deposits": 0,
+     "minority_interest_Cisco_KK": 59,
+     "other_investing": -94,
+     "other_financing": -43
+    },
+    "equity_begin": 28656,
+    "equity_end": 28029,
+    "oci_and_other": 1201,
+    "equity_note": "back-solved: OCI change +381 (AOCI -27 to 354), tax benefits from employee stock options 132, stock issued for purchase acquisitions and option-related items about 688"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY1997": {
+    "op_profit": 1627.294,
+    "non_operating": 0,
+    "da": 212.2,
+    "wc_adjustment": 0,
+    "tax_rate": 0.4448,
+    "maintenance_capex": 212.2
+   },
+   "FY1998": {
+    "op_profit": 2070,
+    "non_operating": 0,
+    "da": 329,
+    "wc_adjustment": 0,
+    "tax_rate": 0.4139,
+    "maintenance_capex": 329
+   },
+   "FY1999": {
+    "op_profit": 2873,
+    "non_operating": 0,
+    "da": 489,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3684,
+    "maintenance_capex": 489
+   },
+   "FY2000": {
+    "op_profit": 3235,
+    "non_operating": 0,
+    "da": 863,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3857,
+    "maintenance_capex": 863
+   },
+   "FY2001": {
+    "op_profit": -2004,
+    "non_operating": 0,
+    "da": 2236,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2939,
+    "maintenance_capex": 2236
+   },
+   "FY2002": {
+    "op_profit": 2919,
+    "non_operating": 0,
+    "da": 1957,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3015,
+    "maintenance_capex": 2641
+   },
+   "FY2003": {
+    "op_profit": 4882,
+    "non_operating": 0,
+    "da": 1591,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2863,
+    "maintenance_capex": 717
+   }
+  },
+  "adjustments": [],
+  "value": 2093.5317,
+  "maintenance_capex_basis": "Greenwald (capex less prior net PP&E / prior revenue x revenue change), floored at depreciation and amortization, capped at capex; FY2002 capex includes buying previously leased buildings (kept, mechanical rule)",
+  "tax_rate_basis": "each year's provision / pretax income as reported; FY2001 (pretax loss) at the FY2002-03 average 29.4%"
+ },
+ "notes": {
+  "op": "Operating profit = reported operating income (loss). Kept inside: in-process R&D every year (treated as recurring, JNJ-2004 convention), amortization of purchased intangibles and goodwill, and the FY2001 restructuring charge (1,170) and excess-inventory charge (2,249 less 187 benefit) (special charges kept, MCD-1999 convention). FY2002 cost of sales includes a 525 benefit from using previously written-down inventory",
+  "ic": "organic invested capital = net PP&E + accounts receivable + inventories + prepaid and other current assets - accounts payable - income taxes payable - accrued compensation - other accrued liabilities - deferred revenue (current and non-current). Cash, investments, restricted investments, lease receivables, deferred taxes, goodwill, intangibles, other assets and restructuring liabilities excluded. Negative from FY1999",
+  "history": "balance sheets read for FY1996-FY2003 only (8 years); FY1994-1995 income and cash flow only. FY1994-1997 as first reported, FY1998-2003 on later restated (pooled) bases",
+  "cyclical": "meta.cyclical true: communications-equipment sales follow customer capital spending; revenue fell 15% in FY2002 and FY2001 carried a 2.2bn inventory write-down. Owner earnings rest on a 7-year margin base FY1997-2003 that includes the FY2001-02 downturn",
+  "D7.tax": "per-year reported rates: 44.5% (FY1997, non-deductible IPR&D), 41.4%, 36.8%, 38.6%, 30.1%, 28.6% (FY2003); FY2001 had a pretax loss with a 140 tax charge, so the FY2002-03 average 29.4% is used",
+  "D3.mcap": "the published cap is at 31 Dec 2002 on the share count then outstanding (95.15bn / 13.10 = about 7,263m shares); Cisco repurchased 424m shares in FY2003 (Aug 2002-Jul 2003), so the 26 Jul 2003 count of 6,998m is about 3.6% lower. Sanity check after as-of (not a source): year-end 2003 cap 167.26bn vs 6,998m x 24.23 = 169.6bn, 1.4%",
+  "D6.cumulative": "net cash = cash + short-term investments + investments (+ restricted investments in FY2001), so purchases and sales of investments move inside it; other_cash_uses = investing flows other than capex, acquisitions and investment purchases or sales (lease receivables, privately held investments, lease deposits, Cisco K.K. minority buyout, other) + other financing. The residual gap is market-value changes and impairments on the investment portfolio (non-cash), not separated",
+  "D4.price": "two providers via Mike (Yahoo raw close, stockspricehistory), agree to the cent; Yahoo adjusted close is dividend-adjusted (factor 0.63869) and not used",
+  "shares": "valuation count = 6,998m outstanding at 26 Jul 2003 + dilution of average diluted over basic shares (7,223 - 7,124 = 99)",
+  "treasury": "short_term_investments = short-term investments 4,560 + investments (non-current) 12,167; matches the issuer's cash and investments total 20,652. No debt",
+  "options": "stock options carry no expense in reported earnings (APB 25); issuer SFAS 123 pro forma after-tax option expense was 972 for nine months to Apr 2003 vs reported NI 2,596. Owner earnings are not reduced for it (method unchanged); recorded in the EQ score and the addendum"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet (common stock parenthetical)",
+   "quote": "Common stock and additional paid-in capital, $0.001 par value: 20,000 shares authorized; 6,998 and 7,303 shares issued and outstanding at July 26, 2003 and July 27, 2002, respectively",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6998,
+    "asked_as": "label only (AR03 re-opened at the balance sheet, parenthetical asked for by label)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of operations",
+   "quote": "Net income (loss) 3,578",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3578,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of operations",
+   "quote": "Net income (loss) per share - basic $0.50",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0.5,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Total shareholders' equity 28,029",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 28029,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Cash and cash equivalents 3,925",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3925,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Short-term investments 4,560; Investments 12,167",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 16727,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   },
+   "quoted_values": [
+    4560,
+    12167
+   ]
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR03 re-opened); no line",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "no debt line: Total liabilities 9,068 = total current liabilities 8,294 + deferred revenue 774",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR03 re-opened); no borrowing line in liabilities",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].revenue": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of operations",
+   "quote": "Total net sales 18,878",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 18878,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].op_profit": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of operations",
+   "quote": "Operating income (loss) 4,882",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4882,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].ni": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of operations",
+   "quote": "Net income (loss) 3,578",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3578,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].da": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of cash flows",
+   "quote": "Depreciation and amortization 1,591",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1591,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].capex": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of cash flows",
+   "quote": "Acquisition of property and equipment (717)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 717,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].ocf": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of cash flows",
+   "quote": "Net cash provided by operating activities 5,240",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5240,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

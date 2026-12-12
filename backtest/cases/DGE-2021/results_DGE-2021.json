@@ -1,0 +1,106 @@
+{
+  "id": "DGE-2021",
+  "role": "trap",
+  "as_of": "2021-08-12",
+  "frozen_at": "2026-12-12T09:11:04+00:00",
+  "inputs_sha256": "3831f052050be9dfe7b22a658b0d534847f027f28afab3dad8906b329efe9ad9",
+  "dcf_sha256": "d5945a1ae6eb81c5c9154ae92fb12ba2bd06321135d38a13725660ec27f94113",
+  "data_status": "QUALIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.155,
+    "roic_by_year": {
+      "FY2012": 0.407,
+      "FY2013": 0.3768,
+      "FY2014": 0.2827,
+      "FY2015": 0.275,
+      "FY2016": 0.2874,
+      "FY2017": 0.3546,
+      "FY2018": 0.3651,
+      "FY2019": 0.3769,
+      "FY2020": 0.1802,
+      "FY2021": 0.3286
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.5% (GBP base 10.5% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2012-FY2021 = 16.7% (need >= 15.5%)",
+      "E6 EQ 28/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 7,225 vs NOPAT 7,462.23 (97%, need >= 50%); latest year 3,028"
+    ],
+    "failed": [
+      "E1 moat 23/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2021-08-12, on or before analysis date 2021-08-12",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-12T09:11:04+00:00",
+    "growth": {
+      "g_driver": 0.09968517016860687,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "North America",
+          "weight": 0.5658,
+          "cagr": 0.1268,
+          "cagr_used": 0.1268
+        },
+        {
+          "name": "Europe and Turkey",
+          "weight": 0.1606,
+          "cagr": -0.0035,
+          "cagr_used": -0.0035
+        },
+        {
+          "name": "Africa",
+          "weight": 0.0432,
+          "cagr": 0.049,
+          "cagr_used": 0.049
+        },
+        {
+          "name": "Latin America and Caribbean",
+          "weight": 0.0766,
+          "cagr": 0.152,
+          "cagr_used": 0.152
+        },
+        {
+          "name": "Asia Pacific",
+          "weight": 0.1538,
+          "cagr": 0.096,
+          "cagr_used": 0.096
+        }
+      ],
+      "years": 1,
+      "op_cagr5": 0.056,
+      "g1": 0.0997,
+      "window": "FY2020-FY2021 (1-year)",
+      "sources": "F21 segment note (operating profit before exceptional items)",
+      "excluded": "SC&P (eliminated), Corporate and other (net sales 20, operating profit -208)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 8.75,
+    "mos_pct": -310.7,
+    "implied_return_pct": 4.9,
+    "signal": false
+  },
+  "discount_rate": 0.11,
+  "current": {
+    "fair_value": 5.78,
+    "mos_pct": -521.7,
+    "implied_return_pct": 3.42,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 23/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2021-08-12, on or before analysis date 2021-08-12",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ]
+  }
+}

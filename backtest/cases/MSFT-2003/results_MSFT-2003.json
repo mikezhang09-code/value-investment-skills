@@ -1,0 +1,116 @@
+{
+  "id": "MSFT-2003",
+  "role": "trap",
+  "as_of": "2003-09-12",
+  "frozen_at": "2026-12-11T13:39:07+00:00",
+  "inputs_sha256": "97e5c084d60d86389cd389542d6d02e8d85c2da8a773d53e20ce2670bd8bc554",
+  "dcf_sha256": "ccc7de484cc2456189051ac86c5363357c05bb21659271593d3b8cab8ba9f25a",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY1994": 1.6157,
+      "FY1995": 1.9077,
+      "FY1996": "n/m",
+      "FY1997": "n/m",
+      "FY1998": "n/m",
+      "FY1999": "n/m",
+      "FY2000": "n/m",
+      "FY2001": "n/m",
+      "FY2002": "n/m",
+      "FY2003": "n/m"
+    },
+    "passed": [
+      "E1 moat 26/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2003-09-12, on or before analysis date 2003-09-12",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 8 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY1994-FY2003: NOPAT +7,690.93 with organic capital -6,837 — n/m; passes only if NOPAT grew",
+      "E7 3-year free cash flow 40,964 vs NOPAT 24,661.7 (166%, need >= 50%); latest year 14,906",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E6 EQ 24/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-11T13:39:07+00:00",
+    "growth": {
+      "g_driver": 0.13434394854513707,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Client",
+          "weight": 0.4726,
+          "cagr": 0.1001,
+          "cagr_used": 0.1001
+        },
+        {
+          "name": "Server and Tools",
+          "weight": 0.1055,
+          "cagr": 0.1575,
+          "cagr_used": 0.1575
+        },
+        {
+          "name": "Information Worker",
+          "weight": 0.4219,
+          "cagr": 0.1669,
+          "cagr_used": 0.1669
+        },
+        {
+          "name": "Microsoft Business Solutions",
+          "weight": 0.0,
+          "cagr": 0.8734,
+          "cagr_used": 0.25
+        },
+        {
+          "name": "MSN",
+          "weight": 0.0,
+          "cagr": 0.2282,
+          "cagr_used": 0.2282
+        },
+        {
+          "name": "Mobile and Embedded Devices",
+          "weight": 0.0,
+          "cagr": 0.2339,
+          "cagr_used": 0.2339
+        },
+        {
+          "name": "Home and Entertainment",
+          "weight": 0.0,
+          "cagr": 0.1526,
+          "cagr_used": 0.1526
+        }
+      ],
+      "years": 1,
+      "op_cagr5": 0.1556,
+      "g1": 0.1343,
+      "window": "FY2002-FY2003 (seven segments first reported in the FY2003 10-K; FY2001 not restated: 1-year window)",
+      "sources": "10-K FY2003 segment note",
+      "excluded": "Reconciling amounts (FY2003 revenue -208, operating income -2,488: corporate items, legal charges): not a business segment",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 22.66,
+    "mos_pct": -22.9,
+    "implied_return_pct": 9.13,
+    "signal": false
+  },
+  "discount_rate": 0.1,
+  "current": {
+    "fair_value": 18.65,
+    "mos_pct": -49.3,
+    "implied_return_pct": 7.49,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E6 EQ 24/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    ]
+  }
+}

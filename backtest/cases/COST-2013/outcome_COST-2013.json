@@ -1,0 +1,369 @@
+{
+  "start_date": "2013-10-22",
+  "end_date": "2026-12-11",
+  "price_start": 117.81,
+  "price_end": 1048.88,
+  "currency": "USD",
+  "dividends_per_share": 107.21,
+  "split_factor": 1.0,
+  "dividend_count": 58,
+  "splits": [],
+  "price_end_sources": [
+    "https://finance.yahoo.com/quote/Cost/ (At close: December 11 4:00:01 PM EST, 1,048.88, -17.44, prev close 1,066.32)",
+    "https://www.foxbusiness.com/quote?stockTicker=cost (1,048.88, Dec 11 2026 4:00 PM, open 1,072.01, range 1,048.02-1,072.98)",
+    "https://uk.marketscreener.com/quote/stock/COSTCO-WHOLESALE-CORPORAT-4866/ (last close US$1,048.88 on 11/12/2026, -1.64%; 10/12/26 close 1,066.32)"
+  ],
+  "components": [
+    {
+      "ex_date": "2013-11-13",
+      "amount": 0.31,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2014-02-12",
+      "amount": 0.31,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2014-05-14",
+      "amount": 0.355,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2014-07-09",
+      "amount": 0.355,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2014-11-12",
+      "amount": 0.355,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2015-02-05",
+      "amount": 5.0,
+      "type": "special",
+      "source": "Costco 8-K 30 Jan 2015 https://www.sec.gov/Archives/edgar/data/0000909832/000119312515027733/d861654dex992.htm: $5.00 special, record 9 Feb 2015, payable 27 Feb 2015; ex-date 5 Feb 2015 (T+3) per https://www.companiesmarketcap.com/costco/dividends/"
+    },
+    {
+      "ex_date": "2015-02-11",
+      "amount": 0.355,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2015-04-29",
+      "amount": 0.4,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2015-08-12",
+      "amount": 0.4,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2015-11-10",
+      "amount": 0.4,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2016-02-10",
+      "amount": 0.4,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2016-04-27",
+      "amount": 0.45,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2016-08-10",
+      "amount": 0.45,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2016-11-02",
+      "amount": 0.45,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2017-02-08",
+      "amount": 0.45,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2017-05-08",
+      "amount": 7.0,
+      "type": "special",
+      "source": "Costco 8-K 25 Apr 2017 https://www.sec.gov/Archives/edgar/data/0000909832/000119312517139196/d323475dex991.htm: $7.00 special, record 10 May 2017, payable 26 May 2017; ex-date 8 May 2017 (T+3) per https://www.companiesmarketcap.com/costco/dividends/"
+    },
+    {
+      "ex_date": "2017-05-10",
+      "amount": 0.5,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2017-08-16",
+      "amount": 0.5,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2017-11-16",
+      "amount": 0.5,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2018-02-15",
+      "amount": 0.5,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2018-05-10",
+      "amount": 0.57,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2018-08-30",
+      "amount": 0.57,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2018-11-08",
+      "amount": 0.57,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2019-02-07",
+      "amount": 0.57,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2019-05-09",
+      "amount": 0.65,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2019-08-29",
+      "amount": 0.65,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2019-10-31",
+      "amount": 0.65,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2020-02-06",
+      "amount": 0.65,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2020-04-30",
+      "amount": 0.7,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2020-07-30",
+      "amount": 0.7,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2020-10-29",
+      "amount": 0.7,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2020-12-01",
+      "amount": 10.0,
+      "type": "special",
+      "source": "Costco 8-K 16 Nov 2020 https://www.sec.gov/Archives/edgar/data/909832/000119312520296223/d54011dex991.htm: $10 special, record 2 Dec 2020, payable 11 Dec 2020; ex-date 1 Dec 2020 (T+2) per https://www.companiesmarketcap.com/costco/dividends/"
+    },
+    {
+      "ex_date": "2021-02-04",
+      "amount": 0.7,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2021-04-29",
+      "amount": 0.79,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2021-07-29",
+      "amount": 0.79,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2021-10-28",
+      "amount": 0.79,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/)"
+    },
+    {
+      "ex_date": "2022-02-03",
+      "amount": 0.79,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2022-04-28",
+      "amount": 0.9,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2022-07-28",
+      "amount": 0.9,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2022-10-27",
+      "amount": 0.9,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2023-02-02",
+      "amount": 0.9,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2023-05-04",
+      "amount": 1.02,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2023-08-24",
+      "amount": 1.02,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2023-11-02",
+      "amount": 1.02,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2023-12-27",
+      "amount": 15.0,
+      "type": "special",
+      "source": "https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends (ex 27 Dec 2023, paid 12 Jan 2024, Special); https://stockanalysis.com/stocks/cost/dividend (record 28 Dec 2023); https://www.companiesmarketcap.com/costco/dividends/"
+    },
+    {
+      "ex_date": "2024-02-01",
+      "amount": 1.02,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2024-04-25",
+      "amount": 1.16,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2024-07-26",
+      "amount": 1.16,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2024-11-01",
+      "amount": 1.16,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2025-02-07",
+      "amount": 1.16,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2025-05-02",
+      "amount": 1.3,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2025-08-01",
+      "amount": 1.3,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2025-10-31",
+      "amount": 1.3,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2026-01-30",
+      "amount": 1.3,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2026-05-01",
+      "amount": 1.47,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2026-07-24",
+      "amount": 1.47,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2026-10-30",
+      "amount": 1.47,
+      "type": "regular quarterly",
+      "source": "https://us.trendlyne.com/us/equity/Dividend/COST/1552092/costco-wholesale-corp-dividend/ (cross-checked https://www.companiesmarketcap.com/costco/dividends/; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends; https://stockanalysis.com/stocks/cost/dividend)"
+    },
+    {
+      "ex_date": "2026-11-24",
+      "amount": 30.0,
+      "type": "special",
+      "source": "Costco 8-K 10 Nov 2026 https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000134/costex9918-k111026.htm: $30 special, record 24 Nov 2026, payable 4 Dec 2026; https://www.hl.co.uk/shares/shares-search-results/c/costco-wholesale-corp-common-stock/dividends (ex 24 Nov 2026, Special); https://www.companiesmarketcap.com/costco/dividends/"
+    }
+  ],
+  "entered_at": "2026-12-12T15:11:08+00:00",
+  "entered_by": "outcome agent, separate from the valuation",
+  "notes": "Nasdaq COST, unadjusted close 11 Dec 2026 = $1,048.88 (Yahoo, Fox Business and MarketScreener agree; prior close 1,066.32). Dividends: 53 regular quarterly dividends (ex 13 Nov 2013 to 30 Oct 2026; the 7 Aug 2013 $0.31 went ex before the 22 Oct 2013 start and is excluded) plus 5 special dividends ($5 Feb 2015, $7 May 2017, $10 Dec 2020, $15 Dec 2023, $30 Nov 2026) = 58 payments, all gross USD by ex-date. Regular amounts and ex-dates from Trendlyne (exact $0.355 for the 2014-15 rate; CompaniesMarketCap rounds it to $0.36), matched row for row with CompaniesMarketCap 2013-2026 and with HL and StockAnalysis from Feb 2022. Count check: 4 regular per calendar year 2014-2026, 1 in Oct-Dec 2013. Specials confirmed from Costco 8-K press releases (amount, record and pay dates); ex-dates for 2015/2017/2020 as listed by CompaniesMarketCap, consistent with T+3/T+2 settlement relative to the record dates; the $30 special (declared 10 Nov 2026, record and ex 24 Nov 2026, paid 4 Dec 2026) is inside the window. Costco's issuer dividend-history table (investor.costco.com, Mergent data) did not load, but its split table lists the last split as 2-for-1 on 13 Jan 2000, so no split or consolidation after the start date; split_factor 1.0. No non-cash distributions."
+}

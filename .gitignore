@@ -14,3 +14,6 @@ __pycache__/
 # Per-analysis inputs and validation results (live data)
 inputs_*.json
 validation_*.json
+# Backtest cases are frozen historical evidence, not live data: keep their inputs and validation files
+!backtest/cases/*/inputs_*.json
+!backtest/cases/*/validation_*.json

@@ -1,0 +1,880 @@
+{
+ "case": "COST-2013",
+ "as_of": "2013-10-23",
+ "documents": [
+  {
+   "id": "10K13",
+   "doc": "Costco Form 10-K FY2013 (52 weeks ended 1 Sep 2013), accession 0001445305-13-002422, accepted 2013-10-16 15:39:54: main document (cover, Item 1 membership and competition, Item 6, MD&A) and XBRL financial report pages R2 (balance sheet), R3, R4 (income), R6 (equity), R7 (cash flow), R38, R45/R46/R48 (debt), R51, R57/R58 (stock-based compensation), R60/R63 (income taxes), R68 (segments)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000144530513002422/cost10k2013.htm",
+   "published": "2013-10-16"
+  },
+  {
+   "id": "10K11",
+   "doc": "Costco Form 10-K FY2011, accession 0001193125-11-271844 (main document: Item 1, Item 6 FY2007-11, MD&A incl. Costco Mexico consolidation; XBRL R2 balance sheet FY2011/2010, R4 income and R7 cash flow FY2009-11, R77 segments FY2009-11)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312511271844/d203874d10k.htm",
+   "published": "2011-10-14"
+  },
+  {
+   "id": "10K10",
+   "doc": "Costco Form 10-K FY2010, accession 0001193125-10-230379, filed 2010-10-18 (XBRL R2.xml balance sheet FY2010/2009; R7.xml cash flow FY2010-08)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312510230379/0001193125-10-230379-index.html",
+   "published": "2010-10-18"
+  },
+  {
+   "id": "10K08",
+   "doc": "Costco Form 10-K FY2008, accession 0001193125-08-211709 (MD&A: taxes, membership, unusual items; statements beyond the fetch tool's cap)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508211709/d10k.htm",
+   "published": "2008-10-16"
+  },
+  {
+   "id": "REL08",
+   "doc": "Costco press release 'Fourth Quarter and Fiscal Year 2008 Operating Results' (8-K Exhibit 99.1, accession 0001193125-08-207856, dated 8 Oct 2008): income statements FY2008 and FY2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508207856/dex991.htm",
+   "published": "2008-10-08"
+  },
+  {
+   "id": "10K07",
+   "doc": "Costco Form 10-K FY2007, accession 0001193125-07-225805 (Item 6 FY2003-07, MD&A: taxes, OCF, unusual items, membership; statements beyond the fetch tool's cap)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507225805/d10k.htm",
+   "published": "2007-10-25"
+  },
+  {
+   "id": "10K05",
+   "doc": "Costco Form 10-K FY2005, accession 0001193125-05-223245 (MD&A FY2003-05: taxes, OCF, tax settlement, membership; statements beyond the fetch tool's cap)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312505223245/d10k.htm",
+   "published": "2005-11-10"
+  },
+  {
+   "id": "Q109",
+   "doc": "Costco Form 10-Q Q1 FY2009 (12 weeks to 23 Nov 2008), accession 0001193125-08-257118: balance sheet at 31 Aug 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508257118/d10q.htm",
+   "published": "2008-12-19"
+  },
+  {
+   "id": "Q108",
+   "doc": "Costco Form 10-Q Q1 FY2008 (to 25 Nov 2007), accession 0001193125-07-270361: balance sheet at 2 Sep 2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507270361/d10q.htm",
+   "published": "2007-12-21"
+  },
+  {
+   "id": "Q107",
+   "doc": "Costco Form 10-Q Q1 FY2007 (to 26 Nov 2006), accession 0001193125-06-259149: balance sheet at 3 Sep 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312506259149/d10q.htm",
+   "published": "2006-12-22"
+  },
+  {
+   "id": "Q106",
+   "doc": "Costco Form 10-Q Q1 FY2006 (to 20 Nov 2005), accession 0001193125-05-246681: balance sheet at 28 Aug 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312505246681/d10q.htm",
+   "published": "2005-12-21"
+  },
+  {
+   "id": "Q105",
+   "doc": "Costco Form 10-Q Q1 FY2005 (to 21 Nov 2004), accession 0001193125-04-215754: balance sheet at 29 Aug 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312504215754/d10q.htm",
+   "published": "2004-12-17"
+  },
+  {
+   "id": "MKT",
+   "doc": "Published year-end 2012 market capitalisation $43.01bn (companiesmarketcap.com), struck at the 31 Dec 2012 unadjusted ('real') month-end close $98.73 (digrin)",
+   "url": "https://companiesmarketcap.com/costco/marketcap/",
+   "published": "2012-12-31"
+  },
+  {
+   "id": "10K09",
+   "doc": "Costco Form 10-K FY2009, accession 0001193125-09-208963, accepted 2009-10-16 (MD&A only: taxes, net income with FY2007 unusual items 119 and as-adjusted 1,202; no XBRL; statements beyond the fetch tool's cap)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312509208963/d10k.htm",
+   "published": "2009-10-16"
+  },
+  {
+   "id": "H15",
+   "doc": "Federal Reserve H.15 Selected Interest Rates (weekly), release date 21 Oct 2013: 10-year Treasury constant maturity 2.75% (15 Oct), 2.69% (16 Oct), 2.61% (17 Oct), 2.60% (18 Oct); week average 2.66%",
+   "url": "https://www.federalreserve.gov/releases/h15/20131021/",
+   "published": "2013-10-21"
+  },
+  {
+   "id": "CWS",
+   "doc": "Crossing Wall Street blog post of 23 Oct 2013: 'the yield finally dipped below 2.5% today' (wire-tier context only)",
+   "url": "https://www.crossingwallstreet.com/?p=26046",
+   "published": "2013-10-23"
+  },
+  {
+   "id": "PX",
+   "doc": "Price at as-of: to be supplied by Mike (actual unadjusted close, 22 Oct 2013)",
+   "published": null
+  }
+ ],
+ "notes": {
+  "op": "Operating profit = reported operating income. Inside: merchandise costs (incl. LIFO), SG&A incl. stock-based compensation, preopening expenses, provision for impaired assets and closing costs (a separate line to FY2011, folded into SG&A in the FY2013 10-K; operating income unchanged). Membership fees are part of total revenue. Interest expense and 'interest income and other, net' (incl. equity earnings of joint ventures before FY2011 and, before FY2009, minority interest) are below operating income, so non_operating = 0. FY2007 includes 188.8 of pretax unusual items (sales-returns reserve, employee tax consequences of the stock-option review, deferred-membership method change, excise tax refund; 119.5 after tax) - kept inside (MCD-1999 convention)",
+  "ic": "organic invested capital = net property and equipment + receivables, net + merchandise inventories + deferred income taxes and other current assets - (total current liabilities - short-term borrowings - current portion of long-term debt), i.e. less accounts payable, accrued salaries and benefits, accrued member rewards (separate from FY2012), accrued sales and other taxes, deferred membership fees and other current liabilities (incl. income taxes payable). Cash, short-term investments, other (non-current) assets, deferred income taxes and other non-current liabilities, goodwill and debt excluded. The current deferred-tax asset is inside 'deferred income taxes and other current assets' and cannot be split out every year, so it is included. Same definition every year",
+  "history": "ten fiscal years FY2004-FY2013, all with a balance sheet: FY2012-13 from the FY2013 10-K, FY2010-11 from the FY2011 10-K, FY2009 from the FY2010 10-K XBRL, FY2004-08 from the prior year-end column of each following Q1 10-Q (each 10-K's text runs past the fetch tool's 120k-character cap before Item 8, and there is no XBRL before FY2010). FY2004-07 D&A and capex not obtained (cash-flow statements out of reach); OCF from MD&A for FY2004-05. 53-week years: FY2006 and FY2012",
+  "cyclical": "meta.cyclical false: membership warehouse retailer (food, sundries, hardlines, gasoline, ancillary); not on the Step 3b list and revenue does not follow a capital-spending cycle; operating profit fell only once in FY2004-13 (FY2009 -9.7%, under the 15% threshold); FY2009 total revenue -1.5% with comparable sales -4% (gasoline prices and FX)",
+  "special_dividend": "$7.00 special cash dividend declared 28 Nov 2012, paid 18 Dec 2012 (3,049); FY2013 dividends declared $8.17 a share (regular 0.275, 0.275, 0.31, 0.31 + 7.00); RSUs outstanding increased by 732k units for the special dividend (R57)",
+  "nci": "noncontrolling interests 179 at 1 Sep 2013 (Taiwan and Korea minority partners after the July 2012 purchase of the 50% partner's interest in Costco Mexico for 789); deducted in the bridge at carrying value",
+  "segments": "three geographic segments (United States Operations incl. Puerto Rico; Canadian Operations; Other International Operations: Mexico, UK, Japan, Korea, Taiwan, Australia), unchanged in definition FY2009-13; Other International includes Mexico only from FY2011 (consolidation), so the FY2010-13 Other International CAGR includes the consolidation step",
+  "treasury": "cash 4,644 + short-term investments 1,480 - long-term debt 4,998 (no current portion, no short-term borrowings line) = net cash 1,126. The $3.5bn senior notes issued 7 Dec 2012 (0.65% 2015 $1.2bn, 1.125% 2017 $1.1bn, 1.70% 2019 $1.2bn) financed most of the $7.00 special dividend (paid 18 Dec 2012, 3,049)"
+ },
+ "annual_USD_million": {
+  "FY2004": {
+   "period_end": "2004-08-29",
+   "weeks": 52,
+   "revenue": 48109.907,
+   "op_profit": 1385.648,
+   "pretax": 1400.624,
+   "tax": 518.231,
+   "ni": 882.393,
+   "da": null,
+   "capex": null,
+   "ocf": 2098.783,
+   "src": "10K05 (MD&A: tax, NI, OCF), 10K07 (selected data: revenue, operating income)",
+   "op_margin": 0.0288,
+   "eff_tax": 0.37,
+   "invested_capital_organic": 5559.553,
+   "ocf_to_ni": 2.38,
+   "net_sales": 47148.627,
+   "merch": 42092.016,
+   "memb": 961.28,
+   "gross_margin_on_net_sales": 0.1072,
+   "membership_fees_share_of_op_profit": 0.694
+  },
+  "FY2005": {
+   "period_end": "2005-08-28",
+   "weeks": 52,
+   "revenue": 52952.226,
+   "op_profit": 1474.303,
+   "pretax": 1548.962,
+   "tax": 485.87,
+   "ni": 1063.092,
+   "da": null,
+   "capex": null,
+   "ocf": 1783.177,
+   "src": "10K05 (MD&A), 10K07 (selected data)",
+   "op_margin": 0.0278,
+   "eff_tax": 0.3137,
+   "invested_capital_organic": 5865.38,
+   "ocf_to_ni": 1.68,
+   "net_sales": 51879.07,
+   "merch": 46346.961,
+   "memb": 1073.156,
+   "gross_margin_on_net_sales": 0.1066,
+   "membership_fees_share_of_op_profit": 0.728
+  },
+  "FY2006": {
+   "period_end": "2006-09-03",
+   "weeks": 53,
+   "revenue": 60151.227,
+   "op_profit": 1625.632,
+   "pretax": 1751.417,
+   "tax": 648.202,
+   "ni": 1103.215,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": "10K07 (selected data, MD&A)",
+   "op_margin": 0.027,
+   "eff_tax": 0.3701,
+   "invested_capital_organic": 6493.974,
+   "net_sales": 58963.18,
+   "merch": 52745.497,
+   "memb": 1188.047,
+   "gross_margin_on_net_sales": 0.1055,
+   "membership_fees_share_of_op_profit": 0.731
+  },
+  "FY2007": {
+   "period_end": "2007-09-02",
+   "weeks": 52,
+   "revenue": 64400.155,
+   "op_profit": 1608.586,
+   "pretax": 1709.991,
+   "tax": 627.219,
+   "ni": 1082.772,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": "10K07 (selected data, MD&A); REL08 (income statement)",
+   "op_margin": 0.025,
+   "eff_tax": 0.3668,
+   "invested_capital_organic": 7020.397,
+   "net_sales": 63087.601,
+   "merch": 56449.702,
+   "memb": 1312.554,
+   "gross_margin_on_net_sales": 0.1052,
+   "membership_fees_share_of_op_profit": 0.816
+  },
+  "FY2008": {
+   "period_end": "2008-08-31",
+   "weeks": 52,
+   "revenue": 72483.02,
+   "op_profit": 1968.835,
+   "pretax": 1998.974,
+   "tax": 716.249,
+   "ni": 1282.725,
+   "da": 653,
+   "capex": 1599,
+   "ocf": 2206,
+   "src": "REL08 (income statement); 10K10 XBRL cash-flow statement (FY2008 column, recast for SFAS 160)",
+   "op_margin": 0.0272,
+   "eff_tax": 0.3583,
+   "invested_capital_organic": 7808,
+   "ocf_to_ni": 1.72,
+   "net_sales": 70977.484,
+   "merch": 63502.75,
+   "memb": 1505.536,
+   "sbc": 166,
+   "gross_margin_on_net_sales": 0.1053,
+   "membership_fees_share_of_op_profit": 0.765
+  },
+  "FY2009": {
+   "period_end": "2009-08-30",
+   "weeks": 52,
+   "revenue": 71422,
+   "op_profit": 1777,
+   "pretax": 1727,
+   "tax": 628,
+   "ni": 1086,
+   "da": 728,
+   "capex": 1250,
+   "ocf": 2092,
+   "src": "10K11 (income and cash flow, FY2009 column)",
+   "op_margin": 0.0249,
+   "eff_tax": 0.3636,
+   "invested_capital_organic": 8325,
+   "ocf_to_ni": 1.93,
+   "net_sales": 69889,
+   "merch": 62335,
+   "memb": 1533,
+   "sbc": 181,
+   "nci_ni": 13,
+   "gross_margin_on_net_sales": 0.1081,
+   "membership_fees_share_of_op_profit": 0.863
+  },
+  "FY2010": {
+   "period_end": "2010-08-29",
+   "weeks": 52,
+   "revenue": 77946,
+   "op_profit": 2077,
+   "pretax": 2054,
+   "tax": 731,
+   "ni": 1303,
+   "da": 795,
+   "capex": 1055,
+   "ocf": 2780,
+   "src": "10K11 (income and cash flow)",
+   "op_margin": 0.0266,
+   "eff_tax": 0.3559,
+   "invested_capital_organic": 8236,
+   "ocf_to_ni": 2.13,
+   "net_sales": 76255,
+   "merch": 67995,
+   "memb": 1691,
+   "sbc": 190,
+   "nci_ni": 20,
+   "gross_margin_on_net_sales": 0.1083,
+   "membership_fees_share_of_op_profit": 0.814
+  },
+  "FY2011": {
+   "period_end": "2011-08-28",
+   "weeks": 52,
+   "revenue": 88915,
+   "op_profit": 2439,
+   "pretax": 2383,
+   "tax": 841,
+   "ni": 1462,
+   "da": 855,
+   "capex": 1290,
+   "ocf": 3198,
+   "src": "10K13 (income, cash flow, equity statement, FY2011 column); 10K11",
+   "op_margin": 0.0274,
+   "eff_tax": 0.3529,
+   "invested_capital_organic": 9375,
+   "ocf_to_ni": 2.19,
+   "net_sales": 87048,
+   "merch": 77739,
+   "memb": 1867,
+   "sbc": 207,
+   "nci_ni": 80,
+   "gross_margin_on_net_sales": 0.1069,
+   "membership_fees_share_of_op_profit": 0.765
+  },
+  "FY2012": {
+   "period_end": "2012-09-02",
+   "weeks": 53,
+   "revenue": 99137,
+   "op_profit": 2759,
+   "pretax": 2767,
+   "tax": 1000,
+   "ni": 1709,
+   "da": 908,
+   "capex": 1480,
+   "ocf": 3057,
+   "src": "10K13",
+   "op_margin": 0.0278,
+   "eff_tax": 0.3614,
+   "invested_capital_organic": 9374,
+   "ocf_to_ni": 1.79,
+   "net_sales": 97062,
+   "merch": 86823,
+   "memb": 2075,
+   "sbc": 241,
+   "nci_ni": 58,
+   "gross_margin_on_net_sales": 0.1055,
+   "membership_fees_share_of_op_profit": 0.752
+  },
+  "FY2013": {
+   "period_end": "2013-09-01",
+   "weeks": 52,
+   "revenue": 105156,
+   "op_profit": 3053,
+   "pretax": 3051,
+   "tax": 990,
+   "ni": 2039,
+   "da": 946,
+   "capex": 2083,
+   "ocf": 3437,
+   "src": "10K13",
+   "op_margin": 0.029,
+   "eff_tax": 0.3245,
+   "invested_capital_organic": 10340,
+   "ocf_to_ni": 1.69,
+   "net_sales": 102870,
+   "merch": 91948,
+   "memb": 2286,
+   "sbc": 285,
+   "nci_ni": 22,
+   "gross_margin_on_net_sales": 0.1062,
+   "membership_fees_share_of_op_profit": 0.749
+  }
+ },
+ "balance_sheet_USD_million": {
+  "FY2004": {
+   "ppe": 7263.697,
+   "ar": 335.175,
+   "inv": 3643.585,
+   "oca": 160.457,
+   "op_liab": 5843.361,
+   "ic_org": 5559.553,
+   "cash": 2823.135,
+   "sti": 306.747,
+   "stb": 21.595,
+   "cltd": 305.594,
+   "ltd": 993.746,
+   "net_cash": 1808.947,
+   "eq": 7624.81,
+   "nci": 59.266,
+   "src": "Q105",
+   "ap": 3600.2,
+   "deferred_membership_fees": 453.881,
+   "ap_to_inventory": 0.988
+  },
+  "FY2005": {
+   "ppe": 7790.192,
+   "ar": 399.974,
+   "inv": 4014.699,
+   "oca": 211.908,
+   "op_liab": 6551.393,
+   "ic_org": 5865.38,
+   "cash": 2062.585,
+   "sti": 1397.272,
+   "stb": 54.356,
+   "cltd": 3.225,
+   "ltd": 710.675,
+   "net_cash": 2691.601,
+   "eq": 8881.109,
+   "nci": 58.614,
+   "src": "Q106",
+   "ap": 4213.724,
+   "deferred_membership_fees": 500.558,
+   "ap_to_inventory": 1.05,
+   "note": "Q1 FY2006 10-Q total assets 16,513.6; the FY2007 10-K selected data prints FY2005 total assets 16,665.2 (later reclassification, not identified)"
+  },
+  "FY2006": {
+   "ppe": 8564.295,
+   "ar": 565.373,
+   "inv": 4568.723,
+   "oca": 264.866,
+   "op_liab": 7469.283,
+   "ic_org": 6493.974,
+   "cash": 1510.939,
+   "sti": 1322.181,
+   "stb": 41.385,
+   "cltd": 308.523,
+   "ltd": 215.369,
+   "net_cash": 2267.843,
+   "eq": 9143.439,
+   "nci": 63.358,
+   "src": "Q107",
+   "ap": 4581.395,
+   "deferred_membership_fees": 583.946,
+   "ap_to_inventory": 1.003
+  },
+  "FY2007": {
+   "ppe": 9519.78,
+   "ar": 762.017,
+   "inv": 4879.465,
+   "oca": 327.151,
+   "op_liab": 8468.016,
+   "ic_org": 7020.397,
+   "cash": 2779.733,
+   "sti": 575.787,
+   "stb": 53.832,
+   "cltd": 59.905,
+   "ltd": 2107.978,
+   "net_cash": 1133.805,
+   "eq": 8623.341,
+   "nci": 69.317,
+   "src": "Q108",
+   "ap": 5124.99,
+   "deferred_membership_fees": 692.176,
+   "ap_to_inventory": 1.05,
+   "note": "Q1 FY2008 10-Q equity 8,623.3; later 10-Ks print 8,626"
+  },
+  "FY2008": {
+   "ppe": 10355,
+   "ar": 748,
+   "inv": 5039,
+   "oca": 400,
+   "op_liab": 8734,
+   "ic_org": 7808,
+   "cash": 2619,
+   "sti": 656,
+   "stb": 134,
+   "cltd": 6,
+   "ltd": 2206,
+   "net_cash": 929,
+   "eq": 9192,
+   "nci": 82,
+   "src": "Q109",
+   "ap": 5225,
+   "deferred_membership_fees": 748,
+   "ap_to_inventory": 1.037
+  },
+  "FY2009": {
+   "ppe": 10900,
+   "ar": 834,
+   "inv": 5405,
+   "oca": 371,
+   "op_liab": 9185,
+   "ic_org": 8325,
+   "cash": 3157,
+   "sti": 570,
+   "stb": 16,
+   "cltd": 80,
+   "ltd": 2130,
+   "net_cash": 1501,
+   "eq": 10024,
+   "nci": null,
+   "src": "10K10",
+   "ap": 5450,
+   "deferred_membership_fees": 824,
+   "ap_to_inventory": 1.008
+  },
+  "FY2010": {
+   "ppe": 11314,
+   "ar": 884,
+   "inv": 5638,
+   "oca": 437,
+   "op_liab": 10037,
+   "ic_org": 8236,
+   "cash": 3214,
+   "sti": 1535,
+   "stb": 26,
+   "cltd": 0,
+   "ltd": 2141,
+   "net_cash": 2582,
+   "eq": 10829,
+   "nci": 101,
+   "src": "10K11",
+   "ap": 5947,
+   "deferred_membership_fees": 869,
+   "ap_to_inventory": 1.055
+  },
+  "FY2011": {
+   "ppe": 12432,
+   "ar": 965,
+   "inv": 6638,
+   "oca": 490,
+   "op_liab": 11150,
+   "ic_org": 9375,
+   "cash": 4009,
+   "sti": 1604,
+   "stb": 0,
+   "cltd": 900,
+   "ltd": 1253,
+   "net_cash": 3460,
+   "eq": 12002,
+   "nci": 571,
+   "src": "10K11",
+   "ap": 6544,
+   "deferred_membership_fees": 973,
+   "ap_to_inventory": 0.986
+  },
+  "FY2012": {
+   "ppe": 12961,
+   "ar": 1026,
+   "inv": 7096,
+   "oca": 550,
+   "op_liab": 12259,
+   "ic_org": 9374,
+   "cash": 3528,
+   "sti": 1326,
+   "stb": 0,
+   "cltd": 1,
+   "ltd": 1381,
+   "net_cash": 3472,
+   "eq": 12361,
+   "nci": 157,
+   "src": "10K13",
+   "ap": 7303,
+   "deferred_membership_fees": 1101,
+   "ap_to_inventory": 1.029
+  },
+  "FY2013": {
+   "ppe": 13881,
+   "ar": 1201,
+   "inv": 7894,
+   "oca": 621,
+   "op_liab": 13257,
+   "ic_org": 10340,
+   "cash": 4644,
+   "sti": 1480,
+   "stb": 0,
+   "cltd": 0,
+   "ltd": 4998,
+   "net_cash": 1126,
+   "eq": 10833,
+   "nci": 179,
+   "src": "10K13",
+   "ap": 7872,
+   "deferred_membership_fees": 1167,
+   "ap_to_inventory": 0.997
+  }
+ },
+ "segments_by_year": {
+  "source": "10K11 R77 (FY2009-11), 10K13 R68 (FY2011-13; FY2011 identical in both)",
+  "revenue": {
+   "United States Operations": {
+    "FY2009": 56548,
+    "FY2010": 59624,
+    "FY2011": 64904,
+    "FY2012": 71776,
+    "FY2013": 75493
+   },
+   "Canadian Operations": {
+    "FY2009": 9737,
+    "FY2010": 12051,
+    "FY2011": 14020,
+    "FY2012": 15717,
+    "FY2013": 17179
+   },
+   "Other International Operations": {
+    "FY2009": 5137,
+    "FY2010": 6271,
+    "FY2011": 9991,
+    "FY2012": 11644,
+    "FY2013": 12484
+   }
+  },
+  "operating_income": {
+   "United States Operations": {
+    "FY2009": 1273,
+    "FY2010": 1310,
+    "FY2011": 1395,
+    "FY2012": 1632,
+    "FY2013": 1810
+   },
+   "Canadian Operations": {
+    "FY2009": 354,
+    "FY2010": 547,
+    "FY2011": 621,
+    "FY2012": 668,
+    "FY2013": 756
+   },
+   "Other International Operations": {
+    "FY2009": 150,
+    "FY2010": 220,
+    "FY2011": 423,
+    "FY2012": 459,
+    "FY2013": 487
+   }
+  },
+  "net_ppe_FY2013": {
+   "United States Operations": 9652,
+   "Canadian Operations": 1621,
+   "Other International Operations": 2608
+  },
+  "capex_FY2013": {
+   "United States Operations": 1090,
+   "Canadian Operations": 186,
+   "Other International Operations": 807
+  },
+  "note": "Other International Operations includes Mexico from FY2011 (consolidation); segment definitions otherwise unchanged. US segment includes Puerto Rico"
+ },
+ "segments_R1": {
+  "window": "FY2010-FY2013 (3-year revenue CAGR)",
+  "source": "10K11 R77, 10K13 R68",
+  "segments": [
+   {
+    "name": "United States Operations",
+    "revenue_start": 59624,
+    "revenue_latest": 75493,
+    "profit_latest": 1810
+   },
+   {
+    "name": "Canadian Operations",
+    "revenue_start": 12051,
+    "revenue_latest": 17179,
+    "profit_latest": 756
+   },
+   {
+    "name": "Other International Operations",
+    "revenue_start": 6271,
+    "revenue_latest": 12484,
+    "profit_latest": 487
+   }
+  ],
+  "basis": "profit_latest = FY2013 segment operating income (sum 3,053 = consolidated)",
+  "alt_like_for_like": "FY2011-FY2013 (2-year): US 64,904 -> 75,493; Canada 14,020 -> 17,179; Other International 9,991 -> 12,484 (Mexico consolidated at both ends)"
+ },
+ "moat_facts": {
+  "membership": {
+   "fees_revenue": {
+    "FY2004": 961.28,
+    "FY2005": 1073.156,
+    "FY2006": 1188.047,
+    "FY2007": 1312.554,
+    "FY2008": 1505.536,
+    "FY2009": 1533,
+    "FY2010": 1691,
+    "FY2011": 1867,
+    "FY2012": 2075,
+    "FY2013": 2286
+   },
+   "cardholders_thousands": {
+    "FY2005": 45300,
+    "FY2006": 47700,
+    "FY2007": 50400,
+    "FY2008": 53500,
+    "FY2009": 56000,
+    "FY2010": 58000,
+    "FY2011": 64000,
+    "FY2012": 67000,
+    "FY2013": 71200
+   },
+   "paid_members_thousands": {
+    "FY2006": 22500,
+    "FY2007": 24000,
+    "FY2008": 25800,
+    "FY2009": 30600,
+    "FY2010": 31600,
+    "FY2011": 35300,
+    "FY2012": 36900,
+    "FY2013": 39000
+   },
+   "paid_members_note": "FY2006-08 'total primary cardholders' = Gold Star + Business; FY2009-13 'total paid/primary cardholders' include Business add-on primary (FY2013: Gold Star 28,900, Business 6,600, Business add-on 3,500; additional cardholders 32,200)",
+   "renewal_rate": {
+    "FY2005": "86% (10K05)",
+    "FY2007": "87% (10K07)",
+    "FY2008": "87% (10K08)",
+    "FY2011": "89% U.S. and Canada, about 86% worldwide (10K11)",
+    "FY2013": "about 90% U.S. and Canada, about 86% worldwide (10K13)"
+   },
+   "executive_members": "23% of primary base FY2007, 20% FY2006 (10K07); 38% of eligible cardholders at end of FY2011, FY2012 and FY2013 (10K13); 'Executive members generally spend more than other members'",
+   "fee_levels": "FY2005: Gold Star and Business $45, Executive $100 (2% reward up to $500); +$5 from May/July 2006 to $50; FY2013: about $55 and Executive about $110 (2% reward up to about $750) after the increase effective 1 Nov 2011 (new) / 1 Jan 2012 (renewing) in the U.S. and Canada",
+   "membership_fee_growth_reported": "10K07: membership fees +10.5% (FY2007, +15.2% as adjusted for the deferred-membership change), +10.7% FY2006, +11.6% FY2005"
+  },
+  "warehouses": {
+   "end_of_year": {
+    "FY2003": 397,
+    "FY2004": 417,
+    "FY2005": 433,
+    "FY2006": 458,
+    "FY2007": 488,
+    "FY2008": 512,
+    "FY2009": 527,
+    "FY2010": 540,
+    "FY2011": 592,
+    "FY2012": 608,
+    "FY2013": 634
+   },
+   "by_country_2013-09-01": {
+    "United States and Puerto Rico": 451,
+    "Canada": 85,
+    "Mexico": 33,
+    "United Kingdom": 25,
+    "Japan": 18,
+    "Taiwan": 10,
+    "Korea": 9,
+    "Australia": 3
+   },
+   "FY2011_note": "FY2011 count includes Mexico warehouses from consolidation"
+  },
+  "comparable_sales": {
+   "FY2003": "5%",
+   "FY2004": "10%",
+   "FY2005": "7%",
+   "FY2006": "8%",
+   "FY2007": "6%",
+   "FY2008": "8%",
+   "FY2009": "(4%)",
+   "FY2010": "7%",
+   "FY2011": "10%",
+   "FY2012": "7%",
+   "FY2013": "6%",
+   "source": "10K07, 10K11, 10K13 selected data (total company; FY2009 US -2%, International -8%, International local currency +7%)"
+  },
+  "operating_model": "about 3,700 active SKUs per warehouse in the core business (10K13); 2013 sales mix: sundries 22%, food 21%, hardlines 16%, fresh food 13%, softlines 11%, ancillary and other 17%; Kirkland Signature private label expected to increase in penetration (share not disclosed); 'Our philosophy is not to focus in the short term on maximizing prices that our members can be charged' (MD&A); operates 'profitably at significantly lower gross margins than traditional wholesalers' (Item 1)",
+  "competition": "10K13 Item 1: competes with over 800 warehouse club locations across the U.S. and Canada (Wal-Mart's Sam's Club, BJ's Wholesale Club), every major metropolitan area has multiple club operations; Wal-Mart, Target, Kohl's and Amazon.com named among significant general merchandise competitors; also supermarkets, supercenters, department and specialty stores, gasoline stations, online retailers (named: Lowe's, Home Depot, Office Depot, PetSmart, Staples, Kroger, Trader Joe's, Whole Foods, CVS, Walgreens, Best Buy). Same wording in 10K11",
+  "risk_factor_headings_FY2013": [
+   "dependence on U.S. and Canadian operations, particularly California",
+   "execution of growth and warehouse openings",
+   "loss of member loyalty or damage to the brand",
+   "depot (distribution) disruption",
+   "information systems and technology investment",
+   "privacy and data security",
+   "payment processing",
+   "product safety and recalls",
+   "building a multichannel experience",
+   "attracting and retaining employees",
+   "stock price volatility",
+   "competition",
+   "economic conditions, commodities and consumer trends",
+   "vendor supply and quality",
+   "natural disasters and climate",
+   "international operations",
+   "accounting estimates and taxes",
+   "environmental regulation",
+   "legal proceedings and audits"
+  ],
+  "customer_concentration": "retail membership base of 71.2m cardholders; no customer concentration disclosed",
+  "employees": "184,000 (103,000 full-time, 81,000 part-time) at FY2013; 174,000 FY2012; 164,000 FY2011; about 13,800 hourly employees in five states represented by the Teamsters"
+ },
+ "eq_facts": {
+  "stock_based_compensation": {
+   "expense_pretax": {
+    "FY2008": 166,
+    "FY2009": 181,
+    "FY2010": 190,
+    "FY2011": 207,
+    "FY2012": 241,
+    "FY2013": 285
+   },
+   "tax_benefit": {
+    "FY2011": 67,
+    "FY2012": 79,
+    "FY2013": 94
+   },
+   "awards": "mainly RSUs: 9.260m outstanding at start of FY2013, granted 4.192m (WA fair value $90.99), vested 3.872m, forfeited 0.231m, +0.732m for the special dividend, 10.081m outstanding at 1 Sep 2013 (R57); stock options residual (exercise proceeds 285 FY2011, 109 FY2012, 52 FY2013)",
+   "presentation": "expensed inside SG&A; no non-GAAP measure excludes it"
+  },
+  "share_count": {
+   "weighted_basic_m": {
+    "FY2007": 447.659,
+    "FY2008": 434.442,
+    "FY2009": 433.988,
+    "FY2010": 438.611,
+    "FY2011": 436.119,
+    "FY2012": 433.62,
+    "FY2013": 435.741
+   },
+   "weighted_diluted_m": {
+    "FY2007": 457.641,
+    "FY2008": 444.24,
+    "FY2009": 440.454,
+    "FY2010": 445.97,
+    "FY2011": 443.094,
+    "FY2012": 439.373,
+    "FY2013": 440.512
+   },
+   "period_end_m": {
+    "FY2004": "about 462.6 (common stock par 2,313k / $0.005)",
+    "FY2005": "about 472.4",
+    "FY2006": "about 462.4",
+    "FY2007": "about 437.0",
+    "FY2010": 433.51,
+    "FY2011": 434.266,
+    "FY2012": 432.35,
+    "FY2013": 436.839
+   },
+   "repurchases": {
+    "FY2006": "28.4m shares, $1.44bn",
+    "FY2007": "36.4m shares, about $1.98bn ($54.39 average)",
+    "FY2009": "0.895m shares, about $57",
+    "FY2011": "8.939m, 641 ($71.74)",
+    "FY2012": "7.272m, 617 ($84.75)",
+    "FY2013": "0.357m, 34 ($96.41)"
+   },
+   "authorization": "$4,000 repurchase program authorized through April 2015 (R51)",
+   "convertible_notes": "3.5% zero coupon convertible subordinated notes (issued 1997, conversion price $22.71): conversions add shares (802k in FY2013, 30 of notes)"
+  },
+  "dividends": "regular quarterly dividend from FY2004 ($0.20 for FY2004, $0.43 FY2005, $0.49 FY2006, $0.55 FY2007, $0.61 FY2008, $0.68 FY2009, $0.77 FY2010, $0.89 FY2011, $1.03 FY2012, $1.17 regular + $7.00 special FY2013)",
+  "non_recurring_items": {
+   "FY2005": "income tax benefit 54.2 from settling a U.S.-Canada transfer-pricing dispute (1996-2003); net tax benefit 20.6 on excess foreign tax credits; Q4 state tax benefit 13.9; cumulative non-cash ground-lease accounting charge 16.0 in preopening; management also printed net income excluding these items (998.3, $2.04 diluted) (10K05)",
+   "FY2006": "SAB 108 early adopted: adjustments for three items recorded (10-Q Q1 FY2007 refers to Note 11 of the FY2006 10-K); 53-week year",
+   "FY2007": "unusual items 188.8 pretax / 119.5 after tax ($0.26 a diluted share): sales-returns reserve (net sales -452.6, operating income -94.3), employee tax consequences on stock options after the grant-practice review (-47.3), change in deferred-membership method and correction (membership fees -56.2), excise tax refund (+9.0); MD&A printed net income 'as adjusted' 1,202 (10K07, 10K09). Stock option review: special committee review of historical grant practices; expected ~$70 pretax charge in Q2 FY2007 for repricing certain options (10-Q Q1 FY2007)",
+   "FY2008": "litigation settlement reserve 15.9, LIFO charge 32.3, other-than-temporary impairment 5.0, employee medical/dental adjustments about 9 (10K08); no unusual-items line",
+   "FY2011": "Costco Mexico consolidated (no effect on attributable net income; +3% total revenue); provision for impaired assets and closing costs 9",
+   "FY2012": "53-week year; purchase of the Mexico noncontrolling interest 789 (534 charged to Costco equity); 'other' tax expense 25",
+   "FY2013": "$7.00 special dividend (3,049) funded largely by $3.5bn senior notes (Dec 2012); 62 non-recurring tax benefit (ESOP dividend deduction on 22.6m 401(k) shares) lowered the tax rate to 32.4%"
+  },
+  "ocf_vs_ni": {
+   "FY2004": 2.38,
+   "FY2005": 1.68,
+   "FY2006": null,
+   "FY2007": null,
+   "FY2008": 1.72,
+   "FY2009": 1.93,
+   "FY2010": 2.13,
+   "FY2011": 2.19,
+   "FY2012": 1.79,
+   "FY2013": 1.69
+  },
+  "working_capital_note": "accounts payable / merchandise inventories 0.99 (FY2004) to 1.00 (FY2013); see balance_sheet_USD_million.ap_to_inventory",
+  "non_gaap": "no adjusted earnings measure in the FY2013 10-K; earlier MD&A printed 'net income as adjusted' for FY2005 and FY2007 unusual items",
+  "investments": "short-term investments 1,480 (FY2013) available-for-sale and held-to-maturity government and agency securities (R40); 'interest income and other, net' 97 (FY2013)",
+  "acquisitions_goodwill": "no material acquisitions; Mexico joint venture consolidated FY2011 and minority bought out FY2012 (equity transaction); goodwill inside other assets, not separately material on the face",
+  "tax": "tax / pretax computed from the rows here (FY2009-10 on the SFAS 160 recast pretax incl. NCI; MD&A printed 36.7% for FY2009): 37.0% FY2004, 31.4% FY2005, 37.0% FY2006, 36.7% FY2007, 35.8% FY2008, 36.4% FY2009, 35.6% FY2010, 35.3% FY2011, 36.1% FY2012, 32.4% FY2013; deferred tax liability on undistributed foreign earnings 3,619 noted in R60; unrecognized benefits affecting the rate 46 (FY2013)",
+  "pensions": "defined-contribution retirement plans (R16, R59); no defined-benefit deficit on the face",
+  "auditor_restatement": "no restatement of FY2011-13 statements seen; FY2006 SAB 108 adjustments and the FY2006-07 stock-option grant review noted above; auditor not recorded (EX-23.1 consent filed with each 10-K)",
+  "related_parties": "not recorded (proxy not read)",
+  "leases": "operating leases not capitalised; contractual obligations total 15,062 at FY2013 incl. operating leases (10K13 MD&A)"
+ },
+ "share_data": {
+  "cover_shares_2013-10-09": 436922037,
+  "period_end_shares_m": 436.839,
+  "w_basic_m": 435.741,
+  "w_diluted_m": 440.512,
+  "eps_basic": 4.68,
+  "eps_diluted": 4.63,
+  "non_affiliate_value_2013-02-17": 44218428626,
+  "dps_declared_FY2013": 8.17
+ },
+ "market_cap": {
+  "published": [
+   {
+    "date": "2011-12-31",
+    "usd_bn": 36.23,
+    "source": "MKT",
+    "note": "pre as-of"
+   },
+   {
+    "date": "2012-12-31",
+    "usd_bn": 43.01,
+    "price": 98.73,
+    "source": "MKT",
+    "note": "pre as-of; price = digrin unadjusted ('real') December 2012 close"
+   }
+  ]
+ },
+ "yields": {
+  "us10y_2013-10-18": 0.026,
+  "us10y_week_ending_2013-10-18_avg": 0.0266,
+  "local10y": "USD case: local = US",
+  "source": "H15 (release 2013-10-21); CWS 23 Oct 2013 'below 2.5% today' (context)"
+ },
+ "price": {
+  "date": "2013-10-22",
+  "close": null,
+  "currency": "USD",
+  "source": "PX (Mike)"
+ }
+}

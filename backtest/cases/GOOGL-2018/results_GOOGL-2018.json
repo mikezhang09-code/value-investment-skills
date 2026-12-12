@@ -1,0 +1,86 @@
+{
+  "id": "GOOGL-2018",
+  "role": "winner",
+  "as_of": "2018-02-13",
+  "frozen_at": "2026-12-10T15:17:31+00:00",
+  "inputs_sha256": "f7b568ba75622f09c3b7116747c153d49dd5b009b29e8898c5875aabb6d32e05",
+  "dcf_sha256": "6cf8750204773366cff35f71c2f128ed41957417bbb91d64f826718e6d3fecaa",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2008": 0.5479,
+      "FY2009": 0.7924,
+      "FY2010": 0.6767,
+      "FY2011": 0.6195,
+      "FY2012": 0.4081,
+      "FY2013": 0.4258,
+      "FY2014": 0.3527,
+      "FY2015": 0.3629,
+      "FY2016": 0.3967,
+      "FY2017": 0.3996
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2008-FY2017 = 36.6% (need >= 15.0%)",
+      "E6 EQ 30/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 66,353 vs NOPAT 47,915.5 (138%, need >= 50%); latest year 23,907",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 21/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2018-02-13, on or before analysis date 2018-02-13"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-10T15:17:31+00:00",
+    "growth": {
+      "g_driver": 0.21283558872236163,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Google",
+          "weight": 1.0,
+          "cagr": 0.2128,
+          "cagr_used": 0.2128
+        },
+        {
+          "name": "Other Bets",
+          "weight": 0.0,
+          "cagr": 0.6442,
+          "cagr_used": 0.25
+        }
+      ],
+      "years": 2,
+      "op_cagr5": 0.1543,
+      "g1": 0.15,
+      "window": "FY2015-FY2017 (2-year; segments exist from the Alphabet reorganisation of Oct 2015)",
+      "sources": "10-K FY2017 XBRL R78 (revenue by segment), R79 (operating income by segment)",
+      "excluded": "reconciling items (FY2017 -3,407, incl. the 2,736 European Commission fine)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 604.32,
+    "mos_pct": -74.5,
+    "implied_return_pct": 7.54,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 485.4,
+    "mos_pct": -117.3,
+    "implied_return_pct": 5.97,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 21/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2018-02-13, on or before analysis date 2018-02-13"
+    ]
+  }
+}

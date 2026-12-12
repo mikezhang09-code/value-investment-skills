@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2014-03-06",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Files: no gross margin is reported (Moody's prints operating and SG&A expense only), so the gross-margin test is run on operating margin. Op margin 54.7% (2004), 54.3% (2005), 53.9% (2006 ex 160.6 building gain; 61.8% reported), 50.1% (2007), 42.6% (2008), 38.2% (2009), 38.0% (2010), 39.0%, 39.5%, 41.5% (2013): a swing of about 16 points, partly mix (MA/MKMV 8% of segment revenue in 2004 vs about 30% in 2013) but MIS's own margin also fell from 58.5-65.6% (2004-06) to 44.1% (2010) before recovering to 50.0% (2013). Price evidence in the files: price increases contributed to MIS growth in 2004 and 2005 (10-K FY2005 MD&A); in 2009 the 10-K warned that competitors used 'more aggressive tactics ... in areas such as pricing' and Moody's 'may lose market share' if pricing is not competitive. Margin swing >5 points but driven by issuance volume and compliance cost rather than price cuts -> files-only 2 (between anchors 1 and 3). General knowledge (pre-2014): Moody's and S&P have raised rating fees ahead of inflation in most years for decades, fees are a few basis points of issue size and pricing has been cited as a positive MIS revenue driver in most years' MD&A; but operating margin was not stable through 2007-10, so the anchor-5 margin condition fails -> 4."
+  },
+  "customer_retention": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: no renewal or retention rate printed. Relationship (recurring) revenue 50% of total in 2013 (38% of MIS, 78% of MA, PR13); MIS revenue partly from annual fee arrangements with frequent issuers, monitoring fees and CP/MTN programme fees (10-K FY2013); relationships with about 11,000 corporate and 21,000 public-finance issuers and about 76,000 structured obligations monitored; MA serves over 3,900 institutions. NRSRO status and EU CRA registration embed ratings in regulation. Structural recurring revenue but no measured rate -> files-only 3. General knowledge: for benchmark corporate bonds investors' guidelines and index rules expect a Moody's and an S&P rating, so an issuer that drops Moody's raises its funding cost - a switching cost rooted in investor mandates and regulation; MA subscriptions renew at high rates. Not anchor 5 because about half of MIS revenue is per-deal transaction revenue, issuers can and do drop a second rating in some asset classes, and Dodd-Frank is removing ratings references from US rules -> 4."
+  },
+  "market_share_stability": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Files: no share figures; the 10-K FY2013 names S&P as the largest competitor with superior positions split by market, plus Fitch, A.M. Best, Kroll Bond Rating Agency, Morningstar, Egan-Jones and regional agencies (data gap -> files-only 2). MIS external revenue grew 1,568.9 -> 2,059.4 (2011-13), MIS segment revenue 1,317.5 (2004) -> 2,138.0 (2013), no share information. General knowledge (SEC annual NRSRO reports to 2013): S&P, Moody's and Fitch hold roughly 95% of outstanding ratings and of rating revenue, with Moody's at roughly 35-40% by revenue and stable for well over a decade; post-2010 Moody's lost some share in CMBS to Kroll and Morningstar. Close to but not clearly above the 40% anchor, stable overall -> between 3 and 5 -> 4."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 4,
+   "evidence": "Organic invested capital is negative in every year 2004-2013 (-137.2 in 2004, -12.9 in 2008, -159.2 in 2013) because deferred revenue (707.6 in 2013) and accruals exceed receivables, PP&E and prepaids, so ROIC ex-goodwill is not finite. Including goodwill and intangibles (886.8 in 2013), NOPAT at each year's effective tax rate on op gives ROIC of 665% (2004), 1,048% (2007), 108% (2008), 123% (2009), 99% (2010), 85% (2011), 107% (2012), 118% (2013) - above an assumed ~9% USD discount rate (US 10-year 2.70% on 5 Mar 2014, file) by more than 70 points in every year. No peer data in the files -> files-only 4 (the 'above peer median in 8 of 10 years' condition cannot be tested from files). General knowledge: no listed information-services or ratings peer (McGraw-Hill/S&P, Thomson Reuters, MSCI, Morningstar, Fitch's parent Fimalac) earns returns on capital near this level in any of these years -> 5."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: NRSRO registration (2006 Reform Act, Dodd-Frank SEC inspection), EU CRA1-3 registration and supervision, rising compliance cost and liability (CRA3 June 2013, civil liability); competitors named are S&P and Fitch plus small agencies (Kroll Bond Rating Agency, Morningstar, Egan-Jones, A.M. Best, regional); 10-K FY2009 notes competitors' aggressive pricing tactics. No entrant share figures -> files-only 3 (regulation and reputation deter most entrants; entry not measurable). General knowledge: despite operating margins of 40-60% for a decade no new agency has reached global scale; the barrier is structural (investor acceptance of a track record, regulatory recognition, issuer-pay network of investors and issuers). Against that, Kroll Bond Rating Agency (founded 2010) and Morningstar won a visible share of US CMBS ratings in 2011-13, a niche inside structured finance (structured finance 382.5 of 2,059.4 MIS external revenue in 2013) -> between 3 and 5 -> 4."
+  },
+  "moat_trend": {
+   "score": 3,
+   "basis": "files",
+   "files_only_score": 3,
+   "evidence": "Margins rising 3 years: op margin 38.0% (2010) -> 39.0% -> 39.5% -> 41.5% (2013); MIS segment margin 44.1% -> 46.6% -> 48.3% -> 50.0%; 2014 guidance 42-43% (PR13). But the cause is largely cyclical: corporate finance revenue 652.1 -> 857.6 -> 996.8 (2011-13) on record low-rate issuance, MIS transaction revenue still 62% of MIS, and margins remain well below 2004-06 (54-54.7% group, 58.5-65.6% MIS). MA margin flat-to-down 19.7% (2010) -> 17.9% (2013). Relationship revenue held at 50% of total (2012-13). Regulatory and liability pressure rising (CRA3 2013, Dodd-Frank rulemaking, a 'significant increase' in legal proceedings, $0.14/share 2013 litigation charge). No share data. Recovery with a mostly cyclical cause and new structural costs -> stable, 3."
+  },
+  "total": 24,
+  "files_only_total": 17,
+  "class": "wide (24-30)",
+  "files_only_class": "questionable (10-17)"
+ },
+ "eq": {
+  "class1": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "2013 GAAP diluted EPS 3.60 vs issuer non-GAAP 3.65: the issuer excludes a $0.14 litigation settlement charge (about 31 after tax, inside op) and a $0.09 Legacy Tax benefit (19.2, below op); normalized NI about 816.6 vs reported 804.5, a gap of 1.5% (<10%: reported is a reliable proxy). 2012: goodwill impairment 12.2 inside op, Legacy Tax benefit 12.8; 2011 Legacy Tax 6.4 - small and recurring each year below op. Restructuring inside op only in 2007-2010 (50.0, -2.5, 17.5, 0.1), not chronic. The 2006 op 1,259.5 included a 160.6 building-sale gain (13% of op) booked as a credit to expenses - the one material buried gain in ten years. Stock compensation is not excluded from adjusted measures. Litigation charges may recur given subprime-era suits (ADCB action: alleged damages 76.0) -> 4."
+  },
+  "class2": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Shares outstanding 297.8m (2004) -> 214.0m (2013), -28% (-3.6% a year). Per-share CAGR beats aggregate 2004-13: revenue 8.4% vs 12.5% per share, op 5.1% vs 9.1%, NI 7.3% vs 11.4%; FCF (OCF - capex) 806.4 (2007) -> 884.5 (2013), 1.6% vs 4.3% per share - negative dilution drag. Buyback timing was pro-cyclical: 1,738.4 in 2007 and about 1,100 in 2006 (debt-funded; debt 300 -> 1,151.9 and equity -783.6 at end-2007), 592.9 in 2008, nothing in 2009, resumed 2010 (223.6) and 893.1 in 2013 at about $62.90; value vs intrinsic value not testable from files. Forward dilution: 8.9m options outstanding (4.2% of shares, intrinsic value 296.4), diluted vs basic 223.5m vs 219.4m (1.9%) -> 4."
+  },
+  "class3": {
+   "score": 5,
+   "unverified": false,
+   "evidence": "No investment portfolio of consequence: investments in joint ventures 37.5 (2013) with JV income 8.8 (2013), 4.8 (2012), 6.8 (2011), all below operating income; short-term investments 186.8 and cash 1,919.5 are treasury balances matched by debt 2,101.8 (net cash 4.5). Op excludes interest, FX, Legacy Tax and JV income, so operating earnings carry no mark-to-market noise -> 5."
+  },
+  "class4": {
+   "score": 5,
+   "unverified": false,
+   "evidence": "OCF / NI (incl. NCI) above 1.0 every year with data: 1.40 (2007), 1.17, 1.58, 1.27, 1.39, 1.18, 1.14 (2013); 7-year aggregate 1.29. DSO (year-end AR / revenue) 94 (2004), 89, 85, 72, 88, 90, 89, 78, 83, 85 (2013) - stable. No inventory. Deferred revenue 321.1 (2004) -> 707.6 (2013): customers prepay, giving negative organic invested capital every year. Issuer-pay base of about 32,000 issuers - no customer concentration evident. Data limit: OCF not obtained for 2004-06; OCF/NI drifted down 1.39 -> 1.14 (2011-13) but stays in the healthy band -> 5."
+  },
+  "class5": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "SBC expensed in GAAP since 2003 and not added back in the issuer's adjusted measures (PR13). SBC / revenue 1.9% (2004), 3.2% (2005), 4.0% (2007), 3.6%, 3.2%, 2.8%, 2.5%, 2.4%, 2.3% (2013: 67.1 of 2,972.5) - 'elevated' band in 2005-10, near 'normal' now. Some buyback spend only absorbed option exercises: 196.5 spent in 2012 while the share count rose 222.4m -> 223.3m; net proceeds of stock plans 136.0 and excess tax benefits 38.8 in 2013. Diluted-basic gap 1.9% -> 4."
+  },
+  "class6": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "No related-party note in the evidence file; missing evidence scores 3 per rule. (Widely held NYSE company with no controlling shareholder; Copal Amba carries a redeemable NCI of 80.0 under a put/call, a minority-partner arrangement rather than a related-party flow.)"
+  },
+  "class7": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Reported debt 2,101.8 (five note issues) against cash and short-term investments 2,106.3: net cash 4.5 (2013), after net debt of -1,214.7 at end-2008. On balance sheet but outside net debt: pension liabilities 171.0, unrecognized tax benefits 199.6, Legacy Tax liability 17.6, redeemable NCI 80.0. Not quantified in the files: operating lease commitments (pre-ASC 842; non-current deferred rent of 106.3 points to long headquarters leases) and litigation exposure - ADCB action with 14 plaintiffs ordered to trial and alleged additional damages 76.0, class actions and government investigations, no reserve amounts printed, and the risk factors warn insurance or reserves may not be adequate. Adjusted net debt of roughly 0.4bn before leases is small against op 1,234.6, but leases and litigation are unmeasured -> 3."
+  },
+  "class8": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Goodwill 665.2 = 197% of equity 337.0 (2013) - red-flag band mechanically, but equity is depressed by buybacks (treasury stock at cost 5,319.7; equity negative 2007-11), not by overpayment; goodwill + intangibles 886.8 vs op 1,234.6. Acquisition cash 2007-13 totals 647.0 (largest 241.4 in 2008, 197.5 in 2011 for Copal and Barrie & Hibbert, 50.7 in 2013 for Amba), about 10% of cumulative op of 6,539.9; about one deal a year, all in MA. One impairment (12.2, MA, 2012). MIS, with no acquisitions, grew revenue 13.4% a year 2010-13 (5.5% a year 2004-13) and earns most of the profit (1,068.8 of 1,234.6); MA grew 13.3% a year including acquisitions. MA earns 165.8 op on about 0.88bn of acquired goodwill and intangibles (~19% pre-tax) vs negative organic capital for the group: acquisitions earn far less than the base but above the cost of capital -> 4."
+  },
+  "total": 32,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 32/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 and the composite 32/40 is well above the 24/40 floor. Class 6 is unverified at 3. Reported 2013 earnings are close to normalized (gap ~1.5%); the main open items are unquantified litigation exposure and off-balance-sheet leases (class 7) and the pro-cyclical 2006-08 buyback record (class 2)."
+ },
+ "hindsight_caveat": "Scored blind from the evidence file (Moody's 10-K filings FY2005, FY2006, FY2009, FY2010, FY2012 and FY2013, 10-Q balance sheets 2005-08, results releases for 2005, 2006 and 2013, and the US Treasury curve to 5 March 2014, all published on or before the 2014-03-06 cutoff) plus pre-cutoff general knowledge only; no share price, results, regulatory or legal outcomes, deals, management changes or other events after 6 March 2014 were used. General-knowledge items (rating fee increases, investor and index requirements for Moody's/S&P ratings, NRSRO market shares, peer returns, Kroll/Morningstar entry in CMBS) are marked and carry files-only scores; the files-only moat total is 17 (questionable) against 24 (wide, at the boundary) with general knowledge. ROIC uses each year's effective tax rate on op and an assumed ~9% USD discount rate; organic invested capital is negative every year, so ROIC is shown including goodwill and intangibles. Data breaks: no gross margin series; OCF and capex missing for 2004-06 and SBC for 2006; FY2004-07 balance sheets from 10-Q comparatives; the MKMV (2004-06) and MA (2010-13) segments are on different definitions; FAS 160 re-presentation of NCI from 2009; the 2006 building gain inside op; the 2013 litigation charge's pre-tax amount, the related-party note, lease commitments and litigation reserves were not in the file. The scorer cannot fully exclude unconscious hindsight about Moody's later history."
+}

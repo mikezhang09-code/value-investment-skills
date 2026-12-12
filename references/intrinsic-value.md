@@ -174,8 +174,16 @@ terminal growth ≤ r − 7 points, and never above the local 10-year yield
 | JPY | 3.09% | 7.8% | **8.0%** | 1.0% |
 | SGD | 2.45% ▲ | 7.2% | **8.0%** (floor) | 1.0% |
 | TWD | not fetched ▲ | below floor for any yield under 3.2% | **8.0%** (floor) | 1.0% |
+| CHF (backtest only — not a coverage market) | not fetched ▲ | below floor for any yield under 3.2% | **8.0%** (floor) | 1.0% |
+| GBP (backtest only) | 5.51% ▲ (8 Oct 2026) | 10.3% | **10.5%** | 3.5% |
+| EUR (backtest only) | 3.45% ▲ (6 Oct 2026; 3.46% on 12 Oct) | 8.2% | **8.0%** | 1.0% |
 
-Sources: Trading Economics and FXMacroData, 9 Oct 2026; ▲ = single source.
+Sources: Trading Economics and FXMacroData, 9 Oct 2026; ▲ = single source. CHF added 2026-12-12 for the S1 backtest (NESN-2017);
+Mike's coverage is US and HK, so CHF, GBP (added 2026-12-12; Trading Economics, 8 Oct 2026, the nearest
+printed day) and EUR (added 2026-12-12; German 10-year Bund, Trading Economics, 6 and 12 Oct 2026, the nearest
+printed days) are backtest rows and not an invitation to cover those markets. A backtest case applies the same
+formula to the yields at its own as-of date (for example ULVR-2019: Bund about 0.1% against US about 2.6% in
+March 2019, so the 8% floor binds and terminal growth is capped at the local yield).
 
 **How to apply it**
 1. **Currency means where the cash is earned, not where the share is listed.** An HK-listed or

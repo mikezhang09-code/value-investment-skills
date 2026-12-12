@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2003-09-17",
+ "moat": {
+  "pricing_power": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Files: gross margin 65.6/65.2/65.5/65.0/64.4% (FY1996-2000, within +/-0.6 pt), then 49.7% (FY2001), 63.5% (FY2002), 70.1% (FY2003). Excluding the FY2001 net excess-inventory charge (2,249 less 187 = 2,062) FY2001 is about 58.9%; excluding the FY2002 525 inventory benefit FY2002 is about 60.7%. So even ex-charges the margin swung about 6-7 pts below its 65% norm in the bust and then about 5 pts above it (70.1% in FY2003): an over-5-point swing (anchor 1 test) but at a very high level that recovered past its prior peak within two years -> files-only 2 (between 1 and 3). General knowledge: networking prices per port fall every year, so Cisco did not raise prices above inflation; but it held list-price premiums over 3Com, Nortel and Lucent, whose gross margins sat far below Cisco's 65-70%, and the FY2001-02 dip came from volume under-absorption and inventory charges rather than price cuts -> anchor 3, not above it."
+  },
+  "customer_retention": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "No renewal-rate data in the files. Proxy from the files: service revenue (total revenue less product sales) 2,734 (FY2001) -> 3,246 (FY2002) -> 3,313 (FY2003), +21%, while product revenue fell 19,559 -> 15,669 -> 15,565 (-20%); service share of revenue 12.3% -> 17.5%. Deferred revenue rose 724 (FY1999) -> 1,386 -> 3,214 -> 3,892 -> 3,808 (FY2003; current 3,034 + non-current 774). The installed base kept renewing support contracts through a deep capex bust -> files-only 3 (indirect evidence, no rate). General knowledge: enterprise networks standardized on Cisco IOS, network staff trained and certified on it (CCNA/CCIE), and management tools integrated with it, so switching an enterprise network is costly in retraining and integration risk; carriers, however, dual-sourced core routers (Juniper), so switching cost is not prohibitive everywhere -> 4."
+  },
+  "market_share_stability": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "No market-share data in the files (data gap -> files-only 2). Files: product sales FY2001 -> FY2003 routers 7,095 -> 4,859 (-32%), switches 9,141 -> 7,721 (-16%), access 1,869 -> 965 (-48%), other 1,454 -> 2,020 (+39%); all four theaters fell 12-20% over FY2001-03; 10-K names Juniper, Nortel, Lucent, Alcatel, Huawei, 3Com, Avaya, Nokia, Ericsson as competitors. General knowledge (pre-2003 industry trackers): Cisco held roughly three-quarters or more of enterprise routers and well over half of LAN (Ethernet) switching through 1998-2003, i.e. above 40% of defined markets (anchor 5), but lost an estimated 25-30+ points of service-provider core-router share to Juniper between 1999 and 2002 (anchor 1 in that sub-market) -> 4."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 4,
+   "evidence": "The rubric gives no rule for negative invested capital, so: (a) FY1996-98, where organic invested capital is positive (582/860/554), ROIC = op x (1 - effective tax) / organic IC = 150% / 105% / 219%; (b) FY1999-2003, where organic IC is negative (-134, 136, -1,405, -2,192, -2,260; the FY2000 +136 gives a meaningless 1,461%), I used total net operating capital = equity less cash and investments (no debt), which includes goodwill, purchased intangibles and other assets: FY1998 1,398 -> 87%; FY1999 1,597 -> 114%; FY2000 5,998 -> 33%; FY2001 8,603 -> about -15% (op -2,004); FY2002 7,200 -> 28%; FY2003 7,377 -> 47% (NOPAT 3,484). Including goodwill 4,043 and intangibles 556 in organic capital instead gives FY2003 capital 2,339 and about 149%. Even charging the FY2003 option cost (about 1,296 after tax, annualized from 972 for nine months) NOPAT/net operating capital is about 30%. Against an assumed ~9-10% cost of equity (10-year Treasury 4.45%, Aug 2003, file, plus an equity premium) returns exceed the rate by more than 10 points in 7 of 8 measurable years (FY1996-2003), FY2001 the exception; FY1994-95 have no balance sheet but op margins of 37.5% and 31.3%. No peer data in files -> files-only 4. General knowledge: Lucent, Nortel and 3Com earned far lower returns through the 1990s and lost much more than Cisco in 2001-2003, so Cisco was above the peer median in essentially every year -> 5. Caveat: pooling-of-interests acquisitions left no goodwill, so capital consumed by acquisitions is understated in every measure."
+  },
+  "barriers_to_entry": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Files: the FY2003 10-K itself says barriers to entry are relatively low in some markets and lists Juniper and Huawei among competitors; router sales fell 32% FY2001-03 while switches fell 16% -> files-only 2 (issuer's own statement plus named entrants). General knowledge: Juniper (founded 1996) became a credible entrant and took a large share of service-provider core routers from 1999; Foundry and Extreme won share in high-end switching; Huawei was entering on price. Yet in enterprise networking the installed base, IOS, the trained-engineer ecosystem and channel reach deterred entrants, and no entrant broke Cisco's enterprise position -> about one credible entrant per segment in 10 years -> 3."
+  },
+  "moat_trend": {
+   "score": 3,
+   "basis": "files",
+   "files_only_score": 3,
+   "evidence": "Gross margin 49.7% -> 63.5% -> 70.1% and op margin -9.0% -> 15.4% -> 25.9% (FY2001-03) are rising, but for only two years and from a bust trough, driven by restructuring (1,170 charge in FY2001), cost cuts and the end of inventory charges - largely cyclical recovery, not a 3-year non-cyclical gain. Revenue flat 18,915 -> 18,878 (FY2002-03) after 22,293 in FY2001; routers down three years running (7,095 -> 5,487 -> 4,859); switches flat (7,651 -> 7,721). Before the bust the reported op margin drifted down 34.2% (FY1996) -> 25.3% -> 24.4% -> 23.6% -> 17.1% (FY2000), mostly from rising IPR&D and amortization, while gross margin held about 65%. The issuer flags low barriers in some markets. Neither clearly widening nor clearly eroding -> 3."
+  },
+  "total": 22,
+  "files_only_total": 16,
+  "class": "narrow (18-23)",
+  "files_only_class": "questionable (10-17)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Scoring year FY2003 is fairly clean: NI 3,578 includes IPR&D 4 and amortization of purchased intangibles 394 (kept as recurring for a serial acquirer) and net non-operating income of 131 (pretax 5,013 vs op 4,882); normalized NI is within about 10% of reported. The history is not clean: the FY2001 restructuring 1,170 and net excess-inventory charge 2,062 (op -2,004; ex-charges about 1,228), then a 525 inventory benefit in FY2002 cost of sales (about 19% of FY2002 NI 1,893 after tax at 30%) that lifted gross margin by about 2.8 pts - a reversal of a prior write-down. IPR&D was charged every year FY1995-2003 (95.8, 508.4, 594, 471, 1,373, 855, 65, 4; total 3,966), so it is a recurring acquisition cost, not one-time. Non-operating swings in NI: +1,108 (FY2000), +1,130 (FY2001), -209 (FY2002), +131 (FY2003). Effective tax fell from 38.6% (FY2000) to 28.6% (FY2003). Items are disclosed and separable -> 3."
+  },
+  "class2": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "FY2003: 424m shares repurchased for 5,984 (about $14.11 average) against 578 raised from employee share issuance; FY2002 buyback 1,854 vs issuance 655; FY2001 no buyback, issuance 1,262. Period-end shares 6,998m vs weighted basic 7,124m and diluted 7,223m (diluted/basic gap 1.4%); cover shares 6,954m on 2003-09-08 - the count is now falling. A 10-year per-share scorecard cannot be built from the files (no share counts before FY2003). Forward dilution: the option programme is large (pro forma option expense 972 after tax for nine months of FY2003), so the overhang is very likely above 5% of diluted shares and a fully diluted case is needed. General knowledge: FY1999-2001 acquisitions were largely paid in stock (poolings and purchases), adding materially to the count at high share prices. Price paid vs intrinsic value not tested here -> 3."
+  },
+  "class3": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Cash and investments 20,652 (FY2003: cash 3,925, short-term 4,560, long-term investments 12,167) = 56% of total assets 37,107, with no debt. Op excludes investment results, but NI does not: pretax less op was +1,108 (FY2000, 26% of pretax), +1,130 (FY2001), -209 (FY2002, interest income offset by investment losses/impairments) and +131 (FY2003). The portfolio is mostly fixed income (core interest yield is real), with publicly traded and private strategic equity stakes whose gains and impairments make NI noisy. Valuation should treat cash and investments separately and exclude realized gains/impairments from earnings power -> 3."
+  },
+  "class4": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "DSO (year-end AR / revenue) 56 days (FY1996) -> 66 (FY1997) -> 56 (FY1998) -> 37 (FY1999) -> 44 (FY2000) -> 24 (FY2001) -> 21 (FY2002) -> 26 (FY2003); inventory 1,684 (FY2001, 28 days of revenue) -> 873 (FY2003, 17 days). Cumulative OCF/NI FY1994-2003 2.63 (FY2003 1.46; FY2002 3.48); FCF (OCF - capex) 4,523 in FY2003. Deferred revenue 3,808 means cash is collected ahead of revenue. Caveats: OCF FY1998-2001 was swelled by tax benefits from employee option exercises (general knowledge, billions a year at the peak) and by large D&A including amortization, so the ratio overstates cash quality; the FY2001 inventory write-down of 2,062 and purchase commitments showed a forecasting failure, since corrected. No customer above 10% of revenue in the files -> 4."
+  },
+  "class5": {
+   "score": 2,
+   "unverified": false,
+   "evidence": "GAAP earnings in 2003 (APB 25 intrinsic-value method) carry no option expense. Issuer SFAS 123 pro forma: option expense net of tax 972 for the nine months to Apr 2003 against reported NI 2,596 (37% of NI) and 1,144 for the nine months to Apr 2002 against 1,121 (102% of NI - pro forma earnings about zero). Annualized FY2003 about 1,296 after tax, about 6.9% of revenue; grossed up at the 28.6% tax rate, about 1,815 pre-tax, about 9.6% of revenue - the top of the rubric's 'high, scrutinize' band. FY2003 buybacks of 5,984 partly absorbed employee issuance (578 of proceeds), so part of the 'capital return' is an option cost paid in cash. The file's FY1997-2001 pro forma series (1,421/1,876/2,517/3,914/3,086 vs reported 1,049/1,331/2,023/2,668/-1,014) has an ambiguous sign and is not relied on. Material distortion -> 2."
+  },
+  "class6": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "No related-party note in the evidence file; missing evidence scores 3 per rule. (Widely held, no controlling shareholder.)"
+  },
+  "class7": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "No debt in FY2001-03; cash and investments 20,652 vs equity 28,029 (FY2003). Restricted investments 553.8 (FY1998), 1,080 (FY1999), 1,286 (FY2000), 1,264 (FY2001) disappear by FY2002 while PP&E jumps 2,591 -> 4,102 and capex is 2,641 in FY2002 - consistent with buying out previously off-balance-sheet synthetic leases on buildings (general knowledge), so that exposure is now on balance sheet. Lease receivables (customer and channel financing) sit on balance sheet, excluded from organic capital. Remaining operating lease commitments, purchase commitments with contract manufacturers and financing guarantees are not quantified in the files (gap), but are small against 20.7bn of cash and investments -> 4."
+  },
+  "class8": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Goodwill 4,043 = 10.9% of total assets and 14.4% of equity; goodwill + intangibles 4,599 = 16.4% of equity - healthy bands. But Cisco was a serial acquirer: IPR&D was written off in every year FY1995-2003 (3,966 in total, 1,373 in FY2000 alone) and amortization of purchased intangibles totalled 2,500 over FY1999-2003; general knowledge puts the count at well over six acquisitions a year in FY1999-2001, many as poolings that recorded no goodwill, so goodwill/equity understates what acquisitions cost. Recent growth is organic: acquisitions almost stopped (IPR&D 65 in FY2002, 4 in FY2003) and revenue fell 15% FY2001-03 in all four theaters (Americas -12.5%, EMEA -18.4%, Asia Pacific -20.2%, Japan -17.1%). Operating business needs no capital (organic IC -2,260), so returns ex-goodwill are not meaningful; including goodwill and intangibles about 149% -> 3."
+  },
+  "total": 25,
+  "gate_fired": false,
+  "gate_line": "Gate: 1 class <=2, composite 25/40 -> does not fire.",
+  "gate_reason": "Only class 5 scores <=2 (option expense not in GAAP; about 37% of FY2003 nine-month NI and about 102% of FY2002 nine-month NI); three or more are needed, and the composite 25/40 is above the 24/40 floor (a 1 on class 5 would still leave 24/40, not below). Class 6 is unverified at 3. Valuation should still charge option cost as an expense (about 1.3bn after tax annualized for FY2003), treat investment gains and impairments as non-operating, and treat IPR&D and amortization as recurring acquisition costs."
+ },
+ "hindsight_caveat": "Scored blind from the evidence file (Cisco 10-Ks and annual reports FY1996-FY2003, the Q3 FY2003 10-Q, all published by 2003-09-10) plus general knowledge public before 2003-09-17; no share price, return, result, dividend, acquisition or competitor outcome after the cutoff was used, and no price was looked up (the price fields in the evidence file were not used in scoring). A fetch of the FY2003 annual report's equity and SFAS 123 notes was attempted but those pages lie beyond the fetch cap, so option overhang, share-count history and lease commitments rest on the file plus general knowledge. General-knowledge items (market shares, Juniper's router gains, peer returns, peer gross margins, option tax benefits in OCF, stock-funded and pooled acquisitions, synthetic-lease buyout) are marked and carry files-only scores; files-only moat total is 16 (questionable) vs 22 (narrow) with general knowledge, the largest swing coming from market share and returns on capital. Returns on capital use equity less cash and investments because organic invested capital is negative from FY1999 and the rubric has no rule for negative capital; the cost of equity (~9-10%) is assumed. Pre-FY1998 figures are as first reported and later years restated for poolings, so long CAGRs are indicative only. The scorer knows Cisco's later history and cannot fully exclude unconscious hindsight, particularly in the market-share and barriers scores."
+}

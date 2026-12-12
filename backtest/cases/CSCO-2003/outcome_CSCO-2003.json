@@ -1,0 +1,335 @@
+{
+  "start_date": "2003-09-16",
+  "end_date": "2026-12-11",
+  "price_start": 21.29,
+  "price_end": 117.58,
+  "currency": "USD",
+  "dividends_per_share": 18.38,
+  "split_factor": 1.0,
+  "dividend_count": 63,
+  "splits": [],
+  "price_end_sources": [
+    "https://twelvedata.com/markets/104057/stock/nasdaq/csco/historical-data",
+    "https://au.finance.yahoo.com/quote/csco/"
+  ],
+  "components": [
+    {
+      "ex_date": "2011-03-29",
+      "amount": 0.06,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2011-07-05",
+      "amount": 0.06,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2011-10-04",
+      "amount": 0.06,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2012-01-03",
+      "amount": 0.06,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2012-04-03",
+      "amount": 0.08,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2012-07-02",
+      "amount": 0.08,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2012-10-02",
+      "amount": 0.14,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2012-11-27",
+      "amount": 0.14,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/); Cisco release 2012-11-15 https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2012/m11/cisco-declares-quarterly-cash-dividend-4.html: $0.14, record 2012-11-29, payable 2012-12-19"
+    },
+    {
+      "ex_date": "2013-04-04",
+      "amount": 0.17,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2013-07-01",
+      "amount": 0.17,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2013-10-01",
+      "amount": 0.17,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2014-01-02",
+      "amount": 0.17,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2014-04-01",
+      "amount": 0.19,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2014-07-02",
+      "amount": 0.19,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2014-09-30",
+      "amount": 0.19,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2015-01-02",
+      "amount": 0.19,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2015-03-31",
+      "amount": 0.21,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2015-07-01",
+      "amount": 0.21,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2015-10-01",
+      "amount": 0.21,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2016-01-04",
+      "amount": 0.21,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2016-04-04",
+      "amount": 0.26,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2016-07-05",
+      "amount": 0.26,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2016-10-03",
+      "amount": 0.26,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2017-01-04",
+      "amount": 0.26,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2017-04-04",
+      "amount": 0.29,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2017-07-05",
+      "amount": 0.29,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2017-10-04",
+      "amount": 0.29,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2018-01-04",
+      "amount": 0.29,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2018-04-04",
+      "amount": 0.33,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2018-07-05",
+      "amount": 0.33,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2018-10-04",
+      "amount": 0.33,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2019-01-03",
+      "amount": 0.33,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2019-04-04",
+      "amount": 0.35,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2019-07-03",
+      "amount": 0.35,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2019-10-03",
+      "amount": 0.35,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2020-01-02",
+      "amount": 0.35,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2020-04-02",
+      "amount": 0.36,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2020-07-02",
+      "amount": 0.36,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2020-10-01",
+      "amount": 0.36,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2021-01-04",
+      "amount": 0.36,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2021-04-05",
+      "amount": 0.37,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2021-07-02",
+      "amount": 0.37,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/)"
+    },
+    {
+      "ex_date": "2021-10-04",
+      "amount": 0.37,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2022-01-04",
+      "amount": 0.37,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2022-04-05",
+      "amount": 0.38,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2022-07-05",
+      "amount": 0.38,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2022-10-04",
+      "amount": 0.38,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2023-01-04",
+      "amount": 0.38,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2023-04-04",
+      "amount": 0.39,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2023-07-05",
+      "amount": 0.39,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2023-10-03",
+      "amount": 0.39,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2024-01-03",
+      "amount": 0.39,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2024-04-03",
+      "amount": 0.4,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2024-07-05",
+      "amount": 0.4,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2024-10-02",
+      "amount": 0.4,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2025-01-03",
+      "amount": 0.4,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2025-04-03",
+      "amount": 0.41,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2025-07-03",
+      "amount": 0.41,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2025-10-03",
+      "amount": 0.41,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2026-01-02",
+      "amount": 0.41,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2026-04-02",
+      "amount": 0.42,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2026-07-06",
+      "amount": 0.42,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    },
+    {
+      "ex_date": "2026-10-02",
+      "amount": 0.42,
+      "source": "https://pinklion.xyz/dividend-history/CSCO (cross-checked https://companiesmarketcap.com/cisco/dividends/ and https://stockanalysis.com/stocks/csco/dividend/)"
+    }
+  ],
+  "entered_at": "2026-12-12T13:08:56Z",
+  "entered_by": "blind outcome agent (CSCO-2003)",
+  "notes": "End price: 117.58 = CSCO Nasdaq close on Fri 2026-12-11 (unadjusted; no split or ex-dividend between Oct 2 2026 and Dec 11 2026, so adj = raw). Source 1: Twelve Data historical table, top row dated Dec 11, 2026: O 115.15 H 120.42 L 114.66 C 117.58 Vol 26,812,400; Dec 10, 2026 C 116.08. Source 2: Yahoo Finance AU quote page: 'At close: 11 December at 4:00:01 pm GMT-5', price 117.58, previous close 116.08 (page shows day/month without year; the 116.08 previous close matches the Dec 10, 2026 close on Twelve Data and on QuiverQuant's table dated Dec 10, 2026, so the year is 2026). Stale pages seen and not used: StockAnalysis history (latest Nov 27, 2026, close 97.04), Yahoo US history (latest Nov 13, 2026), Investing.com (latest Oct 2, 2026), FinancialContent quote (Dec 10, 2026 close 116.08), Google Finance (Sep 30, 2026). Digrin monthly page showed $118.68 for December 2026 (monthly figure, not a dated close; not used). Splits: none after 2003-09-16. Last split 2-for-1 ex 2000-03-23 (companiesmarketcap stock-splits page; Cisco investor-relations split table: record 2000-02-22, distribution 2000-03-22). Dividends: 63 quarterly cash dividends, ex-dates 2011-03-29 through 2026-10-02, simple sum 18.38 USD/share. Primary list: pinklion.xyz (64 rows incl. a declared 0.42 with ex-date 2027-01-04, excluded as after end date). Per-payment rows identical on companiesmarketcap.com (latest 2026-10-02); its yearly totals 2011 0.18, 2012 0.50, 2013 0.51, 2014 0.74, 2015 0.82, 2016 0.99, 2017 1.13, 2018 1.28, 2019 1.38, 2020 1.43, 2021 1.47, 2022 1.51, 2023 1.55, 2024 1.59, 2025 1.63, 2026 1.67 all match the component sums. StockAnalysis dividend page (data updated Oct 2, 2026) matches all 21 rows from 2021-10-04 to 2026-10-02. 2012 has five ex-dates and 2013 three: the $0.14 dividend with ex-date 2012-11-27 (record 2012-11-29, paid 2012-12-19 per Cisco's 2012-11-15 release) took the place of the usual early-January payment, so there was no January 2013 ex-date; it is a regular quarterly dividend, not a special one. No special dividends or spin-offs found (pinklion marks the first 2011 payment 'Other', all others 'Quarterly'; no source labels any payout special). Uncertain: companiesmarketcap labels its dates only 'Date' (they match pinklion/stockanalysis ex-dates); neither end-price page is an official Nasdaq page."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "PFE-2003",
+  "role": "trap",
+  "as_of": "2003-04-03",
+  "frozen_at": "2026-12-11T23:59:07+00:00",
+  "inputs_sha256": "e524ec986cfab770623c6cf06b4590bcaa7073236ff73e37fd166edc504a38df",
+  "dcf_sha256": "7e157bae1df17b342d9fcd3210fd270a180cb51fca474c2389aed807dd8f230d",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 0,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY1999": 0.4177,
+      "FY2000": 0.3171,
+      "FY2001": 0.5851,
+      "FY2002": 0.6813
+    },
+    "passed": [
+      "E1 moat 24/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2003-04-03, on or before analysis date 2003-04-03",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E6 EQ 28/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 18,701 vs NOPAT 19,836 (94%, need >= 50%); latest year 8,106",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E2 needs 10 usable years with invested_capital_organic (has 4), a known cash-flow currency (USD) and a tax rate",
+      "E3 6 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E5 incremental organic ROIC not computable (see E2)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-11T23:59:07+00:00",
+    "growth": {
+      "g_driver": 0.1171802160338365,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Pharmaceutical (incl. animal health)",
+          "weight": 0.9595,
+          "cagr": 0.119,
+          "cagr_used": 0.119
+        },
+        {
+          "name": "Consumer Products",
+          "weight": 0.0405,
+          "cagr": 0.0748,
+          "cagr_used": 0.0748
+        }
+      ],
+      "years": 1,
+      "op_cagr5": 0.2428,
+      "g1": 0.1172,
+      "window": "FY2001-FY2002 (1-year)",
+      "sources": "AR02 segment note",
+      "excluded": "Corporate/other pretax -1,670 (no revenue)",
+      "recorded": "valued at the same freeze as R0, before any outcome"
+    },
+    "fair_value": 18.72,
+    "mos_pct": -73.5,
+    "implied_return_pct": 7.95,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "current": {
+    "fair_value": 19.06,
+    "mos_pct": -70.4,
+    "implied_return_pct": 8.05,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E2 needs 10 usable years with invested_capital_organic (has 4), a known cash-flow currency (USD) and a tax rate",
+      "E3 6 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E5 incremental organic ROIC not computable (see E2)"
+    ]
+  }
+}

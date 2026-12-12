@@ -1,0 +1,526 @@
+{
+ "case": "CSCO-2003",
+ "as_of": "2003-09-17",
+ "documents": [
+  {
+   "id": "AR03",
+   "doc": "Cisco 10-K FY2003 (d10k.htm) and Exhibit 13.1 annual report financials (dex131.htm): income, balance sheet, cash flow FY2001-2003, theater and product sales, MD&A. Equity statement and SFAS 123 note lie beyond the fetch tool's 120k-character cap",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312503047374/",
+   "accession": "0001193125-03-047374",
+   "published": "2003-09-10"
+  },
+  {
+   "id": "Q303",
+   "doc": "Cisco 10-Q Q3 FY2003 (d10q.htm): SFAS 123 pro forma table, nine months to Apr 2003 and Apr 2002",
+   "accession": "0001012870-03-002696",
+   "published": "2003-05-16"
+  },
+  {
+   "id": "AR01",
+   "doc": "Cisco FY2001 annual report (10-K Exhibit 13, f75710ex13.txt): FY1999-2001 income, FY2000-2001 balance sheets, cash flow, restructuring and inventory charges",
+   "accession": "0001095811-01-505065",
+   "published": "2001-10"
+  },
+  {
+   "id": "10K00",
+   "doc": "Cisco 10-K FY2000 (f65797e10-k.txt): FY1998-2000 income (FY1998 restated for poolings), FY1999 balance sheet; FY2000 balance sheet taken from AR01 instead (prepaid line inconsistent)",
+   "accession": "0001095811-00-003692",
+   "published": "2000-10"
+  },
+  {
+   "id": "AR98",
+   "doc": "Cisco FY1998 annual report (10-K Exhibit 13.01, seq-10): FY1997-1998 balance sheets, FY1996-1998 income and cash flow, international share",
+   "accession": "0000891618-98-004310",
+   "published": "1998-09-25"
+  },
+  {
+   "id": "AR97",
+   "doc": "Cisco 10-K FY1997 (seq-8): FY1995-1997 income and cash flow",
+   "accession": "0000891618-97-004205",
+   "published": "1997-10"
+  },
+  {
+   "id": "AR96",
+   "doc": "Cisco 10-K FY1996 (financial pages at offset 40000): FY1994-1996 income and cash flow, FY1996 balance sheet",
+   "accession": "0000950149-96-001640",
+   "published": "1996-10"
+  },
+  {
+   "id": "MKT",
+   "doc": "Published year-end market capitalisation 2002 $95.15bn (companiesmarketcap.com) with month-end Dec 2002 close $13.10 (digrin unadjusted); 2003 year-end $167.26bn at $24.23 (post as-of, sanity only)",
+   "published": "2002-12-31"
+  },
+  {
+   "id": "H15",
+   "doc": "Federal Reserve H.15 release 2003-09-29 (FRASER): 10-year Treasury constant maturity, August 2003 monthly average 4.45%; week ending 19 Sep 2003 4.23%",
+   "published": "2003-09-29"
+  },
+  {
+   "id": "PX",
+   "doc": "Mike: Nasdaq close 16 Sep 2003 $21.29 (O 20.42 H 21.42 L 20.31, vol ~67.88m); 25 Jul 2003 $19.08; Yahoo raw and stockspricehistory agree; see price_from_Mike.md",
+   "published": "2003-09-16"
+  }
+ ],
+ "notes": {
+  "op": "op = reported operating income (loss) as the issuer presents it. In-process R&D, amortization of purchased intangibles and goodwill, the FY2001 restructuring charge (1,170) and the FY2001 excess inventory charge (2,249 less 187 benefit, in cost of sales) are all left inside, following the MCD-1999 (special charges kept) and JNJ-2004 (IPR&D kept as recurring) conventions. Excluding the FY2001 charges would give op about 1,228 (still a fall >15%) - recorded for the addendum, not used.",
+  "restatement": "FY1998 onwards from the FY2000 10-K are restated for later poolings of interests; FY1994-1997 are as first reported. FY1997 revenue as first reported 6,440.2 (restated 6,452).",
+  "ic": "Organic invested capital = net PP&E + accounts receivable + inventories + prepaid and other current assets - accounts payable - income taxes payable - accrued compensation - other accrued liabilities - deferred revenue (current and non-current). Cash, investments, restricted investments, lease receivables, deferred taxes, goodwill, intangibles, other assets and restructuring liabilities excluded. Negative from FY1999 (deferred revenue and accruals exceed operating assets).",
+  "history": "Balance sheets read for FY1996-FY2003 only (8 years); FY1994-1995 income and cash flow only.",
+  "segments": "Theater sales on the FY2003 10-K basis cover FY2001-2003 only; the FY2001 10-K used a different theater basis with separate sales adjustments, so no longer window is comparable.",
+  "options": "Issuer SFAS 123 pro forma (Q3 FY2003 10-Q): option expense net of tax 972 for nine months to Apr 2003 against reported NI 2,596; 1,144 for nine months to Apr 2002 against 1,121. A second series noted while reading (1,421/1,876/2,517/3,914/3,086 for FY1997-2001) is above reported NI in FY1997-2000, so it is not the SFAS 123 figure; its definition was not recorded and it is not used (corrected after blind scoring; the scorer flagged it and ignored it).",
+  "buyback": "FY2003 repurchased 424m shares for $6.0bn; authorizations $3bn (Sep 2001), +$5bn (Aug 2002), +$5bn (Mar 2003), $5.2bn remaining at year end; a further $7bn authorized about Sep 2003 (news release).",
+  "competition": "10-K names Juniper, Nortel, Lucent, Alcatel, Huawei, 3Com, Avaya, Nokia, Ericsson among competitors and says barriers to entry are relatively low in some markets."
+ },
+ "annual_USD_million": {
+  "FY1994": {
+   "period_end": "1994-07-31",
+   "revenue": 1334.436,
+   "op_profit": 500.17,
+   "pretax": 522.5,
+   "tax": 199.519,
+   "ni": 322.981,
+   "da": 36.293,
+   "capex": 69.831,
+   "ocf": 328.322,
+   "src": "AR96",
+   "op_margin": 0.3748,
+   "eff_tax": 0.3819
+  },
+  "FY1995": {
+   "period_end": "1995-07-30",
+   "revenue": 2232.652,
+   "op_profit": 697.963,
+   "pretax": 737.977,
+   "tax": 281.488,
+   "ni": 456.489,
+   "da": 74.961,
+   "capex": 151.828,
+   "ocf": 442.833,
+   "src": "AR97",
+   "charges": "purchased R&D 95.8",
+   "op_margin": 0.3126,
+   "eff_tax": 0.3814
+  },
+  "FY1996": {
+   "period_end": "1996-07-28",
+   "revenue": 4096.007,
+   "op_profit": 1400.806,
+   "pretax": 1464.825,
+   "tax": 551.501,
+   "ni": 913.324,
+   "da": 132.594,
+   "capex": 282.84,
+   "ocf": 1062.726,
+   "src": "AR97",
+   "op_margin": 0.342,
+   "eff_tax": 0.3765,
+   "invested_capital_organic": 581.591
+  },
+  "FY1997": {
+   "period_end": "1997-07-26",
+   "revenue": 6440.171,
+   "op_profit": 1627.294,
+   "pretax": 1888.872,
+   "tax": 840.193,
+   "ni": 1048.679,
+   "da": 212.2,
+   "capex": 330.297,
+   "ocf": 1442.123,
+   "src": "AR98",
+   "charges": "purchased R&D 508.4",
+   "op_margin": 0.2527,
+   "eff_tax": 0.4448,
+   "invested_capital_organic": 859.792
+  },
+  "FY1998": {
+   "period_end": "1998-07-25",
+   "revenue": 8489,
+   "op_profit": 2070,
+   "pretax": 2271,
+   "tax": 940,
+   "ni": 1331,
+   "da": 329,
+   "capex": 429,
+   "ocf": 2865,
+   "src": "10K00",
+   "charges": "IPR&D 594",
+   "op_margin": 0.2438,
+   "eff_tax": 0.4139,
+   "invested_capital_organic": 553.887
+  },
+  "FY1999": {
+   "period_end": "1999-07-31",
+   "revenue": 12173,
+   "op_profit": 2873,
+   "pretax": 3203,
+   "tax": 1180,
+   "ni": 2023,
+   "da": 489,
+   "capex": 602,
+   "ocf": 4325,
+   "src": "10K00/AR01",
+   "charges": "IPR&D 471; amortization 61",
+   "op_margin": 0.236,
+   "eff_tax": 0.3684,
+   "invested_capital_organic": -134
+  },
+  "FY2000": {
+   "period_end": "2000-07-29",
+   "revenue": 18928,
+   "op_profit": 3235,
+   "pretax": 4343,
+   "tax": 1675,
+   "ni": 2668,
+   "da": 863,
+   "capex": 1086,
+   "ocf": 6141,
+   "src": "10K00/AR01",
+   "charges": "IPR&D 1,373; amortization 291",
+   "op_margin": 0.1709,
+   "eff_tax": 0.3857,
+   "invested_capital_organic": 136
+  },
+  "FY2001": {
+   "period_end": "2001-07-28",
+   "revenue": 22293,
+   "op_profit": -2004,
+   "pretax": -874,
+   "tax": 140,
+   "ni": -1014,
+   "da": 2236,
+   "capex": 2271,
+   "ocf": 6392,
+   "src": "AR01/AR03",
+   "charges": "restructuring 1,170; excess inventory 2,249 less 187 benefit (in cost of sales); IPR&D 855; amortization 1,055",
+   "op_margin": -0.0899,
+   "eff_tax": null,
+   "invested_capital_organic": -1405
+  },
+  "FY2002": {
+   "period_end": "2002-07-27",
+   "revenue": 18915,
+   "op_profit": 2919,
+   "pretax": 2710,
+   "tax": 817,
+   "ni": 1893,
+   "da": 1957,
+   "capex": 2641,
+   "ocf": 6587,
+   "src": "AR03",
+   "charges": "IPR&D 65; amortization of purchased intangibles 699; excess inventory benefit 525 in cost of sales",
+   "op_margin": 0.1543,
+   "eff_tax": 0.3015,
+   "invested_capital_organic": -2192
+  },
+  "FY2003": {
+   "period_end": "2003-07-26",
+   "revenue": 18878,
+   "op_profit": 4882,
+   "pretax": 5013,
+   "tax": 1435,
+   "ni": 3578,
+   "da": 1591,
+   "capex": 717,
+   "ocf": 5240,
+   "src": "AR03",
+   "charges": "IPR&D 4; amortization of purchased intangibles 394",
+   "op_margin": 0.2586,
+   "eff_tax": 0.2863,
+   "invested_capital_organic": -2260
+  }
+ },
+ "balance_sheet_organic_USD_million": {
+  "FY1996": {
+   "ppe": 331.315,
+   "ar": 622.859,
+   "inv": 301.188,
+   "prepaid": 95.582,
+   "ap": 153.683,
+   "taxp": 169.894,
+   "comp": 195.197,
+   "oth": 250.579,
+   "defrev": 0,
+   "src": "AR96",
+   "invested_capital_organic": 581.591
+  },
+  "FY1997": {
+   "ppe": 466.352,
+   "ar": 1170.401,
+   "inv": 254.677,
+   "prepaid": 88.471,
+   "ap": 207.178,
+   "taxp": 256.224,
+   "comp": 263.269,
+   "oth": 393.438,
+   "defrev": 0,
+   "src": "AR98",
+   "note": "deferred revenue 183.3 inside other accrued",
+   "invested_capital_organic": 859.792
+  },
+  "FY1998": {
+   "ppe": 595.349,
+   "ar": 1297.867,
+   "inv": 361.986,
+   "prepaid": 65.665,
+   "ap": 248.872,
+   "taxp": 410.363,
+   "comp": 390.542,
+   "oth": 717.203,
+   "defrev": 0,
+   "src": "AR98 (as originally reported)",
+   "note": "deferred revenue 330.0 inside other accrued",
+   "invested_capital_organic": 553.887
+  },
+  "FY1999": {
+   "ppe": 825,
+   "ar": 1250,
+   "inv": 658,
+   "prepaid": 171,
+   "ap": 374,
+   "taxp": 630,
+   "comp": 679,
+   "oth": 631,
+   "defrev": 724,
+   "src": "10K00",
+   "invested_capital_organic": -134
+  },
+  "FY2000": {
+   "ppe": 1426,
+   "ar": 2299,
+   "inv": 1232,
+   "prepaid": 375,
+   "ap": 739,
+   "taxp": 233,
+   "comp": 1317,
+   "oth": 1521,
+   "defrev": 1386,
+   "src": "AR01",
+   "invested_capital_organic": 136
+  },
+  "FY2001": {
+   "ppe": 2591,
+   "ar": 1466,
+   "inv": 1684,
+   "prepaid": 564,
+   "ap": 644,
+   "taxp": 241,
+   "comp": 1058,
+   "oth": 2553,
+   "defrev": 3214,
+   "src": "AR01",
+   "note": "restructuring liabilities 386 excluded",
+   "invested_capital_organic": -1405
+  },
+  "FY2002": {
+   "ppe": 4102,
+   "ar": 1105,
+   "inv": 880,
+   "prepaid": 523,
+   "ap": 470,
+   "taxp": 579,
+   "comp": 1365,
+   "oth": 2496,
+   "defrev": 3892,
+   "src": "AR03",
+   "note": "restructuring liabilities 322 excluded; deferred revenue current 3,143 + non-current 749",
+   "invested_capital_organic": -2192
+  },
+  "FY2003": {
+   "ppe": 3721,
+   "ar": 1351,
+   "inv": 873,
+   "prepaid": 568,
+   "ap": 594,
+   "taxp": 739,
+   "comp": 1470,
+   "oth": 2162,
+   "defrev": 3808,
+   "src": "AR03",
+   "note": "restructuring liabilities 295 excluded; deferred revenue current 3,034 + non-current 774",
+   "invested_capital_organic": -2260
+  }
+ },
+ "balance_sheet_other_USD_million": {
+  "FY2003": {
+   "cash": 3925,
+   "sti": 4560,
+   "investments": 12167,
+   "cash_and_investments": 20652,
+   "goodwill": 4043,
+   "intangibles": 556,
+   "total_assets": 37107,
+   "restructuring": 295,
+   "minority": 10,
+   "equity": 28029,
+   "shares_out": 6998,
+   "debt": 0
+  },
+  "FY2002": {
+   "cash": 9484,
+   "sti": 3172,
+   "investments": 8800,
+   "cash_and_investments": 21456,
+   "restructuring": 322,
+   "equity": 28656,
+   "debt": 0
+  },
+  "FY2001": {
+   "cash": 4873,
+   "sti": 2034,
+   "investments": 10346,
+   "restricted": 1264,
+   "cash_and_investments": 18517,
+   "goodwill_intangibles": 4659,
+   "restructuring": 386,
+   "equity": 27120,
+   "debt": 0
+  },
+  "FY2000": {
+   "cash": 4234,
+   "sti": 1291,
+   "investments": 13688,
+   "restricted": 1286,
+   "cash_and_investments": 20499,
+   "equity": 26497
+  },
+  "FY1999": {
+   "cash": 913,
+   "sti": 1189,
+   "investments": 7032,
+   "restricted": 1080,
+   "cash_and_investments": 10214,
+   "equity": 11811
+  },
+  "FY1998": {
+   "cash": 534.7,
+   "sti": 1156.8,
+   "investments": 3463.3,
+   "restricted": 553.8,
+   "equity": 7106.6
+  },
+  "FY1997": {
+   "equity": 4289.6
+  }
+ },
+ "cash_flow_detail": {
+  "FY2003": {
+   "icf": -5436,
+   "cff": -5363,
+   "buyback": 5984,
+   "issuance": 578
+  },
+  "FY2002": {
+   "icf": -807,
+   "cff": -1169,
+   "buyback": 1854,
+   "issuance": 655
+  },
+  "FY2001": {
+   "icf": -7003,
+   "cff": 1250,
+   "buyback": 0,
+   "issuance": 1262
+  }
+ },
+ "gross_margin": {
+  "FY1996": 0.656,
+  "FY1997": 0.652,
+  "FY1998": 0.655,
+  "FY1999": 0.65,
+  "FY2000": 0.644,
+  "FY2001": 0.497,
+  "FY2002": 0.635,
+  "FY2003": 0.701
+ },
+ "segments_R1": {
+  "window": "FY2001-FY2003 (2-year revenue CAGR, FY2003 10-K basis)",
+  "source": "AR03",
+  "segments": [
+   {
+    "name": "Americas",
+    "revenue_start": 12051,
+    "revenue_latest": 10544,
+    "profit_latest": 8363
+   },
+   {
+    "name": "EMEA",
+    "revenue_start": 6377,
+    "revenue_latest": 5202,
+    "profit_latest": 4232
+   },
+   {
+    "name": "Asia Pacific",
+    "revenue_start": 2331,
+    "revenue_latest": 1860,
+    "profit_latest": 1523
+   },
+   {
+    "name": "Japan",
+    "revenue_start": 1534,
+    "revenue_latest": 1272,
+    "profit_latest": 1052
+   }
+  ],
+  "basis": "profit_latest = theater standard margin FY2003 (total 15,170)"
+ },
+ "product_sales": {
+  "FY2003": {
+   "routers": 4859,
+   "switches": 7721,
+   "access": 965,
+   "other": 2020
+  },
+  "FY2002": {
+   "routers": 5487,
+   "switches": 7651,
+   "access": 1042,
+   "other": 1489
+  },
+  "FY2001": {
+   "routers": 7095,
+   "switches": 9141,
+   "access": 1869,
+   "other": 1454
+  },
+  "source": "AR03"
+ },
+ "share_data": {
+  "cover_shares_2003-09-08": 6953996891,
+  "period_end_shares_m": 6998,
+  "w_basic_m": 7124,
+  "w_diluted_m": 7223,
+  "eps_basic": 0.5,
+  "eps_diluted": 0.5,
+  "non_affiliate_value_2003-01-24": 97202096519,
+  "employees": 34000
+ },
+ "market_cap": {
+  "published": [
+   {
+    "date": "2002-12-31",
+    "usd_bn": 95.15,
+    "price": 13.1,
+    "source": "MKT",
+    "note": "pre as-of"
+   },
+   {
+    "date": "2003-12-31",
+    "usd_bn": 167.26,
+    "price": 24.23,
+    "source": "MKT",
+    "note": "post as-of, sanity check only"
+   }
+  ]
+ },
+ "yields": {
+  "us10y_aug2003_avg": 0.0445,
+  "us10y_week_2003-09-19": 0.0423,
+  "source": "H15"
+ },
+ "price": {
+  "date": "2003-09-16",
+  "close": 21.29,
+  "currency": "USD",
+  "source": "PX"
+ }
+}
