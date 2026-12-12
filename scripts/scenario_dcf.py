@@ -94,7 +94,7 @@ RONIC_CAP = 0.60   # house cap on return on new capital, years 1-10 (intrinsic-v
 RATE_TABLE_DATE = "2026-10-09"
 RATE_TABLE = {"USD": (0.10, 0.030), "HKD": (0.09, 0.020), "RMB": (0.08, 0.010), "CNY": (0.08, 0.010),
               "INR": (0.12, 0.050), "JPY": (0.08, 0.010), "SGD": (0.08, 0.010), "TWD": (0.08, 0.010),
-              "CHF": (0.08, 0.010), "GBP": (0.105, 0.035)}  # (rate, max terminal growth); CHF and GBP added 2026-12-12, backtest use only
+              "CHF": (0.08, 0.010), "GBP": (0.105, 0.035), "EUR": (0.08, 0.010)}  # (rate, max terminal growth); CHF, GBP and EUR added 2026-12-12, backtest use only
 
 
 def enterprise_parts(oe, g1, g2, tg, r, ronic, tronic):
