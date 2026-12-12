@@ -259,7 +259,9 @@
   as JPY/SGD/TWD; the house formula is below the floor for any Swiss 10-year yield under 3.2%). Needed so the
   S1 backtest case NESN-2017 can run (`scenario_dcf.py` stops on a currency not in the table; the compounder
   check takes its ROIC hurdle from the table base). Agreed by Mike. Backtest use only: coverage stays US and HK.
-  EUR and GBP rows will be added from the 9 Oct 2026 yields, sourced, before the DGE/ASML/RMS cases.
+  **GBP added the same day: 10.5%, max terminal growth 3.5%** (house formula 10% + (UK 10-year 5.51% on 8 Oct
+  2026, Trading Economics, ▲ nearest printed day − US 5.24%) = 10.3%, rounded to 10.5%; tg cap = r − 7). Needed for
+  DGE-2021. EUR to follow before ASML/RMS.
 
 - **2026-11-11 (b)** — **`meta.cyclical` required for every name** (validator check D7.cyclical: not
   stated is a GAP; true is a FLAG that the mid-cycle base applies). The rate build's cyclical flag is
