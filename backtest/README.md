@@ -29,6 +29,8 @@ adopts or rejects them.
 | `compounder_track.py`, `growth_rules.py` | Track eligibility (E1–E8) and the R0/R1 growth rules |
 | `validate_inputs.py`, `scenario_dcf.py` | Copies used by the harness. `scenario_dcf.py` is identical to `scripts/`. `validate_inputs.py` adds D12 (compounder-track eligibility, shadow only) and `struck_at_price` for a market cap published on another day |
 | `test_*.py`, `inputs-template.json` | 64 tests |
+| `backtest-handoff_2026-12-12.md` | Handoff note for the Stock Deep Analysis project |
+| `UPLOAD_LIST_2026-12-12.md` | Which branch files go into that project's Project Knowledge, under which names, in what order |
 
 The evidence, inputs and validation files for the 17 cases before ULVR-2019 are kept in the Stock Deep Analysis
 project, not here yet.
