@@ -93,7 +93,8 @@ RONIC_CAP = 0.60   # house cap on return on new capital, years 1-10 (intrinsic-v
 # rate = 10% USD hurdle + (local 10y yield - US 10y yield), rounded to 0.5pt, floor 8%.
 RATE_TABLE_DATE = "2026-10-09"
 RATE_TABLE = {"USD": (0.10, 0.030), "HKD": (0.09, 0.020), "RMB": (0.08, 0.010), "CNY": (0.08, 0.010),
-              "INR": (0.12, 0.050), "JPY": (0.08, 0.010), "SGD": (0.08, 0.010), "TWD": (0.08, 0.010)}  # (rate, max terminal growth)
+              "INR": (0.12, 0.050), "JPY": (0.08, 0.010), "SGD": (0.08, 0.010), "TWD": (0.08, 0.010),
+              "CHF": (0.08, 0.010)}  # (rate, max terminal growth); CHF added 2026-12-12, backtest use only
 
 
 def enterprise_parts(oe, g1, g2, tg, r, ronic, tronic):

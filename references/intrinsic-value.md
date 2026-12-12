@@ -174,8 +174,10 @@ terminal growth ≤ r − 7 points, and never above the local 10-year yield
 | JPY | 3.09% | 7.8% | **8.0%** | 1.0% |
 | SGD | 2.45% ▲ | 7.2% | **8.0%** (floor) | 1.0% |
 | TWD | not fetched ▲ | below floor for any yield under 3.2% | **8.0%** (floor) | 1.0% |
+| CHF (backtest only — not a coverage market) | not fetched ▲ | below floor for any yield under 3.2% | **8.0%** (floor) | 1.0% |
 
-Sources: Trading Economics and FXMacroData, 9 Oct 2026; ▲ = single source.
+Sources: Trading Economics and FXMacroData, 9 Oct 2026; ▲ = single source. CHF added 2026-12-12 for the S1 backtest (NESN-2017);
+Mike's coverage is US and HK, so CHF (and any EUR/GBP row added later for backtests) is not an invitation to cover those markets.
 
 **How to apply it**
 1. **Currency means where the cash is earned, not where the share is listed.** An HK-listed or

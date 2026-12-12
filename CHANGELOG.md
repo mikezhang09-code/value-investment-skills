@@ -255,6 +255,12 @@
 
 ## `references/intrinsic-value.md`
 
+- **2026-12-12** — **CHF added to the rate table at the 8% floor, max terminal growth 1.0%** (same treatment
+  as JPY/SGD/TWD; the house formula is below the floor for any Swiss 10-year yield under 3.2%). Needed so the
+  S1 backtest case NESN-2017 can run (`scenario_dcf.py` stops on a currency not in the table; the compounder
+  check takes its ROIC hurdle from the table base). Agreed by Mike. Backtest use only: coverage stays US and HK.
+  EUR and GBP rows will be added from the 9 Oct 2026 yields, sourced, before the DGE/ASML/RMS cases.
+
 - **2026-11-11 (b)** — **`meta.cyclical` required for every name** (validator check D7.cyclical: not
   stated is a GAP; true is a FLAG that the mid-cycle base applies). The rate build's cyclical flag is
   checked against it on every validated run, not only under `latest_margin`.
