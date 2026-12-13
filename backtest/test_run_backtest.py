@@ -187,6 +187,19 @@ class Logic(unittest.TestCase):
                                  "dividends_per_share": 0.0, "split_factor": 4.0}, 62.5)
         self.assertAlmostEqual(c, 2 ** (1 / y) - 1, places=6)
 
+    def test_cagr_reads_price_end_equivalent(self):
+        base = {"start_date": "2016-05-16", "end_date": "2021-05-16", "price_end": 30.0,
+                "dividends_per_share": 2.0, "split_factor": 2.0}
+        plain, y = rb.realized_cagr(dict(base), 50.0)
+        self.assertAlmostEqual(plain, ((30.0 + 2.0) * 2.0 / 50.0) ** (1 / y) - 1, places=12)
+        # with a spin-off: scored on price_end_equivalent, split_factor still applied
+        c, _ = rb.realized_cagr(dict(base, price_end_equivalent=33.5), 50.0)
+        self.assertAlmostEqual(c, ((33.5 + 2.0) * 2.0 / 50.0) ** (1 / y) - 1, places=12)
+        self.assertGreater(c, plain)
+        # null, non-numeric, boolean or NaN falls back to price_end exactly
+        for bad in (None, "536.68", True, float("nan"), [33.5]):
+            self.assertEqual(rb.realized_cagr(dict(base, price_end_equivalent=bad), 50.0)[0], plain, bad)
+
     def test_decide_blocks_new_false_positive(self):
         rows = [{"id": f"W{i}", "role": "winner", "non_us": i < 2, "eligible": True, "current": "FN", "track": "TP"} for i in range(6)]
         rows += [{"id": f"T{i}", "role": "trap", "non_us": False, "eligible": i == 0,
