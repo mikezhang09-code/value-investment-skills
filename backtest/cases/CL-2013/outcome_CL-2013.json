@@ -1,0 +1,367 @@
+{
+ "start_date": "2013-02-27",
+ "end_date": "2026-12-11",
+ "price_start": 114.46,
+ "price_end": 96.65,
+ "currency": "USD",
+ "dividends_per_share": 23.91,
+ "dividends_per_start_share": 47.82,
+ "dividend_count": 55,
+ "specials": [],
+ "split_factor": 2.0,
+ "splits": [
+  {
+   "date": "2013-05-16",
+   "ratio": "2-for-1 (effected as a stock dividend; record 2013-04-23, distributed 2013-05-15; first split-adjusted trading day 2013-05-16)",
+   "source": "https://investor.colgatepalmolive.com/stock-performance/stock-split-history ('5/16/2013 2-for-1', date is the ex-split date) ; Colgate 8-K exhibit 99.1, March 2013 (SEC accession 0001157523-13-001289): record date April 23, 2013, distribution May 15, 2013"
+  }
+ ],
+ "spin_offs": [],
+ "price_end_equivalent": null,
+ "price_end_sources": [
+  "https://markets.financialcontent.com/wedbush/quote?Symbol=ny%3Acl (Official Closing Price 4:10 PM EST, Dec 11, 2026: 96.65, -1.53 / -1.56%; prev close 98.18)",
+  "https://finance.yahoo.com/quote/cl (At close: December 11 at 4:00:02 PM EST: 96.65; previous close 98.18)"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2013-04-19",
+    "amount": 0.68,
+    "type": "regular quarterly cash, PRE-SPLIT share (= $0.34 per post-split share); record 2013-04-23, paid 2013-05-15",
+    "source": "Colgate 8-K exhibit 99.1 of March 2013 (SEC accession 0001157523-13-001289, a50586341ex99.htm): 'quarterly dividend of $0.68 per share on a pre-split basis, up from $0.62, ... paid May 15, 2013', record April 23, 2013 ; Colgate IR dividend-history shows it split-adjusted as $0.34"
+   },
+   {
+    "ex_date": "2013-07-19",
+    "amount": 0.34,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2013-10-18",
+    "amount": 0.34,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2014-01-22",
+    "amount": 0.34,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2014-04-17",
+    "amount": 0.36,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2014-07-16",
+    "amount": 0.36,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2014-10-15",
+    "amount": 0.36,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2015-01-21",
+    "amount": 0.36,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2015-04-21",
+    "amount": 0.38,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2015-07-21",
+    "amount": 0.38,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2015-10-21",
+    "amount": 0.38,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2016-01-21",
+    "amount": 0.38,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2016-04-20",
+    "amount": 0.39,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2016-07-20",
+    "amount": 0.39,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2016-10-20",
+    "amount": 0.39,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2017-01-19",
+    "amount": 0.39,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2017-04-19",
+    "amount": 0.4,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2017-07-14",
+    "amount": 0.4,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2017-10-20",
+    "amount": 0.4,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2018-01-22",
+    "amount": 0.4,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2018-04-19",
+    "amount": 0.42,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2018-07-17",
+    "amount": 0.42,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2018-10-18",
+    "amount": 0.42,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2019-01-22",
+    "amount": 0.42,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2019-04-17",
+    "amount": 0.43,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2019-07-17",
+    "amount": 0.43,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2019-10-22",
+    "amount": 0.43,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2020-01-22",
+    "amount": 0.43,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2020-04-17",
+    "amount": 0.44,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2020-07-17",
+    "amount": 0.44,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2020-10-22",
+    "amount": 0.44,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2021-01-22",
+    "amount": 0.44,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2021-04-20",
+    "amount": 0.45,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2021-07-20",
+    "amount": 0.45,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2021-10-20",
+    "amount": 0.45,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2022-01-21",
+    "amount": 0.45,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2022-04-20",
+    "amount": 0.47,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2022-07-20",
+    "amount": 0.47,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2022-10-20",
+    "amount": 0.47,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2023-01-20",
+    "amount": 0.47,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2023-04-20",
+    "amount": 0.48,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2023-07-20",
+    "amount": 0.48,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2023-10-20",
+    "amount": 0.48,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2024-01-19",
+    "amount": 0.48,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2024-04-19",
+    "amount": 0.5,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2024-07-19",
+    "amount": 0.5,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2024-10-18",
+    "amount": 0.5,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2025-01-21",
+    "amount": 0.5,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2025-04-17",
+    "amount": 0.52,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2025-07-18",
+    "amount": 0.52,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2025-10-17",
+    "amount": 0.52,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2026-01-21",
+    "amount": 0.52,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2026-04-20",
+    "amount": 0.53,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2026-07-20",
+    "amount": 0.53,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   },
+   {
+    "ex_date": "2026-10-20",
+    "amount": 0.53,
+    "type": "regular quarterly cash (post-split share)",
+    "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+   }
+  ],
+  "price_end_total": 193.3,
+  "dividends_total": 47.82,
+  "end_value_per_start_share": 241.12,
+  "realized_annual_return": 0.055536,
+  "years": 13.785079
+ },
+ "notes": "Start: one pre-split Colgate share bought at the 2013-02-27 close, 114.46 (Mike's unadjusted close; Yahoo/stockshistory show 57.23 because the series is split-restated). Only corporate action: 2-for-1 split, ex 2013-05-16 (split_factor 2). No spin-off, split-off or special dividend found (Colgate IR dividend table has no specials; IR split page and Trendlyne corporate actions show the 2013 split only). COLPAL (Colgate-Palmolive India) is a separate listed subsidiary and is not part of this holding. End close 2026-12-11 (NYSE, unadjusted) 96.65 from FinancialContent and Yahoo, which agree; Dec 10 close 98.18 on both. Stale copies rejected: a cached Yahoo page (Oct 29) and Benzinga (Oct 26). Dividends: 55 regular quarterly cash dividends, none special. One before the split (ex 2013-04-19, $0.68 actually paid per pre-split share, from the 8-K; Colgate IR and the other sources show it split-adjusted as $0.34) and 54 after (ex 2013-07-19 to 2026-10-20, $23.57 per post-split share; Colgate IR table cross-checked with Digrin and Trendlyne, no disagreements). Excluded: ex 2013-01-22 ($0.62 pre-split, before the start) and ex 2027-01-21 ($0.53, declared 2026-12-09, after the end). As in Tranche A (V-2013), dividends_per_share is per END share: 0.68/2 + 23.57 = 23.91, so (price_end + dividends_per_share) x split_factor = (96.65 + 23.91) x 2 = 241.12 = end value per start share; dividends_per_start_share = 0.68 + 2 x 23.57 = 47.82. No reinvestment.",
+ "entered_at": "2026-12-13T11:29:15+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}
