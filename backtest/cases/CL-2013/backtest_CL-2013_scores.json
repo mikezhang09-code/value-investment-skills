@@ -1,0 +1,126 @@
+{
+  "case": "CL-2013",
+  "evidence_cutoff": "2013-02-28",
+  "files_opened": [
+    "backtest/cases/CL-2013/backtest_CL-2013_data.json (commit 33e42cf)",
+    "references/moat-analysis.md (section 'Moat Scorecard')",
+    "references/earnings-quality-and-distortions.md ('Gate condition' paragraph and 'Report Section Requirements')"
+  ],
+  "moat": {
+    "pricing_power": {
+      "score": 4,
+      "files_only_score": 4,
+      "basis": "files",
+      "evidence": "Between anchor 3 and anchor 5. Reported gross margin rose from 55.0% (FY2003) to 58.1% (FY2012); the ten-year range is 54.4% (FY2005) to 59.1% (FY2010), a 4.7-point band that never fell below the FY2003 level by more than 0.6 points (moat_facts.gross_margin_reported). Advertising grew from 965.6 to 1,792 (10.5% of sales FY2012) while margin rose, so the margin gain was not bought by cutting brand support. Organic sales growth was 3.0-9.5% a year FY2007-FY2012, but the file has no price/volume split, so 'price above inflation in most years with stable or rising volume' (anchor 5) cannot be shown. The FY2011 dip of 1.8 points (57.3% from 59.1%) shows input costs can still bite in a single year. General knowledge before as-of does not lift this: the company is known to have leaned on promotion in the US in 2004-2005, which argues against pricing above inflation in most years."
+    },
+    "customer_retention": {
+      "score": 3,
+      "files_only_score": 2,
+      "basis": "files+knowledge",
+      "evidence": "The file has no repeat-purchase, renewal or customer-concentration figure, so files-only scores 2 as a data gap. Indirect evidence in the file: the products are low-ticket daily consumables (Oral 44%, Personal 22%, Home 21%, Pet 13% of FY2012 sales, moat_facts.category_mix_net_sales), and US toothpaste share sat at 35.3% (2005), 37.3% (2006) and 36.1% (2012), which is only possible with steady repeat buying. With general knowledge dated before as-of (toothpaste and pet food are habitual repeat purchases, and pre-2013 10-Ks disclosed one large US retailer at roughly a tenth of sales for many years running), anchor 3 ('top customers stable for 5+ years') fits; nothing supports anchor 5, since switching between toothpaste brands costs the shopper nothing."
+    },
+    "market_share_stability": {
+      "score": 5,
+      "files_only_score": 4,
+      "basis": "files+knowledge",
+      "evidence": "The FY2012 results release gives global toothpaste share 44.6% (+0.5 pts), global manual toothbrush 32.7% (+0.8), US toothpaste 36.1% (+1.0) and US manual toothbrush 35.7% (+2.1); the FY2006 release gives Latin America toothpaste 73.8% (moat_facts.market_share_statements). US toothpaste moved within ±2 points across 2005-2012 (35.3, 37.3, 36.1). Anchor 5 is 'holds above 40% of a defined market': global toothpaste (44.6%) and Latin American toothpaste (73.8%) both clear it, but the file gives single points six years apart rather than a continuous series, so files-only scores 4 (US stability within ±2 meets anchor 3, the >40% points lean to 5). With general knowledge dated before as-of (the company's annual reports through the late 2000s cited a global toothpaste share in the low-to-mid 40s and rising), the 'holds above 40%' condition is met for the period, so 5."
+    },
+    "returns_vs_peers": {
+      "score": 5,
+      "files_only_score": 4,
+      "basis": "files+knowledge",
+      "evidence": "Computed here from the file's rows (operating profit before minority interest × (1 − reported effective tax rate), over year-end invested capital): on organic invested capital (ic_org) ROIC ran 47%-63% every year FY2003-FY2012 (53% FY2003, 61% FY2012); including goodwill and intangibles it ran 25%-35% (32% FY2003, 32% FY2012). Against any plausible discount rate (US 10-year 1.97% at as-of; equity rates in the 8-10% range), the excess is far above 10 points in all ten years. The file has no peer ROIC, so the second half of anchor 5 (above peer median in 8 of 10 years) cannot be shown from the file alone: files-only 4. With general knowledge dated before as-of, Colgate's returns on total capital were at or near the top of the household and personal care group (P&G's ratio was weighed down by Gillette goodwill; Unilever, Kimberly-Clark and Reckitt Benckiser ran lower on comparable bases), so 5."
+    },
+    "barriers_to_entry": {
+      "score": 4,
+      "files_only_score": 3,
+      "basis": "files+knowledge",
+      "evidence": "The file shows the scale behind the brands: advertising of 1.0-1.8 billion a year (10.5% of FY2012 sales), about 80% of sales outside the US, 37,700 employees, and leadership statements for toothpaste, manual toothbrushes, liquid hand soap, fabric conditioner and specialty pet food (10K12 Item 1). That is anchor 3 (scale and distribution deter most entrants). The file says nothing about entrants, so files-only stays at 3. With general knowledge dated before as-of, no new entrant took meaningful global toothpaste share in the ten years to 2012 despite returns well above the cost of capital; the incumbents remained Colgate, P&G (Crest/Oral-B), Unilever and GSK. The barrier is advertising and distribution scale plus dental-professional recommendation rather than one of anchor 5's structural types (network, regulation, switching cost), so 4, between the anchors."
+    },
+    "moat_trend": {
+      "score": 3,
+      "files_only_score": 3,
+      "basis": "files",
+      "evidence": "Operating margin fell from 21.9% (FY2003) to 17.7% (FY2006) during the 2004 Restructuring Program, then rose to 23.6% (FY2009) and held at 22.4%, 23.0% and 22.8% in FY2010-FY2012. Gross margin peaked at 59.1% in FY2010 and was 57.3% and 58.1% in the two years after. Share rose in FY2012 on every measure the release gives (global toothpaste +0.5, toothbrush +0.8, US +1.0 and +2.1), but that is one year. Margins over the latest three years are flat, not rising, so anchor 5 ('margins or share rising for 3+ years') is not met; nothing points to anchor 1. Stable: 3. Item 1A lists competition and retailer dependence among its 14 risk headings, which is routine for the sector."
+    }
+  },
+  "moat_total": 24,
+  "moat_total_files_only": 20,
+  "moat_class": "wide",
+  "moat_class_files_only": "narrow",
+  "moat_note": "Wide only at the boundary (24). The four points between the two readings rest on general knowledge in customer retention (+1), market share (+1), returns vs peers (+1) and barriers to entry (+1); with any one of them removed the case reads narrow.",
+  "eq": {
+    "one_time_items": {
+      "score": 3,
+      "files_only_score": 3,
+      "unverified": false,
+      "basis": "files",
+      "evidence": "'One-time' items recur. Restructuring or realignment charges appear in nine of the ten years (eq_facts.restructuring_programs): the 2004 Program cost 1,069.2 pretax over FY2004-FY2008 (395.4 in FY2006, about 18% of that year's operating profit), the 2010 termination benefits were 86, the 2011 realignment 136, and the 2012 Program started at 89 with 1,100-1,250 expected through 2016. Gains on sales of non-core product lines recur on the other side: 107.2, 26.7, 147.9, 46.5, 48.6, 5, 50 and 207 pretax across the decade, and they sit inside operating profit (non_operating_items_in_op_profit). Over ten years the charges average about 144 a year and the gains about 64, so net around 80 a year of recurring cost, roughly 2-3% of operating profit, that management presents as non-recurring in its 'excluding items' figures (FY2012 non-GAAP operating profit 4,023 vs reported 3,889). Venezuela added a 271 charge in FY2010 and a disclosed ~120 aftertax loss expected in Q1 2013. All of it is disclosed line by line, so normalization is straightforward, but the restructuring belongs in recurring cost: 3, not material."
+    },
+    "dilution": {
+      "score": 5,
+      "files_only_score": 5,
+      "basis": "files",
+      "evidence": "Weighted diluted shares fell from 578.8m (FY2003) to 480.1m (FY2012), down 17%, about 2% a year, with a fall in every year (eq_facts.share_count). Cover shares were 467.7m on 31 Jan 2013. The 2010 conversion of the ESOP Series B preference stock into 19.2m common shares was already inside the diluted count. Repurchases ran 554.9m (FY2003) rising to 1.8-2.0bn a year in FY2010-FY2012, far above the roughly 120m of annual stock compensation, so the buyback was real capital return rather than an offset of option issuance. Net income attributable rose from 1,421 to 2,472 (+74%) while the share count fell, so per-share growth exceeded total growth. One caution for the valuing step, not for this class: net debt rose from 2,838 to 4,346, so part of the buyback was debt-funded."
+    },
+    "investment_income": {
+      "score": 4,
+      "files_only_score": 4,
+      "basis": "files",
+      "evidence": "Investment and equity income are small and itemized: investment income of 39.6 inside operating profit in FY2003 (2% of operating profit), single digits or small losses afterwards, equity income 0.3-8.5 a year (non_operating_items_in_op_profit). Interest income sits below operating profit in 'interest expense, net'. The one open point: interest income jumped to 65 in FY2012 from 6 in FY2011 while purchases of marketable securities and investments were 545 (FY2012), 356 and 308 and other assets rose to 905 from 541 (eq_facts.investments). The file does not say what or where those securities are, and the 65 cut FY2012 net interest expense to 15 from 52. Small and disclosed, with one unexplained movement: 4."
+    },
+    "working_capital": {
+      "score": 4,
+      "files_only_score": 4,
+      "basis": "files",
+      "evidence": "Operating cash flow exceeded net income in every year, 1.13x-1.39x (eq_facts.ocf_vs_ni). Receivables grew 36% (1,222 to 1,668) while sales grew 73%, so days sales outstanding fell from 45 to 36 (computed here); the allowance was 49 and 61 in FY2011-FY2012. The one weaker line: inventory grew 90% (718 to 1,365), and days of inventory on cost of sales rose from 59 to about 70 (computed here), with payables-to-inventory sliding from 1.05 to 0.95. Restructuring accruals of 89 sit inside other accruals at FY2012. Strong cash conversion with a slow drift in inventory: 4."
+    },
+    "sbc": {
+      "score": 4,
+      "files_only_score": 4,
+      "basis": "files",
+      "evidence": "From 2006 stock compensation is expensed in SG&A at 100-122 pretax a year, about 3% of operating profit, and the company's 'excluding items' measures do not add it back (only the 69.8 SFAS 123R adoption effect was excluded in FY2006) (stock_option_cost.sbc_expense_after_adoption). Before 2006 options were under APB 25 with no expense; the company stated fair-value expensing would cut diluted EPS by about 3%, and nine-month pro forma deductions were 32.0, 32.3 and 32.0 for FY2003-FY2005 (annual FY2002 deduction 39.5). The full-year pro forma lines for FY2003-FY2005 are missing from the file (data gap), so those years need the valuing step's option-cost rule. Honest presentation, modest size, three years only partly evidenced: 4."
+    },
+    "related_parties": {
+      "score": 3,
+      "files_only_score": 3,
+      "unverified": true,
+      "basis": "files",
+      "evidence": "The file records no related-party disclosure in either direction. The only structural item is the 51.0% holding in the separately listed Colgate-Palmolive (India) Limited (listed_subsidiaries), whose dealings with the parent would be related-party flows from that company's side; the file gives no amounts. No evidence for the class, so 3, marked unverified; it cannot score higher without evidence and cannot fire the gate by itself."
+    },
+    "off_balance_sheet": {
+      "score": 3,
+      "files_only_score": 3,
+      "unverified": false,
+      "basis": "files",
+      "evidence": "Pension and retiree plans were 1,870 net underfunded at FY2012 (US pension −630, international −402, other retiree −838 with almost no assets) and 1,666 at FY2011 (eq_facts.pensions); they are on the balance sheet in other liabilities (1,786 and 1,582) and AOCI holds 1,053 of unrecognized aftertax pension losses. The deficit is about 85% of book equity of 2,189, though small against a 49.2bn non-affiliate market value (June 2012). The company made voluntary contributions of 35, 178 and 101 in FY2010-FY2012. Funded status before FY2011 is missing, and the file has nothing on operating leases or guarantees (data gaps). Minority interests are small (NCI 201; 159 of FY2012 earnings). Disclosed but material relative to book, with leases and earlier years unknown: 3."
+    },
+    "acquisitions": {
+      "score": 4,
+      "files_only_score": 4,
+      "basis": "files",
+      "evidence": "Three acquisitions in ten years: GABA (June 2004, 844, goodwill 461.7), 84% of Tom's of Maine (2006, about 100) and Sanex (June 2011, 966; goodwill 411, intangibles 596) (eq_facts.acquisitions_goodwill). Together about 1.9bn against roughly 18.5bn of cumulative net income attributable. Goodwill rose from 1,299 to 2,500 and other intangibles from 598 to 1,499, with no impairment recorded in the file. Organic sales growth was 8.0%, 9.5%, 6.5%, 3.0%, 4.0% and 6.0% in FY2007-FY2012, close to the 6.2% nine-year revenue CAGR (computed here), so growth was mostly organic; organic growth for FY2003-FY2006, when GABA came in, is not in the file. ROIC including goodwill and intangibles stayed at 25-35%. Mostly organic with bolt-ons, partly evidenced: 4."
+    }
+  },
+  "eq_total": 30,
+  "eq_total_files_only": 30,
+  "gate": "Gate: 0 classes ≤2, composite 30/40 → does not fire.",
+  "unverified_classes": [
+    "related_parties"
+  ],
+  "data_gaps": [
+    "Customer retention: no repeat-purchase, renewal or customer-concentration figure in the file (moat dimension scored 2 files-only).",
+    "Peer ROIC: none in the file, so 'above peer median' rests on general knowledge.",
+    "Market share: global toothpaste share only for 2012 and Latin America only for 2006; no continuous ten-year share series.",
+    "Price/volume split of organic growth: not in the file, so pricing above inflation cannot be tested.",
+    "Entrant history in the company's categories: not in the file.",
+    "Full-year SFAS 123/148 pro forma for FY2003-FY2005 (only nine-month deductions and the ~3% EPS statement).",
+    "Audited FY2003-FY2008 notes (statements rebuilt from releases, MD&A and 10-Q columns).",
+    "Pension and retiree funded status before FY2011; operating leases and guarantees not in the file.",
+    "Minority interest balance FY2003-FY2007.",
+    "Segment data before FY2009; organic sales growth before FY2007.",
+    "Related-party disclosures: none recorded (class unverified).",
+    "Nature and location of the marketable securities behind FY2012 interest income of 65."
+  ],
+  "hindsight_caveat": "I recognise Colgate-Palmolive and have a general idea of how its business and share price went in the years after February 2013. I used none of that here: every score rests on the evidence file and on general knowledge dated on or before 2013-02-28, and each 'files+knowledge' point says what that knowledge was."
+}
