@@ -96,7 +96,7 @@
  ],
  "notes": {
   "op": "Medtronic plc reports an 'Operating profit' subtotal for FY2013-FY2015 (P15 R2): net sales less cost of products sold, R&D, SG&A, special (gains) charges, restructuring, certain litigation charges, acquisition-related items, amortization of intangibles and other expense, net; interest income and interest expense sit below it. Medtronic, Inc.'s own statements (FY2006-FY2012) show no operating subtotal, so op_profit there is derived the same way: pretax earnings plus interest expense, net (or less net interest income). Inside op_profit every year: special charges/gains, restructuring, litigation charges, IPR&D / acquisition-related items, intangible amortization (a separate line from the FY2012 10-K on, inside 'Other expense, net' in FY2006-FY2010 presentations) and 'Other expense, net', which per the FY2012 10-K policy 'includes royalty income and expense, realized equity security gains and losses, realized foreign currency transaction and derivative gains and losses, impairment charges on equity securities, and the Puerto Rico excise tax.' Restructuring per year includes amounts booked in cost of products sold.",
-  "ic_org": "ic_org = PP&E + accounts receivable + inventories + prepaid expenses and other current assets \u2212 (accounts payable + accrued compensation + other accrued expenses). Excluded: cash, investments, goodwill, other intangibles, tax assets and liabilities, other long-term assets, long-term accrued compensation/retirement, other long-term liabilities, held-for-sale items. Other accrued expenses include accrued litigation (917 at FY2014, mainly the Edwards settlement paid after year-end) and restructuring accruals.",
+  "ic_org": "ic_org = PP&E + accounts receivable + inventories + prepaid expenses and other current assets − (accounts payable + accrued compensation + other accrued expenses). Excluded: cash, investments, goodwill, other intangibles, tax assets and liabilities, other long-term assets, long-term accrued compensation/retirement, other long-term liabilities, held-for-sale items. Other accrued expenses include accrued litigation (917 at FY2014, mainly the Edwards settlement paid after year-end) and restructuring accruals.",
   "basis_breaks": [
    "FY2006-FY2009 include Physio-Control; FY2010-FY2015 income statements are continuing operations (Physio-Control discontinued in FY2012 and re-presented back to FY2010). Cash flows are total company.",
    "FY2008-FY2009 are as adjusted for FSP APB 14-1 (convertible debt) and two-class EPS (10K10); FY2006-FY2007 and the FY2008 balance sheet are as first reported. Restatement moved interest expense and net earnings only (FY2009 ni 2,169 -> 2,070; FY2008 2,231 -> 2,138); revenue, operating costs and OCF unchanged.",
@@ -1071,7 +1071,7 @@
    "quote": "During fiscal years 2015, 2014, and 2013, we spent $1.640 billion (8.1 percent of net sales)",
    "src": "P15 Item 1, Research and Development; R&D by year is annual_USD_million.<FY>.rd"
   },
-  "gross_margin_series": "annual_USD_million.<FY>.gross_margin = 1 \u2212 cost of products sold / net sales (cost of products sold includes restructuring inventory write-downs; FY2015 includes the 623 inventory step-up)",
+  "gross_margin_series": "annual_USD_million.<FY>.gross_margin = 1 − cost of products sold / net sales (cost of products sold includes restructuring inventory write-downs; FY2015 includes the 623 inventory step-up)",
   "regulatory": [
    {
     "quote": "In April 2015 we entered into a consent decree with the FDA",
@@ -1385,9 +1385,10 @@
  },
  "price": {
   "date": "2015-06-29",
-  "close": null,
+  "close": 73.3,
   "currency": "USD",
-  "source": "awaiting Mike"
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
  },
  "gaps": [
   "All stored sec.gov copies stop at 120,000 characters and the shell cannot reach sec.gov, so: Item 6 five-year tables, MD&A beyond the opening part, and note narratives are missing for every 10-K; statements came from XBRL report pages (FY2010-FY2015) and Q4 earnings releases (FY2006-FY2009).",
