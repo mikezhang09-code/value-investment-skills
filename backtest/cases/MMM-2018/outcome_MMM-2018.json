@@ -1,0 +1,281 @@
+{
+ "start_date": "2018-02-14",
+ "end_date": "2026-12-11",
+ "price_start": 232.0,
+ "price_end": 186.55,
+ "currency": "USD",
+ "dividends_per_share": 44.61,
+ "dividends_per_start_share": 44.61,
+ "dividend_count": 36,
+ "specials": [],
+ "split_factor": 1.0,
+ "splits": [],
+ "spin_offs": [
+  {
+   "security": "Solventum Corporation (NYSE: SOLV)",
+   "ratio": "1 SOLV share per 4 MMM shares (0.25 SOLV per MMM share)",
+   "record_date": "2024-03-18",
+   "distribution_date": "2024-04-01 (before the open; ex-date 2024-04-01)",
+   "ratio_sources": [
+    "https://www.sec.gov/Archives/edgar/data/66740/000006674024000023/pressrelease3-8x24.htm (3M 8-K press release 2024-03-08: 'one share of Solventum common stock for every four shares of 3M common stock', record date close of business March 18, 2024, distribution prior to the opening of trading April 1, 2024; fractional shares aggregated, sold and cash paid pro rata)",
+    "https://news.3m.com/2024-04-01-3M-Completes-Spin-off-of-Solventum (completion, same ratio)"
+   ],
+   "ratio_note": "Mike's 1196:1000 is not the distribution ratio. It is the vendor price-adjustment factor (Yahoo restates pre-spin MMM history by 1/1.196 = 0.8361; companiesmarketcap lists it as a '1196:1000 split'). 3M did not split its stock; holders received 0.25 SOLV per MMM share. investing.com books the spin as an 'Other' distribution of 17.3875 per MMM share (= 0.25 x 69.55 SOLV when-issued price).",
+   "solv_close_end_date": 83.65,
+   "solv_close_sources": [
+    "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3ASOLV (FinancialContent; Official Closing Price 4:10 PM EST, Dec 11, 2026: 83.65; prev close 84.18)",
+    "https://www.benzinga.com/quote/SOLV/charts (At close: Dec 11, 4:00 PM EST: 83.65)"
+   ],
+   "solv_cash_dividends_to_end_date": [],
+   "solv_dividend_sources": [
+    "Solventum 10-K filed 2026-02-27: 'does not currently intend to pay any dividends on its common stock'",
+    "https://www.wallstreetzen.com/stocks/us/nyse/solv/dividends (no dividends)"
+   ],
+   "value_per_start_share": 20.9125,
+   "value_per_end_share": 20.9125,
+   "formula": "price_end_equivalent = price_end + 0.25 x SOLV close = 186.55 + 0.25 x 83.65",
+   "fractional_shares": "cash in lieu of fractional SOLV shares ignored (treated as if 0.25 SOLV per MMM share were held)"
+  }
+ ],
+ "exchange_offers_not_counted": [
+  {
+   "event": "Food safety business split-off to Neogen (Reverse Morris Trust), offer expired 2022-08-31",
+   "terms": "voluntary exchange offer, 6.7713 SpinCo shares per MMM share; oversubscribed (proration 7.346065%), so all SpinCo shares went through the exchange",
+   "effect_on_non_tendering_holder": "none: no pro-rata or clean-up distribution",
+   "source": "3M 8-K 2022-09-01 (SEC exhibit ny20004937x34_ex99-2.htm): oversubscribed, no pro-rata distribution ; final results 2022-09-06 (ny20004937x36_ex99-1.htm)"
+  }
+ ],
+ "price_end_equivalent": 207.4625,
+ "price_end_sources": [
+  "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3AMMM (FinancialContent; Official Closing Price 4:10 PM EST, Dec 11, 2026: 186.55; prev close 184.46)",
+  "https://www.benzinga.com/quote/MMM/charts (At close: Dec 11, 4:00 PM EST: 186.55, +2.09 / +1.13%) ; corroborating https://www.aktiencheck.de/artikel/3m-aktie-dow-jones-gewinner-des-tages-2026-12-11 (closed at 186.55 on Friday 11 Dec 2026, previous 184.46)"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2018-02-15",
+    "amount": 1.36,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2018-05-17",
+    "amount": 1.36,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2018-08-23",
+    "amount": 1.36,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2018-11-21",
+    "amount": 1.36,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2019-02-14",
+    "amount": 1.44,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2019-05-23",
+    "amount": 1.44,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2019-08-15",
+    "amount": 1.44,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2019-11-21",
+    "amount": 1.44,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2020-02-13",
+    "amount": 1.47,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2020-05-21",
+    "amount": 1.47,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2020-08-21",
+    "amount": 1.47,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2020-11-19",
+    "amount": 1.47,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2021-02-11",
+    "amount": 1.48,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2021-05-20",
+    "amount": 1.48,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2021-08-20",
+    "amount": 1.48,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2021-11-18",
+    "amount": 1.48,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2022-02-17",
+    "amount": 1.49,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2022-05-19",
+    "amount": 1.49,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2022-08-19",
+    "amount": 1.49,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2022-11-17",
+    "amount": 1.49,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2023-02-16",
+    "amount": 1.5,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2023-05-18",
+    "amount": 1.5,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2023-08-18",
+    "amount": 1.5,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2023-11-16",
+    "amount": 1.5,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2024-02-15",
+    "amount": 1.51,
+    "type": "regular quarterly cash (actual amount paid, not spin-adjusted) - last before the Solventum spin",
+    "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+   },
+   {
+    "ex_date": "2024-05-23",
+    "amount": 0.7,
+    "type": "regular quarterly cash (post-spin reset level)",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+   },
+   {
+    "ex_date": "2024-08-26",
+    "amount": 0.7,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+   },
+   {
+    "ex_date": "2024-11-15",
+    "amount": 0.7,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+   },
+   {
+    "ex_date": "2025-02-14",
+    "amount": 0.73,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+   },
+   {
+    "ex_date": "2025-05-23",
+    "amount": 0.73,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+   },
+   {
+    "ex_date": "2025-08-25",
+    "amount": 0.73,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+   },
+   {
+    "ex_date": "2025-11-14",
+    "amount": 0.73,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+   },
+   {
+    "ex_date": "2026-02-13",
+    "amount": 0.78,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends ; 3M IR dividend releases of 2026-05-12, 2026-08-14, 2026-11-03 ($0.78; Nov: record 2026-11-13, payable 2026-12-11)"
+   },
+   {
+    "ex_date": "2026-05-22",
+    "amount": 0.78,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends ; 3M IR dividend releases of 2026-05-12, 2026-08-14, 2026-11-03 ($0.78; Nov: record 2026-11-13, payable 2026-12-11)"
+   },
+   {
+    "ex_date": "2026-08-24",
+    "amount": 0.78,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends ; 3M IR dividend releases of 2026-05-12, 2026-08-14, 2026-11-03 ($0.78; Nov: record 2026-11-13, payable 2026-12-11)"
+   },
+   {
+    "ex_date": "2026-11-13",
+    "amount": 0.78,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends ; 3M IR dividend releases of 2026-05-12, 2026-08-14, 2026-11-03 ($0.78; Nov: record 2026-11-13, payable 2026-12-11)"
+   }
+  ],
+  "price_end_total": 207.4625,
+  "dividends_total": 44.61,
+  "end_value_per_start_share": 252.0725,
+  "realized_annual_return": 0.009451,
+  "years": 8.821355
+ },
+ "notes": "Start: one 3M share at the 2018-02-14 close, 232.00 (Mike's unadjusted close; Yahoo shows 193.98 because it restates history for the Solventum spin). The 2018-02-15 ex-dividend ($1.36) falls after the start-price date and is included. Corporate actions: Solventum spin-off 2024-04-01 at 0.25 SOLV per MMM share (record 2024-03-18), recorded under spin_offs and valued at the 2026-12-11 SOLV close 83.65 (FinancialContent and Benzinga agree): 0.25 x 83.65 = 20.9125, so price_end_equivalent = 186.55 + 20.9125 = 207.4625. SOLV paid no cash dividend through the end date. The Neogen food-safety split-off (2022) was a voluntary, oversubscribed exchange offer with no pro-rata distribution, so it adds nothing. No splits, no specials. End close 2026-12-11 (NYSE, unadjusted) 186.55 from FinancialContent and Benzinga (aktiencheck.de agrees); Dec 10 close 184.46. Stale copies rejected: StockAnalysis (Nov 13), Yahoo history (Nov 25), investing.com (Oct 19). Dividends: 36 regular quarterly cash dividends, actual amounts paid ($1.36 to $1.51 before the spin, $0.70 to $0.78 after the 2024 reset), total $44.61, all on the one MMM share held throughout; SOLV value is not also counted in dividends_per_share. TipRanks shows pre-2024 amounts spin-adjusted (x0.8361); those were not used. topforeignstocks has the May 2018 ex-date as 5/27/18 (a Sunday); 2018-05-17 used per TipRanks and Trendlyne. Record and pay dates for 2018-2021 rest on TipRanks only; 3M IR's dividend table did not load. No reinvestment. Variant without the spin (scorer on price_end alone) would understate the return; only price_end_equivalent should be scored.",
+ "entered_at": "2026-12-13T11:30:10+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}
