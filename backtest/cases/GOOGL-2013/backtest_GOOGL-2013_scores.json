@@ -1,0 +1,103 @@
+{
+  "case": "GOOGL-2013",
+  "evidence_cutoff": "2013-02-15",
+  "scorer": "blind scoring thread (Claude Duet), files opened: backtest/cases/GOOGL-2013/backtest_GOOGL-2013_data.json, references/moat-analysis.md (Moat Scorecard), references/earnings-quality-and-distortions.md (Gate condition, Report Section Requirements)",
+  "moat": {
+    "pricing_power": {
+      "score": 4,
+      "files_only_score": 4,
+      "basis": "files",
+      "evidence": "Between anchors 3 and 5. For: Google-only gross margin rose from 58.1% (FY2005) to 60.2/59.9/60.4/62.6/64.5/65.2% (FY2006-11) and was 62.7% in FY2012 (segment cost of revenues 17,176 on segment revenue 46,039, annual_USD_million FY2012 src); the consolidated FY2012 drop to 58.9% is Motorola Mobile hardware mix (cost of revenues 3,458 on 4,136). Volume rising fast: paid clicks +24% y/y Q4 2012, +18% Q4 2010 (moat_facts.pricing_and_volume). TAC steady at 24-25% of advertising revenue (Q4 2010, Q4 2011, Q4 2012). Against a 5: price is set by auction and the file shows no record of price raised above inflation in most years; cost-per-click was +5% y/y in Q4 2010 but -6% y/y in Q4 2012, and 10K12 says mobile and newer formats carry lower margins. Consolidated gross margin moved more than 5 points over 10 years (54.3% FY2004 to 65.2% FY2011), but upward, so the anchor-1 swing reading does not apply. General knowledge before the as-of date adds nothing quantified on price, so both readings are 4."
+    },
+    "customer_retention": {
+      "score": 2,
+      "files_only_score": 2,
+      "basis": "files+knowledge",
+      "evidence": "Data gap. The file has no advertiser or Network-partner retention, renewal or concentration figure; it shows only that 95% of Google revenues came from advertisers in 2012 (10K12 p. 12) and that most AdWords customers pay per click (10K12 p. 5). Purchases are continuous auction buys, not one-off or tendered, so the case sits above anchor 1, but no repeat rate is shown, so it cannot reach anchor 3. General knowledge before Feb 2013 gives no disclosed retention rate either, and advertisers could run the same campaigns on Bing (Microsoft offered campaign import tools), so switching cost is not demonstrated. Both readings 2 under the rubric's no-evidence rule."
+    },
+    "market_share_stability": {
+      "score": 5,
+      "files_only_score": 2,
+      "basis": "files+knowledge",
+      "evidence": "Files only: data gap, scored 2. The file records 'No quantified search share is stated in the reachable text of 10K12' (moat_facts.market_share); 10K12 p. 14 flags that app-based search could affect Google's share over time. With general knowledge dated before the as-of: third-party trackers (comScore explicit core search) put Google's US search share at roughly two-thirds in late 2012 and early 2013, up from well under half in 2004-05, and its worldwide share was higher still; Bing plus Yahoo held under a third of US search. That is a defined market held above 40% with share gained over the decade, which is the anchor-5 wording. The 5 rests entirely on outside knowledge, not on the file."
+    },
+    "returns_vs_peers": {
+      "score": 5,
+      "files_only_score": 4,
+      "basis": "files+knowledge",
+      "evidence": "From the file's own rows (NOPAT = op_profit x (1 - effective tax, capped at 35% for FY2003) over average ic_org): FY2003 115%, FY2004 113%, FY2005 160%, FY2006 132%, FY2007 95%, FY2008 77%, FY2009 93%, FY2010 102%, FY2011 87%, FY2012 79%. Including goodwill and acquired intangibles in capital (year-end), returns are still 32-95%, the low being FY2012 after Motorola. Every year is far more than 10 points above any plausible discount rate (US 10-year 1.99% on 8 Feb 2013, yields). Files only: the file holds no peer data, so the 'above peer median in 8 of 10 years' half of anchor 5 is unverified, hence 4 (between 3 and 5). With general knowledge before as-of: the main peers in search and online advertising (Yahoo, Microsoft's Online Services Division, which reported operating losses for years, AOL) earned far less, so Google was above the peer median in every year: 5."
+    },
+    "barriers_to_entry": {
+      "score": 4,
+      "files_only_score": 3,
+      "basis": "files+knowledge",
+      "evidence": "Files only, 3: 10K12 p. 8 names Bing, Yahoo, vertical sites (Kayak, Amazon, eBay) and social networks (Facebook, Twitter) as competitors and Item 1A opens with intense competition; the file shows returns on capital and segment operating margins of 35-40% sustained for a decade without being competed down, which fits scale barriers deterring most entrants, but it shows no share data to say whether any entrant took share. With knowledge, 4 (between 3 and 5): Microsoft launched Bing in 2009 and took over Yahoo's search back end in 2010, spending heavily, which is one credible, well-funded entrant in ten years, yet it gained share mainly from Yahoo rather than from Google, whose share held or rose. The barrier looks structural (query volume and advertiser liquidity in the auction, plus distribution through Chrome, Android and default-search deals), but the shift to mobile and apps flagged in 10K12 is a live threat, so not a clean 5."
+    },
+    "moat_trend": {
+      "score": 3,
+      "files_only_score": 2,
+      "basis": "files+knowledge",
+      "evidence": "Files only, 2 (between 1 and 3): Google segment operating margin fell from 40.1% (FY2010, 11,757/29,321) to 37.5% (FY2011, 14,216/37,905) and 35.4% (FY2012, 16,308/46,039); consolidated operating margin 35.4% -> 31.0% -> 25.4% (Motorola and the FY2011 DOJ charge inside). Cost-per-click fell 6% y/y in Q4 2012, and 10K12 cites mobile margins being 'generally less' and slowing growth and margin pressure as a risk. That is two years of falling margins with management citing pressure, but not three, and share is not measurable from the file. With knowledge, 3: Google's search share was stable to rising over 2010-12 by third-party trackers, and part of the margin fall was chosen spending (headcount grew from 24,400 in FY2010 to 37,544 Google employees in FY2012, Android, Chrome), so margins down but share up nets to stable."
+    }
+  },
+  "moat_total": 23,
+  "moat_total_files_only": 17,
+  "moat_class": "narrow",
+  "moat_class_files_only": "none",
+  "eq": {
+    "one_time_items": {
+      "score": 4,
+      "unverified": false,
+      "evidence": "Identified items are disclosed and mostly do not recur: Yahoo settlement 201.0 in FY2004 and Google Foundation contribution 90.0 in FY2005 inside operating income; DOJ charge 500 in FY2011 inside operating income; equity-investment impairments 1,094.8 (FY2008) and 110 (FY2011) below the operating line; FY2012 Motorola restructuring 576 (55 in discontinued), gain on divestiture 188 and FX losses 531 in other income (eq_facts.non_recurring_items, non_operating_items). Each is small next to operating income except the FY2008 impairment, which sits below the operating line. Not a 5 because restructuring has become a running cost with Motorola and PR12's non-GAAP operating income excludes it along with SBC."
+    },
+    "dilution": {
+      "score": 3,
+      "unverified": false,
+      "evidence": "Weighted diluted shares rose from 291.9m (FY2005, first full post-IPO year) to 332.3m (FY2012), about 1.9% a year; period-end shares 312.9m (FY2007) to 330.0m (FY2012), about 1.1% a year (eq_facts.share_count). No open-market buyback and no dividend FY2007-12; the only repurchase was 801 in FY2010 in connection with acquisitions. 1.6m transferable stock option warrants outstanding at end FY2012. Per-share earnings still compounded fast (diluted EPS 32.31 in FY2012), so the drift is modest, but it is steady and unoffset: acceptable, normalize per-share figures."
+    },
+    "investment_income": {
+      "score": 4,
+      "unverified": false,
+      "evidence": "Cash, equivalents and marketable securities 48,088 at end FY2012 plus non-marketable equity securities 1,469 (eq_facts.investments). All investment income, realized gains, FX losses and equity impairments are reported below income from operations (non_operating_items.inside_op_profit), with components given for FY2010-12 (interest income 713, realized gains 282, FX losses -531 in FY2012). Interest and other income net is about 5% of operating income in FY2012. Securities lending payable and reverse repurchase receivable are shown as separate financing-type balances. Clean separation; not 5 because the portfolio mix and the non-marketable stakes are not detailed in the file."
+    },
+    "working_capital": {
+      "score": 4,
+      "unverified": false,
+      "evidence": "Operating cash flow exceeded net income every year: 1.16x (FY2006) to 1.86x (FY2008), 1.30-1.55x in FY2010-12 (eq_facts.ocf_vs_ni). Inventories nil until Motorola (505 at FY2012). Receivable days (year-end AR / revenue x 365) drifted up from 36-41 days (FY2004-05) to 49 (FY2009), 53 (FY2010), 52 (FY2011) and 57 (FY2012, including Motorola's hardware receivables), plausibly from the rising non-US and Network mix but not explained in the file. Deferred revenue small (995 total at FY2012). Strong cash conversion with a mild receivable drift: 4."
+    },
+    "sbc": {
+      "score": 2,
+      "unverified": false,
+      "evidence": "SBC expense 2,649 in FY2012 (continuing; 2,692 in the cash-flow statement), 5.3% of revenue and 17% of operating income before SBC; 1,974 (14%) in FY2011; guided at about 2.5bn for 2013 for awards already granted, with 4.8bn of unrecognized RSU cost (eq_facts.stock_based_compensation). It is expensed under GAAP, but PR12's non-GAAP operating income excludes it (Q4 2012 non-GAAP 4,270 vs GAAP 3,390), the cash-flow statement adds it back (so OCF-based free cash flow overstates owner cash by about 2.7bn, roughly a fifth), and no buyback absorbs the share issuance. FY2003-05 option cost under SFAS 123 is unknown: the pro forma lines are null in the file (eq_facts.stock_option_cost), so those years' owner earnings are unverified. Material: owner earnings must deduct SBC in full."
+    },
+    "related_parties": {
+      "score": 3,
+      "unverified": true,
+      "evidence": "Unverified. The file records 'not recorded (proxy statement and 10-K Item 13 not read)' (eq_facts.related_parties). It does record dual-class control: Class B ten votes a share, 62.5m of 330.0m shares at end FY2012 (moat_facts.governance), which concentrates control but is not itself a related-party transaction. General knowledge before as-of: proxy disclosures covered arrangements such as the founders' and chairman's private aircraft use and related leasing, small next to Google's earnings; this does not lift the score above 3 without evidence in the file."
+    },
+    "off_balance_sheet": {
+      "score": 4,
+      "unverified": false,
+      "evidence": "Debt is small and on the balance sheet: short-term 2,549 and long-term 2,988 at end FY2012 (first long-term debt FY2011) against net cash of 42,551 (eq_facts.debt, balance sheet). Non-cancelable operating leases 3,704 not capitalized (pre-ASC 842), about 7% of cash and securities (eq_facts.leases). Securities lending payable 1,673 shown on the balance sheet. No pension obligation appears in the file. Not 5 because purchase commitments, guarantees and the Motorola Home assets and liabilities (not shown separately, notes.discontinued) are not visible in the reachable pages."
+    },
+    "acquisitions": {
+      "score": 3,
+      "unverified": false,
+      "evidence": "Core growth was mostly organic: the Google segment grew from 23,651 (FY2009) to 46,039 (FY2012), about 25% a year, while cash paid for acquisitions in FY2009-11 was 108, 1,067 and 1,900 (0.5-5% of revenue). FY2012 is different: Motorola Mobility for about 12.4bn (acquisitions cash 10,568, 21% of revenue), adding 4,136 of loss-making hardware revenue (segment loss 393), goodwill up to 10,537 and 5.5bn of patents and developed technology (eq_facts.acquisitions_goodwill). FY2008 also had 3,320 of acquisitions. Consolidated FY2012 revenue, margins and returns must therefore be split into Google and Motorola before use, and goodwill plus acquired intangibles cut returns on total capital to 32% in FY2012. Balanced but the latest year needs separating: 3."
+    }
+  },
+  "eq_total": 27,
+  "gate": "Gate: 1 class ≤2 (SBC), composite 27/40 → does not fire. Related parties unverified.",
+  "data_gaps": [
+    "Customer retention: no advertiser or partner retention, renewal or concentration figure in the file (scored 2).",
+    "Market share: no quantified search share in the reachable 10K12 text (files-only 2; the 5 rests on outside knowledge).",
+    "Peer returns: no peer ROIC data in the file (files-only returns 4).",
+    "FY2003-05 SFAS 123/148 pro forma net income and fair-value option expense: null (10-K notes not reachable); option cost for those years unverified.",
+    "Related-party transactions: proxy and 10-K Item 13 not read (class scored 3, unverified).",
+    "Auditor's report and any restatement: not recorded.",
+    "Full-year traffic acquisition cost and paid-click tables (10-K MD&A) not read; only Q4 figures.",
+    "FY2008 revenue by source not read; Motorola Home assets and liabilities not shown separately in the FY2012 balance sheet."
+  ],
+  "borderline_note": "Moat total 23 is one point below the wide line (24). A 3 on customer retention or a 4 on moat trend would make it wide; the files-only total 17 is at the none/narrow line.",
+  "hindsight_caveat": "I recognise the company and know in broad terms that Google (later Alphabet) went on to grow strongly and that its shares did well in the years after February 2013. I scored from the evidence file and from knowledge dated on or before 2013-02-15 only, and did not use any post-as-of share data, results or events."
+}
