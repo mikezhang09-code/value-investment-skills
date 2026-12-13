@@ -547,7 +547,7 @@
       "anchor_filing": "Annual Report 2012 published on HKEXnews 2013-04-12 (ltn20130412217; annual results announced 2013-03-18, ltn20130318310; annual-report date used, as for 1044-2018 and NESN-2017); price = 18 Apr 2013 HKEX close in HKD (awaiting Mike)",
       "currency": "USD",
       "non_us": true,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "about half of China's instant-noodle market, listed since 1996; reports in USD, cash flows in RMB",
       "as_of": "2013-04-19"
     },

@@ -1,0 +1,709 @@
+{
+ "meta": {
+  "ticker": "0322",
+  "listing": "HKEX",
+  "analysis_date": "2013-04-19",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "IFRS",
+  "moat_evidence_cutoff": "2013-04-19",
+  "blind_scoring": true,
+  "moat_score": 18,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 26,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "AR04",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Tingyi Annual Report 2004 (bilingual, split into parts on HKEXnews): EWF106 Chairman's Statement p8-13; EWF113 consolidated income statement p43; EWF114 statement of changes in equity p44; EWF115 consolidated balance sheet p45-46 (approved by the board 2005-04-26); EWF117 consolidated cash flow statement p48-49; EWF118 notes p50-97",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2005/0427/00322/EWF113.pdf (and EWF106, EWF114, EWF115, EWF117, EWF118 in the same folder)",
+   "period": "AR04",
+   "published": "2005-04-27",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR06",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Tingyi Annual Report 2006 (bilingual, split into 22 parts; index ltn20070425232.htm): EWF106 Financial Summary p4-5 (five years 2002-2006, restated for HKFRS adopted 2005); EWF111 Business Review; EWF116 consolidated income statement p49; EWF117 consolidated balance sheet p50-51; EWF119 consolidated cash flow statement p53-54; EWF120 notes p55-114",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2007/0425/00322/EWF116.pdf (index https://www.hkexnews.hk/listedco/listconews/sehk/2007/0425/ltn20070425232.htm)",
+   "period": "AR06",
+   "published": "2007-04-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "RA08",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Tingyi annual results announcement for the year ended 31 Dec 2008; carries income statement, statement of financial position, segment note and MD&A; no cash flow statement; operating cash flow given on p1",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0421/ltn20090421150.pdf",
+   "period": "RA08",
+   "published": "2009-04-21",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "RA10",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Tingyi annual results announcement for the year ended 31 Dec 2010, dated 21 Mar 2011; carries income statement, statement of financial position, segment note and MD&A; no cash flow statement; operating cash flow given on p1",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0321/ltn20110321167.pdf",
+   "period": "RA10",
+   "published": "2011-03-21",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AN111104",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Tingyi announcement on the strategic alliance with PepsiCo (Contribution Agreement, commercial agreements), 4 Nov 2011; Chinese version read",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2011/1104/ltn20111104418_c.pdf",
+   "period": "AN111104",
+   "published": "2011-11-04",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "RA11",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Tingyi annual results announcement for the year ended 31 Dec 2011, dated 21 Mar 2012; carries income statement, statement of financial position, segment note and MD&A; no cash flow statement",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0321/ltn20120321173.pdf",
+   "period": "RA11",
+   "published": "2012-03-21",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "IR12",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Tingyi interim results announcement for the six months ended 30 Jun 2012, approved 20 Aug 2012 (note 11 business combination); no cash flow statement",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0820/ltn20120820124.pdf",
+   "period": "IR12",
+   "published": "2012-08-20",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "RA12",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Tingyi annual results announcement for the year ended 31 Dec 2012, dated 18 Mar 2013; carries income statement, statement of financial position, segment note and MD&A; no cash flow statement",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0318/ltn20130318310.pdf",
+   "period": "RA12",
+   "published": "2013-03-18",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Tingyi Annual Report 2012 (anchor filing, bilingual). Only about the first 62 pages were readable through the web reader (summary, MD&A, Directors' Report to p62); financial statements, cash flow statement and notes were not reached (see gaps)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0412/ltn20130412217.pdf",
+   "period": "AR12",
+   "published": "2013-04-12",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "MR130418",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "macroradar.io 'as of 2013-04-18' page: 10-Year Treasury Yield 1.73 ('Apr 2013 figure, published Apr 18, 2013'), credited to FRED",
+   "url": "https://www.macroradar.io/as-of/2013-04-18",
+   "period": "MR130418",
+   "published": "2013-04-18",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CSJ130417",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "China Securities Journal 2013-04-17 p.A17 (货币/债券, 交易员札记): 10-year CGB traded at 3.44% on 16 Apr 2013",
+   "url": "https://epaper.cs.com.cn/zgzqb/images/2013-04/17/A17/ZQBC0050417C.pdf",
+   "period": "2013-04-16",
+   "published": "2013-04-17",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "BB130418",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "The Bond Buyer, 'Declines continue for Bond Buyer indexes', week ending 18 Apr 2013: US 10-year 1.69%",
+   "url": "https://www.bondbuyer.com/news/declines-continue-for-bond-buyer-indexes",
+   "period": "2013-04-18",
+   "published": "2013-04-18",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CFETS130410",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "CFETS central parity 2013-04-10 (via Qianzhan): USD 6.2548 CNY, HKD 0.80574 CNY",
+   "url": "https://www.qianzhan.com/qzdata/detail/149/130410-1b2eef62.html",
+   "period": "2013-04-10",
+   "published": "2013-04-10",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "ordinary",
+    "count": 5592.89736,
+    "source": "AR12 note 28: 5,592,897,360 ordinary shares issued at 31 Dec 2012"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 5592.89736,
+  "period_end_date": "2012-12-31",
+  "dilutive": 19.952,
+  "valuation_count": 5612.849,
+  "weighted_avg_basic": 5591.945,
+  "senior_instrument": {
+   "classification": "none",
+   "note": "ordinary shares only"
+  },
+  "ni_attributable": 455.171,
+  "eps_basic": 0.0814,
+  "eps_dp": 4,
+  "bvps": null,
+  "equity_attributable": 2550.933,
+  "dps": 0.0375,
+  "dividends_declared": 209.707,
+  "per_share_currency": "USD",
+  "published_market_caps": []
+ },
+ "price": {
+  "value": 20.15,
+  "currency": "HKD",
+  "date": "2013-04-18",
+  "basis": "ordinary",
+  "p1_timestamp": "2013-04-18 HKEX close, the last close before the 2013-04-19 as-of; actual unadjusted close supplied by Mike",
+  "sources": [
+   {
+    "name": "HKEX close 2013-04-18, unadjusted (via Mike)",
+    "value": 20.15,
+    "date": "2013-04-18"
+   }
+  ],
+  "on_file": [],
+  "move_event": ""
+ },
+ "treasury": {
+  "as_of": "2012-12-31",
+  "cash": 830.225,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 7.673,
+  "debt": [
+   499.711,
+   984.761
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [
+  {
+   "from": "HKD",
+   "to": "USD",
+   "rate": 0.128819,
+   "date": "2013-04-10",
+   "basis": "fixing",
+   "source": "CFETS central parity 2013-04-10: 1 USD = 6.2548 CNY, 1 HKD = 0.80574 CNY; cross = 0.80574 / 6.2548. The latest fixing published before as-of that was found; HKD is held in the 7.75-7.85 convertibility band."
+  }
+ ],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2003",
+    "period_end": "2003-12-31",
+    "basis": "filed",
+    "source": "IS: AR04 p43 comparative; D&A: AR04 note 6; note 28; capex: AR04 note 6; CF; OCF: AR04 CF p48",
+    "revenue": 1260.691,
+    "op_profit": 60.423,
+    "non_operating": 1.597,
+    "pretax": 44.305,
+    "tax": 7.868,
+    "ni": 35.816,
+    "da": 76.338,
+    "capex": 233.407,
+    "ocf": 157.28,
+    "invested_capital_organic": 883.976,
+    "bs_source": "AR04 p45-46 comparative; total assets 1,290,127 per AR04 note 6",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "non_operating_note": "inside op: interest_income 1.597",
+    "capex_basis": "segment capital expenditure (additions, accrual basis)"
+   },
+   {
+    "fy": "FY2004",
+    "period_end": "2004-12-31",
+    "basis": "filed",
+    "source": "IS: AR04 p43; D&A: AR04; note 28; capex: AR04 note 6; CF; OCF: AR04 CF p48",
+    "revenue": 1466.889,
+    "op_profit": 311.965,
+    "non_operating": 279.811,
+    "pretax": 296.389,
+    "tax": 8.576,
+    "ni": 286.429,
+    "da": 89.586,
+    "capex": 135.925,
+    "ocf": 119.264,
+    "invested_capital_organic": 873.614,
+    "bs_source": "AR04 p45-46; total assets 1,402,189 per AR04 note 6",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "non_operating_note": "inside op: interest_income 1.908, gain_disposal_partial_interests_in_subsidiaries 272.955, gain_disposal_partial_interest_in_associate 2.529, gain_deemed_disposal_of_associate 2.419",
+    "capex_basis": "segment capital expenditure (additions, accrual basis)"
+   },
+   {
+    "fy": "FY2005",
+    "period_end": "2005-12-31",
+    "basis": "filed",
+    "source": "IS: AR06 p49 comparative; D&A: AR06, note 31; capex: AR06 note 8; CF; OCF: AR06 CF p53",
+    "revenue": 1845.609,
+    "op_profit": 189.016,
+    "non_operating": 3.509,
+    "pretax": 187.927,
+    "tax": 17.419,
+    "ni": 123.529,
+    "da": 98.137,
+    "capex": 193.259,
+    "ocf": 310.383,
+    "invested_capital_organic": 942.599,
+    "bs_source": "AR06 p50-51 comparative; total assets 1,548,930 per AR06 note 8",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "non_operating_note": "inside op: interest_income 3.274, gain_partial_disposal_associate 0.235",
+    "capex_basis": "segment capital expenditure (additions, accrual basis)"
+   },
+   {
+    "fy": "FY2006",
+    "period_end": "2006-12-31",
+    "basis": "filed",
+    "source": "IS: AR06 p49; D&A: AR06, note 31; capex: AR06 note 8; CF; OCF: AR06 CF p53",
+    "revenue": 2331.733,
+    "op_profit": 240.727,
+    "non_operating": 5.953,
+    "pretax": 236.731,
+    "tax": 23.897,
+    "ni": 148.925,
+    "da": 110.46,
+    "capex": 346.126,
+    "ocf": 400.631,
+    "invested_capital_organic": 1122.561,
+    "bs_source": "AR06 p50-51; total assets 1,840,147 per AR06 note 8",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "non_operating_note": "inside op: interest_income 5.015, gain_partial_disposal_associate 0.938",
+    "capex_basis": "segment capital expenditure (additions, accrual basis)"
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-12-31",
+    "basis": "filed",
+    "source": "IS: RA08 comparative; D&A: RA08; capex: RA08; OCF: RA08 p1",
+    "revenue": 3215.404,
+    "op_profit": 328.583,
+    "non_operating": 0,
+    "pretax": 317.239,
+    "tax": 36.291,
+    "ni": 194.837,
+    "da": 151.7,
+    "capex": 401.994,
+    "ocf": 486.985,
+    "invested_capital_organic": 1389.292,
+    "bs_source": "RA08 comparative",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "capex_basis": "segment capital expenditure (additions, accrual basis)"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "IS: RA08; D&A: RA08; capex: RA08; OCF: RA08 p1",
+    "revenue": 4272.053,
+    "op_profit": 475.577,
+    "non_operating": 0,
+    "pretax": 452.221,
+    "tax": 90.185,
+    "ni": 260.404,
+    "da": 185.529,
+    "capex": 522.384,
+    "ocf": 602.992,
+    "invested_capital_organic": 1696.152,
+    "bs_source": "RA08",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "capex_basis": "segment capital expenditure (additions, accrual basis)"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "IS: RA10 comparative; D&A: RA10; capex: RA10; OCF: RA10 p1",
+    "revenue": 5081.113,
+    "op_profit": 628.202,
+    "non_operating": 15.579,
+    "pretax": 625.108,
+    "tax": 124.613,
+    "ni": 383.207,
+    "da": 201.395,
+    "capex": 507.114,
+    "ocf": 1000.885,
+    "invested_capital_organic": 1734.94,
+    "bs_source": "RA10 comparative",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "non_operating_note": "inside op: interest_income 15.579",
+    "capex_basis": "segment capital expenditure (additions, accrual basis)"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "IS: RA10; RA11; D&A: RA10; RA11; capex: RA10; RA11; OCF: RA10 p1",
+    "revenue": 6681.482,
+    "op_profit": 743.307,
+    "non_operating": 90.132,
+    "pretax": 746.774,
+    "tax": 134.2,
+    "ni": 476.787,
+    "da": 279.587,
+    "capex": 965.633,
+    "ocf": 1257.911,
+    "invested_capital_organic": 2015.868,
+    "bs_source": "RA10; RA11",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "non_operating_note": "inside op: interest_income 21.479, gain_on_discontinuing_equity_accounting_for_an_associate 68.653",
+    "capex_basis": "segment capital expenditure (additions, accrual basis)",
+    "net_cash_end": 259.205
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "IS: RA11; RA12; D&A: RA11; RA12 (segment D&A total 321.241, RA12); capex: RA11 (RA12 comparative prints 1,434,959); OCF: not in RA11/RA12; AR12 cash flow statement not readable",
+    "revenue": 7866.58,
+    "op_profit": 672.348,
+    "non_operating": 79.312,
+    "pretax": 662.976,
+    "tax": 163.272,
+    "ni": 419.545,
+    "da": 321.241,
+    "capex": 1327.42,
+    "ocf": 590.624,
+    "invested_capital_organic": 3349.955,
+    "bs_source": "RA11; RA12",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "non_operating_note": "inside op: interest_income 38.564, dividend_income 1.573, gain_on_disposal_held_for_sale_subsidiary_or_associate 39.175",
+    "capex_basis": "purchase of property, plant and equipment (AR12 cash flow statement)",
+    "net_cash_end": -650.025,
+    "cash_begin": 893.34,
+    "icf": -1239.817,
+    "cff": 318.006,
+    "fx_effect": 37.899,
+    "cash_end": 600.052,
+    "dividends": 301.525,
+    "buybacks": 0,
+    "issuance": 0,
+    "acquisitions": 0,
+    "other_cash_uses": -129.091,
+    "cash_note": "dividends = to owners + to non-controlling interests; other_cash_uses = investing other than PP&E purchases, financing other than dividends and the change in borrowings, and FX, by difference from the printed totals",
+    "equity_begin": 1821.258,
+    "equity_end": 2099.745,
+    "oci_and_other": 160.467,
+    "equity_note": "back-solved: OCI (RMB translation), share-based payments, option exercises and changes in ownership not itemised (AR2011 not read); dividends include 62.916 paid to non-controlling interests, which leave NCI equity, not owners' equity, so they come back in this line"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "IS: RA12; AR12; D&A: RA12 (segment D&A total 387.757); capex: RA12; OCF: not in RA12; AR12 cash flow statement not readable",
+    "revenue": 9211.852,
+    "op_profit": 856.599,
+    "non_operating": 239.859,
+    "pretax": 827.892,
+    "tax": 227.763,
+    "ni": 455.171,
+    "da": 387.757,
+    "capex": 838.925,
+    "ocf": 1155.95,
+    "invested_capital_organic": 4179.789,
+    "bs_source": "RA12; AR12 (summary)",
+    "op_profit_basis": "profit before finance costs and share of associates/JCEs (evidence notes.op); ni = attributable to owners",
+    "non_operating_note": "inside op: interest_income 48.405, dividend_income 1.595, gain_on_bargain_purchase_net_of_expenses 189.859",
+    "capex_basis": "purchase of property, plant and equipment (AR12 cash flow statement)",
+    "net_cash_end": -646.574,
+    "cash_begin": 600.052,
+    "icf": -658.873,
+    "cff": -265.563,
+    "fx_effect": 6.332,
+    "cash_end": 837.898,
+    "dividends": 247.806,
+    "buybacks": 0,
+    "issuance": 0,
+    "acquisitions": 0,
+    "other_cash_uses": 65.768,
+    "cash_note": "dividends = to owners + to non-controlling interests; other_cash_uses = investing other than PP&E purchases, financing other than dividends and the change in borrowings, and FX, by difference from the printed totals",
+    "equity_begin": 2099.745,
+    "equity_end": 2550.933,
+    "oci_and_other": 243.823,
+    "equity_note": "owners' equity (AR12 pp.80-81): oci_owners +26.72, sbp +13.723, options_exercised +3.851, deemed_disposal_owners +165.548, additional_interests_owners -4.118; dividends here include 38.099 paid to non-controlling interests, which leave NCI equity, not owners' equity, so they come back in this line"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2010": {
+    "op_profit": 743.307,
+    "non_operating": 90.132,
+    "da": 279.587,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2298,
+    "maintenance_capex": 279.587
+   },
+   "FY2011": {
+    "op_profit": 672.348,
+    "non_operating": 79.312,
+    "da": 321.241,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2298,
+    "maintenance_capex": 808.977
+   },
+   "FY2012": {
+    "op_profit": 856.599,
+    "non_operating": 239.859,
+    "da": 387.757,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2298,
+    "maintenance_capex": 387.757
+   }
+  },
+  "adjustments": [],
+  "value": 377.4442,
+  "non_operating_note": "interest income, dividend income and one-off disposal and bargain-purchase gains inside op are taken out (Moutai-2014 precedent: interest on cash is valued in the bridge); exchange gains, government grants and scrap sales stay in. FY2010: 90.132; FY2011: 79.312; FY2012: 239.859",
+  "maintenance_capex_basis": "Greenwald (capital expenditure less prior-year PP&E / prior-year revenue x revenue change), floored at depreciation and amortisation, capped at capital expenditure; FY2011-12 cash purchases of PP&E, FY2010 segment additions; detail {'FY2010': {'capex': 965.633, 'growth_capex': 698.2, 'floor_da': 279.587, 'maintenance': 279.587}, 'FY2011': {'capex': 1327.42, 'growth_capex': 518.4, 'floor_da': 321.241, 'maintenance': 808.977}, 'FY2012': {'capex': 838.925, 'growth_capex': 689.2, 'floor_da': 387.757, 'maintenance': 387.757}}",
+  "tax_rate_basis": "3-year average income tax / op = 22.98%"
+ },
+ "notes": {
+  "op": "There is no 'operating profit' line after 2004 (HKFRS layout). op_profit here = gross profit + other revenue + other net income - distribution costs - administrative expenses - other operating expenses, i.e. profit before finance costs and share of associates/JCEs. For FY2003-04 this equals the printed 'Profit from operations' (AR04 p43); for FY2005-08 it equals the printed segment-results total (AR06 note 8, RA08). Inside it: interest income and dividend income, exchange gains, government grants, scrap sales, impairment of PP&E, and the one-off gains listed in non_operating_in_op (2004 dispos",
+  "currency": "Statements in USD (presentation currency); cash flows earned in RMB, so the rate base is the RMB formula at as-of yields (intrinsic-value.md Step 3, 'currency means where the cash is earned'); price HK$ converted to USD at the CFETS cross of 2013-04-10.",
+  "history": "FY2003-12 (FY2002 partial year excluded). 2004: 49.99% of beverages sold to Asahi/Itochu (gain 272.955 inside op). 2012: PepsiCo China bottling contributed from 31 Mar 2012 for 5% of TAB (bargain-purchase gain 189.859).",
+  "cyclical": "meta.cyclical false: instant noodles and beverages",
+  "D3.mcap": "AR12 p.3 states market capitalisation US$15.5 billion at 31 Dec 2012 without the price it was struck at; no published cap at as-of found. Not entered: comparing it with the as-of price would test the price move, not the share count.",
+  "D3.dps": "dividends declared = 2011 final dividend paid in 2012, 3.75 US cents x shares = 209.707 (AR12 note 13)",
+  "D3.weighted": "FY2012 weighted basic 5,591.9m vs 5,592.9m at 31 Dec 2012 (2.784m options exercised in 2012)",
+  "D5.dates": "treasury and share count both at 31 Dec 2012",
+  "D6.cumulative": "window FY2011-12 (AR12 cash flow statement); net cash = cash incl. pledged deposits - interest-bearing borrowings, from FY2010",
+  "D6.cash.FY2010": "FY2010 investing and financing totals not read (AR2010 not opened; results announcement has OCF only)",
+  "D7.vs_fcf": "owner earnings (377) exceed average free cash flow (-42) because FY2010-11 capital expenditure ran far above depreciation (capacity build: capex 966 and 1,327 vs D&A 280 and 321); the Greenwald split charges only part of it as maintenance. Kept as the rule computes it; the value is far below price on either basis.",
+  "D10.age": "HKD is pegged (convertibility band 7.75-7.85), so a fixing 8 days old moves the converted price by well under 0.2%; no pre-as-of fixing for 18 Apr 2013 was found",
+  "D7.tax": "FY2010 18.1%, FY2011 24.3%, FY2012 26.6%",
+  "D13": "IFRS 2 expensing applies to every component year (scheme from 2008); FY2003-07: no options outstanding (AR06)",
+  "treasury": "cash 830.225 + pledged deposits 7.673 (restricted); debt = interest-bearing borrowings current 499.711 + non-current 984.761",
+  "minority": "noncontrolling interests 946.312 at book: they sit in unlisted beverage holding companies, so the listed-minority-at-market rule cannot apply. Owner earnings are consolidated (100% of beverages) while non-controlling holders take 24% of FY2012 profit; the book deduction is far below a proportional claim, so the value is overstated on this line. Sensitivity in dcf.mechanical_note.",
+  "shares": "valuation count = 5,592.9m at 31 Dec 2012 + dilution 19.952m (weighted diluted - basic)",
+  "ronic": "lower of 5-year average organic ROIC 19.7% and incremental 8.0% (FY2007-FY2012), house cap 60%",
+  "yields": "CN 10-year 3.44% (CGB traded on 16 Apr 2013, China Securities Journal 17 Apr: the latest pre-as-of reading found); US 10-year 1.69% (Bond Buyer, Thursday 18 Apr 2013). Evidence pack's aggregator reading 1.73% on 18 Apr not used: not a primary source.",
+  "moat_sensitivity": "blind scorer: moat 18/30 narrow; files only 17/30; D12 E1 fails on both readings."
+ },
+ "provenance": {
+  "shares.classes[ordinary].count": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 note 28 Share capital, at 31 December 2012",
+   "quote": "5,592,897,360 shares",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 5592.89736,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "RA12 / AR12 Consolidated Income Statement, 2012 (US$'000)",
+   "quote": "Profit for the year attributable to owners of the Company 455,171",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 455.171,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "RA12 / AR12 Consolidated Income Statement, 2012 (US$'000)",
+   "quote": "Basic earnings per share (US cents) 8.14",
+   "quote_scale": 0.01,
+   "verified": {
+    "value_read": 0.0814,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 pp.76-77 Consolidated Statement of Financial Position, 31 Dec 2012 (US$'000)",
+   "quote": "Total equity attributable to owners of the Company 2,550,933",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 2550.933,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 pp.76-77 Consolidated Statement of Financial Position, 31 Dec 2012 (US$'000)",
+   "quote": "Bank balances and cash 830,225",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 830.225,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 pp.76-77 Consolidated Statement of Financial Position, 31 Dec 2012 (US$'000)",
+   "quote": "no short-term investment line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 pp.76-77 Consolidated Statement of Financial Position, 31 Dec 2012 (US$'000)",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 pp.76-77 Consolidated Statement of Financial Position, 31 Dec 2012 (US$'000)",
+   "quote": "Interest-bearing borrowings (current) 499,711",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 499.711,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 pp.76-77 Consolidated Statement of Financial Position, 31 Dec 2012 (US$'000)",
+   "quote": "Interest-bearing borrowings (non-current) 984,761",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 984.761,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].revenue": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "RA12 / AR12 Consolidated Income Statement, 2012 (US$'000)",
+   "quote": "Turnover 9,211,852",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 9211.852,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].op_profit": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "RA12 / AR12 Consolidated Income Statement, 2012 (US$'000)",
+   "quote": "Gross profit 2,754,488; Other revenue and other net income 344,767; Distribution costs (1,866,012); Administrative expenses (302,040); Other operating expenses (74,604)",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 856.599,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   },
+   "quoted_values": [
+    2754488,
+    344767,
+    -1866012,
+    -302040,
+    -74604
+   ]
+  },
+  "statements.years[FY2012].ni": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "RA12 / AR12 Consolidated Income Statement, 2012 (US$'000)",
+   "quote": "Profit for the year attributable to owners of the Company 455,171",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 455.171,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].da": {
+   "basis": "filed",
+   "source": "RA12",
+   "page": "RA12 segment information 2012 (US$'000)",
+   "quote": "Depreciation 380,845; Amortisation of prepaid lease payments 6,346; Amortisation of intangible assets 566",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 387.757,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   },
+   "quoted_values": [
+    380845,
+    6346,
+    566
+   ]
+  },
+  "statements.years[FY2012].capex": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 pp.82-83 Consolidated Cash Flow Statement, 2012 (US$'000)",
+   "quote": "Purchase of property, plant and equipment (838,925)",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 838.925,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].ocf": {
+   "basis": "filed",
+   "source": "AR12",
+   "page": "AR12 pp.82-83 Consolidated Cash Flow Statement, 2012 (US$'000)",
+   "quote": "Net cash from operating activities 1,155,950",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 1155.95,
+    "asked_as": "label only: Tingyi Annual Report 2012 (HKEXnews ltn20130412217) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}
