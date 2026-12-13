@@ -2232,9 +2232,10 @@
  },
  "price": {
   "date": "2018-02-14",
-  "close": null,
+  "close": 232.0,
   "currency": "USD",
-  "source": "awaiting Mike"
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
  },
  "organic_capital_history": {
   "year_ends_reachable": [
