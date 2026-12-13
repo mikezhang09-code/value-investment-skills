@@ -1,0 +1,109 @@
+{
+  "id": "MMM-2018",
+  "role": "trap",
+  "as_of": "2018-02-15",
+  "frozen_at": "2026-12-13T11:16:20+00:00",
+  "inputs_sha256": "d3402e1905947efa96427df7b8b42246db1a8f13ede019b160cedc234cfcea34",
+  "dcf_sha256": "655bc8db6a41bbebabbece66556747b8de8b3576c47dc8294998d1390233b94d",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2008": 0.3671,
+      "FY2009": 0.3457,
+      "FY2010": 0.4055,
+      "FY2011": 0.3764,
+      "FY2012": 0.3664,
+      "FY2013": 0.3807,
+      "FY2014": 0.4298,
+      "FY2015": 0.3852,
+      "FY2016": 0.4034,
+      "FY2017": 0.3834
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2008-FY2017 = 43.4% (need >= 15.0%)",
+      "E6 EQ 30/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 15,068 vs NOPAT 14,841.8 (102%, need >= 50%); latest year 4,867",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 21/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2018-02-15, on or before analysis date 2018-02-15"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T11:16:20+00:00",
+    "growth": {
+      "g_driver": 0.025911938245702745,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Industrial",
+          "weight": 0.273,
+          "cagr": 0.0249,
+          "cagr_used": 0.0249
+        },
+        {
+          "name": "Safety and Graphics",
+          "weight": 0.2465,
+          "cagr": 0.0353,
+          "cagr_used": 0.0353
+        },
+        {
+          "name": "Health Care",
+          "weight": 0.2124,
+          "cagr": 0.0329,
+          "cagr_used": 0.0329
+        },
+        {
+          "name": "Electronics and Energy",
+          "weight": 0.1496,
+          "cagr": 0.0088,
+          "cagr_used": 0.0088
+        },
+        {
+          "name": "Consumer",
+          "weight": 0.1184,
+          "cagr": 0.0179,
+          "cagr_used": 0.0179
+        }
+      ],
+      "years": 2,
+      "op_cagr5": 0.0382,
+      "g1": 0.0259,
+      "window": "FY2015-FY2017 (2-year revenue CAGR) on one consistent basis (10K17 R124)",
+      "sources": "10K17 R124",
+      "excluded": "corporate and unallocated; elimination of dual credit",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 67.58,
+    "mos_pct": -243.3,
+    "implied_return_pct": 5.57,
+    "signal": false
+  },
+  "discount_rate": 0.11,
+  "zero_growth": {
+    "value": 59.49,
+    "price_per_share": 232.0,
+    "multiple": 3.8998
+  },
+  "current": {
+    "fair_value": 65.82,
+    "mos_pct": -252.5,
+    "implied_return_pct": 5.45,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 21/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2018-02-15, on or before analysis date 2018-02-15"
+    ]
+  }
+}
