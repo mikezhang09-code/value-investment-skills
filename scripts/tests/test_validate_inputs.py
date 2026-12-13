@@ -314,6 +314,87 @@ class Statements(unittest.TestCase):
         self.assertEqual(run(d)[1]["D6.cumulative"], "CONFLICT")
 
 
+def pre_2006():
+    """The clean fixture moved back twenty years, so every component year predates option expensing."""
+    d = clean()
+    for y in d["statements"]["years"]:
+        n = int(y["fy"][2:]) - 20
+        y["fy"], y["period_end"] = f"FY{n}", f"{n}-12-31"
+    d["owner_earnings"]["components"] = {f"FY{int(k[2:]) - 20}": v for k, v in d["owner_earnings"]["components"].items()}
+    return d
+
+
+def reprice(d):
+    d["owner_earnings"]["value"] = round(sum(vi.oe_year(c) for c in d["owner_earnings"]["components"].values()) / 3, 2)
+    return with_provenance(d)
+
+
+class OptionCost(unittest.TestCase):
+    """D13, option-cost method note 2026-12-12 (adopted 2026-12-13)."""
+
+    def test_post_2006_years_skip(self):
+        self.assertEqual(run(clean())[1]["D13"], "SKIP")
+
+    def test_pre_2006_year_without_option_cost_is_a_gap(self):
+        self.assertEqual(run(reprice(pre_2006()))[1]["D13"], "GAP")
+
+    def test_footnote_cost_lowers_owner_earnings_and_passes(self):
+        d = pre_2006()
+        before = sum(vi.oe_year(c) for c in d["owner_earnings"]["components"].values())
+        for c in d["owner_earnings"]["components"].values():
+            c.update(option_cost_basis="footnote", option_cost_after_tax=12.0)
+        after = sum(vi.oe_year(c) for c in d["owner_earnings"]["components"].values())
+        self.assertAlmostEqual(before - after, 36.0)               # exactly the after-tax cost, three years
+        res, st = run(reprice(d))
+        self.assertEqual(st["D13"], "PASS")
+        self.assertEqual(st["D7"], "PASS")
+        self.assertIn("owner_earnings.components.FY2005.option_cost_after_tax", d["provenance"])   # verdict-moving
+
+    def test_fill_needs_two_footnote_years_and_the_average_ratio(self):
+        d = pre_2006()
+        comps, rev = d["owner_earnings"]["components"], {y["fy"]: y["revenue"] for y in d["statements"]["years"]}
+        comps["FY2005"].update(option_cost_basis="footnote", option_cost_after_tax=round(0.02 * rev["FY2005"], 4))
+        comps["FY2004"].update(option_cost_basis="fill", option_cost_after_tax=round(0.02 * rev["FY2004"], 4))
+        comps["FY2003"].update(option_cost_basis="fill", option_cost_after_tax=round(0.02 * rev["FY2003"], 4))
+        self.assertEqual(run(reprice(d))[1]["D13"], "GAP")         # one footnote year is not enough
+        comps["FY2004"].update(option_cost_basis="footnote")
+        self.assertEqual(run(reprice(d))[1]["D13"], "FLAG")        # ▲▲ fill at the average ratio
+        comps["FY2003"]["option_cost_after_tax"] *= 1.5
+        self.assertEqual(run(reprice(d))[1]["D13"], "CONFLICT")    # a fill that is not the average ratio
+
+    def test_no_plan_needs_a_note(self):
+        d = pre_2006()
+        for c in d["owner_earnings"]["components"].values():
+            c["option_cost_basis"] = "no_plan"
+        self.assertEqual(run(reprice(d))[1]["D13"], "GAP")
+        d["notes"]["D13"] = "10-K FY2005 Note 9: the company has no stock option plan"
+        self.assertEqual(run(reprice(d))[1]["D13"], "PASS")
+
+    def test_option_cost_after_expensing_counts_twice(self):
+        d = clean()
+        d["owner_earnings"]["components"]["FY2025"].update(option_cost_basis="footnote", option_cost_after_tax=5.0)
+        self.assertEqual(run(reprice(d))[1]["D13"], "CONFLICT")
+
+    def test_stock_comp_add_back_is_a_conflict(self):
+        d = clean()
+        d["owner_earnings"]["adjustments"] = [{"label": "add back stock-based compensation", "amount": 20.0,
+                                               "reason": "non-cash"}]
+        d["owner_earnings"]["value"] = round(d["owner_earnings"]["value"] + 20.0, 2)
+        self.assertEqual(run(d)[1]["D13"], "CONFLICT")
+
+    def test_ifrs_cutoff_is_earlier(self):
+        d = pre_2006()
+        for y in d["statements"]["years"]:                         # fiscal years ending 31 May
+            n = int(y["fy"][2:]) + 2
+            y["fy"], y["period_end"] = f"FY{n}", f"{n}-05-31"
+        d["owner_earnings"]["components"] = {f"FY{int(k[2:]) + 2}": v for k, v in d["owner_earnings"]["components"].items()}
+        d = reprice(d)
+        # FY2006 began 1 Jun 2005: before the US cutoff (15 Jun 2005), after the IFRS one (1 Jan 2005)
+        self.assertIn("FY2006", next(r["detail"] for r in run(d)[0]["checks"] if r["id"] == "D13"))
+        d["meta"]["accounting_standard"] = "IFRS"
+        self.assertNotIn("FY2006", next(r["detail"] for r in run(d)[0]["checks"] if r["id"] == "D13"))
+
+
 class OwnerEarnings(unittest.TestCase):
     def test_typed_figure_differs_from_components(self):
         d = clean()

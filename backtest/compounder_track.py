@@ -132,8 +132,16 @@ def eligibility(data, usable, status):
     years = sorted((y for y in data.get("statements", {}).get("years", []) if y.get("fy") in usable),
                    key=lambda y: str(y.get("period_end", y.get("fy"))))
     # Operating profit on the valuation's basis: the statement line less any non-operating items booked in it
-    # (statements.years[].non_operating, e.g. "other gains, net" and interest income).
-    op = lambda y: y["op_profit"] - (y.get("non_operating") or 0)
+    # (statements.years[].non_operating, e.g. "other gains, net" and interest income), and, for years before stock
+    # options were expensed, the pre-tax option cost (OC-2, adopted 2026-12-13): statements.years[] or the owner-
+    # earnings component for that year carries option_cost_after_tax.
+    comps = (data.get("owner_earnings") or {}).get("components") or {}
+    def oc(y):
+        at = y.get("option_cost_after_tax")
+        if not _num(at):
+            at = (comps.get(y.get("fy")) or {}).get("option_cost_after_tax")
+        return at / (1 - t) if _num(at) and t is not None and t < 1 else 0.0
+    op = lambda y: y["op_profit"] - (y.get("non_operating") or 0) - oc(y)
     rows = [y for y in years if _num(y.get("op_profit")) and _num(y.get("invested_capital_organic"))]
     # Amendment 2026-12-10 (Tencent pilot, before any valuation or outcome): organic capital at or below zero
     # means counterparties fund the operations (deferred revenue, payables). With positive NOPAT the return is

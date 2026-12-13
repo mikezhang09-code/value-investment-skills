@@ -211,11 +211,27 @@ class Logic(unittest.TestCase):
         self.assertTrue(ok["S1+G k=4 m=3.0"])
         self.assertFalse(ok["S1+G k=2 m=3.0"])      # no winner reaches r - 2
         self.assertIn("k = 4, m = 3.0", verdict)     # largest k first, then the largest m at that k
+        self.assertIn("PROVISIONAL", verdict)         # adoption bar (2026-12-13): 2 winners, 1 trap counted
+        self.assertIn("winners 2/3, eligible traps 1/3", verdict)
         self.assertIn("REF", note)                   # frozen before registration: reference only
         rows[2]["zg_mult"] = 2.9                     # trap now inside every cap at m = 3.0
         self.assertIn("k = 4, m = 2.5", rb.decide_s1g(rows)[0])
         rows[0]["zg_mult"] = None                    # multiple not recorded at freeze: no signal
         self.assertIn("not recorded", rb.decide_s1g(rows)[2])
+
+
+    def test_adoption_bar_needs_three_winners_and_three_traps(self):
+        after = "2026-12-14T00:00:00+00:00"
+        base = {"eligible": True, "hurdle_pct": 10.0, "frozen_at": after, "zg_mult": 2.0}
+        rows = [dict(base, id=f"W{i}", role="winner", trk_ir=7.0, cagr_pct=16.0) for i in range(3)]
+        rows += [dict(base, id=f"T{i}", role="trap", trk_ir=4.0, cagr_pct=5.0) for i in range(2)]
+        self.assertIn("traps 2/3", rb.decide_s1g(rows)[0])
+        self.assertIn("PROVISIONAL", rb.decide_s1g(rows)[0])
+        rows.append(dict(base, id="T2", role="trap", trk_ir=4.0, cagr_pct=5.0))
+        verdict = rb.decide_s1g(rows)[0]
+        self.assertIn("adoption bar met", verdict)
+        self.assertNotIn("PROVISIONAL", verdict)
+        self.assertEqual(rb.adoption_bar([("a", "winner", "TP")] * 3 + [("b", "trap", "TN")] * 3)[0], True)
 
 
 if __name__ == "__main__":

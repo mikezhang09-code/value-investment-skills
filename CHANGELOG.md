@@ -9,6 +9,21 @@
 
 ## Cross-file
 
+- **2026-12-13 (b)** — **Option-cost rule adopted (Mike); S1 adoption bar.** (1) `validate_inputs.py` check **D13**
+  and `oe_year`: for a fiscal year that began before stock options were expensed (US 15 Jun 2005; IFRS 1 Jan 2005), owner
+  earnings deduct the after-tax option cost from the SFAS 123 / 148 footnote (`option_cost_after_tax`, basis footnote /
+  fill / no_plan); an OC-3 fill uses the footnote years' average ratio (▲▲); an option cost after expensing, or any
+  stock-compensation add-back, is a CONFLICT. Footnote figures are verdict-moving (D1; `quoted_values` may list a
+  subtrahend as negative). `compounder_track.py` strikes NOPAT after the same cost. `data-inputs.md`, `checks-index.md`
+  and `intrinsic-value.md` Method 1 Step 1 rule 2 updated. Live coverage is affected only through the add-back and
+  double-count checks. (2) `backtest/`: method note marked ADOPTED; S1 addendum amendments registered 02:55:44 UTC —
+  option cost and a listed subsidiary's minority interest at market for cases registered from now on, and an adoption
+  bar for S1 and S1 + G (at least three counted eligible winners and three eligible traps; `run_backtest.py`
+  `adoption_bar`). No frozen result changed. 104 script tests and 68 backtest tests pass. (3) Cases to reach the bar
+  registered (S1 addendum amendment 4): Tranche A = the six unvalued 2026-12-10 cases, run first; Tranche B = CL-2013,
+  PG-2013, MMM-2018, MDT-2015, 0322-2013; reserve 0151-2013 (`cases.json` `s1g_tranche_b`). `backtest/briefs/` holds
+  the evidence, blind-scoring and outcome briefs for a second agent, with the per-case handoff path.
+
 - **2026-12-13** — **Repository and Claude Project brought back in step. No analytical rule changed.**
   (1) `scripts/validate_inputs.py` replaced by the `backtest/` copy, which the Project has run since
   2026-12-10: it adds D12 (compounder-track eligibility; informational, SKIP or FLAG only, never changes

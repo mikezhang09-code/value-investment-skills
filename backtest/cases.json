@@ -11,7 +11,8 @@
     "Horizon: to date (end_date = latest completed session when the outcome is entered), the holding period in years printed with every result. Amended 2026-12-11 with Mike's agreement, before any S1 trap was admitted; the earlier text ('5 years where available') was never applied — all 13 outcomes entered so far were measured to date",
     "2026-12-10: five 'steady' winner cases added after the first two crisis-date winners (Tencent 2022, Apple 2016) showed the case list tested only panic lows. Dates follow a mechanical rule (one week after the annual report), not a judgement of price",
     "2026-12-11: ten cases added to test the S1 starter signal (addendum 2026-12-11), written down with the rule before any of them was read; six wide-moat traps and four admitted-winner candidates. Admission is decided by blind scoring; if fewer than four traps are admitted, reserves are added in the order listed in s1_reserves and reported, never swapped silently",
-    "2026-12-11: role labels (winner/trap) describe why a case was chosen; scoring uses realized return against r, so a 'trap' that compounded above r + 3 to date scores as a miss (FN), not as a trap. The S1 sample count of traps uses realized < r to date"
+    "2026-12-11: role labels (winner/trap) describe why a case was chosen; scoring uses realized return against r, so a 'trap' that compounded above r + 3 to date scores as a miss (FN), not as a trap. The S1 sample count of traps uses realized < r to date",
+    "2026-12-13: Tranche B registered at 2026-12-13T03:23:23+00:00 with Mike's approval, before any of its data was read: five traps that could pass the eligibility gate (CL-2013, PG-2013, MMM-2018, MDT-2015, 0322-2013) and one reserve (0151-2013), to reach the adoption bar of three counted eligible traps (S1 addendum amendment 3). Tranche A (six cases registered 2026-12-10, never valued) runs first. Evidence packs, blind scores and outcomes may be prepared by a separate agent and committed per case under cases/<ID>/ on a tranche branch (briefs in backtest/briefs/)."
   ],
   "cases": [
     {
@@ -484,6 +485,78 @@
       "why": "fourth reserve: networking-equipment franchise with large net cash after the 2001 bust; stock flat for years after",
       "as_of": "2003-09-17",
       "reserve_trigger": "ULVR-2019 screened out by blind scoring (2026-12-12); next and last reserve in registered order"
+    },
+    {
+      "id": "CL-2013",
+      "ticker": "CL",
+      "role": "trap",
+      "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
+      "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+      "anchor_filing": "10-K FY2012",
+      "currency": "USD",
+      "non_us": false,
+      "status": "PENDING_DATA",
+      "why": "global oral-care share and very high organic ROIC; a decade below the hurdle by common account"
+    },
+    {
+      "id": "PG-2013",
+      "ticker": "PG",
+      "role": "trap",
+      "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
+      "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+      "anchor_filing": "10-K FY2013 (FYE 30 Jun 2013)",
+      "currency": "USD",
+      "non_us": false,
+      "status": "PENDING_DATA",
+      "why": "brand and scale moat with ten years of filings; lagged the hurdle by common account"
+    },
+    {
+      "id": "MMM-2018",
+      "ticker": "MMM",
+      "role": "trap",
+      "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
+      "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+      "anchor_filing": "10-K FY2017",
+      "currency": "USD",
+      "non_us": false,
+      "status": "PENDING_DATA",
+      "why": "innovation and scale moat with high organic ROIC, filed before the PFAS settlements"
+    },
+    {
+      "id": "MDT-2015",
+      "ticker": "MDT",
+      "role": "trap",
+      "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
+      "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+      "anchor_filing": "10-K FY2015 (FYE late Apr 2015)",
+      "currency": "USD",
+      "non_us": false,
+      "status": "PENDING_DATA",
+      "why": "device switching costs; organic capital excludes the Covidien goodwill"
+    },
+    {
+      "id": "0322-2013",
+      "ticker": "0322.HK",
+      "role": "trap",
+      "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
+      "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+      "anchor_filing": "Annual Report FY2012 (Tingyi (Cayman Islands) Holding)",
+      "currency": "USD",
+      "non_us": true,
+      "status": "PENDING_DATA",
+      "why": "about half of China's instant-noodle market, listed since 1996; reports in USD, cash flows in RMB"
+    },
+    {
+      "id": "0151-2013",
+      "ticker": "0151.HK",
+      "role": "trap",
+      "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00) — reserve",
+      "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
+      "anchor_filing": "Annual Report FY2012 (Want Want China Holdings)",
+      "currency": "RMB",
+      "non_us": true,
+      "status": "RESERVE",
+      "why": "high-return snack and dairy brand moat; HK listing since 2008, earlier group history on SGX (ten-year organic-capital record may be a data limit)"
     }
   ],
   "s1_reserves": [
@@ -491,5 +564,28 @@
     "JNJ-2004",
     "ULVR-2019",
     "CSCO-2003"
-  ]
+  ],
+  "s1g_tranche_b": {
+    "registered": "2026-12-13T03:23:23+00:00",
+    "order": [
+      "CL-2013",
+      "PG-2013",
+      "MMM-2018",
+      "MDT-2015",
+      "0322-2013"
+    ],
+    "reserves": [
+      "0151-2013"
+    ],
+    "reserve_rule": "Added in this order, and reported, only if fewer than three eligible traps are counted after Tranche A and Tranche B; never swapped silently.",
+    "tranche_a": [
+      "MSFT-2013",
+      "GOOGL-2013",
+      "600519-2014",
+      "IBM-2011",
+      "V-2013",
+      "KHC-2017"
+    ],
+    "tranche_a_note": "Registered 2026-12-10 (compounder-track manifest), never valued; run first. Frozen after G_REGISTERED and BAR_REGISTERED, so they count for S1, S1 + G and the adoption bar. Their registered as_of dates stand."
+  }
 }

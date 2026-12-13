@@ -244,13 +244,27 @@ def decide_r1(rows):
 
 S1_REGISTERED = "2026-12-11T10:59:01+00:00"   # S1 written down (addendum 2026-12-11) before any of its counted cases was frozen
 S1_KS = (2, 3, 4)
+# Adoption bar (Mike, 2026-12-13, before any further case was registered): a k (or k, m) chosen by the selection rule
+# stays PROVISIONAL until the counted eligible cases include at least three winners and at least three traps, so one
+# case cannot decide k. The selection rule itself is unchanged.
+BAR_REGISTERED = "2026-12-13T02:55:44+00:00"
+BAR = {"min_winners": 3, "min_traps": 3}
+
+
+def adoption_bar(counted):
+    """counted: (id, role, class) tuples of counted eligible cases. Returns (met, text)."""
+    w = sum(1 for _, role, _ in counted if role == "winner")
+    t = sum(1 for _, role, _ in counted if role == "trap")
+    met = w >= BAR["min_winners"] and t >= BAR["min_traps"]
+    return met, (f"adoption bar {'met' if met else 'not met'}: counted eligible winners {w}/{BAR['min_winners']}, "
+                 f"eligible traps {t}/{BAR['min_traps']}")
 
 
 def decide_s1(rows, cases_dir):
     """S1 starter signal: D12-eligible, VERIFIED, track implied return >= r - k. Counted only on cases frozen after
     S1_REGISTERED (V-2017 and 600519-2017 are shown as post-registration diagnostics). Selection rule fixed in advance:
     the largest k with zero false positives among counted cases and >= half of counted eligible winners signalling."""
-    out, best = [], None
+    out, best, counted = [], None, []
     for k in S1_KS:
         cnt, diag = [], []
         for r in rows:
@@ -268,10 +282,16 @@ def decide_s1(rows, cases_dir):
         ok = not fp and bool(winners) and len(caught) >= 0.5 * len(winners)
         if ok:
             best = k
+        counted = cnt
         out.append((k, ok, f"counted {len(cnt)} eligible cases: {cnt}; false positives {fp or 'none'}; winners caught "
                             f"{len(caught)}/{len(winners)}; post-registration diagnostics (not counted): {diag}"))
-    verdict = (f"S1 PROVISIONAL at k = {best} (needs >= 2 further unvalued cases to confirm)" if best is not None
-               else "S1 NOT SHOWN — no k meets both conditions")
+    met, bar = adoption_bar(counted)
+    if best is None:
+        verdict = "S1 NOT SHOWN — no k meets both conditions"
+    elif met:
+        verdict = f"S1 at k = {best} meets the selection rule and the {bar} — recommend to Mike once >= 2 further unvalued cases hold"
+    else:
+        verdict = f"S1 PROVISIONAL at k = {best}; {bar} (and needs >= 2 further unvalued cases to confirm)"
     return verdict, out
 
 
@@ -320,8 +340,14 @@ def decide_s1g(rows):
     note = (f"counted {len(cnt)} eligible cases frozen after {G_REGISTERED}"
             + (f"; multiple not recorded at freeze for {missing} (no signal)" if missing else "")
             + f"; reference only, not counted (frozen before G; multiples in the addendum's G table): {ref}")
-    verdict = (f"S1+G PROVISIONAL at k = {best[0]}, m = {best[1]} (needs >= 2 further unvalued cases to confirm)"
-               if best else "S1+G NOT SHOWN — no (k, m) meets both conditions")
+    met, bar = adoption_bar([(r["id"], r["role"], None) for r in cnt])
+    if not best:
+        verdict = "S1+G NOT SHOWN — no (k, m) meets both conditions"
+    elif met:
+        verdict = (f"S1+G at k = {best[0]}, m = {best[1]} meets the selection rule and the {bar} — recommend to Mike "
+                   "once >= 2 further unvalued cases hold")
+    else:
+        verdict = f"S1+G PROVISIONAL at k = {best[0]}, m = {best[1]}; {bar} (and needs >= 2 further unvalued cases to confirm)"
     return verdict, out, note
 
 

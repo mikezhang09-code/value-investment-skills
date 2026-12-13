@@ -19,7 +19,8 @@ Usage:
 Checks: D1 provenance · D2 units/currency · D3 share count · D4 price · D5 net cash ·
 D6 statement articulation · D7 owner-earnings tie · D8 history · D9 matched windows ·
 D10 FX · D11 stake containment · D12 compounder-track eligibility (informational: SKIP or FLAG only,
-never changes the status; intrinsic-value ADDENDUM 2026-12-10).
+never changes the status; intrinsic-value ADDENDUM 2026-12-10) · D13 stock-option cost basis (option-cost
+method note 2026-12-12, adopted 2026-12-13).
 
 Result per check: PASS · NOTE (passed with a written reconciling note) · FLAG (allowed, must be
 shown) · SKIP (not applicable) · GAP (something not read, not recorded or not explained) ·
@@ -49,7 +50,8 @@ AFFECTS = {"D1": "sourcing of verdict-moving numbers", "D2": "units and currency
            "D4": "price", "D5": "net cash", "D6": "statements behind owner earnings", "D7": "owner earnings",
            "D8": "history (growth, normalisation, discount-rate count)", "D9": "trend statements",
            "D10": "currency conversion", "D11": "stake value",
-           "D12": "compounder-track eligibility (shadow; never a gap or conflict)"}
+           "D12": "compounder-track eligibility (shadow; never a gap or conflict)",
+           "D13": "stock-option cost in owner earnings"}
 # What a report must do for each outcome (references/data-inputs.md §1).
 CONSEQUENCES = {
     "VERIFIED": {"verdict": "normal", "conviction_cap": None, "margin_of_safety_add_pts": 0},
@@ -195,6 +197,9 @@ def verdict_movers(data):
             if isinstance(p_, dict) and p_.get("period"):
                 base = f"owner_earnings.structural_cause.periods[{p_['period']}]"
                 paths += [f"{base}.value", f"{base}.prior_value"]
+    for fy, c in (oe.get("components") or {}).items():      # OC-2: the footnote option cost is verdict-moving
+        if isinstance(c, dict) and c.get("option_cost_basis") == "footnote":
+            paths.append(f"owner_earnings.components.{fy}.option_cost_after_tax")
     return paths
 
 
@@ -239,7 +244,7 @@ def check_provenance(data, rep, stage):
                 scale, printed = p.get("quote_scale", 1), numbers_in(quote)
                 parts = p.get("quoted_values")
                 if parts:      # a figure built from several printed lines (e.g. depreciation + amortisation)
-                    absent = [x for x in parts if not any(same_number(q, x) for q in printed)]
+                    absent = [x for x in parts if not any(same_number(q, abs(x)) for q in printed)]   # a difference lists the subtrahend as negative
                     if absent:
                         clash.append(f"quoted_values {absent} do not appear in the quote")
                     elif not same_number(sum(parts) * scale, value):
@@ -596,8 +601,10 @@ def check_articulation(data, rep):
 
 def oe_year(c):
     """Operating owner earnings for one year (intrinsic-value.md Method 1 Step 1): pre-interest, after tax,
-    stock compensation left as an expense."""
-    return ((c["op_profit"] - c.get("non_operating", 0)) * (1 - c["tax_rate"]) + c["da"]
+    stock compensation left as an expense. For a fiscal year that began before stock options were expensed
+    (US: 15 Jun 2005; IFRS: 1 Jan 2005) the footnote's after-tax option cost is deducted (OC-2, check D13)."""
+    return ((c["op_profit"] - c.get("non_operating", 0)) * (1 - c["tax_rate"])
+            - (c.get("option_cost_after_tax") or 0) + c["da"]
             - c["maintenance_capex"] + c.get("wc_adjustment", 0))
 
 
@@ -708,6 +715,84 @@ def margin_basis(comps, by_fy, latest_rev):
     if not num(latest_rev) or not pairs or not all(num(r_) and r_ > 0 for _, r_ in pairs):
         return None
     return latest_rev * sum(v_ / r_ for v_, r_ in pairs) / len(pairs)
+
+
+# ---------------------------------------------------------------- D13 stock-option cost basis
+
+SBC_CUTOFF = {"US": dt.date(2005, 6, 15), "IFRS": dt.date(2005, 1, 1)}   # SFAS 123R / IFRS 2: first expensed years
+SBC_WORDS = ("stock comp", "stock-based", "share-based", "share based", "sbc", "option cost", "stock option")
+
+
+def check_sbc_basis(data, rep):
+    """Option-cost method note 2026-12-12 (adopted 2026-12-13), rules OC-1 to OC-3.
+    (a) A component year whose fiscal year began before options were expensed carries the footnote's after-tax
+        option cost (basis 'footnote'), an OC-3 fill (basis 'fill'), or basis 'no_plan' with notes['D13'].
+    (b) Owner earnings start from operating profit (D7 accepts no other base), which carries SBC once
+        ASC 718 / IFRS 2 apply; an option cost entered for such a year would count it twice.
+    (c) An adjustment that adds stock compensation back is a CONFLICT."""
+    oe = data.get("owner_earnings") or {}
+    comps = oe.get("components") or {}
+    by_fy = {y.get("fy"): y for y in sorted_years(data)}
+    std = "IFRS" if "IFRS" in str(data.get("meta", {}).get("accounting_standard", "")).upper() else "US"
+    cutoff = SBC_CUTOFF[std]
+    clash, gaps, pre = [], [], []
+    for a in oe.get("adjustments", []):
+        text = f"{a.get('label', '')} {a.get('reason', '')}".lower()
+        if num(a.get("amount")) and a["amount"] > 0 and any(w in text for w in SBC_WORDS):
+            clash.append(f"adjustment '{a.get('label')}' adds stock compensation back (OC-1: never added back)")
+    for fy, c in comps.items():
+        try:
+            start = dt.date.fromisoformat(str((by_fy.get(fy) or {}).get("period_end"))) - dt.timedelta(days=364)
+        except ValueError:
+            gaps.append(f"{fy}: period_end missing, so it cannot be told whether options were expensed")
+            continue
+        basis, cost = c.get("option_cost_basis"), c.get("option_cost_after_tax")
+        if start > cutoff:
+            if basis or cost:
+                clash.append(f"{fy}: fiscal year began {start}, after options were expensed ({std}); operating profit "
+                             "already carries the cost, so an option cost here counts it twice")
+            continue
+        pre.append(fy)
+        if basis == "no_plan":
+            if not rep.notes.get("D13"):
+                gaps.append(f"{fy}: basis 'no_plan' needs notes['D13'] saying where the filing states there is no option plan")
+        elif basis in ("footnote", "fill"):
+            if not num(cost) or cost < 0:
+                gaps.append(f"{fy}: option_cost_after_tax missing for basis '{basis}'")
+        else:
+            gaps.append(f"{fy}: fiscal year began {start}, before options were expensed ({std}): enter "
+                        "option_cost_after_tax from the SFAS 123/148 footnote (reported less pro forma net income; "
+                        "basis 'footnote'), an OC-3 fill (basis 'fill'), or basis 'no_plan' with notes['D13']")
+    foot = [fy for fy in pre if comps[fy].get("option_cost_basis") == "footnote" and num(comps[fy].get("option_cost_after_tax"))]
+    fill = [fy for fy in pre if comps[fy].get("option_cost_basis") == "fill" and num(comps[fy].get("option_cost_after_tax"))]
+    if fill:
+        if len(foot) < 2:
+            gaps.append(f"OC-3 fill for {fill} needs at least two footnote years in the window (have {len(foot)})")
+        else:
+            rev = lambda fy: (by_fy.get(fy) or {}).get("revenue")
+            if all(num(rev(fy)) and rev(fy) > 0 for fy in foot + fill):
+                ratio = sum(comps[fy]["option_cost_after_tax"] / rev(fy) for fy in foot) / len(foot)
+                off = [fy for fy in fill if abs(comps[fy]["option_cost_after_tax"] - ratio * rev(fy)) > 0.02 * ratio * rev(fy)]
+                if off:
+                    clash.append(f"OC-3 fill for {off} is not the footnote years' average after-tax cost/revenue ratio "
+                                 f"{ratio:.4%} × that year's revenue")
+            else:
+                gaps.append("OC-3 fill needs revenue for every footnote and fill year")
+    if clash:
+        rep.add("D13", "CONFLICT", "; ".join(clash))
+    if gaps:
+        rep.add("D13", "GAP", "; ".join(gaps))
+    if clash or gaps:
+        return
+    if not pre:
+        rep.add("D13", "SKIP", f"every component year expensed option cost ({std}: fiscal years from {cutoff}); "
+                               "no stock-compensation add-back")
+    elif fill:
+        rep.add("D13", "FLAG", f"▲▲ option cost filled at the footnote years' average ratio for {fill}; "
+                               f"footnote years {foot} — list under Data gaps")
+    else:
+        rep.add("D13", "PASS", "option cost deducted for pre-expensing years: " + ", ".join(
+            f"{fy} {comps[fy].get('option_cost_basis')} {comps[fy].get('option_cost_after_tax', 0):,.6g}" for fy in pre))
 
 
 def check_structural_cause(data, rep, comps, by_fy):
@@ -957,6 +1042,7 @@ def validate(data, stage="final"):
     usable = check_history(data, rep)
     check_articulation(data, rep)
     oe, oe_alt = check_owner_earnings(data, rep, usable)
+    check_sbc_basis(data, rep)
     check_cyclical(data, rep)
     windows = check_windows(data, rep)
     check_fx(data, rep)
