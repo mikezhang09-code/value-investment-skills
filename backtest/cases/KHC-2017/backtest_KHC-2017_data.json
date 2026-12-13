@@ -1,0 +1,977 @@
+{
+ "case": "KHC-2017",
+ "as_of": "2017-02-24",
+ "documents": [
+  {
+   "id": "10K16",
+   "doc": "The Kraft Heinz Company Form 10-K for the year ended 31 Dec 2016, accession 0001637459-17-000007, accepted 2017-02-23 13:32:18, filing date 2017-02-23: XBRL R pages R1 (cover), R2 (operations), R4 (balance sheet), R7 (cash flows), R8 (background), R9 (merger consideration), R53 (pro forma), R69 (tax rate), R78 (share-based compensation), R120 (EPS shares), R123-R127 (segments, product categories); main document Item 1 and Item 1A (first 100k characters only)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000007/0001637459-17-000007-index.htm",
+   "published": "2017-02-23"
+  },
+  {
+   "id": "10K15",
+   "doc": "The Kraft Heinz Company Form 10-K for the 53 weeks ended 3 Jan 2016, accession 0001637459-16-000100, accepted 2016-03-03 12:53:54: XBRL R4 (balance sheet at 3 Jan 2016 and 28 Dec 2014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/0001637459-16-000100-index.htm",
+   "published": "2016-03-03"
+  },
+  {
+   "id": "KRFT14",
+   "doc": "Kraft Foods Group, Inc. Form 10-K for the year ended 27 Dec 2014, accession 0001545158-15-000018, accepted 2015-02-19 12:07:12: XBRL R2 (operations 2012-14); main document Item 1 and Item 6 selected financial data 2010-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1545158/000154515815000018/0001545158-15-000018-index.htm",
+   "published": "2015-02-19"
+  },
+  {
+   "id": "HNZII14",
+   "doc": "H. J. Heinz Corporation II Form 10-K for the year ended 28 Dec 2014, CIK 1600508, accession 0001600508-15-000011, accepted 2015-03-13 14:03:06: XBRL R2 (operations, successor and predecessor periods, $ thousands)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600508/000160050815000011/0001600508-15-000011-index.htm",
+   "published": "2015-03-13"
+  },
+  {
+   "id": "HNZ12",
+   "doc": "H. J. Heinz Company Form 10-K for the fiscal year ended 29 Apr 2012, accession 0000046640-12-000012, accepted 2012-06-15 11:47:53, filing date 2012-06-15: Item 6 selected financial data FY2008-12 ($ thousands) and Item 7 text (main document read to 100k characters, cut inside Item 7)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000046640/000004664012000012/hnz10k42912.htm",
+   "published": "2012-06-15"
+  },
+  {
+   "id": "RTR",
+   "doc": "Reuters market report 'TREASURIES-U.S. 10-year yields tumble to 5-week lows in line with Europe', dateline New York, 24 Feb 2017 (afternoon): gives the late-Thursday 23 Feb 2017 10-year yield",
+   "url": "https://uk.finance.yahoo.com/news/treasuries-u-10-yields-tumble-202309166.html",
+   "published": "2017-02-24"
+  }
+ ],
+ "notes": {
+  "op": "Operating profit = reported operating income. Inside it (per R124 reconciliation of segment adjusted EBITDA; 2015 and 2014 reconciling amounts there are on the pro forma basis including Kraft): integration and restructuring expenses (2016 1,012; 2015 1,117; 2014 743), merger costs (30; 194; 68), inventory step-up (0; 347; 0), unrealized gains/losses on commodity hedges (+38; +41; -79), indefinite-lived intangible impairments (53; 58; 221), gain on sale of business (0; +21; 0), Venezuela nonmonetary currency devaluation (4; 57; 0), and equity compensation. Interest expense and 'other expense/(income), net' (incl. most of the Venezuela devaluation and the 2015 debt-cost write-off) are below operating income. Accrued postretirement prior service credit amortization (333 in 2016) is a non-cash credit inside operating income (R7).",
+  "ic": "organic invested capital = property, plant and equipment, net + trade receivables + sold receivables + inventories + other current assets - (trade payables + accrued marketing + other current liabilities). Excluded: cash, goodwill, intangible assets (the brands and customer relationships recorded at the 2013 Heinz buyout and the 2015 Kraft merger: 103.4bn of 120.5bn total assets at 31 Dec 2016), other non-current assets, income taxes and interest and dividends payable, deferred taxes, accrued postemployment costs (current and non-current, treated as debt-like), commercial paper and debt, other non-current liabilities, Series A preferred stock and redeemable non-controlling interest.",
+  "history": "REACHABLE HISTORY of Kraft Heinz itself = FY2016 (one full combined year) plus FY2015 (Heinz full year + Kraft from 2 Jul 2015, 53 weeks) and FY2014 (Heinz alone, as KHC's predecessor). The merged company did not exist before 2 Jul 2015, so FY2007-FY2013 are null in annual. Heinz itself was taken private on 7 Jun 2013 (Berkshire Hathaway and 3G Capital), which restarted its accounting basis and moved its fiscal year from late April to December; Kraft Foods Group was spun off from Mondelez on 1 Oct 2012 and its earlier years are carve-outs. The predecessors' own figures are kept separately in pre_merger_history, with their sources; they do not add up to Kraft Heinz (different fiscal year-ends, two accounting bases at Heinz, and no combined balance sheet before 2015). The only combined multi-year series is the unaudited pro forma net sales of FY2014 29,122 and FY2015 27,447 (R53). Expect E2 to fail as a data limit. Where looked: the KHC FY2016 and FY2015 10-Ks, Kraft Foods Group FY2014 10-K, H. J. Heinz Corporation II FY2014 10-K and H. J. Heinz Company FY2012 10-K on EDGAR; data.sec.gov XBRL companyfacts was refused by this environment's network.",
+  "cyclical": "not cyclical: packaged food; pro forma combined net sales fell from 29,122 (FY2014) to 27,447 (FY2015) and reported 26,487 in FY2016 (FY2016 includes a full Kraft year)",
+  "merger_and_sponsors": "Kraft Foods Group merged into a Heinz subsidiary on 2 Jul 2015 and Heinz was renamed The Kraft Heinz Company (R8, Item 1). Kraft shareholders received KHC stock plus a 16.50 special cash dividend funded by the Sponsors' 10,000 equity investment (R7, R9). The 10-K risk factors say 'The Sponsors have substantial control over us and may have conflicts of interest with us in the future.' The accounting-acquirer sentence (Heinz, implied by KHC's statements carrying Heinz's history) was not reached in the pages read.",
+  "fiscal_year": "FY2014 ended 28 Dec 2014; FY2015 ended 3 Jan 2016 (53 weeks); FY2016 ended 31 Dec 2016 (year-end changed from the last Sunday to the last Saturday of December, approved 9 Dec 2016, R8)",
+  "segments": "four reportable segments by geography: United States, Canada, Europe, Rest of World (R123-R126); management measures them by segment adjusted EBITDA",
+  "minority": "no listed subsidiary; non-controlling interest 216 at 31 Dec 2016 at book (R4); no market value applies",
+  "preferred": "Series A 9% cumulative compounding preferred (8,320, held by Berkshire Hathaway since the 2013 buyout) redeemed in full on 7 Jun 2016 (R7 'redemption of Series A Preferred Stock' 8,320); preferred dividends 720 (FY2014), 900 (FY2015), 180 (FY2016) come after net income, so ni_to_common was negative in FY2014 and FY2015",
+  "option_cost": "no fiscal year in the reachable window began before 15 Jun 2005, so the SFAS 123 / 148 pro forma lines do not apply; equity compensation expense recorded under annual.sbc (cash-flow add-back, R7, R78)"
+ },
+ "annual_USD_million": {
+  "FY2007": {
+   "period_end": "2007-12-29",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz: the company exists only from the 2 Jul 2015 merger; the predecessors' own figures are in pre_merger_history (not the same business); see notes.history"
+  },
+  "FY2008": {
+   "period_end": "2008-12-27",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz: the company exists only from the 2 Jul 2015 merger; the predecessors' own figures are in pre_merger_history (not the same business); see notes.history"
+  },
+  "FY2009": {
+   "period_end": "2009-12-26",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz: the company exists only from the 2 Jul 2015 merger; the predecessors' own figures are in pre_merger_history (not the same business); see notes.history"
+  },
+  "FY2010": {
+   "period_end": "2010-12-25",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz: the company exists only from the 2 Jul 2015 merger; the predecessors' own figures are in pre_merger_history (not the same business); see notes.history"
+  },
+  "FY2011": {
+   "period_end": "2011-12-31",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz: the company exists only from the 2 Jul 2015 merger; the predecessors' own figures are in pre_merger_history (not the same business); see notes.history"
+  },
+  "FY2012": {
+   "period_end": "2012-12-29",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz: the company exists only from the 2 Jul 2015 merger; the predecessors' own figures are in pre_merger_history (not the same business); see notes.history"
+  },
+  "FY2013": {
+   "period_end": "2013-12-29",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz: the company exists only from the 2 Jul 2015 merger; the predecessors' own figures are in pre_merger_history (not the same business); see notes.history"
+  },
+  "FY2014": {
+   "period_end": "2014-12-28",
+   "revenue": 10922,
+   "op_profit": 1568,
+   "pretax": 803,
+   "tax": 131,
+   "ni": 672,
+   "ni_attrib_khc": 657,
+   "preferred_dividends": 720,
+   "ni_to_common": -63,
+   "da": 530,
+   "capex": 399,
+   "ocf": 2140,
+   "sbc": 8,
+   "src": "10K16 R2, R7 (FY2014 column)",
+   "note": "Heinz alone (H. J. Heinz Holding Corporation, the predecessor in KHC's own statements); Kraft not included; op_profit after indefinite-lived intangible impairment 221 and integration and restructuring costs",
+   "op_margin": 0.1436,
+   "eff_tax": 0.1631,
+   "ocf_to_ni": 3.18,
+   "capex_to_revenue": 0.0365,
+   "invested_capital_organic": 2304
+  },
+  "FY2015": {
+   "period_end": "2016-01-03",
+   "revenue": 18338,
+   "op_profit": 2639,
+   "pretax": 1013,
+   "tax": 366,
+   "ni": 647,
+   "ni_attrib_khc": 634,
+   "preferred_dividends": 900,
+   "ni_to_common": -266,
+   "da": 740,
+   "capex": 648,
+   "ocf": 2467,
+   "sbc": 133,
+   "src": "10K16 R2, R7 (FY2015 column)",
+   "note": "53 weeks; Heinz for the full year plus Kraft from 2 Jul 2015 only; op_profit after inventory step-up 347, merger costs, integration and restructuring, impairment 58 and part of the Venezuela devaluation",
+   "op_margin": 0.1439,
+   "eff_tax": 0.3613,
+   "ocf_to_ni": 3.81,
+   "capex_to_revenue": 0.0353,
+   "invested_capital_organic": 6526
+  },
+  "FY2016": {
+   "period_end": "2016-12-31",
+   "revenue": 26487,
+   "op_profit": 6142,
+   "pretax": 5023,
+   "tax": 1381,
+   "ni": 3642,
+   "ni_attrib_khc": 3632,
+   "preferred_dividends": 180,
+   "ni_to_common": 3452,
+   "da": 1337,
+   "capex": 1247,
+   "ocf": 5238,
+   "sbc": 46,
+   "src": "10K16 R2, R7 (2016 column)",
+   "note": "first full year of the combined company; op_profit after integration and restructuring 1,012 (R124)",
+   "op_margin": 0.2319,
+   "eff_tax": 0.2749,
+   "ocf_to_ni": 1.44,
+   "capex_to_revenue": 0.0471,
+   "invested_capital_organic": 5293
+  }
+ },
+ "balance_sheet_USD_million": {
+  "FY2007": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz; see notes.history"
+  },
+  "FY2008": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz; see notes.history"
+  },
+  "FY2009": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz; see notes.history"
+  },
+  "FY2010": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz; see notes.history"
+  },
+  "FY2011": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz; see notes.history"
+  },
+  "FY2012": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz; see notes.history"
+  },
+  "FY2013": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable as Kraft Heinz; see notes.history"
+  },
+  "FY2014": {
+   "ppe": 2365,
+   "trade_receivables": 690,
+   "sold_receivables": 161,
+   "inventories": 1185,
+   "oca": 581,
+   "trade_payables": 1651,
+   "accrued_marketing": 297,
+   "other_current_liabilities": 730,
+   "op_liab": 2678,
+   "ic_org": 2304,
+   "cash": 2298,
+   "commercial_paper_short_term_debt": null,
+   "current_portion_ltd": null,
+   "ltd": 13358,
+   "accrued_postemployment_current": 15,
+   "accrued_postemployment_noncurrent": 287,
+   "deferred_income_taxes": 3867,
+   "series_a_preferred": 8320,
+   "eq": 7117,
+   "nci": 219,
+   "goodwill": 14959,
+   "intangibles": 13188,
+   "src": "10K15 R4 (28 Dec 2014 column, Heinz alone)",
+   "note": "in 10K15's presentation other current liabilities 730 include short-term debt and current portion of long-term debt (not split in the page read), so op_liab is overstated and ic_org understated by that amount; warrants 367 and redeemable NCI 29 not in eq"
+  },
+  "FY2015": {
+   "ppe": 6524,
+   "trade_receivables": 871,
+   "sold_receivables": 583,
+   "inventories": 2618,
+   "oca": 871,
+   "trade_payables": 2844,
+   "accrued_marketing": 856,
+   "other_current_liabilities": 1241,
+   "op_liab": 4941,
+   "ic_org": 6526,
+   "cash": 4837,
+   "commercial_paper_short_term_debt": 4,
+   "current_portion_ltd": 79,
+   "ltd": 25151,
+   "accrued_postemployment_current": 328,
+   "accrued_postemployment_noncurrent": 2405,
+   "deferred_income_taxes": 21497,
+   "series_a_preferred": 8320,
+   "eq": 57685,
+   "nci": 208,
+   "goodwill": 43051,
+   "intangibles": 62120,
+   "src": "10K16 R4 (3 Jan 2016 column)",
+   "note": "redeemable NCI 23 not in eq; Series A preferred 8,320 (Berkshire Hathaway, 9% cumulative) outstanding, redeemed 7 Jun 2016"
+  },
+  "FY2016": {
+   "ppe": 6688,
+   "trade_receivables": 769,
+   "sold_receivables": 129,
+   "inventories": 2684,
+   "oca": 967,
+   "trade_payables": 3996,
+   "accrued_marketing": 749,
+   "other_current_liabilities": 1199,
+   "op_liab": 5944,
+   "ic_org": 5293,
+   "cash": 4204,
+   "commercial_paper_short_term_debt": 645,
+   "current_portion_ltd": 2046,
+   "ltd": 29713,
+   "accrued_postemployment_current": 157,
+   "accrued_postemployment_noncurrent": 2038,
+   "deferred_income_taxes": 20848,
+   "series_a_preferred": 0,
+   "eq": 57358,
+   "nci": 216,
+   "goodwill": 44125,
+   "intangibles": 59297,
+   "src": "10K16 R4 (31 Dec 2016 column)"
+  }
+ },
+ "pre_merger_history": {
+  "note": "Predecessor companies' own reported figures, for context only. None of these is Kraft Heinz: Heinz and Kraft Foods Group were separate companies until 2 Jul 2015, Heinz changed fiscal year and basis of accounting at the 7 Jun 2013 buyout (successor/predecessor), and Kraft Foods Group's pre-October 2012 figures are carve-outs from Mondelez International. USD million unless noted.",
+  "heinz_predecessor_HNZ12_item6": {
+   "basis": "H. J. Heinz Company fiscal years ending late April, as reported in the FY2012 10-K (before later reclassification of discontinued operations)",
+   "sales": {
+    "FY2008": 9886,
+    "FY2009": 10011,
+    "FY2010": 10495,
+    "FY2011": 10707,
+    "FY2012": 11649
+   },
+   "income_continuing_ops_attrib_heinz": {
+    "FY2008": 847,
+    "FY2009": 930,
+    "FY2010": 914,
+    "FY2011": 990,
+    "FY2012": 923
+   },
+   "total_assets": {
+    "FY2008": 10565,
+    "FY2009": 9664,
+    "FY2010": 10076,
+    "FY2011": 12231,
+    "FY2012": 11983
+   },
+   "long_term_debt": {
+    "FY2008": 4731,
+    "FY2009": 5076,
+    "FY2010": 4559,
+    "FY2011": 3078,
+    "FY2012": 4780
+   },
+   "dividends_per_share": {
+    "FY2008": 1.52,
+    "FY2009": 1.66,
+    "FY2010": 1.68,
+    "FY2011": 1.8,
+    "FY2012": 1.92
+   },
+   "from_item7_text": {
+    "operating_income": {
+     "FY2011": "about 1.65bn",
+     "FY2012": 1451
+    },
+    "capex": {
+     "FY2011": 336,
+     "FY2012": 419
+    },
+    "ocf": {
+     "FY2011": "about 1.58bn",
+     "FY2012": "about 1.49bn"
+    }
+   },
+   "src": "HNZ12"
+  },
+  "heinz_HNZII14_R2": {
+   "basis": "recast for discontinued operations in the H. J. Heinz Corporation II FY2014 10-K",
+   "periods": {
+    "predecessor_FY_to_2012-04-29": {
+     "sales": 11508,
+     "op_profit": 1502,
+     "pretax": 1236,
+     "tax": 245,
+     "ni": 940,
+     "ni_attrib": 923
+    },
+    "predecessor_FY_to_2013-04-28": {
+     "sales": 11529,
+     "op_profit": 1662,
+     "merger_costs_inside_op": 45,
+     "pretax": 1344,
+     "tax": 242,
+     "ni": 1027,
+     "ni_attrib": 1013
+    },
+    "predecessor_2013-04-29_to_2013-06-07": {
+     "sales": 1113,
+     "op_profit": 28,
+     "merger_costs_inside_op": 112,
+     "pretax": -130,
+     "ni": -193
+    },
+    "successor_2013-02-08_to_2013-12-29": {
+     "sales": 6240,
+     "op_profit": -8,
+     "merger_costs_inside_op": 158,
+     "pretax": -298,
+     "tax": -232,
+     "ni": -72,
+     "note": "operations only from 7 Jun 2013"
+    },
+    "successor_FY_to_2014-12-28": {
+     "sales": 10922,
+     "op_profit": 1568,
+     "pretax": 803,
+     "tax": 131,
+     "ni": 672,
+     "ni_attrib": 657
+    }
+   },
+   "src": "HNZII14 R2"
+  },
+  "kraft_foods_group_KRFT14": {
+   "basis": "Kraft Foods Group calendar-type fiscal years; 2010-2012 before the 1 Oct 2012 spin-off are carve-outs from Mondelez with allocated expenses",
+   "revenue": {
+    "2010": 17739,
+    "2011": 18576,
+    "2012": 18271,
+    "2013": 18218,
+    "2014": 18205
+   },
+   "op_profit": {
+    "2012": 2670,
+    "2013": 4591,
+    "2014": 1890
+   },
+   "pretax": {
+    "2012": 2453,
+    "2013": 4090,
+    "2014": 1406
+   },
+   "tax": {
+    "2012": 811,
+    "2013": 1375,
+    "2014": 363
+   },
+   "ni_continuing": {
+    "2010": 1890,
+    "2011": 1775,
+    "2012": 1642,
+    "2013": 2715,
+    "2014": 1043
+   },
+   "ocf": {
+    "2010": 828,
+    "2011": 2664,
+    "2012": 3035,
+    "2013": 2043,
+    "2014": 2020
+   },
+   "capex": {
+    "2010": 448,
+    "2011": 401,
+    "2012": 440,
+    "2013": 557,
+    "2014": 535
+   },
+   "da": {
+    "2010": 354,
+    "2011": 364,
+    "2012": 428,
+    "2013": 393,
+    "2014": 385
+   },
+   "total_assets": {
+    "2010": 21448,
+    "2011": 21389,
+    "2012": 23179,
+    "2013": 23148,
+    "2014": 22947
+   },
+   "long_term_debt": {
+    "2010": 31,
+    "2011": 27,
+    "2012": 9966,
+    "2013": 9976,
+    "2014": 8627
+   },
+   "equity": {
+    "2010": 17037,
+    "2011": 16588,
+    "2012": 3572,
+    "2013": 5187,
+    "2014": 4365
+   },
+   "dps": {
+    "2012": 0.5,
+    "2013": 2.05,
+    "2014": 2.15
+   },
+   "note": "op_profit swings mostly from postemployment benefit mark-to-market (pension accounting) inside cost of sales and SG&A; not separated in the pages read",
+   "src": "KRFT14 R2, Item 6"
+  },
+  "pro_forma_combined_10K16_R53": {
+   "basis": "unaudited pro forma as if the merger closed at the start of FY2014",
+   "net_sales": {
+    "FY2014": 29122,
+    "FY2015": 27447
+   },
+   "ni": {
+    "FY2014": 2003,
+    "FY2015": 1761
+   },
+   "diluted_eps": {
+    "FY2014": 1.05,
+    "FY2015": 0.7
+   },
+   "src": "10K16 R53"
+  },
+  "merger_consideration_10K16_R9": {
+   "kraft_stock_fair_value": 42502,
+   "special_cash_dividend_16_50_per_share": 9782,
+   "replacement_awards": 353,
+   "total": 52637
+  }
+ },
+ "non_operating_items": {
+  "inside_op_profit": {
+   "FY2016": {
+    "integration_and_restructuring": -1012,
+    "merger_costs": -30,
+    "unrealized_commodity_hedges": 38,
+    "impairment_losses": -53,
+    "venezuela_nonmonetary_devaluation": -4,
+    "postretirement_prior_service_credit_amortization_noncash": 333
+   },
+   "FY2015_pro_forma_basis": {
+    "integration_and_restructuring": -1117,
+    "merger_costs": -194,
+    "inventory_step_up": -347,
+    "unrealized_commodity_hedges": 41,
+    "impairment_losses": -58,
+    "gain_on_sale_of_business": 21,
+    "venezuela_nonmonetary_devaluation": -57
+   },
+   "FY2014_pro_forma_basis": {
+    "integration_and_restructuring": -743,
+    "merger_costs": -68,
+    "unrealized_commodity_hedges": -79,
+    "impairment_losses": -221
+   },
+   "src": "10K16 R124 (2015 and 2014 reconciling items are pro forma including Kraft before 2 Jul 2015, so they are not all inside KHC's reported op_profit for those years); prior service credit from R7"
+  },
+  "below_op_profit": {
+   "FY2014": {
+    "interest_expense": -686,
+    "other_expense_income_net": -79,
+    "src": "10K16 R2"
+   },
+   "FY2015": {
+    "interest_expense": -1321,
+    "other_expense_income_net": -305,
+    "note": "includes Venezuela devaluation (total 234, R7, of which 57 inside op) and write-off of debt issuance costs 236 (R7)",
+    "src": "10K16 R2, R7"
+   },
+   "FY2016": {
+    "interest_expense": -1134,
+    "other_expense_income_net": 15,
+    "src": "10K16 R2"
+   }
+  }
+ },
+ "stock_option_cost": {
+  "pre_2005_years_in_window": "none reachable",
+  "sbc_expense": {
+   "FY2014": 8,
+   "FY2015": 133,
+   "FY2016": 46
+  },
+  "sbc_tax_benefit": {
+   "FY2014": 3,
+   "FY2015": 48,
+   "FY2016": 15
+  },
+  "src": "10K16 R7, R78"
+ },
+ "segments_by_year": {
+  "source": "10K16 R123 (net sales), R124 (segment adjusted EBITDA), R125 (D&A), R126 (capex)",
+  "net_sales": {
+   "United States": {
+    "FY2014": 3615,
+    "FY2015": 10943,
+    "FY2016": 18641
+   },
+   "Canada": {
+    "FY2014": 631,
+    "FY2015": 1437,
+    "FY2016": 2309
+   },
+   "Europe": {
+    "FY2014": 3233,
+    "FY2015": 2656,
+    "FY2016": 2366
+   },
+   "Rest of World": {
+    "FY2014": 3443,
+    "FY2015": 3302,
+    "FY2016": 3171
+   },
+   "Total": {
+    "FY2014": 10922,
+    "FY2015": 18338,
+    "FY2016": 26487
+   }
+  },
+  "net_sales_note": "actual reported basis: FY2014 is Heinz alone and FY2015 includes Kraft from 2 Jul 2015, so the US and Canada jumps are the merger, not organic growth",
+  "segment_adjusted_EBITDA_pro_forma_basis_for_2015_2014": {
+   "United States": {
+    "FY2014": 4421,
+    "FY2015": 4690,
+    "FY2016": 5862
+   },
+   "Canada": {
+    "FY2014": 615,
+    "FY2015": 541,
+    "FY2016": 642
+   },
+   "Europe": {
+    "FY2014": 939,
+    "FY2015": 938,
+    "FY2016": 781
+   },
+   "Rest of World": {
+    "FY2014": 732,
+    "FY2015": 742,
+    "FY2016": 657
+   },
+   "General corporate expenses": {
+    "FY2014": -181,
+    "FY2015": -172,
+    "FY2016": -164
+   }
+  },
+  "depreciation_and_amortization": {
+   "United States": {
+    "FY2014": 191,
+    "FY2015": 484,
+    "FY2016": 966
+   },
+   "Canada": {
+    "FY2014": 83,
+    "FY2015": 36,
+    "FY2016": 56
+   },
+   "Europe": {
+    "FY2014": 124,
+    "FY2015": 86,
+    "FY2016": 84
+   },
+   "Rest of World": {
+    "FY2014": 100,
+    "FY2015": 85,
+    "FY2016": 87
+   },
+   "Non-operating": {
+    "FY2014": 32,
+    "FY2015": 49,
+    "FY2016": 144
+   },
+   "Total": {
+    "FY2014": 530,
+    "FY2015": 740,
+    "FY2016": 1337
+   }
+  },
+  "capex": {
+   "United States": {
+    "FY2014": 146,
+    "FY2015": 377,
+    "FY2016": 843
+   },
+   "Canada": {
+    "FY2014": 2,
+    "FY2015": 19,
+    "FY2016": 30
+   },
+   "Europe": {
+    "FY2014": 102,
+    "FY2015": 106,
+    "FY2016": 109
+   },
+   "Rest of World": {
+    "FY2014": 86,
+    "FY2015": 99,
+    "FY2016": 102
+   },
+   "Non-operating": {
+    "FY2014": 63,
+    "FY2015": 47,
+    "FY2016": 163
+   },
+   "Total": {
+    "FY2014": 399,
+    "FY2015": 648,
+    "FY2016": 1247
+   }
+  },
+  "product_categories_net_sales": {
+   "Condiments and sauces": {
+    "FY2014": 5502,
+    "FY2015": 5877,
+    "FY2016": 6781
+   },
+   "Cheese and dairy": {
+    "FY2014": 0,
+    "FY2015": 2795,
+    "FY2016": 5661
+   },
+   "Ambient foods / meals": {
+    "FY2014": 1543,
+    "FY2015": 1859,
+    "FY2016": 2283
+   },
+   "Frozen and chilled foods": {
+    "FY2014": 1975,
+    "FY2015": 2179,
+    "FY2016": 2251
+   },
+   "Meats and seafood": {
+    "FY2014": 199,
+    "FY2015": 1480,
+    "FY2016": 2710
+   },
+   "Refreshment beverages": {
+    "FY2014": 0,
+    "FY2015": 665,
+    "FY2016": 1529
+   },
+   "Coffee": {
+    "FY2014": 0,
+    "FY2015": 710,
+    "FY2016": 1496
+   },
+   "Infant and nutrition": {
+    "FY2014": 1116,
+    "FY2015": 902,
+    "FY2016": 762
+   },
+   "Desserts, toppings and baking": {
+    "FY2014": 0,
+    "FY2015": 521,
+    "FY2016": 980
+   },
+   "Nuts and salted snacks": {
+    "FY2014": 0,
+    "FY2015": 562,
+    "FY2016": 1051
+   },
+   "Other": {
+    "FY2014": 587,
+    "FY2015": 788,
+    "FY2016": 983
+   },
+   "src": "10K16 R127"
+  }
+ },
+ "segments_R1": {
+  "window": "no comparable multi-year segment revenue exists: FY2016 is the only full combined year; segment sales for FY2014-15 are on the actual (pre- and part-merger) basis and pro forma segment sales were not published",
+  "source": "10K16 R123, R124, R125",
+  "segments": [
+   {
+    "name": "United States",
+    "revenue_start": null,
+    "revenue_latest": 18641,
+    "adj_ebitda_latest": 5862,
+    "da_latest": 966,
+    "profit_latest": 4896
+   },
+   {
+    "name": "Canada",
+    "revenue_start": null,
+    "revenue_latest": 2309,
+    "adj_ebitda_latest": 642,
+    "da_latest": 56,
+    "profit_latest": 586
+   },
+   {
+    "name": "Europe",
+    "revenue_start": 3233,
+    "revenue_latest": 2366,
+    "adj_ebitda_latest": 781,
+    "da_latest": 84,
+    "profit_latest": 697,
+    "note": "Europe had no Kraft business of size; FY2014 to FY2016 change mostly Heinz Europe on the actual basis"
+   },
+   {
+    "name": "Rest of World",
+    "revenue_start": 3443,
+    "revenue_latest": 3171,
+    "adj_ebitda_latest": 657,
+    "da_latest": 87,
+    "profit_latest": 570,
+    "note": "Kraft's Rest of World sales were small; includes Venezuela devaluation effects"
+   }
+  ],
+  "basis": "revenue_start = FY2014 actual (Heinz alone) where the segment had little Kraft business, null otherwise; profit_latest = FY2016 segment adjusted EBITDA - segment D&A (computed); excludes general corporate expenses -164, non-operating D&A 144 and the reconciling items in notes.op",
+  "consolidated_pro_forma_total": {
+   "FY2014": 29122,
+   "FY2015": 27447,
+   "FY2016_reported": 26487
+  }
+ },
+ "moat_facts": {
+  "scale_and_brands": "'one of the largest food and beverage companies in the world'; brands named in Item 1: Heinz, Kraft, Oscar Mayer, Philadelphia, Planters, Velveeta, Lunchables, Maxwell House, Capri Sun, Ore-Ida, with further trademarks incl. Kool-Aid, Jell-O, Cracker Barrel, Tassimo, Plasmon, HP, ABC, Golden Circle, Wattie's, Complan; licensed: T.G.I. Fridays, McCafe, Taco Bell Home Originals; 'We have many iconic brands with long-standing consumer recognition across the globe' (10K16 Item 1). Number of brands above a sales threshold not stated in the pages read.",
+  "kraft_market_position_2014": "Kraft Foods Group held the 'number one branded market share position in 11 of our top 17 product categories' (KRFT14 Item 1)",
+  "customers": "Walmart about 22% of KHC net sales in 2016; five largest customers about 49% of US segment sales, 76% of Canada, 31% of Europe (10K16 Item 1). Walmart was about 26% of Kraft Foods Group's 2014 net revenues (KRFT14 Item 1).",
+  "competition": "'Competitors include large national and international food and beverage companies and numerous local and regional companies.' 'We compete with both branded and generic products, in addition to retailer brands, wholesalers, and cooperatives.' No competitor named (10K16 Item 1).",
+  "retailer_power_and_private_label": "risk factors: 'We must leverage our brand value to compete against retailer brands and other economy brands'; 'Retail consolidation and increasing retailer power could materially and adversely affect our product sales'; larger retailers 'may develop and market their own retailer brands' (10K16 Item 1A)",
+  "consumer_preferences": "'Consumer preferences for food and beverage products change continually' (10K16 Item 1A); Kraft's 2014 volume/mix was -0.3pp, 'driven by Meals & Desserts, reflecting changing consumer preferences' (KRFT14)",
+  "sales_trend": "pro forma combined net sales 29,122 (FY2014) and 27,447 (FY2015); reported 26,487 (FY2016). Segment adjusted EBITDA rose from 6,707 (FY2014 pro forma, four segments) to 7,942 (FY2016) while sales fell (computed from R124, R53)",
+  "margins": "operating margin 14.4% (FY2014, Heinz alone), 14.4% (FY2015), 23.2% (FY2016) (computed); Kraft Foods Group 14.6% (2012), 25.2% (2013), 10.4% (2014)",
+  "rnd": "research and development about 120 (2016), 105 (2015), 58 (2014) (10K16 Item 1)",
+  "risk_factor_headings_FY2016": [
+   "highly competitive industry",
+   "reputation and brand image",
+   "international operations",
+   "compete against retailer brands and economy brands",
+   "predict changes in consumer preferences and respond to competitive innovation",
+   "drive revenue growth in key categories, increase share, add faster-growing categories",
+   "impairment of goodwill or indefinite-lived intangibles",
+   "commodity, energy and input prices",
+   "management team and key personnel",
+   "benefits from streamlining actions to reduce fixed costs",
+   "retail landscape changes or loss of key retail customers",
+   "relationships with significant customers or suppliers",
+   "international expansion strategy",
+   "changes in laws and regulations",
+   "legal claims and enforcement",
+   "product recalls and liability",
+   "business disruptions",
+   "integration of Kraft and Heinz",
+   "strategic acquisitions, alliances, divestitures",
+   "economic and political conditions",
+   "capital markets volatility",
+   "pension, labor and people costs",
+   "commodity derivative volatility",
+   "exchange rates",
+   "information technology and data security",
+   "intellectual property",
+   "natural events",
+   "level of indebtedness",
+   "Sponsors' substantial control and possible conflicts of interest",
+   "future sales of common stock",
+   "dividends subject to Board discretion and debt agreements",
+   "U.S. earnings and profits for dividend tax treatment"
+  ],
+  "employees": "about 41,000 at 31 Dec 2016 (10K16 Item 1); Kraft Foods Group about 22,100 at end of 2014 (KRFT14)"
+ },
+ "eq_facts": {
+  "stock_based_compensation": {
+   "expense_pretax": {
+    "FY2014": 8,
+    "FY2015": 133,
+    "FY2016": 46
+   },
+   "src": "10K16 R78"
+  },
+  "share_count": {
+   "weighted_basic_m": {
+    "FY2014": 377,
+    "FY2015": 786,
+    "FY2016": 1217
+   },
+   "weighted_diluted_m": {
+    "FY2014": 377,
+    "FY2015": 786,
+    "FY2016": 1226
+   },
+   "period_end": {
+    "FY2014": 377010463,
+    "FY2015": 1213978752,
+    "FY2016": 1216475740
+   },
+   "note": "pre-merger share amounts retroactively adjusted for the merger exchange (R8)",
+   "src": "10K16 R120, R4; 10K15 R4"
+  },
+  "dividends": {
+   "common_paid": {
+    "FY2014": 0,
+    "FY2015": 1302,
+    "FY2016": 3584
+   },
+   "common_per_share_declared": {
+    "FY2014": 0,
+    "FY2015": 1.7,
+    "FY2016": 2.35
+   },
+   "preferred_paid": {
+    "FY2014": 720,
+    "FY2015": 900,
+    "FY2016": 180
+   },
+   "src": "10K16 R2, R7"
+  },
+  "payout_vs_earnings_FY2016": "common dividends paid 3,584 vs net income to common 3,452 and OCF 5,238 less capex 1,247 = 3,991 (computed)",
+  "non_recurring_items": {
+   "FY2014": "indefinite-lived intangible impairment 221; integration and restructuring at Heinz (R7, R124)",
+   "FY2015": "inventory step-up 347; merger costs; integration and restructuring; Venezuela devaluation 234; debt issuance cost write-off 236; impairment 58 (R7, R124)",
+   "FY2016": "integration and restructuring 1,012; impairment 53; merger costs 30; prior service credit amortization +333 non-cash (R7, R124)"
+  },
+  "ocf_vs_ni": {
+   "FY2014": 3.18,
+   "FY2015": 3.81,
+   "FY2016": 1.44,
+   "note": "FY2016 OCF helped by trade payables +943 and lower sold receivables +454 (R7); pension contributions 344 (FY2016)"
+  },
+  "working_capital_moves_FY2016": {
+   "trade_payables_change": 943,
+   "sold_receivables_change": 454,
+   "trade_receivables_change": 80,
+   "inventories_change": -130,
+   "src": "10K16 R7"
+  },
+  "tax": "effective tax rate 16.3% (FY2014), 36.2% (FY2015), 27.5% (FY2016); FY2015 includes repatriation cost +21.9pp and Venezuela +9.9pp; FY2016 foreign rate -3.6pp, tax-exempt income -3.3pp (R69). Cash taxes paid 86, 577, 1,619 (R7)",
+  "leverage": "debt at 31 Dec 2016: commercial paper 645 + current long-term debt 2,046 + long-term debt 29,713 = 32,404; cash 4,204 (R4). Interest paid 1,176 in 2016 (R7)",
+  "goodwill_intangibles": "goodwill 44,125 + intangible assets 59,297 = 103,422 of total assets 120,480 at 31 Dec 2016; impairment of indefinite-lived intangibles is a listed risk factor (R4, Item 1A)",
+  "postemployment": "accrued postemployment costs 157 current + 2,038 non-current at 31 Dec 2016; pension contributions 344 (2016) (R4, R7)",
+  "accounting_note": "the Heinz buyout (2013) and Kraft merger (2015) reset asset bases to fair value, so reported D&A and returns on book capital are not comparable with the predecessors' history"
+ },
+ "share_data": {
+  "cover_shares_2017-02-18": 1217136057,
+  "period_end_2016-12-31": 1216475740,
+  "w_basic_m_FY2016": 1217,
+  "w_diluted_m_FY2016": 1226,
+  "eps_basic_FY2016": 2.84,
+  "eps_diluted_FY2016": 2.81,
+  "dps_declared_FY2016": 2.35,
+  "public_float_2016-07-01_usd": 107000000000.0,
+  "src": "10K16 R1, R2, R4, R120"
+ },
+ "market_cap": {
+  "published": [],
+  "note": "no published market cap with its strike price found in the documents read; the 10-K cover gives only the non-affiliate float of about $107bn at 1 Jul 2016 without a price. Market cap at as-of = price (awaiting Mike) x shares outstanding (1,217,136,057 at 18 Feb 2017)."
+ },
+ "yields": {
+  "us10y_2017-02-23": 0.02388,
+  "local10y": "USD case: local = US",
+  "source": "RTR: 'compared with 2.388 percent late Thursday' (Reuters, 24 Feb 2017). Fed H.15 release pages for February 2017 could not be fetched (site returned an error) and FRED / Treasury hosts were refused by this environment's network."
+ },
+ "price": {
+  "date": "2017-02-23",
+  "close": null,
+  "currency": "USD",
+  "source": "awaiting Mike"
+ },
+ "gaps": [
+  "Ten-year window: Kraft Heinz exists only from 2 Jul 2015; reachable as the company = FY2014 (Heinz alone), FY2015 (part-combined, 53 weeks), FY2016. FY2007-FY2013 null; predecessor figures in pre_merger_history only",
+  "Heinz FY2008-FY2011 operating income, D&A, capex, OCF and balance-sheet equity not read (HNZ12 main document cut inside Item 7; FY2008-10 10-Ks not opened)",
+  "Heinz successor balance sheet 29 Dec 2013 and its cash flows not read",
+  "Kraft Foods Group cash-flow statement page (XBRL R number) not found; OCF, capex and D&A for Kraft taken from Item 6 selected data",
+  "Kraft Foods Group op_profit 2010-2011 not in Item 6 as read",
+  "FY2014 ic_org understated: 10K15 other current liabilities 730 include short-term debt not split out in the page read",
+  "Accounting-acquirer statement (note 2) not reached in the pages read",
+  "Sponsors' shareholdings (Berkshire Hathaway, 3G Capital) at the as-of date not read (proxy statement not opened)",
+  "Number of brands above $1bn / $500m in sales not stated in the pages read",
+  "Pro forma segment net sales for FY2014-FY2015 not published; segments_R1 revenue_start null for US and Canada",
+  "Restructuring note detail (headcount, facility closures, cash vs non-cash) not read",
+  "Market cap with strike price: none published in documents read",
+  "10-year yield from a Reuters market report, not from the Fed H.15 release (unreachable)"
+ ]
+}
