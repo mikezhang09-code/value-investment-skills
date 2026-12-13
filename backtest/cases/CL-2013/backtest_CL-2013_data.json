@@ -1688,9 +1688,10 @@
   },
   "price": {
     "date": "2013-02-27",
-    "close": null,
+    "close": 114.46,
     "currency": "USD",
-    "source": "awaiting Mike"
+    "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+    "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
   },
   "gaps": [
     {
