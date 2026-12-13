@@ -1,0 +1,322 @@
+{
+ "start_date": "2013-04-18",
+ "end_date": "2026-12-11",
+ "price_start": 20.15,
+ "price_end": 13.5,
+ "currency": "HKD",
+ "dividends_per_share": 7.9688,
+ "dividends_per_start_share": 7.9688,
+ "dividend_count": 24,
+ "specials": [
+  {
+   "ex_date": "2019-06-05",
+   "name": "FY2018 special",
+   "amount_hkd": 0.25089
+  },
+  {
+   "ex_date": "2020-06-10",
+   "name": "FY2019 special",
+   "amount_hkd": 0.3286
+  },
+  {
+   "ex_date": "2021-06-09",
+   "name": "FY2020 special",
+   "amount_hkd": 0.42972
+  },
+  {
+   "ex_date": "2021-11-05",
+   "name": "FY2021 special interim",
+   "amount_hkd": 0.53585
+  },
+  {
+   "ex_date": "2022-06-15",
+   "name": "FY2021 special final",
+   "amount_hkd": 0.41603
+  },
+  {
+   "ex_date": "2022-11-04",
+   "name": "FY2022 special interim",
+   "amount_hkd": 0.5202
+  },
+  {
+   "ex_date": "2023-06-07",
+   "name": "FY2022 special final",
+   "amount_hkd": 0.25743
+  },
+  {
+   "ex_date": "2024-06-12",
+   "name": "FY2023 special final",
+   "amount_hkd": 0.29765
+  },
+  {
+   "ex_date": "2025-06-11",
+   "name": "FY2024 special final",
+   "amount_hkd": 0.36212
+  },
+  {
+   "ex_date": "2026-06-10",
+   "name": "FY2025 special final",
+   "amount_hkd": 0.46088
+  }
+ ],
+ "split_factor": 1.0,
+ "splits": [],
+ "spin_offs": [],
+ "price_end_equivalent": null,
+ "price_end_sources": [
+  "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_ci_bs.php?code=322 (Real time quote last updated: 11/12/2026 17:59 - 13.500, -0.160 / -1.171%)",
+  "https://www.marketscreener.com/quote/stock/TINGYI-CAYMAN-ISLANDS-HOL-6165811/quotes/ (Market Closed - Hong Kong S.E., 2026-12-11: close 13.50, O 13.56 H 13.76 L 13.46, vol 11,922,074; 2026-12-10 close 13.66) ; corroborating ng.investing.com Tingyi historical data (Dec 11, 2026 close 13.50; Dec 10 13.66)"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2013-06-13",
+    "name": "FY2012 final",
+    "declared": "US 3.22c",
+    "amount": 0.2499,
+    "currency": "HKD",
+    "fx_used_by_company": "US$1=HK$7.762",
+    "type": "regular",
+    "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2013/0607/ltn20130607215_c.pdf (HK$0.2499 at 7.762); declared in FY2012 results hkexnews.hk listedco/listconews/sehk/2013/0318/ltn20130318310.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2014-05-22",
+    "name": "FY2013 final",
+    "declared": "US 3.65c",
+    "amount": 0.2829,
+    "currency": "HKD",
+    "fx_used_by_company": "US$1=HK$7.7515",
+    "type": "regular",
+    "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2014/0514/ltn20140514323_c.pdf (HK$0.2829 at 7.7515); FY2013 results hkexnews.hk listedco/listconews/sehk/2014/0324/ltn20140324271.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2015-06-01",
+    "name": "FY2014 final",
+    "declared": "US 3.57c",
+    "amount": 0.2768,
+    "currency": "HKD",
+    "fx_used_by_company": "not seen (implied 7.754)",
+    "type": "regular",
+    "source": "declared in FY2014 results hkexnews.hk listedco/listconews/sehk/2015/0323/ltn20150323124.pdf (US 3.57c) ; HKD amount: https://valueinvesting.io/322.HK/dividend shows HK$0.2768, etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 shows HK$0.2786 - UNCONFIRMED, company payment notice not found; 0.2768 used (implied US$1=HK$7.754, in line with the 2015 market rate; 0.2786 would imply 7.804)"
+   },
+   {
+    "ex_date": "2016-06-07",
+    "name": "FY2015 final",
+    "declared": "US 2.29c",
+    "amount": 0.1779,
+    "currency": "HKD",
+    "fx_used_by_company": "not seen",
+    "type": "regular",
+    "source": "declared in FY2015 results hkexnews.hk listedco/listconews/sehk/2016/0322/ltn20160322136.pdf ; HKD: etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 and https://valueinvesting.io/322.HK/dividend (company payment notice not found)"
+   },
+   {
+    "ex_date": "2017-07-03",
+    "name": "FY2016 final",
+    "declared": "US 1.58c",
+    "amount": 0.12325,
+    "currency": "HKD",
+    "fx_used_by_company": "US$1=HK$7.8005",
+    "type": "regular",
+    "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2017/0628/ltn20170628702_c.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2018-06-07",
+    "name": "FY2017 final",
+    "declared": "US 2.49c",
+    "amount": 0.19536,
+    "currency": "HKD",
+    "fx_used_by_company": "US$1=HK$7.8456",
+    "type": "regular",
+    "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2018/0604/ltn20180604654_c.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2019-06-05",
+    "name": "FY2018 final",
+    "declared": "US 3.20c",
+    "amount": 0.25089,
+    "currency": "HKD",
+    "fx_used_by_company": "not seen",
+    "type": "regular",
+    "source": "declared in FY2018 results hkexnews.hk listedco/listconews/sehk/2019/0325/ltn20190325456_c.pdf (3.20c final + 3.20c special) ; HKD: etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 (mislabelled RMB) and https://valueinvesting.io/322.HK/dividend"
+   },
+   {
+    "ex_date": "2019-06-05",
+    "name": "FY2018 special",
+    "declared": "US 3.20c",
+    "amount": 0.25089,
+    "currency": "HKD",
+    "fx_used_by_company": "not seen",
+    "type": "special",
+    "source": "as FY2018 final row"
+   },
+   {
+    "ex_date": "2020-06-10",
+    "name": "FY2019 final",
+    "declared": "US 4.24c",
+    "amount": 0.3286,
+    "currency": "HKD",
+    "fx_used_by_company": "not seen",
+    "type": "regular",
+    "source": "declared in FY2019 results hkexnews.hk listedco/listconews/sehk/2020/0323/2020032300390.pdf (4.24c + 4.24c special) ; HKD: etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 and https://valueinvesting.io/322.HK/dividend"
+   },
+   {
+    "ex_date": "2020-06-10",
+    "name": "FY2019 special",
+    "declared": "US 4.24c",
+    "amount": 0.3286,
+    "currency": "HKD",
+    "fx_used_by_company": "not seen",
+    "type": "special",
+    "source": "as FY2019 final row"
+   },
+   {
+    "ex_date": "2021-06-09",
+    "name": "FY2020 final",
+    "declared": "US 5.54c",
+    "amount": 0.42972,
+    "currency": "HKD",
+    "fx_used_by_company": "US$1=HK$7.7567",
+    "type": "regular",
+    "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2021/0607/2021060700367_c.pdf (HK$0.42972 x2) ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2021-06-09",
+    "name": "FY2020 special",
+    "declared": "US 5.54c",
+    "amount": 0.42972,
+    "currency": "HKD",
+    "fx_used_by_company": "US$1=HK$7.7567",
+    "type": "special",
+    "source": "as FY2020 final row"
+   },
+   {
+    "ex_date": "2021-11-05",
+    "name": "FY2021 special interim",
+    "declared": "US 6.88c",
+    "amount": 0.53585,
+    "currency": "HKD",
+    "fx_used_by_company": "US$1=HK$7.7885",
+    "type": "special",
+    "source": "2021 interim results hkexnews.hk listedco/listconews/sehk/2021/0823/2021082300339.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2022-06-15",
+    "name": "FY2021 final",
+    "declared": "US 5.30c",
+    "amount": 0.41603,
+    "currency": "HKD",
+    "fx_used_by_company": "not given",
+    "type": "regular",
+    "source": "declared in FY2021 results hkexnews.hk listedco/listconews/sehk/2022/0328/2022032800432.pdf (5.30c + 5.30c special) ; HKD: marketscreener summary of 2022-06-13 AGM approval (HK$0.41603), etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2022-06-15",
+    "name": "FY2021 special final",
+    "declared": "US 5.30c",
+    "amount": 0.41603,
+    "currency": "HKD",
+    "fx_used_by_company": "not given",
+    "type": "special",
+    "source": "as FY2021 final; HKD from etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 and stockanalysis (0.83206 combined)"
+   },
+   {
+    "ex_date": "2022-11-04",
+    "name": "FY2022 special interim",
+    "declared": "US 6.63c",
+    "amount": 0.5202,
+    "currency": "HKD",
+    "fx_used_by_company": "US$1=HK$7.8461",
+    "type": "special",
+    "source": "2022 interim results hkexnews.hk listedco/listconews/sehk/2022/0822/2022082200317.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2023-06-07",
+    "name": "FY2022 final",
+    "declared": "RMB 0.2336",
+    "amount": 0.25743,
+    "currency": "HKD",
+    "fx_used_by_company": "RMB1=HK$1.1020",
+    "type": "regular",
+    "source": "Tingyi cash-dividend form hkexnews.hk listedco/listconews/sehk/2023/0328/2023032800336.pdf and payment announcements hkexnews.hk listedco/listconews/sehk/2023/0605/2023060501861.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2023-06-07",
+    "name": "FY2022 special final",
+    "declared": "RMB 0.2336",
+    "amount": 0.25743,
+    "currency": "HKD",
+    "fx_used_by_company": "RMB1=HK$1.1020",
+    "type": "special",
+    "source": "as FY2022 final row"
+   },
+   {
+    "ex_date": "2024-06-12",
+    "name": "FY2023 final",
+    "declared": "RMB 0.2766",
+    "amount": 0.29765,
+    "currency": "HKD",
+    "fx_used_by_company": "RMB1=HK$1.0761",
+    "type": "regular",
+    "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2024/0607/2024060700344_c.pdf (HK$0.29765 x2) ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2024-06-12",
+    "name": "FY2023 special final",
+    "declared": "RMB 0.2766",
+    "amount": 0.29765,
+    "currency": "HKD",
+    "fx_used_by_company": "RMB1=HK$1.0761",
+    "type": "special",
+    "source": "as FY2023 final row"
+   },
+   {
+    "ex_date": "2025-06-11",
+    "name": "FY2024 final",
+    "declared": "RMB 0.3314",
+    "amount": 0.36212,
+    "currency": "HKD",
+    "fx_used_by_company": "RMB1=HK$1.0927",
+    "type": "regular",
+    "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2025/0605/2025060500612_c.pdf (HK$0.36212 x2) ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2025-06-11",
+    "name": "FY2024 special final",
+    "declared": "RMB 0.3314",
+    "amount": 0.36212,
+    "currency": "HKD",
+    "fx_used_by_company": "RMB1=HK$1.0927",
+    "type": "special",
+    "source": "as FY2024 final row"
+   },
+   {
+    "ex_date": "2026-06-10",
+    "name": "FY2025 final",
+    "declared": "RMB 0.3992",
+    "amount": 0.46088,
+    "currency": "HKD",
+    "fx_used_by_company": "RMB1=HK$1.1545",
+    "type": "regular",
+    "source": "Tingyi cash-dividend form hkexnews.hk listedco/listconews/sehk/2026/0323/2026032300556.pdf (RMB 0.3992 + special, ex 2026-06-10) ; HKD amount from the company's payment announcement (mirror pdf.dfcfw.com/pdf/H2_AN202606081823358834_1.pdf, HK$0.46088 x2 at 1.1545) ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+   },
+   {
+    "ex_date": "2026-06-10",
+    "name": "FY2025 special final",
+    "declared": "RMB 0.3992",
+    "amount": 0.46088,
+    "currency": "HKD",
+    "fx_used_by_company": "RMB1=HK$1.1545",
+    "type": "special",
+    "source": "as FY2025 final row"
+   }
+  ],
+  "price_end_total": 13.5,
+  "dividends_total": 7.9688,
+  "end_value_per_start_share": 21.4688,
+  "realized_annual_return": 0.004656,
+  "years": 13.648186
+ },
+ "notes": "Start: one Tingyi share (HKEX 0322) at the 2013-04-18 close, HK$20.15 (Mike's unadjusted close). All prices and dividends in HKD: Tingyi declared dividends in US cents up to FY2021 and in RMB from FY2022, and paid them in HKD at the rate it fixed; the HKD amount actually paid is used, so no FX conversion is applied here. If the case's rate r is set in another currency, the HKD/USD peg (7.75-7.85 band) applies; central-bank rates were not recorded. No split, consolidation, bonus or rights issue, spin-off or privatisation offer found (StockAnalysis statistics: no split record; etnet dividend records and company announcements show none; share count ~5.60bn in 2015 vs ~5.64bn now). split_factor 1. End close 2026-12-11 (HKEX, unadjusted) HK$13.50 from etnet, MarketScreener and investing.com, which agree; Dec 10 close 13.66. Stale copies rejected: StockAnalysis (Sep 28 / Dec 7), Google Finance (Sep 17). Dividends: 24 cash payments, ex 2013-06-13 to 2026-06-10, total HK$7.96880, of which 11 special (FY2018-FY2025 special finals equal to the regular final, plus special interims in Nov 2021 and Nov 2022). The FY2012 final (announced 2013-03-18) went ex on 2013-06-13, after the start, and is included. No ordinary interim dividends in the period (quarterly boards 2012-2018 declared none; 2025 and 2026 interims nil). Unconfirmed: FY2014 final HKD amount - etnet HK$0.2786 vs valueinvesting.io HK$0.2768; company payment notice not found; 0.2768 used (consistent with US 3.57c at the 2015 market rate); the other figure would add HK$0.0018 and does not change the CAGR at 4 decimals. FY2015 and FY2018-FY2019 HKD amounts rest on etnet and valueinvesting.io, not on a company payment notice. No reinvestment.",
+ "entered_at": "2026-12-13T11:31:17+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}
