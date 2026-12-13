@@ -1,0 +1,116 @@
+{
+ "case": "MMM-2018",
+ "evidence_cutoff": "2018-02-15",
+ "files_opened": [
+  "backtest/cases/MMM-2018/backtest_MMM-2018_data.json (commit e014f46)",
+  "references/moat-analysis.md: Moat Scorecard",
+  "references/earnings-quality-and-distortions.md: Gate condition paragraph and Report Section Requirements"
+ ],
+ "moat": {
+  "pricing_power": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files+knowledge",
+   "evidence": "Anchor 3. Worldwide selling-price change (moat_facts.worldwide_sales_change, 10K09/10K11/10K14/10K15/10K16/10K17 MD&A): +0.5 (2008), +1.8 (2009), -0.2 (2010), +1.0 (2011), +1.4 (2012), +0.9 (2013), +1.0 (2014), +1.1 (2015), +0.7 (2016), 0.0 (2017; 'Selling prices were flat year-on-year for 2017'), an average of about +0.8% a year. Gross margin 47.0% (FY2011 low) to 50.05% (FY2016 high), within about ±1.5 points of its midpoint and drifting up (47.05% FY2008, 49.46% FY2017). That meets the 3 anchor's margin test and the 5 anchor's 'stable or rising' margin, but not the 5 anchor's 'price above inflation in most of the last 10 years': from general knowledge, US CPI averaged roughly 1.5-2% a year over 2008-2017, so 3M's price rises ran at or slightly below inflation in most years (above it only in 2009 and 2015). Files-only reading: no inflation series is in the file, so the price test cannot be run against inflation; the positive price in 8 of 10 years plus the ±3-point margin gives 3 on the file alone as well."
+  },
+  "customer_retention": {
+   "score": 3,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "The file has no retention, renewal or customer-concentration data (moat_facts.not_captured: 'No market-share figures or customer retention data are given'), so files-only = 2, data gap. With general knowledge dated before 2018: most 3M sales are repeat-purchase consumables (abrasives, tapes, adhesives, films, respirators, medical supplies) that are specified into customers' processes or certified (respiratory protection, medical), sold to a very broad customer base with no dominant customer. That supports the 3 anchor ('repeat purchase about 80-90%') qualitatively, but no figure exists to support 4 or 5."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "No market-share figures in the file (moat_facts.not_captured), so files-only = 2, data gap. Indirect file evidence: organic local-currency growth of 2.6% (2012), 3.4% (2013), 4.9% (2014), 1.3% (2015), -0.1% (2016), 5.2% (2017), roughly tracking industrial activity, with no year of sharp unexplained loss; FY2016 volume fell about 0.8% (organic -0.1 with price +0.7). With general knowledge: 3M reported leading (#1/#2) positions in many niches (Post-it/Scotch office and consumer tapes, respirators, abrasives, medical tapes and dressings), broadly held over the decade, but there was pressure in display films (Electronics and Energy) and private label in consumer tapes. Anchor 3 (within ±2 points) on that basis; not measurable as one figure in a business spread over many niche markets."
+  },
+  "returns_vs_peers": {
+   "score": 5,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Operating profit over organic capital (moat_facts.op_profit_to_ic_org) 49.5% to 61.5% pre-tax in every year FY2008-FY2017. Excluding the disposal gains and taxing at 29%, after-tax return on organic capital is 35-44% every year; including all goodwill and intangibles in the base it is still 19-25% every year (arithmetic on annual_USD_million and balance_sheet_USD_million). Against any plausible discount rate (8-10%; US 10-year 2.91% intraday on 2018-02-14 per the yields block) that is more than 10 points above r in all ten years. The 5 anchor also needs ROIC above the peer median in at least 8 of 10 years; the file has no peer data, so files-only = 4 (excess clearly over 10 points, peer leg unverified). With general knowledge before 2018: 3M's returns sat at or near the top of diversified industrial peers (Honeywell, Emerson, GE, Danaher, ITW, Eaton) through the decade, which meets the peer leg."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "files_only_score": 3,
+   "basis": "files+knowledge",
+   "evidence": "File: R&D 5.3-5.8% of sales every year ($1.85bn FY2017, moat_facts.rd), 'Selling prices continue to be supported by technology innovation' (10K16 MD&A), patents important but no single patent essential (10K17 Item 1), 91,536 employees, segment operating margins 21-34% in FY2017 and stable returns on organic capital for ten years. That is scale and technology deterring most entrants (anchor 3); the file has no data on entrants. Files-only = 3. With general knowledge before 2018: much of the portfolio has a structural element (regulatory certification for respirators and medical products in Safety and Graphics and Health Care, specification into OEM designs in Industrial and electronics materials), and no entrant displaced 3M across its core lines; but entrants did take share in parts of display films, and private label competes in consumer tapes. Between anchors 3 and 5, so 4."
+  },
+  "moat_trend": {
+   "score": 3,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Operating margin rose from 21.6% (FY2013) to 22.4% (2014), 22.9% (2015), 24.0% (2016), 24.7% (2017) as reported; excluding the gains on sale of businesses inside operating income (47/111/586) the series is 21.6%, 22.4%, 22.8%, 23.6%, 22.9%: three years of rise, then a dip in 2017. Gross margin rose 47.0% (2011) to 50.05% (2016), 49.46% in 2017. The file gives no share data and no stated cause for the margin rise. Files-only = 4: margins rose for 3+ years (between stable and the 5 anchor, whose non-cyclical cause cannot be shown from the file). With general knowledge before 2018: the 2015-2016 margin gains came largely from lower oil-derived raw-material costs and productivity/restructuring work, while selling prices rose under 1% and organic growth stalled in 2015-2016 (1.3%, -0.1%). That cause is at least partly cyclical, so with knowledge the trend reads as stable: 3."
+  }
+ },
+ "moat_total": 21,
+ "moat_total_files_only": 18,
+ "moat_class": "narrow",
+ "moat_class_files_only": "narrow",
+ "moat_knowledge_points": "With knowledge vs file alone: customer_retention +1, market_share_stability +1, returns_vs_peers +1 (peer leg), barriers_to_entry +1, moat_trend -1 (knowledge that the 2015-2016 margin gain was helped by lower raw-material costs). Net +3.",
+ "eq": {
+  "one_time_items": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": false,
+   "evidence": "Gains on sale of businesses sit inside operating income as a separate line: 47 (FY2015), 111 (FY2016), 586 (FY2017, 7.5% of operating income; Identity Management/Tolling 458, electronic monitoring 98, eyewear 29), plus a 23 loss in FY2008 (non_operating_in_op_profit; eq_facts.unusual_items; 10K17 R2, R59). The FY2017 10-K also discloses an announced Communication Markets sale with an expected pre-tax gain of about 500, so disposal gains have recurred three years running and will recur again: the 'recurring but policy-contingent' bucket. The FY2017 TCJA charge of 762 is clearly disclosed (ETR 35.5% reported vs 25.4% ex-TCJA; diluted EPS 7.93 vs 9.17). FY2008-FY2009 restructuring is disclosed (after-tax 194 and 119). Disclosure is good and the items are separately visible, but FY2017 operating income needs normalizing by 586 and NI by 762 in the other direction: acceptable, needs normalization, not material (3)."
+  },
+  "dilution": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "evidence": "Shares outstanding fell from 693.5m (end 2008) to 594.9m (end 2017), -14%; diluted weighted shares 707.2m to 612.7m (eq_facts.share_count). Diluted EPS 4.89 (FY2008) to 7.93 reported / 9.17 ex-TCJA (FY2017), 5.6% / 7.2% a year; DPS paid 2.00 to 4.70. Gross buybacks 29,330 over FY2008-FY2017 against 8,050 of treasury reissuance (option exercises), so about 27% of gross repurchases only offset employee issuance. Buybacks were partly debt-funded: net debt went from -4,144 (2008) to -9,820 (2017) and 3M equity is 11,563 against 13,949 of total debt; Q4 2017 repurchases at an average $228.08. Per-share economics are clearly positive, held back from 5 by the debt funding and the issuance offset."
+  },
+  "investment_income": {
+   "score": 5,
+   "files_only_score": 5,
+   "unverified": false,
+   "evidence": "No investment income or associate share inside operating income in any year (non_operating_in_op_profit = 0 every year; interest expense and income below operating income). Marketable securities shrank to 0 non-current by FY2016; equity-method investments 70 and cost-method 80 in FY2017 (10K17 R66), immaterial against operating income of 7,820. Where equity-method income is booked was not read, but the amount cannot matter. Nothing to separate: 5."
+  },
+  "working_capital": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "evidence": "OCF/NI between 1.19 and 1.55 in every year FY2008-FY2017 (eq_facts.cash_conversion); FCF 3,062 to 5,242. Receivable days (year-end AR over revenue) 46 (2008), 48-51 (2009-2015), 53 (2016), 57 (2017); inventory days 79-89 to 2016 and 92 in 2017. The 2017 step-up partly reflects Scott Safety's receivables (100) and inventory (79) arriving with only one quarter of its sales; the 2016 rise to 53 days has no such explanation. FY2017 OCF also carries a +967 accrued-income-tax change (TCJA accrual) offset by 967 of pension contributions. Strong cash conversion with a slow upward creep in receivable days: 4."
+  },
+  "sbc": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "evidence": "SBC is expensed through cost of sales, SG&A and R&D (49/229/46 in FY2017, 10K17 R119), 202 (FY2008) rising to 324 (FY2017), 1.0% of revenue. It is added back in OCF, so FCF as recorded (OCF less capex) is before SBC. Treasury reissuance of 8,050 over the decade shows the dilution SBC creates, which buybacks absorbed. ASU 2016-09 excess tax benefits of 184 (2016) and 228 (2017) lowered the ETR by 2.8 and 3.2 points, a share-price-dependent benefit inside reported NI. Modest in size and honestly expensed; the tax windfall and the buyback offset keep it at 4."
+  },
+  "related_parties": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": true,
+   "evidence": "Unverified: related-party transactions were not read (eq_facts.not_captured). The only related structure in the file is 3M India Limited, 75% owned and listed in India (SHP3MI), and Sumitomo 3M, 75% owned until 3M bought the remaining 25% for 861 on 1 Sep 2014. No evidence either way on transactions; scored 3 per the rule and listed as a data gap. General knowledge (widely held US company, 78,331 record holders, no controlling shareholder) does not lift it above 3 because the rule needs evidence from the source trail."
+  },
+  "off_balance_sheet": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": false,
+   "evidence": "Partly evidenced. On-balance-sheet debt-like items outside reported debt: pension and postretirement liabilities 3,620 (FY2017; 2,013-4,018 over the decade), long-term income taxes payable 1,287 after the TCJA transition tax (from 244), respirator-mask/asbestos accrual 608 plus Aearo 30, environmental accruals 28 and 25 (10K17 R66, R114). Disclosed but unaccrued: the Minnesota PFAS suit, accrued at 0 against a state damages expert report of about $5bn, pending at the filing date, and several aqueous film-forming foam suits (10K17 R114). Leases, pension funded status and any other off-balance-sheet arrangements were not read (eq_facts.not_captured). True net debt is materially above reported net debt of 9,820 once pension and tax payables are added, but these items are all disclosed: 3, with the lease and funded-status parts unverified."
+  },
+  "acquisitions": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "evidence": "Acquisition cash 10,035 over FY2008-FY2017 (Capital Safety 1,724 and Polypore 1,037 in 2015; Scott Safety 2,011 net in Q4 2017 for about 570 of annual sales, with goodwill 1,296; Ceradyne 2012; Cogent/Arizant/Attenti 2010). Goodwill rose from 5,753 to 10,513, and goodwill plus intangibles (13,449) now about equal organic invested capital (13,180). Acquisitions added 0.1-3.3 points a year to sales (avg about 1.4) against organic local-currency growth averaging about 3 points over 2011-2017, and divestitures took some of it back (-1.0 in 2017). Return including all goodwill and intangibles is still 19-25% after tax every year. Growth is mostly organic and acquired capital still earns well above any discount rate, but acquired capital has doubled and disposal gains feed operating income: 4."
+  }
+ },
+ "eq_total": 30,
+ "eq_total_files_only": 30,
+ "gate": "Gate: 0 classes ≤2, composite 30/40 → does not fire. related_parties unverified (3); off_balance_sheet partly unverified (leases, pension funded status).",
+ "data_gaps": [
+  "customer_retention: no retention, renewal or customer-concentration data in the file (scored 2 file-only)",
+  "market_share_stability: no market-share figures in the file (scored 2 file-only)",
+  "returns_vs_peers: no peer ROIC data in the file",
+  "barriers_to_entry: no data on entrants in the file",
+  "related_parties: not read (EQ 3, unverified)",
+  "off_balance_sheet: leases, pension funded status and other off-balance-sheet notes not read",
+  "moat_trend: no stated cause for the 2013-2016 margin rise in the file",
+  "pricing_power: no inflation series in the file to test price against inflation"
+ ],
+ "hindsight_caveat": "I recognise 3M and know in general how the company and its share price developed after February 2018. None of that was used: every score rests on the evidence file and on general knowledge dated before 2018-02-15, and the knowledge points are named in each dimension's evidence."
+}

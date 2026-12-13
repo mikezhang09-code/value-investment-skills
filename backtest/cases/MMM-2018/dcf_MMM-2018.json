@@ -1,0 +1,152 @@
+{
+ "ticker": "MMM",
+ "validation": "validation_MMM-2018.json",
+ "owner_earnings": 5172.6546,
+ "treasury": {
+  "cash": 3053,
+  "short_term_investments": 1076,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1853,
+   12096
+  ]
+ },
+ "diluted_shares": 610.1,
+ "price": 232.0,
+ "price_date": "2018-02-14",
+ "currency": "USD",
+ "discount_rate": 0.11,
+ "discount_rate_reason": "USD base 10%; Step 3b: variability +0.0 (0 operating-profit falls >15% in FY2008-FY2017), leverage +0.5 (net debt / EBITDA 1.05x), cyclical 0; moat add-on: blind score 21/30 narrow -> +0.5; r 11.0%",
+ "terminal_growth_cap": 0.0291,
+ "terminal_growth_cap_reason": "min(r - 7 points = 4.00%, US 10-year 2.91% on 14 Feb 2018)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 1.049,
+  "cyclical": false,
+  "window": "FY2008-FY2017"
+ },
+ "reinvestment": {
+  "ronic": 0.3965,
+  "terminal_ronic": 0.13,
+  "basis": "lower of 5-year average organic ROIC 39.7% and incremental 64.1% (FY2012-FY2017), house cap 60%; terminal by blind moat class narrow"
+ },
+ "bridge": [
+  {
+   "label": "3M India minority (25%) at market",
+   "amount": -908.6,
+   "reason": "3M India Ltd (listed): 25% minority = 2,816,268 shares x Rs 20,689.1 (close 2018-02-14) / 64.1259 INR per USD = US$908.6m, deducted at market (S1 addendum amendment 2). The remaining NCI (book 59 total, which includes 3M India's) is not deducted again."
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0191,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0191,
+   "g2": 0.0115,
+   "tg": 0.0291,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0491,
+   "g2": 0.0295,
+   "tg": 0.0291,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0191,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0259,
+   "g2": 0.0155,
+   "tg": 0.0291,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0559,
+   "g2": 0.0335,
+   "tg": 0.0291,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.025911938245702745,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Industrial",
+    "weight": 0.273,
+    "cagr": 0.0249,
+    "cagr_used": 0.0249
+   },
+   {
+    "name": "Safety and Graphics",
+    "weight": 0.2465,
+    "cagr": 0.0353,
+    "cagr_used": 0.0353
+   },
+   {
+    "name": "Health Care",
+    "weight": 0.2124,
+    "cagr": 0.0329,
+    "cagr_used": 0.0329
+   },
+   {
+    "name": "Electronics and Energy",
+    "weight": 0.1496,
+    "cagr": 0.0088,
+    "cagr_used": 0.0088
+   },
+   {
+    "name": "Consumer",
+    "weight": 0.1184,
+    "cagr": 0.0179,
+    "cagr_used": 0.0179
+   }
+  ],
+  "years": 2,
+  "op_cagr5": 0.0382,
+  "g1": 0.0259,
+  "window": "FY2015-FY2017 (2-year revenue CAGR) on one consistent basis (10K17 R124)",
+  "sources": "10K17 R124",
+  "excluded": "corporate and unallocated; elimination of dual credit",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: op 5-yr CAGR FY2012-FY2017 3.82% -> g1 1.91%; R1: driver 2.59% (2-year window, the one consistent segment basis) -> g1 2.59%. Owner earnings margins FY2015 15.8%, FY2016 16.7%, FY2017 16.5%",
+ "price_note": "NYSE close 2018-02-14 USD 232.0, actual unadjusted (via Mike)"
+}

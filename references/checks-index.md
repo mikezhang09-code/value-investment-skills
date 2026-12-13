@@ -26,7 +26,7 @@
 D1 provenance and quote match · D2 units and currency · D3 share count (Anchors 1–4, senior-instrument
 gate, resolution) · D4 price P1–P5 · D5 net cash (Check 21 R1/R2/R6) · D6 statement articulation ·
 D7 owner-earnings tie (+ D7.cyclical, D7.structural) · D8 history basis · D9 matched windows
-(Check 23 W1–W3) · D10 FX dated fixing · D11 stake containment (Check 22 S5). D12 (compounder-track eligibility) is informational only and never changes the outcome. D13 stock-option cost: for fiscal years before options were expensed, owner earnings deduct the footnote's after-tax option cost; no stock-compensation add-back, ever.
+(Check 23 W1–W3) · D10 FX dated fixing · D11 stake containment (Check 22 S5). D12 (compounder-track eligibility) never changes the data status or a verdict word; ELIGIBLE opens the S1 trial starter of 1–2% (SKILL.md Step 7; log in `s1-trial-log.md`). D13 stock-option cost: for fiscal years before options were expensed, owner earnings deduct the footnote's after-tax option cost; no stock-compensation add-back, ever.
 
 ## 3. Reconciliation anchors — `data-sources.md` "The Four Reconciliation Anchors"
 

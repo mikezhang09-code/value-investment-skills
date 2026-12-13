@@ -1,0 +1,146 @@
+{
+ "ticker": "0322",
+ "validation": "validation_0322-2013.json",
+ "owner_earnings": 377.4442,
+ "treasury": {
+  "cash": 830.225,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 7.673,
+  "debt": [
+   499.711,
+   984.761
+  ]
+ },
+ "diluted_shares": 5612.849,
+ "price": 2.595703,
+ "price_date": "2013-04-18",
+ "currency": "RMB",
+ "discount_rate": 0.13,
+ "discount_rate_reason": "RMB base at as-of yields = 10% + (CN 10y 3.44% - US 10y 1.69%) = 11.75%, rounded half-up to 12.0% (floor 8%); Step 3b: variability +0.5 (1 operating-profit falls >15% in FY2003-FY2012), leverage +0.0 (net debt / EBITDA 0.52x), cyclical 0; moat add-on: blind score 18/30 narrow -> +0.5; r 13.0%",
+ "terminal_growth_cap": 0.0344,
+ "terminal_growth_cap_reason": "min(r - 7 points = 6.00%, CN 10-year 3.44%)",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 0.52,
+  "cyclical": false,
+  "window": "FY2003-FY2012"
+ },
+ "reinvestment": {
+  "ronic": 0.0795,
+  "terminal_ronic": 0.15,
+  "basis": "lower of 5-year average organic ROIC 19.7% and incremental 8.0% (FY2007-FY2012), house cap 60%; terminal by blind moat class narrow"
+ },
+ "bridge": [
+  {
+   "label": "Non-controlling interests (book)",
+   "amount": -946.312,
+   "reason": "unlisted: book fallback (notes.minority)"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0556,
+   "g2": 0.0334,
+   "tg": 0.0244,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1056,
+   "g2": 0.0634,
+   "tg": 0.0344,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1356,
+   "g2": 0.0814,
+   "tg": 0.0344,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.1,
+   "g2": 0.06,
+   "tg": 0.0244,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0344,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0344,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.20921299625031547,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Instant noodles",
+    "weight": 0.7257,
+    "cagr": 0.1972,
+    "cagr_used": 0.1972
+   },
+   {
+    "name": "Beverages",
+    "weight": 0.2603,
+    "cagr": 0.2472,
+    "cagr_used": 0.2472
+   },
+   {
+    "name": "Instant food (bakery)",
+    "weight": 0.011,
+    "cagr": 0.1467,
+    "cagr_used": 0.1467
+   },
+   {
+    "name": "Others",
+    "weight": 0.003,
+    "cagr": 0.0445,
+    "cagr_used": 0.0445
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.2112,
+  "g1": 0.15,
+  "window": "FY2009-FY2012 (3-year revenue CAGR)",
+  "sources": "RA10, RA12",
+  "excluded": "none",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: op 5-yr CAGR FY2007-FY2012 21.12% -> g1 10.56%; R1: driver 20.92% -> g1 15.00%. Owner earnings margins FY2010 7.5%, FY2011 -0.4%, FY2012 5.2%. NCI takes 24.2% of FY2012 profit: deducting that share of value instead of book 946 would lower the value (sensitivity in the report, not in the frozen figure).",
+ "price_note": "HKEX close 2013-04-18 HK$20.15, actual unadjusted (via Mike); USD 2.595703 at 0.128819 USD per HKD"
+}

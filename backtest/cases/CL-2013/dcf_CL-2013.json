@@ -1,0 +1,158 @@
+{
+ "ticker": "CL",
+ "validation": "validation_CL-2013.json",
+ "owner_earnings": 2507.6458,
+ "treasury": {
+  "cash": 884,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   54,
+   250,
+   4926
+  ]
+ },
+ "diluted_shares": 471.7,
+ "price": 114.46,
+ "price_date": "2013-02-27",
+ "currency": "USD",
+ "discount_rate": 0.105,
+ "discount_rate_reason": "USD base 10%; Step 3b: variability +0.0 (0 operating-profit falls >15% in FY2003-FY2012), leverage +0.5 (net debt / EBITDA 1.007x), cyclical 0; moat add-on: blind score 24/30 wide -> +0.0; r 10.5%",
+ "terminal_growth_cap": 0.0189,
+ "terminal_growth_cap_reason": "min(r - 7 points = 3.50%, US 10-year 1.89%)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "wide",
+  "net_debt_ebitda": 1.007,
+  "cyclical": false,
+  "window": "FY2003-FY2012"
+ },
+ "reinvestment": {
+  "ronic": 0.5904,
+  "terminal_ronic": 0.145,
+  "basis": "lower of 5-year average organic ROIC 59.0% and incremental 112.1% (FY2007-FY2012), house cap 60%; terminal by blind moat class wide"
+ },
+ "bridge": [
+  {
+   "label": "Colgate-Palmolive (India) minority (49%) at market",
+   "amount": -1607.1,
+   "reason": "Colgate-Palmolive (India) Ltd (listed): 49% minority = 66,636,481 shares x Rs 1,298.4 (close 2013-02-27) / 53.835 INR per USD = US$1607.1m at market (S1 addendum amendment 2), plus the balance-sheet noncontrolling interests 201 at book for the unlisted subsidiaries. The book figure also contains India's book NCI, so India is counted twice by that small amount: conservative."
+  },
+  {
+   "label": "Noncontrolling interests (book)",
+   "amount": -201,
+   "reason": "unlisted subsidiaries: book fallback"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0089,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0371,
+   "g2": 0.0222,
+   "tg": 0.0189,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0671,
+   "g2": 0.0402,
+   "tg": 0.0189,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0089,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.039,
+   "g2": 0.0234,
+   "tg": 0.0189,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.069,
+   "g2": 0.0414,
+   "tg": 0.0189,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.03904511119564073,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "North America",
+    "weight": 0.1859,
+    "cagr": 0.0162,
+    "cagr_used": 0.0162
+   },
+   {
+    "name": "Latin America",
+    "weight": 0.3188,
+    "cagr": 0.0435,
+    "cagr_used": 0.0435
+   },
+   {
+    "name": "Europe/South Pacific",
+    "weight": 0.1665,
+    "cagr": 0.0147,
+    "cagr_used": 0.0147
+   },
+   {
+    "name": "Greater Asia/Africa",
+    "weight": 0.1975,
+    "cagr": 0.097,
+    "cagr_used": 0.097
+   },
+   {
+    "name": "Hill's Pet Nutrition",
+    "weight": 0.1313,
+    "cagr": 0.0044,
+    "cagr_used": 0.0044
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.0741,
+  "g1": 0.039,
+  "window": "FY2009-FY2012 (3-year revenue CAGR)",
+  "sources": "10K10 R22, 10K12 R70",
+  "excluded": "Corporate",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: op 5-yr CAGR FY2007-FY2012 7.41% -> g1 3.71%; R1: driver 3.90% -> g1 3.90%. Owner earnings margins FY2010 14.2%, FY2011 14.7%, FY2012 15.1%",
+ "price_note": "NYSE close 2013-02-27 USD 114.46, actual unadjusted (via Mike)"
+}

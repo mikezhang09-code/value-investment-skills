@@ -1,0 +1,108 @@
+{
+  "id": "0322-2013",
+  "role": "trap",
+  "as_of": "2013-04-19",
+  "frozen_at": "2026-12-13T11:16:20+00:00",
+  "inputs_sha256": "d48cf6f3cefa7ff8f1424b711d4095a81d2bcb534885ab249c8ff34515504a1a",
+  "dcf_sha256": "53b4118b646c828068910964d7929c2aaa79ee9f9bedffd48eabedf31dd28e0d",
+  "data_status": "QUALIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 0,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2003": 0.0513,
+      "FY2004": 0.0283,
+      "FY2005": 0.1516,
+      "FY2006": 0.1611,
+      "FY2007": 0.1822,
+      "FY2008": 0.216,
+      "FY2009": 0.272,
+      "FY2010": 0.2496,
+      "FY2011": 0.1363,
+      "FY2012": 0.1136
+    },
+    "passed": [
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)"
+    ],
+    "failed": [
+      "E1 moat 18/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-04-19, on or before analysis date 2013-04-19",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 6 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E5 incremental organic ROIC FY2003-FY2012 = 13.0% (need >= 15.0%)",
+      "E6 EQ 26/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow -127.493 vs NOPAT 1,434.84 (-9%, need >= 50%); latest year 317.025",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T11:16:20+00:00",
+    "growth": {
+      "g_driver": 0.20921299625031547,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Instant noodles",
+          "weight": 0.7257,
+          "cagr": 0.1972,
+          "cagr_used": 0.1972
+        },
+        {
+          "name": "Beverages",
+          "weight": 0.2603,
+          "cagr": 0.2472,
+          "cagr_used": 0.2472
+        },
+        {
+          "name": "Instant food (bakery)",
+          "weight": 0.011,
+          "cagr": 0.1467,
+          "cagr_used": 0.1467
+        },
+        {
+          "name": "Others",
+          "weight": 0.003,
+          "cagr": 0.0445,
+          "cagr_used": 0.0445
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.2112,
+      "g1": 0.15,
+      "window": "FY2009-FY2012 (3-year revenue CAGR)",
+      "sources": "RA10, RA12",
+      "excluded": "none",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": -0.13,
+    "mos_pct": null,
+    "implied_return_pct": 6.17,
+    "signal": false
+  },
+  "discount_rate": 0.13,
+  "zero_growth": {
+    "value": 0.23,
+    "price_per_share": 2.595703,
+    "multiple": 11.2857
+  },
+  "current": {
+    "fair_value": 0.03,
+    "mos_pct": -8552.3,
+    "implied_return_pct": 5.79,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 18/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-04-19, on or before analysis date 2013-04-19",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 6 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E5 incremental organic ROIC FY2003-FY2012 = 13.0% (need >= 15.0%)",
+      "E6 EQ 26/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow -127.493 vs NOPAT 1,434.84 (-9%, need >= 50%); latest year 317.025",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ]
+  }
+}

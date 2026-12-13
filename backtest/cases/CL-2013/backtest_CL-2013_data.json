@@ -1,0 +1,1748 @@
+{
+  "case": "CL-2013",
+  "ticker": "CL",
+  "as_of": "2013-02-28",
+  "currency": "USD",
+  "anchor": "10-K FY2012 (FYE 31 Dec 2012), accession 0001445305-13-000275, filed and accepted 2013-02-21 15:51:04; as-of = filing date + 7 days = 2013-02-28. Ten fiscal years FY2003-FY2012.",
+  "documents": [
+    {
+      "id": "10K12",
+      "doc": "Colgate-Palmolive Form 10-K FY2012, accession 0001445305-13-000275, filed/accepted 2013-02-21 15:51:04. XBRL viewer pages R1 (cover), R2 (income), R4-R5 (balance sheet), R6 (equity), R7 (cash flow), R48 (acquisitions/divestitures), R62 (stock compensation), R64-R65 (retirement plans), R67 (EPS), R70 (segments), R71 (other expense, interest, R&D, advertising), R72-R73 (supplemental balance sheet); main document read to ~120,000 characters (Items 1, 1A, 5, part of MD&A); Exhibit 21",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000144530513000275/cl-12312012x10k.htm",
+      "published": "2013-02-21"
+    },
+    {
+      "id": "PR4Q12",
+      "doc": "Form 8-K Ex.99, fourth-quarter and full-year 2012 results press release dated 2013-01-31, accession 0001157523-13-000392",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000021665/000115752313000392/a50547690-ex99.htm",
+      "published": "2013-01-31"
+    },
+    {
+      "id": "10K10",
+      "doc": "Form 10-K FY2010, accession 0001140361-11-011883, filed/accepted 2011-02-24 15:10:51. XBRL viewer pages (R*.xml): income statement, balance sheet, cash flow, segment and supplemental notes",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000114036111011883/",
+      "published": "2011-02-24"
+    },
+    {
+      "id": "10K09",
+      "doc": "Form 10-K FY2009, accession 0001140361-10-008522, filed/accepted 2010-02-25 17:18:01. XBRL viewer pages (R*.xml): income statement, balance sheet, cash flow, segment and supplemental notes (2008 and 2007 columns recast for SFAS 160)",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000114036110008522/",
+      "published": "2010-02-25"
+    },
+    {
+      "id": "10K08",
+      "doc": "Form 10-K FY2008, accession 0001193125-09-041029, filed/accepted 2009-02-27 16:30:47; readable to ~120,000 characters (cover, Items 1-5, MD&A); Item 8 and the Historical Financial Summary not reachable",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312509041029/",
+      "published": "2009-02-27"
+    },
+    {
+      "id": "10K07",
+      "doc": "Form 10-K FY2007, accession 0001193125-08-041526, filed/accepted 2008-02-28 14:37:24; readable to ~120,000 characters (cover, Items 1-5, MD&A)",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312508041526/",
+      "published": "2008-02-28"
+    },
+    {
+      "id": "10K06",
+      "doc": "Form 10-K FY2006, accession 0001193125-07-038190, filed/accepted 2007-02-23 14:08:28; readable to ~120,000 characters (cover, Items 1-5, MD&A)",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507038190/",
+      "published": "2007-02-23"
+    },
+    {
+      "id": "10K05",
+      "doc": "Form 10-K FY2005, accession 0001193125-06-038891, filed/accepted 2006-02-24 16:27:11; readable to ~120,000 characters (cover, Items 1-5, MD&A); the notes (incl. Note 8 stock-based compensation pro forma) not reachable",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506038891/",
+      "published": "2006-02-24"
+    },
+    {
+      "id": "10K04",
+      "doc": "Form 10-K FY2004, accession 0001193125-05-037145, filed/accepted 2005-02-25 14:33:44; readable through the income statement and most of the balance sheet; notes not reachable",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505037145/",
+      "published": "2005-02-25"
+    },
+    {
+      "id": "10K03",
+      "doc": "Form 10-K FY2003, accession 0001193125-04-040431, filed/accepted 2004-03-12 15:27:47; readable through income statement, balance sheet, cash flow and statement of changes in capital accounts; notes not reachable",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504040431/",
+      "published": "2004-03-12"
+    },
+    {
+      "id": "10K02",
+      "doc": "Form 10-K FY2002 (investor-site copy; SEC accession 0000950130-03-002310 not opened): Note 2 stock-based compensation pro forma FY2000-FY2002",
+      "url": "https://investor.colgatepalmolive.com/static-files/65230cb7-a7c4-47b3-b423-b17708f76351",
+      "published": "2003-03"
+    },
+    {
+      "id": "PR4Q08",
+      "doc": "Form 8-K Ex.99, Q4/FY2008 results press release dated 2009-01-29, accession 0001157523-09-000626 (unaudited, original pre-SFAS 160 presentation)",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752309000626/",
+      "published": "2009-01-29"
+    },
+    {
+      "id": "PR4Q07",
+      "doc": "Form 8-K Ex.99, Q4/FY2007 results press release dated 2008-01-31, accession 0001193125-08-016125",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312508016125/",
+      "published": "2008-01-31"
+    },
+    {
+      "id": "PR4Q06",
+      "doc": "Form 8-K Ex.99, Q4/FY2006 results press release dated 2007-01-30, accession 0001193125-07-015853",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507015853/",
+      "published": "2007-01-30"
+    },
+    {
+      "id": "PR4Q05",
+      "doc": "Form 8-K Ex.99, Q4/FY2005 results press release dated 2006-01-25, accession 0001193125-06-011241",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506011241/",
+      "published": "2006-01-25"
+    },
+    {
+      "id": "PR4Q04",
+      "doc": "Form 8-K Ex.99, Q4/FY2004 results press release dated 2005-01-27, accession 0001193125-05-012724",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505012724/",
+      "published": "2005-01-27"
+    },
+    {
+      "id": "PR4Q03",
+      "doc": "Form 8-K Ex.99, Q4/FY2003 results press release dated 2004-02-03, accession 0001193125-04-013329",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504013329/",
+      "published": "2004-02-03"
+    },
+    {
+      "id": "Q109",
+      "doc": "Form 10-Q Q1 2009, accession 0001193125-09-094469: 31 Dec 2008 balance sheet column",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312509094469/",
+      "published": "2009-04"
+    },
+    {
+      "id": "Q108",
+      "doc": "Form 10-Q Q1 2008, accession 0001193125-08-097148: 31 Dec 2007 balance sheet column and inventory detail",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312508097148/",
+      "published": "2008-04"
+    },
+    {
+      "id": "Q107",
+      "doc": "Form 10-Q Q1 2007, accession 0001193125-07-091705: 31 Dec 2006 balance sheet column",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507091705/",
+      "published": "2007-04-26"
+    },
+    {
+      "id": "Q106",
+      "doc": "Form 10-Q Q1 2006, accession 0001193125-06-093176: 31 Dec 2005 balance sheet column; SFAS 123R adoption note",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506093176/",
+      "published": "2006-04-28"
+    },
+    {
+      "id": "Q105",
+      "doc": "Form 10-Q Q1 2005, accession 0001193125-05-090269: 31 Dec 2004 balance sheet column; Q1 pro forma",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505090269/",
+      "published": "2005-04-29"
+    },
+    {
+      "id": "Q305",
+      "doc": "Form 10-Q Q3 2005, accession 0001193125-05-216935: nine-month SFAS 123 pro forma",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505216935/",
+      "published": "2005-11-04"
+    },
+    {
+      "id": "Q304",
+      "doc": "Form 10-Q Q3 2004, accession 0001193125-04-186112: nine-month SFAS 123 pro forma",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504186112/",
+      "published": "2004-11"
+    },
+    {
+      "id": "Q303",
+      "doc": "Form 10-Q Q3 2003, accession 0001193125-03-075116: nine-month SFAS 123 pro forma",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312503075116/",
+      "published": "2003-11"
+    },
+    {
+      "id": "Q204",
+      "doc": "Form 10-Q Q2 2004, accession 0001193125-04-134219: GABA acquisition note",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504134219/",
+      "published": "2004-08"
+    },
+    {
+      "id": "CPI12",
+      "doc": "Colgate-Palmolive (India) Limited Annual Report 2011-12 (dated 2012-05-30): share capital and shareholding at 31 Mar 2012",
+      "url": "https://colgateinvestors.co.in/media/1618/annual-report-2011-12.pdf",
+      "published": "2012-05-30"
+    },
+    {
+      "id": "H15",
+      "doc": "Federal Reserve H.15 Selected Interest Rates, weekly release of 2013-02-25 (daily rates 19-22 Feb 2013)",
+      "url": "https://www.federalreserve.gov/releases/h15/20130225/",
+      "published": "2013-02-25"
+    }
+  ],
+  "notes": {
+    "access": "SEC hosts could not be downloaded from this session's shell. Filings were read through a web reader that returns at most the first ~120,000 characters of each page. For FY2009-FY2012 the XBRL viewer pages (R pages) give the audited statements and notes exactly. For FY2003-FY2008 the 10-K main documents are cut before Item 8, so the audited statements, notes and the Historical Financial Summary could not be read; those years use (a) the 10-K's own MD&A totals, (b) the December balance-sheet column of the next Q1 10-Q, (c) the Q4 earnings-release 8-Ks (unaudited, condensed cash flows) and (d) the FY2009 10-K's recast 2007-2008 columns. Every statement column used was footed (subtotals tie). Each year's src names the document.",
+    "op": "op_profit = reported 'Operating profit' line. Inside it: cost of sales, SG&A incl. advertising and stock-based compensation, and 'Other (income) expense, net' (amortization of intangibles, restructuring charges, gains on sales of non-core product lines, equity income, investment losses/income, legal and environmental, Venezuela charges; see non_operating_items_in_op_profit). BASIS BREAK: FY2003-FY2006 (and the original FY2007-FY2008 presentation) carry MINORITY INTEREST inside other (income) expense, so op_profit and pretax are after minority interest; from the FY2009 10-K (recast FY2007-FY2008) minority interest is below pretax as 'net income attributable to noncontrolling interests'. op_profit_before_minority (derived = op_profit + minority interest) is given for FY2003-FY2006. Interest income is below operating profit, inside 'interest expense, net'.",
+    "ni": "ni = net income attributable to Colgate-Palmolive (FY2003-FY2006: reported net income, which is after minority interest). nci_ni = minority / noncontrolling interest in earnings. pretax: FY2007-FY2012 before NCI; FY2003-FY2006 after minority interest.",
+    "ocf": "ocf = net cash provided by operations as filed. FY2007-FY2012 on the post-SFAS 160 basis (FY2007-FY2008 recast in 10K09; distributions to noncontrolling interests in financing). FY2003-FY2006 on the original basis (FY2003 audited 10-K statement; FY2004-FY2006 from the Q4 earnings releases, which match later 10-K MD&A totals). Original-basis FY2007-FY2008 OCF (PR4Q08): 2,203.7 and 2,238.3.",
+    "ic": "ic_org (derived here) = PP&E net + receivables net + inventories + other current assets - accounts payable - other accruals. Excludes cash, goodwill, other intangible assets, deferred tax assets, non-current other assets (investments, pension assets, derivatives; from 2011 also marketable securities, see eq_facts.investments), accrued income taxes, notes and loans payable, debt, deferred tax liabilities and other liabilities (mainly pension and retiree obligations). Other current assets include small marketable securities (17.3 FY2004, 10.3 FY2005, 11.5 FY2006) and derivative assets; other accruals include accrued interest, derivatives and restructuring accruals (detail in balance_sheet_supplemental). FY2003-FY2007 other liabilities also hold minority interest (amount not reachable).",
+    "history": "Ten fiscal years FY2003-FY2012, all with income statement totals, capex, D&A, OCF and a year-end balance sheet. Sources by year: FY2010-FY2012 10K12 R pages; FY2008-FY2009 10K10 R pages; FY2007 10K09 R pages (recast); FY2005-FY2006 earnings releases PR4Q05/PR4Q06 (statements) with 10K06/10K05 MD&A totals agreeing; FY2004 10K04 income statement and PR4Q04 cash flow; FY2003 10K03 statements. Balance sheets: FY2011-12 10K12; FY2009-10 10K10; FY2008 10K09 (recast, NCI out of other liabilities); FY2007 Q108; FY2006 Q107; FY2005 Q106; FY2004 10K04 (to treasury stock) and Q105 (complete); FY2003 10K04/10K03.",
+    "organic_capital_history": "ic_org computable for all ten year-ends FY2003-FY2012 from face balance sheets (see balance_sheet_USD_million).",
+    "cyclical": "Not judged here. Facts: net sales FY2009 15,327 vs FY2008 15,330; organic sales growth FY2009 +6.5% (10K10 MD&A). Net sales rose in every other year FY2004-FY2012.",
+    "nci": "Noncontrolling interests 201 at 31 Dec 2012 (10K12 R4); NCI share of net income 159 (FY2012). Colgate-Palmolive (India) Limited is marked in Exhibit 21 as not wholly owned; see listed_subsidiaries.",
+    "segments": "Two product segments: Oral, Personal and Home Care (four geographic reporting segments: North America, Latin America, Europe/South Pacific, Greater Asia/Africa) and Pet Nutrition (Hill's). Regions realigned in 2006 (old Europe and Asia/Africa to Europe/South Pacific and Greater Asia/Africa). Corporate carries restructuring, gains, Venezuela items and unallocated overhead.",
+    "treasury": "At 31 Dec 2012: cash 884; notes and loans payable 54 + current portion of long-term debt 250 + long-term debt 4,926 = total debt 5,230; net debt 4,346 (derived). Purchases of marketable securities and investments 545 in 2012 (356 in 2011, 308 in 2010; proceeds 147/423/167) per 10K12 R7; these sit in other assets/other current assets.",
+    "venezuela": "Venezuela hyperinflationary from 1 Jan 2010; 2010 transition charge 271 in other expense (10K10). 10K12 (published before as-of) discloses a February 2013 devaluation from 4.30 to 6.30 bolivars per dollar, with a one-time aftertax loss of approximately $120 expected in Q1 2013. The FY2009 10-K had expected about 275 of the transition effect to go through other comprehensive income; the FY2010 10-K recorded 271 in the income statement.",
+    "price": "Price block left null: close for 2013-02-27 to be supplied by Mike.",
+    "ratios": "op_margin, gross_margin, eff_tax and ocf_to_ni computed here from the rows (ocf_to_ni on net income including NCI for FY2007-FY2012, reported net income FY2003-FY2006).",
+    "derived": "sga and interest_expense_net for FY2003-FY2008 are derived from the statement lines here (gross profit - other expense - operating profit; operating profit - pretax) and foot; FY2009-FY2012 are as reported. EPS is recorded only where read (FY2010-FY2012)."
+  },
+  "annual_USD_million": {
+    "FY2003": {
+      "period_end": "2003-12-31",
+      "revenue": 9903.4,
+      "op_profit": 2166.0,
+      "op_profit_before_minority": 2211.2,
+      "pretax": 2041.9,
+      "tax": 620.6,
+      "ni": 1421.3,
+      "nci_ni": 45.2,
+      "da": 315.5,
+      "capex": 302.1,
+      "ocf": 1767.7,
+      "gross_profit": 5447.3,
+      "sga": 3296.3,
+      "other_income_expense": -15.0,
+      "interest_expense_net": 124.1,
+      "w_basic_m": 537.2,
+      "w_diluted_m": 578.8,
+      "basis": "original: minority interest (45.2) inside other (income) expense",
+      "src": "10K04 and 10K03 income statement; 10K03 cash flow statement; shares PR4Q04/PR4Q03",
+      "op_margin": 0.2187,
+      "gross_margin": 0.55,
+      "eff_tax": 0.3039,
+      "ocf_to_ni": 1.24,
+      "invested_capital_organic": 2929.8
+    },
+    "FY2004": {
+      "period_end": "2004-12-31",
+      "revenue": 10584.2,
+      "op_profit": 2122.1,
+      "op_profit_before_minority": 2170.0,
+      "pretax": 2002.4,
+      "tax": 675.3,
+      "ni": 1327.1,
+      "nci_ni": 47.9,
+      "da": 327.8,
+      "capex": 348.1,
+      "ocf": 1754.3,
+      "gross_profit": 5837.0,
+      "sga": 3624.6,
+      "other_income_expense": 90.3,
+      "interest_expense_net": 119.7,
+      "w_basic_m": 530.9,
+      "w_diluted_m": 569.3,
+      "basis": "original: minority interest (47.9) inside other (income) expense",
+      "src": "10K04 income statement; PR4Q04 condensed cash flow (10-K cash flow statement past the reader limit)",
+      "op_margin": 0.2005,
+      "gross_margin": 0.5515,
+      "eff_tax": 0.3372,
+      "ocf_to_ni": 1.32,
+      "invested_capital_organic": 3076.0
+    },
+    "FY2005": {
+      "period_end": "2005-12-31",
+      "revenue": 11396.9,
+      "op_profit": 2215.0,
+      "op_profit_before_minority": 2270.3,
+      "pretax": 2079.0,
+      "tax": 727.6,
+      "ni": 1351.4,
+      "nci_ni": 55.3,
+      "da": 329.3,
+      "capex": 389.2,
+      "ocf": 1784.4,
+      "gross_profit": 6205.0,
+      "sga": 3920.8,
+      "other_income_expense": 69.2,
+      "interest_expense_net": 136.0,
+      "w_basic_m": 520.5,
+      "w_diluted_m": 556.5,
+      "basis": "original: minority interest (55.3) inside other (income) expense",
+      "src": "PR4Q05 and PR4Q06 income statement and condensed cash flow (unaudited); 10K05/10K06 MD&A totals (sales, operating profit, net income, EPS) agree",
+      "op_margin": 0.1944,
+      "gross_margin": 0.5444,
+      "eff_tax": 0.35,
+      "ocf_to_ni": 1.32,
+      "invested_capital_organic": 2961.2
+    },
+    "FY2006": {
+      "period_end": "2006-12-31",
+      "revenue": 12237.7,
+      "op_profit": 2160.5,
+      "op_profit_before_minority": 2218.0,
+      "pretax": 2001.8,
+      "tax": 648.4,
+      "ni": 1353.4,
+      "nci_ni": 57.5,
+      "da": 328.7,
+      "capex": 476.4,
+      "ocf": 1821.5,
+      "gross_profit": 6701.6,
+      "sga": 4355.2,
+      "other_income_expense": 185.9,
+      "interest_expense_net": 158.7,
+      "w_basic_m": 515.2,
+      "w_diluted_m": 550.5,
+      "basis": "original: minority interest (57.5) inside other (income) expense",
+      "src": "PR4Q06 income statement and condensed cash flow (unaudited); 10K06/10K07 MD&A totals agree",
+      "op_margin": 0.1765,
+      "gross_margin": 0.5476,
+      "eff_tax": 0.3239,
+      "ocf_to_ni": 1.35,
+      "invested_capital_organic": 3150.8
+    },
+    "FY2007": {
+      "period_end": "2007-12-31",
+      "revenue": 13790,
+      "op_profit": 2720,
+      "pretax": 2563,
+      "tax": 759,
+      "ni_incl_nci": 1804,
+      "nci_ni": 67,
+      "ni": 1737,
+      "da": 334,
+      "capex": 583,
+      "ocf": 2252,
+      "gross_profit": 7747,
+      "sga": 4973,
+      "other_income_expense": 54,
+      "interest_expense_net": 157,
+      "w_basic_m": 510.8,
+      "w_diluted_m": 543.7,
+      "basis": "recast (10K09): NCI below pretax",
+      "original_presentation": {
+        "op_profit": 2653.1,
+        "pretax": 2496.5,
+        "other_income_expense": 121.3,
+        "ocf": 2203.7,
+        "src": "PR4Q07, PR4Q08"
+      },
+      "src": "10K09 R1 (income), R5 (cash flow)",
+      "op_margin": 0.1972,
+      "gross_margin": 0.5618,
+      "eff_tax": 0.2961,
+      "ocf_to_ni": 1.25,
+      "invested_capital_organic": 3599.0
+    },
+    "FY2008": {
+      "period_end": "2008-12-31",
+      "revenue": 15330,
+      "op_profit": 3101,
+      "pretax": 3005,
+      "tax": 968,
+      "ni_incl_nci": 2037,
+      "nci_ni": 80,
+      "ni": 1957,
+      "da": 348,
+      "capex": 684,
+      "ocf": 2302,
+      "gross_profit": 8626,
+      "sga": 5422,
+      "other_income_expense": 103,
+      "interest_expense_net": 96,
+      "w_basic_m": 506.3,
+      "w_diluted_m": 535.0,
+      "basis": "recast (10K09/10K10): NCI below pretax",
+      "original_presentation": {
+        "op_profit": 3020.7,
+        "other_income_expense": 183.4,
+        "ocf": 2238.3,
+        "src": "PR4Q08"
+      },
+      "src": "10K10 R2 (income), R5 (cash flow); 10K09 R1, R5 agree",
+      "op_margin": 0.2023,
+      "gross_margin": 0.5627,
+      "eff_tax": 0.3221,
+      "ocf_to_ni": 1.13,
+      "invested_capital_organic": 3792
+    },
+    "FY2009": {
+      "period_end": "2009-12-31",
+      "revenue": 15327,
+      "op_profit": 3615,
+      "pretax": 3538,
+      "tax": 1141,
+      "ni_incl_nci": 2397,
+      "nci_ni": 106,
+      "ni": 2291,
+      "da": 351,
+      "capex": 575,
+      "ocf": 3277,
+      "gross_profit": 9008,
+      "sga": 5282,
+      "other_income_expense": 111,
+      "interest_expense_net": 77,
+      "w_basic_m": 499.5,
+      "w_diluted_m": 524.6,
+      "src": "10K10 R2, R5; 10K09 R1, R5 agree",
+      "op_margin": 0.2359,
+      "gross_margin": 0.5877,
+      "eff_tax": 0.3225,
+      "ocf_to_ni": 1.37,
+      "invested_capital_organic": 3875
+    },
+    "FY2010": {
+      "period_end": "2010-12-31",
+      "revenue": 15564,
+      "op_profit": 3489,
+      "pretax": 3430,
+      "tax": 1117,
+      "ni_incl_nci": 2313,
+      "nci_ni": 110,
+      "ni": 2203,
+      "da": 376,
+      "capex": 550,
+      "ocf": 3211,
+      "gross_profit": 9204,
+      "sga": 5414,
+      "other_income_expense": 301,
+      "interest_expense_net": 59,
+      "eps_basic": 4.45,
+      "eps_diluted": 4.31,
+      "w_basic_m": 487.8,
+      "w_diluted_m": 510.9,
+      "src": "10K12 R2, R7, R67; 10K10 R2, R5 agree",
+      "op_margin": 0.2242,
+      "gross_margin": 0.5914,
+      "eff_tax": 0.3257,
+      "ocf_to_ni": 1.39,
+      "invested_capital_organic": 4086
+    },
+    "FY2011": {
+      "period_end": "2011-12-31",
+      "revenue": 16734,
+      "op_profit": 3841,
+      "pretax": 3789,
+      "tax": 1235,
+      "ni_incl_nci": 2554,
+      "nci_ni": 123,
+      "ni": 2431,
+      "da": 421,
+      "capex": 537,
+      "ocf": 2896,
+      "gross_profit": 9590,
+      "sga": 5758,
+      "other_income_expense": -9,
+      "interest_expense_net": 52,
+      "eps_basic": 4.98,
+      "eps_diluted": 4.94,
+      "w_basic_m": 488.3,
+      "w_diluted_m": 492.0,
+      "src": "10K12 R2, R7, R67",
+      "op_margin": 0.2295,
+      "gross_margin": 0.5731,
+      "eff_tax": 0.3259,
+      "ocf_to_ni": 1.13,
+      "invested_capital_organic": 4248
+    },
+    "FY2012": {
+      "period_end": "2012-12-31",
+      "revenue": 17085,
+      "op_profit": 3889,
+      "pretax": 3874,
+      "tax": 1243,
+      "ni_incl_nci": 2631,
+      "nci_ni": 159,
+      "ni": 2472,
+      "da": 425,
+      "capex": 565,
+      "ocf": 3196,
+      "gross_profit": 9932,
+      "sga": 5930,
+      "other_income_expense": 113,
+      "interest_expense_net": 15,
+      "eps_basic": 5.19,
+      "eps_diluted": 5.15,
+      "w_basic_m": 476.1,
+      "w_diluted_m": 480.1,
+      "src": "10K12 R2, R7, R67",
+      "op_margin": 0.2276,
+      "gross_margin": 0.5813,
+      "eff_tax": 0.3209,
+      "ocf_to_ni": 1.21,
+      "invested_capital_organic": 4336
+    }
+  },
+  "balance_sheet_USD_million": {
+    "FY2003": {
+      "cash": 265.3,
+      "ar": 1222.4,
+      "inv": 718.3,
+      "oca": 290.5,
+      "ppe": 2542.2,
+      "goodwill": 1299.4,
+      "intangibles": 597.6,
+      "other_assets": 543.1,
+      "total_assets": 7478.8,
+      "stb": 103.6,
+      "cltd": 314.4,
+      "ap": 753.6,
+      "accrued_income_taxes": 183.8,
+      "other_accruals": 1090.0,
+      "ltd": 2684.9,
+      "deferred_tax_liab": 456.0,
+      "other_liab": 1005.4,
+      "preference_stock": 292.9,
+      "eq": 887.1,
+      "nci": null,
+      "src": "10K04 and 10K03 balance sheets (identical)",
+      "note": "eq = total shareholders' equity incl. Series B preference stock 292.9; minority interest not shown separately (inside other liabilities, amount not reachable)",
+      "op_liab": 1843.6,
+      "ic_org": 2929.8,
+      "total_debt": 3102.9,
+      "net_debt": 2837.6,
+      "ap_to_inventory": 1.049
+    },
+    "FY2004": {
+      "cash": 319.6,
+      "ar": 1319.9,
+      "inv": 845.5,
+      "oca": 254.9,
+      "ppe": 2647.7,
+      "goodwill": 1891.7,
+      "intangibles": 832.4,
+      "other_assets": 561.2,
+      "total_assets": 8672.9,
+      "stb": 134.3,
+      "cltd": 451.3,
+      "ap": 864.4,
+      "accrued_income_taxes": 153.1,
+      "other_accruals": 1127.6,
+      "ltd": 3089.5,
+      "deferred_tax_liab": 509.6,
+      "other_liab": 1097.7,
+      "preference_stock": 274.0,
+      "eq": 1245.4,
+      "nci": null,
+      "src": "10K04 balance sheet (read to treasury stock); Q105 Dec 2004 column complete and identical",
+      "note": "eq incl. preference stock; minority interest inside other liabilities (not reachable)",
+      "op_liab": 1992.0,
+      "ic_org": 3076.0,
+      "total_debt": 3675.1,
+      "net_debt": 3355.5,
+      "ap_to_inventory": 1.022
+    },
+    "FY2005": {
+      "cash": 340.7,
+      "ar": 1309.4,
+      "inv": 855.8,
+      "oca": 251.2,
+      "ppe": 2544.1,
+      "goodwill": 1845.7,
+      "intangibles": 783.2,
+      "other_assets": 577.0,
+      "total_assets": 8507.1,
+      "stb": 171.5,
+      "cltd": 356.7,
+      "ap": 876.1,
+      "accrued_income_taxes": 215.5,
+      "other_accruals": 1123.2,
+      "ltd": 2918.0,
+      "deferred_tax_liab": 554.7,
+      "other_liab": 941.3,
+      "preference_stock": 253.7,
+      "eq": 1350.1,
+      "nci": null,
+      "src": "Q106 (31 Dec 2005 column)",
+      "note": "eq incl. preference stock; minority interest inside other liabilities (not reachable)",
+      "op_liab": 1999.3,
+      "ic_org": 2961.2,
+      "total_debt": 3446.2,
+      "net_debt": 3105.5,
+      "ap_to_inventory": 1.024
+    },
+    "FY2006": {
+      "cash": 489.5,
+      "ar": 1523.2,
+      "inv": 1008.4,
+      "oca": 279.9,
+      "ppe": 2696.1,
+      "goodwill": 2081.8,
+      "intangibles": 831.1,
+      "other_assets": 228.0,
+      "total_assets": 9138.0,
+      "stb": 174.1,
+      "cltd": 776.7,
+      "ap": 1039.7,
+      "accrued_income_taxes": 161.5,
+      "other_accruals": 1317.1,
+      "ltd": 2720.4,
+      "deferred_tax_liab": 309.9,
+      "other_liab": 1227.7,
+      "preference_stock": 222.7,
+      "eq": 1410.9,
+      "nci": null,
+      "src": "Q107 (31 Dec 2006 column); total assets and equity agree with PR4Q06",
+      "note": "minority interest inside other liabilities (amount not reachable)",
+      "op_liab": 2356.8,
+      "ic_org": 3150.8,
+      "total_debt": 3671.2,
+      "net_debt": 3181.7,
+      "ap_to_inventory": 1.031
+    },
+    "FY2007": {
+      "cash": 428.7,
+      "ar": 1680.7,
+      "inv": 1171.0,
+      "oca": 338.1,
+      "ppe": 3015.2,
+      "goodwill": 2272.0,
+      "intangibles": 844.8,
+      "other_assets": 361.5,
+      "total_assets": 10112.0,
+      "stb": 155.9,
+      "cltd": 138.1,
+      "ap": 1066.8,
+      "accrued_income_taxes": 262.7,
+      "other_accruals": 1539.2,
+      "ltd": 3221.9,
+      "deferred_tax_liab": 264.1,
+      "other_liab": 1177.1,
+      "preference_stock": 197.5,
+      "eq": 2286.2,
+      "nci": null,
+      "src": "Q108 (31 Dec 2007 column, original presentation)",
+      "note": "minority interest inside other liabilities (amount not reachable)",
+      "op_liab": 2606.0,
+      "ic_org": 3599.0,
+      "total_debt": 3515.9,
+      "net_debt": 3087.2,
+      "ap_to_inventory": 0.911
+    },
+    "FY2008": {
+      "cash": 555,
+      "ar": 1592,
+      "inv": 1197,
+      "oca": 366,
+      "ppe": 3119,
+      "goodwill": 2152,
+      "intangibles": 834,
+      "other_assets": 164,
+      "total_assets": 9979,
+      "stb": 107,
+      "cltd": 91,
+      "ap": 1061,
+      "accrued_income_taxes": 272,
+      "other_accruals": 1421,
+      "ltd": 3585,
+      "deferred_tax_liab": 82,
+      "other_liab": 1316,
+      "preference_stock": 181,
+      "eq": 1923,
+      "nci": 121,
+      "src": "10K09 R pages (recast for SFAS 160: NCI 121 moved out of other liabilities)",
+      "op_liab": 2482,
+      "ic_org": 3792,
+      "total_debt": 3783,
+      "net_debt": 3228,
+      "ap_to_inventory": 0.886
+    },
+    "FY2009": {
+      "cash": 600,
+      "ar": 1626,
+      "inv": 1209,
+      "oca": 375,
+      "ppe": 3516,
+      "goodwill": 2302,
+      "intangibles": 821,
+      "other_assets": 685,
+      "total_assets": 11134,
+      "stb": 35,
+      "cltd": 326,
+      "ap": 1172,
+      "accrued_income_taxes": 387,
+      "other_accruals": 1679,
+      "ltd": 2821,
+      "deferred_tax_liab": 82,
+      "other_liab": 1375,
+      "preference_stock": 169,
+      "eq": 3116,
+      "nci": 141,
+      "src": "10K10 R3",
+      "op_liab": 2851,
+      "ic_org": 3875,
+      "total_debt": 3182,
+      "net_debt": 2582,
+      "ap_to_inventory": 0.969
+    },
+    "FY2010": {
+      "cash": 490,
+      "ar": 1610,
+      "inv": 1222,
+      "oca": 408,
+      "ppe": 3693,
+      "goodwill": 2362,
+      "intangibles": 831,
+      "other_assets": 556,
+      "total_assets": 11172,
+      "stb": 48,
+      "cltd": 561,
+      "ap": 1165,
+      "accrued_income_taxes": 272,
+      "other_accruals": 1682,
+      "ltd": 2815,
+      "deferred_tax_liab": 108,
+      "other_liab": 1704,
+      "preference_stock": 0,
+      "eq": 2675,
+      "nci": 142,
+      "src": "10K10 R3",
+      "note": "Series B preference stock redeemed and converted into 19,241,536 common shares in 2010",
+      "op_liab": 2847,
+      "ic_org": 4086,
+      "total_debt": 3424,
+      "net_debt": 2934,
+      "ap_to_inventory": 0.953
+    },
+    "FY2011": {
+      "cash": 878,
+      "ar": 1675,
+      "inv": 1327,
+      "oca": 522,
+      "ppe": 3668,
+      "goodwill": 2494,
+      "intangibles": 1504,
+      "deferred_tax_assets": 115,
+      "other_assets": 541,
+      "total_assets": 12724,
+      "stb": 34,
+      "cltd": 346,
+      "ap": 1244,
+      "accrued_income_taxes": 392,
+      "other_accruals": 1700,
+      "ltd": 4430,
+      "deferred_tax_liab": 252,
+      "other_liab": 1785,
+      "preference_stock": 0,
+      "eq": 2375,
+      "nci": 166,
+      "ar_allowance": 49,
+      "src": "10K12 R4, R5",
+      "op_liab": 2944,
+      "ic_org": 4248,
+      "total_debt": 4810,
+      "net_debt": 3932,
+      "ap_to_inventory": 0.937
+    },
+    "FY2012": {
+      "cash": 884,
+      "ar": 1668,
+      "inv": 1365,
+      "oca": 639,
+      "ppe": 3842,
+      "goodwill": 2500,
+      "intangibles": 1499,
+      "deferred_tax_assets": 92,
+      "other_assets": 905,
+      "total_assets": 13394,
+      "stb": 54,
+      "cltd": 250,
+      "ap": 1290,
+      "accrued_income_taxes": 254,
+      "other_accruals": 1888,
+      "ltd": 4926,
+      "deferred_tax_liab": 293,
+      "other_liab": 2049,
+      "preference_stock": 0,
+      "eq": 2189,
+      "nci": 201,
+      "ar_allowance": 61,
+      "src": "10K12 R4, R5",
+      "op_liab": 3178,
+      "ic_org": 4336,
+      "total_debt": 5230,
+      "net_debt": 4346,
+      "ap_to_inventory": 0.945
+    }
+  },
+  "balance_sheet_supplemental": {
+    "inventories": {
+      "FY2012": {
+        "raw": 362,
+        "wip": 81,
+        "finished": 922,
+        "total": 1365
+      },
+      "FY2011": {
+        "raw": 319,
+        "wip": 54,
+        "finished": 954,
+        "total": 1327
+      },
+      "src": "10K12 R72",
+      "note": "breakdown for earlier years not retained"
+    },
+    "ppe": {
+      "FY2012": {
+        "gross": 7821,
+        "acc_dep": -3979,
+        "net": 3842
+      },
+      "FY2011": {
+        "gross": 7324,
+        "acc_dep": -3656,
+        "net": 3668
+      },
+      "FY2010": {
+        "gross": 7160,
+        "net": 3693
+      },
+      "FY2009": {
+        "gross": 6700,
+        "net": 3516
+      },
+      "FY2008": {
+        "gross": 5937,
+        "net": 3119
+      },
+      "src": "10K12 R72; 10K10 and 10K09 supplemental notes"
+    },
+    "other_accruals": {
+      "FY2012": {
+        "advertising_and_coupons": 646,
+        "payroll_and_benefits": 345,
+        "taxes_other_than_income": 48,
+        "pension_and_retiree": 86,
+        "interest": 26,
+        "derivatives": 10,
+        "other": 638,
+        "total": 1888,
+        "of_which_2012_restructuring_reserve": 89
+      },
+      "FY2011": {
+        "advertising_and_coupons": 555,
+        "payroll_and_benefits": 293,
+        "taxes_other_than_income": 35,
+        "pension_and_retiree": 84,
+        "interest": 22,
+        "derivatives": 6,
+        "other": 705,
+        "total": 1700
+      },
+      "FY2010_partial": {
+        "advertising_and_coupons": 551,
+        "payroll_and_benefits": 381,
+        "total": 1682
+      },
+      "src": "10K12 R73; 10K10 supplemental note",
+      "note": "FY2003-FY2009 detail not recorded"
+    },
+    "other_liabilities": {
+      "FY2012": {
+        "pension_and_retiree": 1786,
+        "other": 263,
+        "total": 2049
+      },
+      "FY2011": {
+        "pension_and_retiree": 1582,
+        "other": 203,
+        "total": 1785
+      },
+      "src": "10K12 R72"
+    },
+    "aoci": {
+      "FY2012": {
+        "unrecognized_pension_aftertax": 1053,
+        "translation": 1609
+      },
+      "FY2011": {
+        "unrecognized_pension_aftertax": 908,
+        "translation": 1589
+      },
+      "src": "10K12 R72 (amounts are losses)"
+    }
+  },
+  "non_operating_items_in_op_profit": {
+    "explanation": "Items inside 'Other (income) expense, net', which sits inside operating profit (sign: positive = expense, negative = income). Interest income is below operating profit (in interest expense, net).",
+    "by_year": {
+      "FY2003": {
+        "minority_interest": 45.2,
+        "amortization_of_intangibles": 12.3,
+        "equity_income": -0.3,
+        "gains_on_non_core_product_lines": -107.2,
+        "restructuring_2003": 59.3,
+        "investment_income": -39.6,
+        "other_net": 15.3,
+        "total": -15.0,
+        "src": "10K04/10K05 MD&A"
+      },
+      "FY2004": {
+        "minority_interest": 47.9,
+        "amortization_of_intangibles": 14.3,
+        "equity_income": -8.5,
+        "gains_on_non_core_product_lines": -26.7,
+        "restructuring_2004_program": 65.3,
+        "restructuring_2003": 2.8,
+        "investment_income": -8.7,
+        "other_net": 3.9,
+        "total": 90.3,
+        "src": "10K05 MD&A"
+      },
+      "FY2005": {
+        "minority_interest": 55.3,
+        "amortization_of_intangibles": 15.6,
+        "equity_income": -2.0,
+        "gains_on_non_core_product_lines": -147.9,
+        "restructuring_2004_program": 80.8,
+        "pension_and_retiree_charge": 34.0,
+        "investment_losses": 19.7,
+        "other_net": 13.7,
+        "total": 69.2,
+        "src": "10K05/10K06 MD&A"
+      },
+      "FY2006": {
+        "minority_interest": 57.5,
+        "amortization_of_intangibles": 16.3,
+        "equity_income": -3.4,
+        "gains_on_non_core_product_lines": -46.5,
+        "restructuring_2004_program": 153.1,
+        "investment_income": -5.7,
+        "legal_and_environmental": 5.8,
+        "other_net": 8.8,
+        "total": 185.9,
+        "src": "10K07/10K08 MD&A"
+      },
+      "FY2007": {
+        "minority_interest_original_basis": 67.1,
+        "amortization_of_intangibles": 18.2,
+        "equity_income": -3.7,
+        "gains_on_non_core_product_lines": -48.6,
+        "restructuring_2004_program": 55.6,
+        "pension_settlement_SFAS88": 15.4,
+        "hills_voluntary_recall": 12.6,
+        "investment_income": -1.5,
+        "other_net": 6.2,
+        "total_original_basis": 121.3,
+        "total": 54,
+        "src": "10K08 MD&A (original basis, incl. minority interest); recast total 54 in 10K09"
+      },
+      "FY2008": {
+        "minority_interest_original_basis": 80.3,
+        "amortization_of_intangibles": 18.8,
+        "equity_income": -3.8,
+        "restructuring_2004_program": 24.0,
+        "legal_and_environmental": 23.0,
+        "investment_losses": 25.1,
+        "other_net": 16.0,
+        "total_original_basis": 183.4,
+        "total": 103,
+        "src": "PR4Q08 / 10K08 MD&A (original basis); recast total 103 in 10K09/10K10"
+      },
+      "FY2009": {
+        "amortization_of_intangibles": 22,
+        "venezuela_remeasurement_of_liabilities": 27,
+        "gains_on_non_core_product_lines": -5,
+        "legal_and_environmental": 27,
+        "asset_impairments": 16,
+        "equity_income": -5,
+        "other_net": 29,
+        "total": 111,
+        "src": "10K10"
+      },
+      "FY2010": {
+        "amortization_of_intangibles": 22,
+        "venezuela_hyperinflationary_transition_charge": 271,
+        "venezuela_remeasurement_gain": -10,
+        "termination_benefits": 86,
+        "gains_on_non_core_product_lines": -50,
+        "legal_and_environmental": -3,
+        "asset_impairments": 5,
+        "equity_income": -5,
+        "other_net": -15,
+        "total": 301,
+        "src": "10K12 R71; 10K10 R23"
+      },
+      "FY2011": {
+        "amortization_of_intangibles": 28,
+        "costs_related_to_sale_of_land": 13,
+        "business_realignment_and_cost_saving": 136,
+        "gains_on_non_core_product_lines": -207,
+        "french_competition_law_charge": 21,
+        "transaction_costs_sanex": 12,
+        "legal_and_environmental": 11,
+        "equity_income": -6,
+        "other_net": -17,
+        "total": -9,
+        "src": "10K12 R71 (gain row placement checked against R7 cash flow and the column total)"
+      },
+      "FY2012": {
+        "amortization_of_intangibles": 31,
+        "restructuring_2012_program": 81,
+        "business_realignment_and_cost_saving": 2,
+        "legal_and_environmental": 7,
+        "equity_income": -7,
+        "other_net": -1,
+        "total": 113,
+        "src": "10K12 R71"
+      }
+    },
+    "interest_components": {
+      "FY2012": {
+        "incurred": 81,
+        "capitalized": -1,
+        "interest_income": -65,
+        "net": 15
+      },
+      "FY2011": {
+        "incurred": 59,
+        "capitalized": -1,
+        "interest_income": -6,
+        "net": 52
+      },
+      "FY2010": {
+        "incurred": 69,
+        "capitalized": -4,
+        "interest_income": -6,
+        "net": 59
+      },
+      "interest_income_earlier": {
+        "FY2007": 10,
+        "FY2008": 10,
+        "FY2009": 11
+      },
+      "src": "10K12 R71; 10K10/10K09 notes"
+    },
+    "non_recurring_in_cogs_and_sga": "Restructuring charges under the 2004 Program also sit in cost of sales and SG&A (amounts by line not recorded); the program totals by year are in eq_facts.restructuring_programs. 2012 Program: 89 pretax in 2012, 81 of it in other expense (10K12 R71, MD&A)."
+  },
+  "stock_option_cost": {
+    "rule": "Brief step 6: fiscal years beginning before 15 Jun 2005 need SFAS 123/148 lines (here FY2003, FY2004, FY2005); later years the SBC expense line.",
+    "accounting": "Through 2005 options were accounted for under APB 25 (intrinsic value method; no compensation expense recognized for options, 10K03). SFAS 123R adopted 1 Jan 2006, modified prospective method, Black-Scholes-Merton (Q106; 10K06). Colgate's pro forma table has no add-back line, only 'deduct: pro forma stock option compensation expense, net of tax' (Q305; 10K02 Note 2). Restricted stock was expensed before 2006 (SBC 41.1 pretax in 2005).",
+    "by_year": {
+      "FY2003": {
+        "reported_ni": 1421.3,
+        "pro_forma_ni": null,
+        "fair_value_expense_net_of_tax": null,
+        "interim_9M": {
+          "reported_ni": 1049.2,
+          "deduct_net_of_tax": 32.0,
+          "pro_forma_ni": 1017.2,
+          "src": "Q303 / Q304 Note 6"
+        },
+        "statement": "If the fair value method were used, diluted EPS for 2003 would decrease approximately 3% (10K03 MD&A, critical accounting policies)",
+        "note": "full-year SFAS 123 table is in the 10-K notes, past the reader limit"
+      },
+      "FY2004": {
+        "reported_ni": 1327.1,
+        "pro_forma_ni": null,
+        "fair_value_expense_net_of_tax": null,
+        "interim_9M": {
+          "reported_ni": 1041.4,
+          "deduct_net_of_tax": 32.3,
+          "pro_forma_ni": 1009.1,
+          "src": "Q304 Note 6; Q305"
+        },
+        "statement": "2004 annual report states the same approximate 3% diluted EPS reduction for 2004, 2003 and 2002 (document link not retained)",
+        "note": "full-year table not reachable"
+      },
+      "FY2005": {
+        "reported_ni": 1351.4,
+        "pro_forma_ni": null,
+        "fair_value_expense_net_of_tax": null,
+        "interim_9M": {
+          "reported_ni": 990.2,
+          "deduct_net_of_tax": 32.0,
+          "pro_forma_ni": 958.2,
+          "src": "Q305 Note 6"
+        },
+        "note": "full-year table (10K05 Note 8) not reachable",
+        "sbc_expense_recognized_pretax": 41.1
+      },
+      "pre_window_reference": {
+        "FY2002": {
+          "reported_ni": 1288.3,
+          "deduct_net_of_tax": 39.5,
+          "pro_forma_ni": 1248.8
+        },
+        "FY2001": {
+          "reported_ni": 1146.6,
+          "deduct_net_of_tax": 44.9
+        },
+        "FY2000": {
+          "reported_ni": 1063.8,
+          "deduct_net_of_tax": 57.7
+        },
+        "src": "10K02 Note 2"
+      }
+    },
+    "sbc_expense_after_adoption": {
+      "FY2006": {
+        "pretax": 116.9,
+        "of_which_123R_incremental_pretax": 69.8,
+        "incremental_aftertax": 48.1,
+        "incremental_eps": 0.09,
+        "src": "PR4Q06; 10K06 MD&A"
+      },
+      "FY2007": {
+        "pretax": 110.3,
+        "tax_benefit": 37,
+        "src": "PR4Q07; 10K09 R13"
+      },
+      "FY2008": {
+        "pretax": 100.3,
+        "tax_benefit": 32,
+        "src": "PR4Q08; 10K09 R13"
+      },
+      "FY2009": {
+        "pretax": 117,
+        "tax_benefit": 40,
+        "src": "10K10 R15"
+      },
+      "FY2010": {
+        "pretax": 121,
+        "tax_benefit": 40,
+        "src": "10K12 R62"
+      },
+      "FY2011": {
+        "pretax": 122,
+        "tax_benefit": 40,
+        "src": "10K12 R62"
+      },
+      "FY2012": {
+        "pretax": 120,
+        "tax_benefit": 37,
+        "src": "10K12 R62"
+      },
+      "presentation": "expensed in SG&A; Colgate's non-GAAP 'excluding items' measures do not exclude it (FY2006 excluded only the 123R adoption impact 69.8, PR4Q06)"
+    },
+    "proxy_for_missing_years": "Not computed here. Readable 9M deductions (32.0 FY2003, 32.3 FY2004, 32.0 FY2005) and annual deductions 39.5 (FY2002) and 44.9 (FY2001) bound the size; the valuing agent applies OC rules."
+  },
+  "listed_subsidiaries": {
+    "finding": "Colgate-Palmolive (India) Limited (listed on BSE and NSE) is marked in 10K12 Exhibit 21 as not wholly owned.",
+    "Colgate-Palmolive (India) Limited": {
+      "parent_holding_pct": 51.0,
+      "parent_holding_shares": 69356336,
+      "shares_outstanding": 135992817,
+      "holding_as_of": "2012-03-31",
+      "src": "CPI12 shareholding pattern",
+      "price_on_as_of": {
+        "date": "2013-02-27",
+        "close": null,
+        "currency": "INR",
+        "source": "not obtained (no dated source read); awaiting Mike if needed"
+      }
+    },
+    "other": "Group NCI on the balance sheet 201 (FY2012); NCI share of net income 159."
+  },
+  "segments_by_year": {
+    "source": "10K12 R70 (FY2010-FY2012 incl. capex, D&A, identifiable assets); 10K10 segment note (FY2009 sales and operating profit)",
+    "revenue": {
+      "North America": {
+        "FY2009": 2950,
+        "FY2010": 3005,
+        "FY2011": 2995,
+        "FY2012": 3096
+      },
+      "Latin America": {
+        "FY2009": 4319,
+        "FY2010": 4261,
+        "FY2011": 4778,
+        "FY2012": 4907
+      },
+      "Europe/South Pacific": {
+        "FY2009": 3271,
+        "FY2010": 3220,
+        "FY2011": 3508,
+        "FY2012": 3417
+      },
+      "Greater Asia/Africa": {
+        "FY2009": 2655,
+        "FY2010": 2998,
+        "FY2011": 3281,
+        "FY2012": 3505
+      },
+      "Hill's Pet Nutrition": {
+        "FY2009": 2132,
+        "FY2010": 2080,
+        "FY2011": 2172,
+        "FY2012": 2160
+      }
+    },
+    "operating_profit": {
+      "North America": {
+        "FY2009": 843,
+        "FY2010": 884,
+        "FY2011": 791,
+        "FY2012": 834
+      },
+      "Latin America": {
+        "FY2009": 1360,
+        "FY2010": 1295,
+        "FY2011": 1414,
+        "FY2012": 1430
+      },
+      "Europe/South Pacific": {
+        "FY2009": 748,
+        "FY2010": 742,
+        "FY2011": 715,
+        "FY2012": 747
+      },
+      "Greater Asia/Africa": {
+        "FY2009": 631,
+        "FY2010": 767,
+        "FY2011": 807,
+        "FY2012": 886
+      },
+      "Hill's Pet Nutrition": {
+        "FY2009": 555,
+        "FY2010": 559,
+        "FY2011": 560,
+        "FY2012": 589
+      },
+      "Corporate": {
+        "FY2009": -522,
+        "FY2010": -758,
+        "FY2011": -446,
+        "FY2012": -597
+      }
+    },
+    "capex": {
+      "North America": {
+        "FY2010": 57,
+        "FY2011": 54,
+        "FY2012": 43
+      },
+      "Latin America": {
+        "FY2010": 138,
+        "FY2011": 194,
+        "FY2012": 237
+      },
+      "Europe/South Pacific": {
+        "FY2010": 80,
+        "FY2011": 64,
+        "FY2012": 71
+      },
+      "Greater Asia/Africa": {
+        "FY2010": 111,
+        "FY2011": 119,
+        "FY2012": 104
+      },
+      "Hill's Pet Nutrition": {
+        "FY2010": 81,
+        "FY2011": 32,
+        "FY2012": 37
+      },
+      "Corporate": {
+        "FY2010": 83,
+        "FY2011": 74,
+        "FY2012": 73
+      }
+    },
+    "identifiable_assets": {
+      "North America": {
+        "FY2010": 2231,
+        "FY2011": 2288,
+        "FY2012": 2195
+      },
+      "Latin America": {
+        "FY2010": 3092,
+        "FY2011": 3636,
+        "FY2012": 4250
+      },
+      "Europe/South Pacific": {
+        "FY2010": 2775,
+        "FY2011": 3555,
+        "FY2012": 3649
+      },
+      "Greater Asia/Africa": {
+        "FY2010": 1943,
+        "FY2011": 2069,
+        "FY2012": 2169
+      },
+      "Hill's Pet Nutrition": {
+        "FY2010": 1081,
+        "FY2011": 1078,
+        "FY2012": 1045
+      },
+      "Corporate": {
+        "FY2010": 50,
+        "FY2011": 98,
+        "FY2012": 86
+      }
+    },
+    "us_net_sales": {
+      "OPHC": {
+        "FY2010": 2591,
+        "FY2011": 2567,
+        "FY2012": 2669
+      },
+      "Hill's": {
+        "FY2010": 1025,
+        "FY2011": 1032,
+        "FY2012": 1052
+      },
+      "src": "10K12 R70"
+    },
+    "note": "XBRL member for Greater Asia/Africa is labelled 'Asia Africa/Eurasia' in 10K12 R70. Segment data before FY2009 not recorded here.",
+    "dna": {
+      "North America": {
+        "FY2010": 57,
+        "FY2011": 57,
+        "FY2012": 51
+      },
+      "Latin America": {
+        "FY2010": 84,
+        "FY2011": 91,
+        "FY2012": 90
+      },
+      "Europe/South Pacific": {
+        "FY2010": 67,
+        "FY2011": 82,
+        "FY2012": 85
+      },
+      "Greater Asia/Africa": {
+        "FY2010": 69,
+        "FY2011": 79,
+        "FY2012": 81
+      },
+      "Hill's Pet Nutrition": {
+        "FY2010": 45,
+        "FY2011": 51,
+        "FY2012": 50
+      },
+      "Corporate": {
+        "FY2010": 54,
+        "FY2011": 61,
+        "FY2012": 68
+      }
+    }
+  },
+  "segments_R1": {
+    "window": "FY2009-FY2012 (3-year revenue CAGR)",
+    "source": "10K10 R22, 10K12 R70",
+    "segments": [
+      {
+        "name": "North America",
+        "revenue_start": 2950,
+        "revenue_latest": 3096,
+        "profit_latest": 834
+      },
+      {
+        "name": "Latin America",
+        "revenue_start": 4319,
+        "revenue_latest": 4907,
+        "profit_latest": 1430
+      },
+      {
+        "name": "Europe/South Pacific",
+        "revenue_start": 3271,
+        "revenue_latest": 3417,
+        "profit_latest": 747
+      },
+      {
+        "name": "Greater Asia/Africa",
+        "revenue_start": 2655,
+        "revenue_latest": 3505,
+        "profit_latest": 886
+      },
+      {
+        "name": "Hill's Pet Nutrition",
+        "revenue_start": 2132,
+        "revenue_latest": 2160,
+        "profit_latest": 589
+      }
+    ],
+    "basis": "profit_latest = FY2012 segment operating profit; sum of segments 4,486 before Corporate (-597); consolidated 3,889"
+  },
+  "moat_facts": {
+    "market_share_statements": {
+      "FY2012_10K_Item1": [
+        "Colgate is a global leader in Oral Care with the leading toothpaste and manual toothbrush brands throughout many parts of the world (quoted phrase: 'global leader in Oral Care with the leading toothpaste and manual toothbrush brands')",
+        "Global leadership in liquid hand soap (Personal Care)",
+        "Market leader in fabric conditioners",
+        "Hill's: world leader in specialty pet nutrition"
+      ],
+      "PR4Q12_2013-01-31": [
+        "global toothpaste share 44.6% year to date, +0.5 points",
+        "global manual toothbrush share 32.7% year to date, +0.8 points",
+        "U.S. toothpaste share 36.1% year to date, +1.0 point",
+        "U.S. manual toothbrush share 35.7% year to date, +2.1 points"
+      ],
+      "PR4Q06_2007-01-30": [
+        "U.S. toothpaste share 37.3% year to date",
+        "U.S. manual toothbrush share 23.8% year to date",
+        "Latin America toothpaste share 73.8% year to date"
+      ],
+      "PR4Q05_2006-01-25": [
+        "U.S. toothpaste share 35.3% year to date"
+      ],
+      "note": "figures as printed by the company (ACNielsen data); wording paraphrased except where quoted"
+    },
+    "gross_margin_reported": {
+      "FY2001": 0.534,
+      "FY2002": 0.546,
+      "FY2003": 0.55,
+      "FY2004": 0.551,
+      "FY2005": 0.544,
+      "FY2006": 0.548,
+      "FY2007": 0.562,
+      "FY2008": 0.563,
+      "FY2009": 0.588,
+      "FY2010": 0.591,
+      "FY2011": 0.573,
+      "FY2012": 0.581,
+      "src": "10-K MD&A and statements"
+    },
+    "advertising": {
+      "FY2003": 965.6,
+      "FY2004": 1063.0,
+      "FY2005": 1193.6,
+      "FY2006": 1320.3,
+      "FY2007": 1545.7,
+      "FY2008": 1649.5,
+      "FY2009": 1534,
+      "FY2010": 1656,
+      "FY2011": 1734,
+      "FY2012": 1792,
+      "pct_sales_FY2012": 0.105,
+      "src": "10K04-10K08 MD&A; 10K10 R23; 10K12 R71, MD&A"
+    },
+    "r_and_d": {
+      "FY2010": 256,
+      "FY2011": 262,
+      "FY2012": 259,
+      "src": "10K12 R71",
+      "conflicts": "earlier filings print differing figures: 2009/2008 as 256/240 in one filing and 269/253 in another; 2005/2004 as 246.3/229.2 vs 241.5 and 238.5 (definitions differ across filings)"
+    },
+    "category_mix_net_sales": {
+      "FY2012": "Oral 44%, Personal 22%, Home 21%, Pet 13%",
+      "src": "10K12 Item 1"
+    },
+    "international": "approximately 80% of net sales from outside the U.S. (10K12)",
+    "employees": {
+      "FY2012": 37700,
+      "src": "10K12 Item 1"
+    },
+    "organic_sales_growth": {
+      "FY2007": 0.08,
+      "FY2008": 0.095,
+      "FY2009": 0.065,
+      "FY2010": 0.03,
+      "FY2011": 0.04,
+      "FY2012": 0.06,
+      "src": "10K08, 10K10, 10K12 MD&A"
+    },
+    "risk_factors": "10K12 Item 1A has 14 risk-factor headings, incl. international operations and currency, competition, retailer dependence, new-product dependence, the 2012 Restructuring Program, material costs, legal/regulatory and FCPA (verbatim headings not retained)."
+  },
+  "eq_facts": {
+    "stock_based_compensation": "see stock_option_cost; FY2012 options outstanding 21.171m (weighted average exercise price $85); restricted stock awards outstanding 2.634m (10K12 R62)",
+    "share_count": {
+      "weighted_basic_m": {
+        "FY2003": 537.2,
+        "FY2004": 530.9,
+        "FY2005": 520.5,
+        "FY2006": 515.2,
+        "FY2007": 510.8,
+        "FY2008": 506.3,
+        "FY2009": 499.5,
+        "FY2010": 487.8,
+        "FY2011": 488.3,
+        "FY2012": 476.1
+      },
+      "weighted_diluted_m": {
+        "FY2003": 578.8,
+        "FY2004": 569.3,
+        "FY2005": 556.5,
+        "FY2006": 550.5,
+        "FY2007": 543.7,
+        "FY2008": 535.0,
+        "FY2009": 524.6,
+        "FY2010": 510.9,
+        "FY2011": 492.0,
+        "FY2012": 480.1
+      },
+      "period_end_common_outstanding": {
+        "FY2003": 533697177,
+        "FY2007": 509034801,
+        "FY2008": 501412580,
+        "FY2009": 494165017,
+        "FY2010": 494850467
+      },
+      "cover_shares": {
+        "2013-01-31": 467696711
+      },
+      "src": "10-K covers and capital accounts; 10K12 R67, R1",
+      "public_float_usd_bn": {
+        "2003-06-30": 30.9,
+        "2004-06-30": 30.7,
+        "2005-06-30": 25.6,
+        "2006-06-30": 30.5,
+        "2007-06-30": 32.6,
+        "2008-06-30": 34.4,
+        "2009-06-30": 35.2,
+        "2010-06-30": 38.1,
+        "2012-06-30": 49.2
+      }
+    },
+    "repurchases": {
+      "usd_m": {
+        "FY2003": 554.9,
+        "FY2004": 637.9,
+        "FY2005": 796.2,
+        "FY2006": 884.7,
+        "FY2007": 1269.4,
+        "FY2008": 1072.9,
+        "FY2009": 1063,
+        "FY2010": 2020,
+        "FY2011": 1806,
+        "FY2012": 1943
+      },
+      "shares_acquired": {
+        "FY2010": 25401785,
+        "FY2011": 21320936,
+        "FY2012": 19365301
+      },
+      "Q4_2012": "5,786,360 shares at average $105.90",
+      "authorization": "2011 Program up to 50 million shares; 25,246,987 remaining at 31 Dec 2012 (10K12 Item 5)",
+      "src": "MD&A, cash flow statements, 10K12 R6/R7, Item 5"
+    },
+    "dividends": {
+      "per_share_common": {
+        "FY2004": 0.96,
+        "FY2005": 1.11,
+        "FY2006": 1.25,
+        "FY2007": 1.4,
+        "FY2008": 1.56,
+        "FY2009": 1.72,
+        "FY2010": 2.03
+      },
+      "common_declared_FY2012": 1168,
+      "dividends_paid_cash_flow": {
+        "FY2010": 1142,
+        "FY2011": 1203,
+        "FY2012": 1277
+      },
+      "note": "cash dividends paid include distributions to noncontrolling interests",
+      "src": "10K05-10K10 MD&A; 10K12 R6, R7"
+    },
+    "esop_preference": "Series B convertible preference stock (ESOP) redeemed and converted into 19,241,536 common shares in 2010; unearned compensation -41 at FY2012.",
+    "non_recurring_items": {
+      "FY2003": "gain on sale of non-core brands 107.2 pretax; 2003 restructuring 59.3 pretax",
+      "FY2004": "2004 Restructuring Program 68.7 pretax; gain on divestitures 26.7 pretax; GABA acquired",
+      "FY2005": "2004 Program 182.8 pretax; divestiture gain 147.9 pretax; pension and retiree charge 34.0 pretax",
+      "FY2006": "2004 Program 395.4 pretax; divestiture gain 46.5 pretax; SFAS 123R adoption 69.8 pretax (48.1 aftertax); Tom's of Maine acquired",
+      "FY2007": "2004 Program 258.5 pretax; divestiture gain 48.6 pretax; SFAS 88 pension charge 15.4; Hill's voluntary recall 12.6",
+      "FY2008": "2004 Program 163.8 pretax; program completed, cumulative 1,069.2 pretax",
+      "FY2009": "Venezuela remeasurement 27 in other expense; gain 5; legal 27; impairments 16",
+      "FY2010": "Venezuela hyperinflationary transition charge 271; termination benefits 86; divestiture gain 50",
+      "FY2011": "gain on sale of non-core product lines 207 pretax; business realignment 136 in other expense; French competition law charge 21; Sanex transaction costs 12; land sale costs 13",
+      "FY2012": "2012 Restructuring Program 89 pretax (81 in other expense); business realignment 2 in other expense",
+      "non_gaap_excluding_items_FY2012": {
+        "op_profit": 4023,
+        "ni": 2574,
+        "diluted_eps": 5.36,
+        "src": "PR4Q12 / 10K12 MD&A"
+      }
+    },
+    "restructuring_programs": "2004 Restructuring Program pretax charges: 68.7 (2004), 182.8 (2005), 395.4 (2006), 258.5 (2007), 163.8 (2008); cumulative 1,069.2. 2012 Restructuring Program: 89 pretax in 2012; total expected 1,100-1,250 pretax through 2016 (10K12 MD&A). Restructuring or realignment charges appear in nine of the ten years FY2003-FY2012 (counting the 2010 termination benefits of 86; none in FY2009).",
+    "ocf_vs_ni": {
+      "FY2003": 1.24,
+      "FY2004": 1.32,
+      "FY2005": 1.32,
+      "FY2006": 1.35,
+      "FY2007": 1.25,
+      "FY2008": 1.13,
+      "FY2009": 1.37,
+      "FY2010": 1.39,
+      "FY2011": 1.13,
+      "FY2012": 1.21
+    },
+    "tax": {
+      "effective_rate_reported": {
+        "FY2003": 0.3039,
+        "FY2004": 0.3372,
+        "FY2005": 0.35,
+        "FY2006": 0.3239,
+        "FY2007": 0.2961,
+        "FY2008": 0.3221,
+        "FY2009": 0.3225,
+        "FY2010": 0.3257,
+        "FY2011": 0.3259,
+        "FY2012": 0.3209
+      },
+      "income_taxes_paid": {
+        "FY2010": 1123,
+        "FY2011": 1007,
+        "FY2012": 1280
+      },
+      "src": "rows here; 10K12 R7"
+    },
+    "pensions": {
+      "funded_status_FY2012": {
+        "us_pension": {
+          "pbo": 2227,
+          "assets": 1597,
+          "net": -630
+        },
+        "intl_pension": {
+          "pbo": 888,
+          "assets": 486,
+          "net": -402
+        },
+        "other_retiree": {
+          "apbo": 875,
+          "assets": 37,
+          "net": -838
+        },
+        "total_net": -1870
+      },
+      "funded_status_FY2011": {
+        "us_pension": {
+          "pbo": 2025,
+          "assets": 1426,
+          "net": -599
+        },
+        "intl_pension": {
+          "pbo": 760,
+          "assets": 437,
+          "net": -323
+        },
+        "other_retiree": {
+          "apbo": 776,
+          "assets": 32,
+          "net": -744
+        },
+        "total_net": -1666
+      },
+      "voluntary_contributions": {
+        "FY2010": 35,
+        "FY2011": 178,
+        "FY2012": 101,
+        "src": "10K12 R7"
+      },
+      "earlier_years": "funded status FY2003-FY2010 not reachable; noncurrent pension and retiree liabilities 1,582 (2011), 1,786 (2012)",
+      "src": "10K12 R64-R65, R72"
+    },
+    "investments": "Purchases of marketable securities and investments 545 (2012), 356 (2011), 308 (2010); proceeds 147/423/167 (10K12 R7). Other assets rose to 905 at FY2012 from 541. Interest income 65 in 2012 vs 6 in 2011 (10K12 R71).",
+    "acquisitions_goodwill": "GABA Holding AG acquired June 2004 for CHF 1,051m (US$844); goodwill 461.7 (Q204). Tom's of Maine: 84% acquired 2006 for about $100 (10K06). Sanex personal care business acquired June 2011 for $966: goodwill 411, intangibles 596 (10K12 R48). Acquisitions cash: 966 (2011), 29 (2012). Goodwill 1,299.4 (FY2003) to 2,500 (FY2012); other intangibles 597.6 to 1,499.",
+    "divestitures": {
+      "proceeds_and_pretax_gain": {
+        "FY2003": [
+          127.6,
+          107.2
+        ],
+        "FY2004": [
+          37.0,
+          26.7
+        ],
+        "FY2005": [
+          215.6,
+          147.9
+        ],
+        "FY2006": [
+          55.0,
+          46.5
+        ],
+        "FY2007": [
+          66.5,
+          48.6
+        ],
+        "FY2010": [
+          null,
+          50
+        ],
+        "FY2011": [
+          215,
+          207
+        ]
+      },
+      "src": "MD&A; 10K12 R48"
+    }
+  },
+  "share_data": {
+    "cover_shares_2013-01-31": 467696711,
+    "period_end_shares_2012-12-31": null,
+    "period_end_note": "not shown on the 10K12 balance sheet face or R5; cover count used",
+    "w_basic_m": 476.1,
+    "w_diluted_m": 480.1,
+    "eps_basic": 5.19,
+    "eps_diluted": 5.15,
+    "dps_declared_FY2012_total_m": 1168,
+    "non_affiliate_value_2012-06-30": 49200000000,
+    "src": "10K12 R1, R4, R6, R67",
+    "shares_issued": 732853180
+  },
+  "market_cap": {
+    "published": [
+      {
+        "date": "2012-06-30",
+        "usd_bn": 49.2,
+        "basis": "aggregate market value of non-affiliate common stock (10K12 cover)",
+        "source": "10K12",
+        "note": "pre as-of; price basis not stated"
+      }
+    ]
+  },
+  "yields": {
+    "us10y_2013-02-22": 0.0197,
+    "us10y_week_ending_2013-02-22_avg": 0.02,
+    "us10y_2013-02-19": 0.0203,
+    "us10y_2013-02-20": 0.0202,
+    "us10y_2013-02-21": 0.0199,
+    "local10y": "USD case: local = US",
+    "source": "H15 (weekly release 2013-02-25); the next weekly release (2013-03-04) is after as-of, so 25-27 Feb values are not used"
+  },
+  "price": {
+    "date": "2013-02-27",
+    "close": 114.46,
+    "currency": "USD",
+    "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+    "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
+  },
+  "gaps": [
+    {
+      "item": "Audited Item 8 statements and notes for FY2003-FY2008 10-Ks (incl. Historical Financial Summary)",
+      "where_looked": "SEC 10-K HTML, complete submission text, investor-site 10-K and annual-report copies (all cut at ~120,000 characters by the reader); shell blocked from sec.gov",
+      "effect": "FY2004 cash flow, FY2005-FY2006 statements from unaudited earnings releases; FY2004-FY2007 balance sheets from next-quarter 10-Q December columns; all foot and agree with MD&A totals"
+    },
+    {
+      "item": "Full-year SFAS 123/148 pro forma lines (reported NI, fair-value expense net of tax, pro forma NI) for FY2003, FY2004, FY2005",
+      "where_looked": "10K03/10K04/10K05 notes (past reader limit); 2004 annual report PDF (same limit)",
+      "effect": "only nine-month 10-Q deductions (32.0 / 32.3 / 32.0), Q1 figures, the ~3% diluted EPS statements and FY2000-FY2002 annual deductions recorded"
+    },
+    {
+      "item": "Pension and retiree funded status FY2003-FY2010",
+      "where_looked": "10-K notes (unreachable pre-2009); 10K10/10K09 R pages cut at the reader limit",
+      "effect": "funded status only for FY2011-FY2012; balance-sheet benefit liabilities FY2008-FY2012"
+    },
+    {
+      "item": "Minority interest balance FY2003-FY2007",
+      "where_looked": "inside other liabilities; supplemental note not reachable",
+      "effect": "nci null for those years; minority share of earnings recorded each year"
+    },
+    {
+      "item": "Interest expense components FY2003-FY2006; other accruals and other liabilities detail FY2003-FY2007",
+      "where_looked": "10-K notes",
+      "effect": "net interest only; ic_org uses face lines"
+    },
+    {
+      "item": "Colgate-Palmolive (India) market price on as-of",
+      "where_looked": "no dated source on or before as-of read",
+      "effect": "price null, awaiting Mike"
+    },
+    {
+      "item": "SEC XBRL company facts",
+      "where_looked": "data.sec.gov blocked from this session",
+      "effect": "no cross-check against tagged values beyond R pages"
+    },
+    {
+      "item": "Segment data before FY2009 (sales, operating profit, capex, assets)",
+      "where_looked": "earlier 10-K MD&A partly read; not carried into this file",
+      "effect": "segments_by_year covers FY2009-FY2012; R1 window FY2009-FY2012"
+    },
+    {
+      "item": "Supplemental balance-sheet detail before FY2011 (inventory breakdown, other accruals, other liabilities, AOCI) and EPS before FY2010",
+      "where_looked": "10K10/10K09 notes partly read; pre-2009 notes unreachable",
+      "effect": "face balance sheets complete for all ten years; detail only FY2011-FY2012"
+    },
+    {
+      "item": "Verbatim Item 1A risk-factor headings",
+      "where_looked": "10K12 main document",
+      "effect": "only count and topics recorded"
+    }
+  ]
+}

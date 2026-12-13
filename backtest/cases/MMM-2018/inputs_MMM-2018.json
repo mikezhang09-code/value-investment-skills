@@ -1,0 +1,740 @@
+{
+ "meta": {
+  "ticker": "MMM",
+  "listing": "NYSE",
+  "analysis_date": "2018-02-15",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "US GAAP",
+  "moat_evidence_cutoff": "2018-02-15",
+  "blind_scoring": true,
+  "moat_score": 21,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 30,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "3M Form 10-K FY2017 (year ended 31 Dec 2017), accession 0001558370-18-000535, accepted 2018-02-08 17:14:52. Main document (cover, Items 1-6, MD&A) and the filing's XBRL viewer pages: R1 cover, R2 income statement, R4 balance sheet, R6 equity, R9 cash flows, R11/R58 acquisitions, R59 divestitures, R66 supplemental balance sheet, R75/R78 income tax, R17 cash paid, R18 pretax by geography, R114 contingencies, R119 stock-based compensation, R124 segments; Exhibit 21 subsidiaries",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837018000535/mmm-20171231x10k.htm",
+   "period": "10K17",
+   "published": "2018-02-08",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "8K180125",
+   "tier": "filing",
+   "annual": false,
+   "doc": "3M Form 8-K, Exhibit 99.1 fourth-quarter and full-year 2017 results release, accession 0001104659-18-003876, accepted 2018-01-25 07:35:51",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465918003876/a18-3781_1ex99d1.htm",
+   "period": "8K180125",
+   "published": "2018-01-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K16",
+   "tier": "filing",
+   "annual": true,
+   "doc": "3M Form 10-K FY2016, accession 0001558370-17-000479, accepted 2017-02-09 16:56:52. XBRL R116 segments (2016-2014, 2016 basis); MD&A price and organic sales statements",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837017000479/mmm-20161231x10k.htm",
+   "period": "10K16",
+   "published": "2017-02-09",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "3M Form 10-K FY2015, accession 0001558370-16-003162, accepted 2016-02-11 17:16:40. XBRL R4 balance sheet (2015, 2014 recast); MD&A 2015 sales change and acquisitions",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837016003162/mmm-20151231x10k.htm",
+   "period": "10K15",
+   "published": "2016-02-11",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K14",
+   "tier": "filing",
+   "annual": true,
+   "doc": "3M Form 10-K FY2014, accession 0001104659-15-009560, accepted 2015-02-12 17:09:33. XBRL R2 income statement, R4 balance sheet, R9 cash flows, R99 segments (2014-2012, pre-2015 basis); MD&A",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915009560/a15-1770_110k.htm",
+   "period": "10K14",
+   "published": "2015-02-12",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "3M Form 10-K FY2013, accession 0001104659-14-009773, accepted 2014-02-13 16:16:20. XBRL R4 balance sheet (2013, 2012); MD&A 2013/2012 sales change",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465914009773/a14-5644_110k.htm",
+   "period": "10K13",
+   "published": "2014-02-13",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "3M Form 10-K FY2011, accession 0001104659-12-010566, accepted 2012-02-16 15:42:31. XBRL R2 income statement, R4 balance sheet, R8 cash flows; MD&A 2011/2010 sales change",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465912010566/a11-31280_110k.htm",
+   "period": "10K11",
+   "published": "2012-02-16",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "3M Form 10-K FY2010, accession 0001104659-11-007845, accepted 2011-02-16 17:18:34. Only R2.xml (balance sheet, cut short) reachable; used as a cross-check of the 2009 balance sheet",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465911007845/a11-2060_110k.htm",
+   "period": "10K10",
+   "published": "2011-02-16",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "3M Form 10-K FY2009, accession 0001104659-10-007295, accepted 2010-02-16 15:07:30. XBRL R1.xml income statement, R2.xml balance sheet, R5.xml treasury shares, R7.xml cash flows; MD&A 2009/2008 sales change; Item 6 (five-year summary)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465910007295/a09-35783_110k.htm",
+   "period": "10K09",
+   "published": "2010-02-16",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "SHP3MI",
+   "tier": "filing",
+   "annual": false,
+   "doc": "3M India Limited, shareholding pattern as on 31 Dec 2017 (quarterly exchange filing, posted on 3M's site)",
+   "url": "https://multimedia.3m.com/mws/media/1580417O/shareholdingpattern-31122017-pdf.pdf",
+   "period": "SHP3MI",
+   "published": "2018-01-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "BS180205",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Business Standard (Capital Market feed), '3M India gains after declaring strong Q3 earning', first published 2018-02-05 10:15 IST",
+   "url": "https://www.business-standard.com/amp/article/news-cm/3m-india-gains-after-declaring-strong-q3-earning-118020500173_1.html",
+   "period": "BS180205",
+   "published": "2018-02-05",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "WS180214",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Wolf Street, Treasury market report, 2018-02-14 (intraday 10-year yield)",
+   "url": "https://wolfstreet.com/",
+   "period": "WS180214",
+   "published": "2018-02-14",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CNBC180214",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "CNBC, US Treasury yields report, 2018-02-14",
+   "url": "https://www.cnbc.com/",
+   "period": "CNBC180214",
+   "published": "2018-02-14",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "NSE3MI",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "NSE close 2018-02-14, 3M India Ltd (3MINDIA), Rs 20,689.10, actual unadjusted (via Mike; no bonus or split since listing)",
+   "url": "",
+   "period": "2018-02-14",
+   "published": "2018-02-14",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "RBI",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "RBI reference rate 2018-02-14: Rs 64.1259 per USD (RBI reference-rate archive, via Mike)",
+   "url": "",
+   "period": "2018-02-14",
+   "published": "2018-02-14",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CMC",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "companiesmarketcap.com, 3M end-of-year market cap table",
+   "url": "https://companiesmarketcap.com/3m/marketcap/",
+   "period": "2017-12-29",
+   "published": "2017-12-29",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 594.884237,
+    "source": "10K17 R4: 594,884,237 shares outstanding at 31 Dec 2017"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 594.884237,
+  "period_end_date": "2017-12-31",
+  "dilutive": 15.2,
+  "valuation_count": 610.1,
+  "weighted_avg_basic": 597.5,
+  "senior_instrument": {
+   "classification": "none",
+   "note": "common only"
+  },
+  "ni_attributable": 4858,
+  "eps_basic": 8.13,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 11563,
+  "dps": 4.7,
+  "dividends_declared": 2803,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com end-of-year 2017 market cap $140.18bn",
+    "value": 140180,
+    "currency": "USD",
+    "struck_at_price": 235.37,
+    "struck_on": "2017-12-29",
+    "basis_note": "provider figure at end-2017, struck at the actual NYSE close 235.37 on 29 Dec 2017 (unadjusted: Yahoo's 196.80 is restated for the 2024 Solventum spin-off); implied 595.6m shares vs 594.9m at 31 Dec 2017"
+   }
+  ]
+ },
+ "price": {
+  "value": 232.0,
+  "currency": "USD",
+  "date": "2018-02-14",
+  "basis": "ordinary",
+  "p1_timestamp": "2018-02-14 NYSE close, the last close before the 2018-02-15 as-of; actual unadjusted close supplied by Mike",
+  "sources": [
+   {
+    "name": "NYSE close 2018-02-14, unadjusted (via Mike)",
+    "value": 232.0,
+    "date": "2018-02-14"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "Q4 2017 high (10K17 Item 5)",
+    "value": 244.23,
+    "date": "2017-12-31"
+   }
+  ],
+  "move_event": ""
+ },
+ "treasury": {
+  "as_of": "2017-12-31",
+  "cash": 3053,
+  "short_term_investments": 1076,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1853,
+   12096
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [
+  {
+   "from": "INR",
+   "to": "USD",
+   "rate": 0.01559432,
+   "date": "2018-02-14",
+   "basis": "fixing",
+   "source": "RBI reference rate 2018-02-14: Rs 64.1259 per USD (RBI reference-rate archive, via Mike); used only for the 3M India minority"
+  }
+ ],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "10K09 R1.xml income statement; 10K09 R7.xml cash flows",
+    "revenue": 25269,
+    "op_profit": 5218,
+    "non_operating": -23,
+    "pretax": 5108,
+    "tax": 1588,
+    "ni": 3460,
+    "da": 1153,
+    "capex": 1471,
+    "ocf": 4533,
+    "invested_capital_organic": 9975,
+    "bs_source": "10K09 R2.xml balance sheet (31 Dec 2008 comparative)",
+    "op_profit_basis": "reported operating income; interest below it",
+    "non_operating_note": "gain (loss) on sale of businesses inside operating income -23"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "10K11 R2 income statement; 10K11 R8 cash flows (2009 also in 10K09 R7.xml, same figures)",
+    "revenue": 23123,
+    "op_profit": 4814,
+    "non_operating": 0,
+    "pretax": 4632,
+    "tax": 1388,
+    "ni": 3193,
+    "da": 1157,
+    "capex": 903,
+    "ocf": 4941,
+    "invested_capital_organic": 9727,
+    "bs_source": "10K09 R2.xml balance sheet (10K10 R2.xml comparative agrees)",
+    "op_profit_basis": "reported operating income; interest below it"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "10K11 R2 income statement; 10K11 R8 cash flows",
+    "revenue": 26662,
+    "op_profit": 5918,
+    "non_operating": 0,
+    "pretax": 5755,
+    "tax": 1592,
+    "ni": 4085,
+    "da": 1120,
+    "capex": 1091,
+    "ocf": 5174,
+    "invested_capital_organic": 10196,
+    "bs_source": "10K11 R4 balance sheet (31 Dec 2010 comparative)",
+    "op_profit_basis": "reported operating income; interest below it"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "10K11 R2 income statement; 10K11 R8 cash flows",
+    "revenue": 29611,
+    "op_profit": 6178,
+    "non_operating": 0,
+    "pretax": 6031,
+    "tax": 1674,
+    "ni": 4283,
+    "da": 1236,
+    "capex": 1379,
+    "ocf": 5284,
+    "invested_capital_organic": 11467,
+    "bs_source": "10K11 R4 balance sheet",
+    "op_profit_basis": "reported operating income; interest below it"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "10K14 R2 income statement; 10K14 R9 cash flows",
+    "revenue": 29904,
+    "op_profit": 6483,
+    "non_operating": 0,
+    "pretax": 6351,
+    "tax": 1840,
+    "ni": 4444,
+    "da": 1288,
+    "capex": 1484,
+    "ocf": 5300,
+    "invested_capital_organic": 12362,
+    "bs_source": "10K13 R4 balance sheet (31 Dec 2012 comparative)",
+    "op_profit_basis": "reported operating income; interest below it"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "10K14 R2 income statement; 10K14 R9 cash flows",
+    "revenue": 30871,
+    "op_profit": 6666,
+    "non_operating": 0,
+    "pretax": 6562,
+    "tax": 1841,
+    "ni": 4659,
+    "da": 1371,
+    "capex": 1665,
+    "ocf": 5817,
+    "invested_capital_organic": 12233,
+    "bs_source": "10K14 R4 balance sheet (same as 10K13 R4); 10K17 Item 6 shows 2013 total assets 33,304 after later reclassification",
+    "op_profit_basis": "reported operating income; interest below it"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "10K14 R2 income statement; 10K14 R9 cash flows",
+    "revenue": 31821,
+    "op_profit": 7135,
+    "non_operating": 0,
+    "pretax": 7026,
+    "tax": 2028,
+    "ni": 4956,
+    "da": 1408,
+    "capex": 1493,
+    "ocf": 6626,
+    "invested_capital_organic": 11598,
+    "bs_source": "10K15 R4 balance sheet (31 Dec 2014 as recast; 10K14 original: marketable securities current 626 / non-current 828, other current assets 1298, other assets 1554, other current liabilities 2918, LTD 6731, total assets 31269)",
+    "op_profit_basis": "reported operating income; interest below it",
+    "net_cash_end": -3460
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "10K17 R2 income statement; R14 interest; 10K17 R9 cash flows",
+    "revenue": 30274,
+    "op_profit": 6946,
+    "non_operating": 47,
+    "pretax": 6823,
+    "tax": 1982,
+    "ni": 4833,
+    "da": 1435,
+    "capex": 1461,
+    "ocf": 6420,
+    "invested_capital_organic": 12511,
+    "bs_source": "10K15 R4 balance sheet (later 10-Ks show total assets 32,883 after reclassifications; not re-read)",
+    "op_profit_basis": "reported operating income; interest below it",
+    "non_operating_note": "gain (loss) on sale of businesses inside operating income +47",
+    "net_cash_end": -8872,
+    "cash_begin": 1897,
+    "icf": -2817,
+    "cff": -3648,
+    "fx_effect": -54,
+    "cash_end": 1798,
+    "dividends": 1913,
+    "buybacks": 5304,
+    "issuance": 641,
+    "acquisitions": 2914,
+    "other_cash_uses": 881,
+    "equity_begin": 13109,
+    "equity_end": 11708,
+    "oci_and_other": 342,
+    "equity_note": "10K15 balance sheets (13,109 and 11,708); flows from 10K17 R6: OCI -70, stock-based compensation +412; dividends declared, reacquired stock and plan issuances as printed in the equity statement (the cash-flow figures differ by timing)",
+    "cash_note": "dividends, buybacks and issuance on this row are the equity-statement amounts; the cumulative cash check uses them, so other_cash_uses absorbs the timing difference to the cash amounts (cash: dividends 2561, treasury purchases 5238, issuance 635)"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "10K17 R2 income statement; R14 interest; 10K17 R9 cash flows",
+    "revenue": 30109,
+    "op_profit": 7223,
+    "non_operating": 111,
+    "pretax": 7053,
+    "tax": 1995,
+    "ni": 5050,
+    "da": 1474,
+    "capex": 1420,
+    "ocf": 6662,
+    "invested_capital_organic": 12317,
+    "bs_source": "10K17 R4 balance sheet (31 Dec 2016 comparative); other current assets = prepaids 821 + other 450; prepaid pension 52 inside other assets (R66)",
+    "op_profit_basis": "reported operating income; interest below it",
+    "non_operating_note": "gain (loss) on sale of businesses inside operating income +111",
+    "net_cash_end": -8972,
+    "cash_begin": 1798,
+    "icf": -1403,
+    "cff": -4626,
+    "fx_effect": -33,
+    "cash_end": 2398,
+    "dividends": 2678,
+    "buybacks": 3699,
+    "issuance": 812,
+    "acquisitions": 16,
+    "other_cash_uses": -239,
+    "equity_begin": 11429,
+    "equity_end": 10298,
+    "oci_and_other": -616,
+    "equity_note": "10K17 R6: 31 Dec 2015 restated to 11,429 (10K15 printed 11,708; later 10-Ks recast the balance sheet): OCI -886, stock-based compensation +270; dividends declared, reacquired stock and plan issuances as printed in the equity statement (the cash-flow figures differ by timing)",
+    "cash_note": "dividends, buybacks and issuance on this row are the equity-statement amounts; the cumulative cash check uses them, so other_cash_uses absorbs the timing difference to the cash amounts (cash: dividends 2678, treasury purchases 3753, issuance 804)"
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-12-31",
+    "basis": "filed",
+    "source": "10K17 R2 income statement; R14 interest; 10K17 R9 cash flows",
+    "revenue": 31657,
+    "op_profit": 7820,
+    "non_operating": 586,
+    "pretax": 7548,
+    "tax": 2679,
+    "ni": 4858,
+    "da": 1544,
+    "capex": 1373,
+    "ocf": 6240,
+    "invested_capital_organic": 13180,
+    "bs_source": "10K17 R4 balance sheet; other current assets = prepaids 937 + other current assets 266; prepaid pension 237 sits inside other assets (R66)",
+    "op_profit_basis": "reported operating income; interest below it",
+    "non_operating_note": "gain (loss) on sale of businesses inside operating income +586",
+    "net_cash_end": -9820,
+    "cash_begin": 2398,
+    "icf": -3086,
+    "cff": -2655,
+    "fx_effect": 156,
+    "cash_end": 3053,
+    "dividends": 2803,
+    "buybacks": 2044,
+    "issuance": 744,
+    "acquisitions": 2023,
+    "other_cash_uses": -411,
+    "equity_begin": 10298,
+    "equity_end": 11563,
+    "oci_and_other": 510,
+    "equity_note": "10K17 R6: OCI +219, stock-based compensation +291; dividends declared, reacquired stock and plan issuances as printed in the equity statement (the cash-flow figures differ by timing)",
+    "cash_note": "dividends, buybacks and issuance on this row are the equity-statement amounts; the cumulative cash check uses them, so other_cash_uses absorbs the timing difference to the cash amounts (cash: dividends 2803, treasury purchases 2068, issuance 734)"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2015": {
+    "op_profit": 6946,
+    "non_operating": 47,
+    "da": 1435,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3014,
+    "maintenance_capex": 1461
+   },
+   "FY2016": {
+    "op_profit": 7223,
+    "non_operating": 111,
+    "da": 1474,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3014,
+    "maintenance_capex": 1420
+   },
+   "FY2017": {
+    "op_profit": 7820,
+    "non_operating": 586,
+    "da": 1544,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3014,
+    "maintenance_capex": 1373
+   }
+  },
+  "adjustments": [],
+  "value": 5172.6546,
+  "non_operating_note": "gains on sale of businesses inside operating income taken out (FY2015 47, FY2016 111, FY2017 586; 10K17 R2), as disposal gains were in MDT-2015 and 0322-2013",
+  "maintenance_capex_basis": "Greenwald (capital expenditures less prior-year PP&E, net / prior-year revenue x revenue change), floored at depreciation and amortization, capped at capital expenditures; detail {'FY2015': {'capex': 1461, 'growth_capex': -412.7, 'floor_da': 1435, 'maintenance': 1461}, 'FY2016': {'capex': 1420, 'growth_capex': -46.4, 'floor_da': 1474, 'maintenance': 1420}, 'FY2017': {'capex': 1373, 'growth_capex': 437.8, 'floor_da': 1544, 'maintenance': 1373}}",
+  "tax_rate_basis": "3-year average provision for income taxes / operating income = 30.14%; FY2017 includes the 762 Tax Cuts and Jobs Act charge (as printed; excluding it the FY2017 rate is 24.5%)"
+ },
+ "notes": {
+  "op": "op = reported operating income (10K17 R2); disposal gains inside it are removed as non_operating; interest below op",
+  "ic": "organic invested capital as in the evidence pack (PP&E + receivables + inventories + other current assets - operating current liabilities); goodwill, intangibles, prepaid pension excluded",
+  "history": "FY2008-17 from the latest 10-K containing each year (evidence notes.year_source_rule). Scott Safety acquired Q4 2017.",
+  "cyclical": "meta.cyclical false: diversified industrial (no operating-profit fall >15% in FY2008-17)",
+  "D3.mcap": "published cap: companiesmarketcap.com end-of-2017 market cap $140.18bn, struck at the actual close 235.37 on 2017-12-29 (actual unadjusted close supplied by Mike 2026-12-13, checked against at least two sources), so D3.mcap tests the share count only (COST-2013, MCO-2014 precedent)",
+  "D3.weighted": "weighted basic 597.5m vs 594.9m at 31 Dec 2017: buybacks during 2017",
+  "D5.dates": "treasury and share count both at 31 Dec 2017",
+  "D6.cumulative": "3-year window FY2015-17 (10K17 R9); net cash = cash + marketable securities - debt from FY2014",
+  "D7.tax": "FY2015 28.5%, FY2016 27.6%, FY2017 34.3%",
+  "D13": "all component years after 2005: stock compensation expensed, not added back",
+  "treasury": "cash 3,053 + current marketable securities 1,076; debt = short-term borrowings and current portion 1,853 + long-term 12,096",
+  "minority": "3M India Ltd (listed): 25% minority = 2,816,268 shares x Rs 20,689.1 (close 2018-02-14) / 64.1259 INR per USD = US$908.6m, deducted at market (S1 addendum amendment 2). The remaining NCI (book 59 total, which includes 3M India's) is not deducted again.",
+  "shares": "valuation count = 594.9m at 31 Dec 2017 + dilution of 15.2m (weighted diluted - basic)",
+  "ronic": "lower of 5-year average organic ROIC 39.7% and incremental 64.1% (FY2012-FY2017), house cap 60%",
+  "yields": "US 10-year 2.91% on 14 Feb 2018 (intraday reports published that day; Bond Buyer index story of 15 Feb gives 2.91% for the week ended 15 Feb); H.15 not reachable",
+  "moat_sensitivity": "blind scorer: moat 21/30 narrow; files only 18/30; D12 E1 fails on both readings."
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R4 Consolidated Balance Sheet, Dec. 31, 2017",
+   "quote": "shares outstanding 594,884,237",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 594.884237,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R2 Consolidated Statement of Income, 2017",
+   "quote": "Net income attributable to 3M $ 4,858",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4858,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R2 Consolidated Statement of Income, 2017",
+   "quote": "Earnings per share attributable to 3M common shareholders - basic $ 8.13",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8.13,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R4 Consolidated Balance Sheet, Dec. 31, 2017",
+   "quote": "Total 3M Company shareholders' equity 11,563",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11563,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R4 Consolidated Balance Sheet, Dec. 31, 2017",
+   "quote": "Cash and cash equivalents $ 3,053",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3053,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R4 Consolidated Balance Sheet, Dec. 31, 2017",
+   "quote": "Marketable securities - current 1,076",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1076,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R4 Consolidated Balance Sheet, Dec. 31, 2017",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R4 Consolidated Balance Sheet, Dec. 31, 2017",
+   "quote": "Short-term borrowings and current portion of long-term debt 1,853",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1853,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R4 Consolidated Balance Sheet, Dec. 31, 2017",
+   "quote": "Long-term debt 12,096",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12096,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2017].revenue": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R2 Consolidated Statement of Income, 2017",
+   "quote": "Net sales $ 31,657",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 31657,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2017].op_profit": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R2 Consolidated Statement of Income, 2017",
+   "quote": "Operating income 7,820",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7820,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2017].ni": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R2 Consolidated Statement of Income, 2017",
+   "quote": "Net income attributable to 3M 4,858",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4858,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2017].da": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R9 Consolidated Statement of Cash Flows, 2017",
+   "quote": "Depreciation and amortization 1,544",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1544,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2017].capex": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R9 Consolidated Statement of Cash Flows, 2017",
+   "quote": "Purchases of property, plant and equipment (PP&E) (1,373)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1373,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2017].ocf": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "10K17 R9 Consolidated Statement of Cash Flows, 2017",
+   "quote": "Net cash provided by operating activities 6,240",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6240,
+    "asked_as": "label only: 3M 10-K FY2017 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}

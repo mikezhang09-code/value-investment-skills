@@ -1,0 +1,1530 @@
+{
+ "case": "0322-2013",
+ "company": "Tingyi (Cayman Islands) Holding Corp. 康師傅控股有限公司",
+ "ticker": "0322.HK",
+ "as_of": "2013-04-19",
+ "anchor_filing": {
+  "doc": "Annual Report 2012",
+  "published": "2013-04-12",
+  "hkexnews": "ltn20130412217",
+  "results_announcement": "2013-03-18 (ltn20130318310)",
+  "as_of_rule": "annual report date + 7 calendar days (cases.json)"
+ },
+ "currency": "USD (reporting); trades in HKD",
+ "documents": [
+  {
+   "id": "AR04",
+   "doc": "Tingyi Annual Report 2004 (bilingual, split into parts on HKEXnews): EWF106 Chairman's Statement p8-13; EWF113 consolidated income statement p43; EWF114 statement of changes in equity p44; EWF115 consolidated balance sheet p45-46 (approved by the board 2005-04-26); EWF117 consolidated cash flow statement p48-49; EWF118 notes p50-97",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2005/0427/00322/EWF113.pdf (and EWF106, EWF114, EWF115, EWF117, EWF118 in the same folder)",
+   "published": "2005-04-27",
+   "note": "published date = HKEXnews folder date; old HK GAAP layout (minority interests shown outside equity; leasehold land inside PP&E)"
+  },
+  {
+   "id": "AR06",
+   "doc": "Tingyi Annual Report 2006 (bilingual, split into 22 parts; index ltn20070425232.htm): EWF106 Financial Summary p4-5 (five years 2002-2006, restated for HKFRS adopted 2005); EWF111 Business Review; EWF116 consolidated income statement p49; EWF117 consolidated balance sheet p50-51; EWF119 consolidated cash flow statement p53-54; EWF120 notes p55-114",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2007/0425/00322/EWF116.pdf (index https://www.hkexnews.hk/listedco/listconews/sehk/2007/0425/ltn20070425232.htm)",
+   "published": "2007-04-25"
+  },
+  {
+   "id": "RA08",
+   "doc": "Tingyi annual results announcement for the year ended 31 Dec 2008; carries income statement, statement of financial position, segment note and MD&A; no cash flow statement; operating cash flow given on p1",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2009/0421/ltn20090421150.pdf",
+   "published": "2009-04-21"
+  },
+  {
+   "id": "RA10",
+   "doc": "Tingyi annual results announcement for the year ended 31 Dec 2010, dated 21 Mar 2011; carries income statement, statement of financial position, segment note and MD&A; no cash flow statement; operating cash flow given on p1",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0321/ltn20110321167.pdf",
+   "published": "2011-03-21"
+  },
+  {
+   "id": "AN111104",
+   "doc": "Tingyi announcement on the strategic alliance with PepsiCo (Contribution Agreement, commercial agreements), 4 Nov 2011; Chinese version read",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2011/1104/ltn20111104418_c.pdf",
+   "published": "2011-11-04"
+  },
+  {
+   "id": "RA11",
+   "doc": "Tingyi annual results announcement for the year ended 31 Dec 2011, dated 21 Mar 2012; carries income statement, statement of financial position, segment note and MD&A; no cash flow statement",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0321/ltn20120321173.pdf",
+   "published": "2012-03-21"
+  },
+  {
+   "id": "IR12",
+   "doc": "Tingyi interim results announcement for the six months ended 30 Jun 2012, approved 20 Aug 2012 (note 11 business combination); no cash flow statement",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2012/0820/ltn20120820124.pdf",
+   "published": "2012-08-20"
+  },
+  {
+   "id": "RA12",
+   "doc": "Tingyi annual results announcement for the year ended 31 Dec 2012, dated 18 Mar 2013; carries income statement, statement of financial position, segment note and MD&A; no cash flow statement",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0318/ltn20130318310.pdf",
+   "published": "2013-03-18"
+  },
+  {
+   "id": "AR12",
+   "doc": "Tingyi Annual Report 2012 (anchor filing, bilingual). Only about the first 62 pages were readable through the web reader (summary, MD&A, Directors' Report to p62); financial statements, cash flow statement and notes were not reached (see gaps)",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2013/0412/ltn20130412217.pdf",
+   "published": "2013-04-12"
+  },
+  {
+   "id": "MR130418",
+   "doc": "macroradar.io 'as of 2013-04-18' page: 10-Year Treasury Yield 1.73 ('Apr 2013 figure, published Apr 18, 2013'), credited to FRED",
+   "url": "https://www.macroradar.io/as-of/2013-04-18",
+   "published": "2013-04-18",
+   "note": "aggregator page dated as-of; series id not shown; context only, official H.15 / Treasury page not reached"
+  }
+ ],
+ "notes": {
+  "currency": "USD million unless stated (filings are in US$'000; converted by /1000). Presentation currency is US$ (AR06 note 4(l) p62). Each entity's functional currency is that of its primary economic environment; almost all operations are in the PRC and most transactions are in RMB (RA12 MD&A). Shares trade on HKEX in HKD; dividends are declared in US cents; share option exercise prices are in HKD (AR12 p62). No figure is converted between USD, RMB and HKD in this file.",
+  "reader_caveat": "Shell access to HKEXnews was blocked; every document was read through a web reader that summarises PDF text. All income statements and balance sheets were checked in the build: line items sum to the printed subtotals, assets = liabilities + equity, and profit lines tie (see checks). Narrative facts (shareholdings, market shares, transaction terms) could not be checked that way and should be verified against the PDFs before they carry weight.",
+  "op": "There is no 'operating profit' line after 2004 (HKFRS layout). op_profit here = gross profit + other revenue + other net income - distribution costs - administrative expenses - other operating expenses, i.e. profit before finance costs and share of associates/JCEs. For FY2003-04 this equals the printed 'Profit from operations' (AR04 p43); for FY2005-08 it equals the printed segment-results total (AR06 note 8, RA08). Inside it: interest income and dividend income, exchange gains, government grants, scrap sales, impairment of PP&E, and the one-off gains listed in non_operating_in_op (2004 disposal of 49.99% of beverage and logistics subsidiaries, 2010 gain on discontinuing equity accounting, 2011 gain on disposal of a held-for-sale subsidiary/associate, 2012 bargain-purchase gain on the PepsiCo bottling business).",
+  "ni": "ni = profit attributable to owners (equity holders) of the Company; ni_total = profit for the year incl. non-controlling (minority) interests; nci_ni = share of minority / non-controlling interests. FY2003-04 old layout deducts minority interests after tax.",
+  "da": "da = depreciation + amortisation of prepaid lease payments / land lease premium + amortisation of intangible assets. FY2003-04: depreciation only (AR04; land use rights were inside PP&E and amortisation was not shown separately).",
+  "capex": "capex = segment 'capital expenditure' (additions, accrual basis) from the segment note, every year. capex_cash = 'Purchase of property, plant and equipment' in the cash flow statement, only for FY2003-06 (no cash flow statement was reachable for later years). FY2011 segment capex is 1,349.489 in RA11 but 1,434.959 as the comparative in RA12; both recorded, not reconciled.",
+  "ocf": "ocf = net cash from operating activities (after PRC tax and interest paid). FY2003-06 from the cash flow statements; FY2007-10 from the highlights of RA08 and RA10; FY2011-12 not in any reachable document (null).",
+  "nci": "Non-controlling interests are large from FY2004: in 2004 Tingyi sold 49.99% of its beverage subsidiaries to AI Beverage Holding Co. Ltd. (joint venture of Asahi Breweries and Itochu) and 49.99% of its logistics business to Itochu (AR04 note 5 p61). See structural.",
+  "ic_org": "ic_org = PP&E + prepaid lease payments (land lease premium) + inventories + trade receivables + prepayments and other receivables - trade payables - other payables - advance payments from customers. Excludes intangibles, associates/JCEs, available-for-sale and FVTPL financial assets, deferred tax, tax payable, employee benefit obligations, other non-current payables, pledged deposits and cash. FY2003-04 PP&E includes leasehold land (old HK GAAP). FY2010 excludes assets held for sale (75.221) and related liabilities (2.620). FY2012 includes the PepsiCo bottling assets consolidated from 31 Mar 2012 (no bridging).",
+  "restatement": "FY2004 as filed (AR04): PP&E 932.545 incl. land. AR06 five-year summary restates FY2004 to PP&E 879.964 and premium for land lease 51.349, (AR06 Financial Summary p4-5). FY2003-04 below are as filed; FY2005 onward HKFRS. FY2009 balance sheet and income statement are the comparatives printed in RA10; FY2007 those in RA08; FY2011 those in RA12 (identical to RA11 except segment capex).",
+  "gross_margin": "gross_margin = gross profit / revenue, computed from the filed lines; the filings' own percentages are in moat_facts.gross_margins."
+ },
+ "annual_USD_million": {
+  "FY2003": {
+   "period_end": "2003-12-31",
+   "revenue": 1260.691,
+   "cogs": 909.365,
+   "gross_profit": 351.326,
+   "other_income": 20.389,
+   "distribution": 248.318,
+   "admin": 38.106,
+   "other_opex": 24.868,
+   "op_profit": 60.423,
+   "finance_costs": 20.757,
+   "share_of_associates": 4.639,
+   "pretax": 44.305,
+   "tax": 7.868,
+   "ni": 35.816,
+   "ni_total": 36.437,
+   "nci_ni": 0.621,
+   "da": 76.338,
+   "da_detail": {
+    "depreciation": 76.338,
+    "amort_land_or_prepaid_lease": null,
+    "amort_intangibles": null
+   },
+   "capex": 233.407,
+   "capex_cash": 233.407,
+   "land_premium_paid": null,
+   "ocf": 157.28,
+   "gross_margin": 0.2787,
+   "op_margin": 0.0479,
+   "src": "IS: AR04 p43 comparative; D&A: AR04 note 6; note 28; capex: AR04 note 6; CF; OCF: AR04 CF p48",
+   "line_note": "other revenue 1.597 = interest income; other net income 18.792 (AR04)",
+   "eps_basic_cents": 0.64
+  },
+  "FY2004": {
+   "period_end": "2004-12-31",
+   "revenue": 1466.889,
+   "cogs": 1062.25,
+   "gross_profit": 404.639,
+   "other_income": 304.096,
+   "distribution": 305.092,
+   "admin": 42.937,
+   "other_opex": 48.741,
+   "op_profit": 311.965,
+   "finance_costs": 14.878,
+   "share_of_associates": -0.698,
+   "pretax": 296.389,
+   "tax": 8.576,
+   "ni": 286.429,
+   "ni_total": 287.813,
+   "nci_ni": 1.384,
+   "da": 89.586,
+   "da_detail": {
+    "depreciation": 89.586,
+    "amort_land_or_prepaid_lease": null,
+    "amort_intangibles": null
+   },
+   "capex": 135.925,
+   "capex_cash": 135.925,
+   "land_premium_paid": null,
+   "ocf": 119.264,
+   "gross_margin": 0.2758,
+   "op_margin": 0.2127,
+   "src": "IS: AR04 p43; D&A: AR04; note 28; capex: AR04 note 6; CF; OCF: AR04 CF p48",
+   "line_note": "other revenue 1.908 = interest income; other net income 302.188 incl. 272.955 gain on disposal of partial interests in subsidiaries (AR04 note 5 p61)",
+   "eps_basic_cents": 5.13
+  },
+  "FY2005": {
+   "period_end": "2005-12-31",
+   "revenue": 1845.609,
+   "cogs": 1267.453,
+   "gross_profit": 578.156,
+   "other_income": 25.706,
+   "distribution": 337.583,
+   "admin": 49.938,
+   "other_opex": 27.325,
+   "op_profit": 189.016,
+   "finance_costs": 8.597,
+   "share_of_associates": 7.508,
+   "pretax": 187.927,
+   "tax": 17.419,
+   "ni": 123.529,
+   "ni_total": 170.508,
+   "nci_ni": 46.979,
+   "da": 98.137,
+   "da_detail": {
+    "depreciation": 94.401,
+    "amort_land_or_prepaid_lease": 1.382,
+    "amort_intangibles": 2.354
+   },
+   "capex": 193.259,
+   "capex_cash": 189.443,
+   "land_premium_paid": 3.816,
+   "ocf": 310.383,
+   "gross_margin": 0.3133,
+   "op_margin": 0.1024,
+   "src": "IS: AR06 p49 comparative; D&A: AR06, note 31; capex: AR06 note 8; CF; OCF: AR06 CF p53",
+   "line_note": "other_net_inc is 'Other net income' (no separate other revenue line)",
+   "eps_basic_cents": 2.21
+  },
+  "FY2006": {
+   "period_end": "2006-12-31",
+   "revenue": 2331.733,
+   "cogs": 1579.302,
+   "gross_profit": 752.431,
+   "other_income": 37.36,
+   "distribution": 445.81,
+   "admin": 56.236,
+   "other_opex": 47.018,
+   "op_profit": 240.727,
+   "finance_costs": 10.856,
+   "share_of_associates": 6.86,
+   "pretax": 236.731,
+   "tax": 23.897,
+   "ni": 148.925,
+   "ni_total": 212.834,
+   "nci_ni": 63.909,
+   "da": 110.46,
+   "da_detail": {
+    "depreciation": 106.902,
+    "amort_land_or_prepaid_lease": 1.626,
+    "amort_intangibles": 1.932
+   },
+   "capex": 346.126,
+   "capex_cash": 340.363,
+   "land_premium_paid": 5.763,
+   "ocf": 400.631,
+   "gross_margin": 0.3227,
+   "op_margin": 0.1032,
+   "src": "IS: AR06 p49; D&A: AR06, note 31; capex: AR06 note 8; CF; OCF: AR06 CF p53",
+   "line_note": "other_net_inc is 'Other net income'",
+   "eps_basic_cents": 2.66
+  },
+  "FY2007": {
+   "period_end": "2007-12-31",
+   "revenue": 3215.404,
+   "cogs": 2199.863,
+   "gross_profit": 1015.541,
+   "other_income": 51.34,
+   "distribution": 614.93,
+   "admin": 73.2,
+   "other_opex": 50.168,
+   "op_profit": 328.583,
+   "finance_costs": 19.418,
+   "share_of_associates": 8.074,
+   "pretax": 317.239,
+   "tax": 36.291,
+   "ni": 194.837,
+   "ni_total": 280.948,
+   "nci_ni": 86.111,
+   "da": 151.7,
+   "da_detail": {
+    "depreciation": 147.774,
+    "amort_land_or_prepaid_lease": 2.256,
+    "amort_intangibles": 1.67
+   },
+   "capex": 401.994,
+   "capex_cash": null,
+   "land_premium_paid": null,
+   "ocf": 486.985,
+   "gross_margin": 0.3158,
+   "op_margin": 0.1022,
+   "src": "IS: RA08 comparative; D&A: RA08; capex: RA08; OCF: RA08 p1",
+   "line_note": "other_net_inc is 'Other net income'",
+   "eps_basic_cents": 3.49
+  },
+  "FY2008": {
+   "period_end": "2008-12-31",
+   "revenue": 4272.053,
+   "cogs": 2897.449,
+   "gross_profit": 1374.604,
+   "other_income": 82.427,
+   "distribution": 826.651,
+   "admin": 86.398,
+   "other_opex": 68.405,
+   "op_profit": 475.577,
+   "finance_costs": 31.168,
+   "share_of_associates": 7.812,
+   "pretax": 452.221,
+   "tax": 90.185,
+   "ni": 260.404,
+   "ni_total": 362.036,
+   "nci_ni": 101.632,
+   "da": 185.529,
+   "da_detail": {
+    "depreciation": 181.666,
+    "amort_land_or_prepaid_lease": 1.895,
+    "amort_intangibles": 1.968
+   },
+   "capex": 522.384,
+   "capex_cash": null,
+   "land_premium_paid": null,
+   "ocf": 602.992,
+   "gross_margin": 0.3218,
+   "op_margin": 0.1113,
+   "src": "IS: RA08; D&A: RA08; capex: RA08; OCF: RA08 p1",
+   "line_note": "other_net_inc is 'Other net income'",
+   "eps_basic_cents": 4.66
+  },
+  "FY2009": {
+   "period_end": "2009-12-31",
+   "revenue": 5081.113,
+   "cogs": 3321.764,
+   "gross_profit": 1759.349,
+   "other_income": 79.913,
+   "distribution": 1032.759,
+   "admin": 96.651,
+   "other_opex": 81.65,
+   "op_profit": 628.202,
+   "finance_costs": 12.644,
+   "share_of_associates": 9.55,
+   "pretax": 625.108,
+   "tax": 124.613,
+   "ni": 383.207,
+   "ni_total": 500.495,
+   "nci_ni": 117.288,
+   "da": 201.395,
+   "da_detail": {
+    "depreciation": 196.569,
+    "amort_land_or_prepaid_lease": 2.048,
+    "amort_intangibles": 2.778
+   },
+   "capex": 507.114,
+   "capex_cash": null,
+   "land_premium_paid": null,
+   "ocf": 1000.885,
+   "gross_margin": 0.3463,
+   "op_margin": 0.1236,
+   "src": "IS: RA10 comparative; D&A: RA10; capex: RA10; OCF: RA10 p1",
+   "line_note": "other_net_inc is 'Other net income'",
+   "eps_basic_cents": 6.86,
+   "eps_diluted_cents": 6.85
+  },
+  "FY2010": {
+   "period_end": "2010-12-31",
+   "revenue": 6681.482,
+   "cogs": 4782.037,
+   "gross_profit": 1899.445,
+   "other_income": 183.373,
+   "distribution": 1121.477,
+   "admin": 125.953,
+   "other_opex": 92.081,
+   "op_profit": 743.307,
+   "finance_costs": 6.511,
+   "share_of_associates": 9.978,
+   "pretax": 746.774,
+   "tax": 134.2,
+   "ni": 476.787,
+   "ni_total": 612.574,
+   "nci_ni": 135.787,
+   "da": 279.587,
+   "da_detail": {
+    "depreciation": 275.054,
+    "amort_land_or_prepaid_lease": 2.544,
+    "amort_intangibles": 1.989
+   },
+   "capex": 965.633,
+   "capex_cash": null,
+   "land_premium_paid": null,
+   "ocf": 1257.911,
+   "gross_margin": 0.2843,
+   "op_margin": 0.1112,
+   "src": "IS: RA10; RA11; D&A: RA10; RA11; capex: RA10; RA11; OCF: RA10 p1",
+   "line_note": "other_net_inc is 'Other net income'",
+   "eps_basic_cents": 8.53,
+   "eps_diluted_cents": 8.5
+  },
+  "FY2011": {
+   "period_end": "2011-12-31",
+   "revenue": 7866.58,
+   "cogs": 5778.611,
+   "gross_profit": 2087.969,
+   "other_income": 169.905,
+   "distribution": 1322.975,
+   "admin": 189.215,
+   "other_opex": 73.336,
+   "op_profit": 672.348,
+   "finance_costs": 9.372,
+   "share_of_associates": 0.0,
+   "pretax": 662.976,
+   "tax": 163.272,
+   "ni": 419.545,
+   "ni_total": 499.704,
+   "nci_ni": 80.159,
+   "da": 321.241,
+   "da_detail": {
+    "depreciation": 317.544,
+    "amort_land_or_prepaid_lease": 3.697,
+    "amort_intangibles": 0.0
+   },
+   "capex": 1349.489,
+   "capex_cash": null,
+   "land_premium_paid": null,
+   "ocf": null,
+   "gross_margin": 0.2654,
+   "op_margin": 0.0855,
+   "src": "IS: RA11; RA12; D&A: RA11; RA12 (segment D&A total 321.241, RA12); capex: RA11 (RA12 comparative prints 1,434,959); OCF: not in RA11/RA12; AR12 cash flow statement not readable",
+   "line_note": "other_net_inc is other revenue and other net income combined",
+   "capex_alt_RA12": 1434.959,
+   "eps_basic_cents": 7.51,
+   "eps_diluted_cents": 7.47
+  },
+  "FY2012": {
+   "period_end": "2012-12-31",
+   "revenue": 9211.852,
+   "cogs": 6457.364,
+   "gross_profit": 2754.488,
+   "other_income": 344.767,
+   "distribution": 1866.012,
+   "admin": 302.04,
+   "other_opex": 74.604,
+   "op_profit": 856.599,
+   "finance_costs": 32.673,
+   "share_of_associates": 3.966,
+   "pretax": 827.892,
+   "tax": 227.763,
+   "ni": 455.171,
+   "ni_total": 600.129,
+   "nci_ni": 144.958,
+   "da": 387.757,
+   "da_detail": {
+    "depreciation": 380.845,
+    "amort_land_or_prepaid_lease": 6.346,
+    "amort_intangibles": 0.566
+   },
+   "capex": 881.522,
+   "capex_cash": null,
+   "land_premium_paid": null,
+   "ocf": null,
+   "gross_margin": 0.299,
+   "op_margin": 0.093,
+   "src": "IS: RA12; AR12; D&A: RA12 (segment D&A total 387.757); capex: RA12; OCF: not in RA12; AR12 cash flow statement not readable",
+   "line_note": "other_net_inc is other revenue and other net income combined, incl. 189.859 bargain-purchase gain net of expenses; assoc = share of results of associates and JCEs",
+   "eps_basic_cents": 8.14,
+   "eps_diluted_cents": 8.11
+  },
+  "FY2002_partial": {
+   "period_end": "2002-12-31",
+   "revenue": 1100.405,
+   "pretax": 98.266,
+   "ni": 90.928,
+   "src": "AR06 Financial Summary (restated); context only, outside the ten-year window"
+  }
+ },
+ "balance_sheet_USD_million": {
+  "FY2003": {
+   "period_end": "2003-12-31",
+   "ppe": 909.75,
+   "prepaid_lease": null,
+   "intangibles": null,
+   "associates": 39.814,
+   "jce_or_jv": null,
+   "afs_or_other_fin": 2.619,
+   "dta": 5.83,
+   "fvtpl_or_current_fin": 1.142,
+   "inv": 99.691,
+   "ar": 62.115,
+   "prepay_other": 74.188,
+   "pledged": 1.793,
+   "cash": 93.185,
+   "held_for_sale": null,
+   "ap": 168.14,
+   "other_payables": 83.953,
+   "advances": 9.675,
+   "tax_payable": 0.714,
+   "cltd": 164.974,
+   "liab_held_for_sale": null,
+   "ltd": 269.796,
+   "other_nc_payables": 5.112,
+   "employee_benefit": 3.808,
+   "dtl": 5.834,
+   "eq": 571.487,
+   "nci": 6.634,
+   "total_assets": 1290.127,
+   "total_liabilities": 712.006,
+   "op_liab": 261.768,
+   "ic_org": 883.976,
+   "debt_total": 434.77,
+   "cash_incl_pledged": 94.978,
+   "net_cash": -339.792,
+   "src": "AR04 p45-46 comparative; total assets 1,290,127 per AR04 note 6",
+   "note": "old HK GAAP: PP&E includes leasehold land; minority interests 6.634 shown outside equity; 'other non-current financial assets' and 'current financial assets' in afs/fvtpl columns"
+  },
+  "FY2004": {
+   "period_end": "2004-12-31",
+   "ppe": 932.545,
+   "prepaid_lease": null,
+   "intangibles": null,
+   "associates": 53.154,
+   "jce_or_jv": 30.058,
+   "afs_or_other_fin": 3.109,
+   "dta": 6.197,
+   "fvtpl_or_current_fin": 16.466,
+   "inv": 96.59,
+   "ar": 71.499,
+   "prepay_other": 65.025,
+   "pledged": 1.394,
+   "cash": 126.152,
+   "held_for_sale": null,
+   "ap": 188.398,
+   "other_payables": 96.275,
+   "advances": 7.372,
+   "tax_payable": 2.575,
+   "cltd": 186.606,
+   "liab_held_for_sale": null,
+   "ltd": 13.581,
+   "other_nc_payables": 10.913,
+   "employee_benefit": 4.887,
+   "dtl": 6.176,
+   "eq": 798.443,
+   "nci": 86.963,
+   "total_assets": 1402.189,
+   "total_liabilities": 516.783,
+   "op_liab": 292.045,
+   "ic_org": 873.614,
+   "debt_total": 200.187,
+   "cash_incl_pledged": 127.546,
+   "net_cash": -72.641,
+   "src": "AR04 p45-46; total assets 1,402,189 per AR04 note 6",
+   "note": "as filed (AR04). AR06 restated: PP&E 879.964 + land lease premium 51.349. jce_or_jv = interest in a joint venture 30.058 (acquired 2004)"
+  },
+  "FY2005": {
+   "period_end": "2005-12-31",
+   "ppe": 991.279,
+   "prepaid_lease": 54.446,
+   "intangibles": 15.303,
+   "associates": 54.863,
+   "jce_or_jv": null,
+   "afs_or_other_fin": 10.047,
+   "dta": 5.379,
+   "fvtpl_or_current_fin": 2.633,
+   "inv": 101.566,
+   "ar": 84.573,
+   "prepay_other": 72.484,
+   "pledged": 4.041,
+   "cash": 152.316,
+   "held_for_sale": null,
+   "ap": 206.007,
+   "other_payables": 139.13,
+   "advances": 16.612,
+   "tax_payable": 3.503,
+   "cltd": 119.648,
+   "liab_held_for_sale": null,
+   "ltd": 32.88,
+   "other_nc_payables": 8.168,
+   "employee_benefit": 5.793,
+   "dtl": 6.816,
+   "eq": 871.982,
+   "nci": 138.391,
+   "total_assets": 1548.93,
+   "total_liabilities": 538.557,
+   "op_liab": 361.749,
+   "ic_org": 942.599,
+   "debt_total": 152.528,
+   "cash_incl_pledged": 156.357,
+   "net_cash": 3.829,
+   "src": "AR06 p50-51 comparative; total assets 1,548,930 per AR06 note 8"
+  },
+  "FY2006": {
+   "period_end": "2006-12-31",
+   "ppe": 1230.375,
+   "prepaid_lease": 60.047,
+   "intangibles": 13.371,
+   "associates": 42.704,
+   "jce_or_jv": null,
+   "afs_or_other_fin": 10.303,
+   "dta": 5.379,
+   "fvtpl_or_current_fin": 32.605,
+   "inv": 111.955,
+   "ar": 94.239,
+   "prepay_other": 75.249,
+   "pledged": 2.244,
+   "cash": 161.676,
+   "held_for_sale": null,
+   "ap": 256.797,
+   "other_payables": 174.135,
+   "advances": 18.372,
+   "tax_payable": 6.455,
+   "cltd": 239.761,
+   "liab_held_for_sale": null,
+   "ltd": 28.32,
+   "other_nc_payables": 3.344,
+   "employee_benefit": 6.885,
+   "dtl": 8.089,
+   "eq": 913.342,
+   "nci": 184.647,
+   "total_assets": 1840.147,
+   "total_liabilities": 742.158,
+   "op_liab": 449.304,
+   "ic_org": 1122.561,
+   "debt_total": 268.081,
+   "cash_incl_pledged": 163.92,
+   "net_cash": -104.161,
+   "src": "AR06 p50-51; total assets 1,840,147 per AR06 note 8"
+  },
+  "FY2007": {
+   "period_end": "2007-12-31",
+   "ppe": 1567.348,
+   "prepaid_lease": 65.594,
+   "intangibles": 11.701,
+   "associates": 33.929,
+   "jce_or_jv": null,
+   "afs_or_other_fin": 3.724,
+   "dta": 5.379,
+   "fvtpl_or_current_fin": 21.439,
+   "inv": 155.217,
+   "ar": 114.391,
+   "prepay_other": 112.807,
+   "pledged": 3.03,
+   "cash": 239.862,
+   "held_for_sale": null,
+   "ap": 334.041,
+   "other_payables": 248.979,
+   "advances": 43.045,
+   "tax_payable": 7.122,
+   "cltd": 291.481,
+   "liab_held_for_sale": null,
+   "ltd": 106.946,
+   "other_nc_payables": 2.861,
+   "employee_benefit": 7.893,
+   "dtl": 10.358,
+   "eq": 1027.661,
+   "nci": 254.034,
+   "total_assets": 2334.421,
+   "total_liabilities": 1052.726,
+   "op_liab": 626.065,
+   "ic_org": 1389.292,
+   "debt_total": 398.427,
+   "cash_incl_pledged": 242.892,
+   "net_cash": -155.535,
+   "src": "RA08 comparative"
+  },
+  "FY2008": {
+   "period_end": "2008-12-31",
+   "ppe": 1974.445,
+   "prepaid_lease": 81.308,
+   "intangibles": 9.733,
+   "associates": 68.095,
+   "jce_or_jv": null,
+   "afs_or_other_fin": 3.76,
+   "dta": 5.379,
+   "fvtpl_or_current_fin": 0.55,
+   "inv": 194.904,
+   "ar": 129.944,
+   "prepay_other": 108.434,
+   "pledged": 4.889,
+   "cash": 380.075,
+   "held_for_sale": null,
+   "ap": 403.925,
+   "other_payables": 352.475,
+   "advances": 36.483,
+   "tax_payable": 11.571,
+   "cltd": 431.229,
+   "liab_held_for_sale": null,
+   "ltd": 135.852,
+   "other_nc_payables": 2.295,
+   "employee_benefit": 9.2,
+   "dtl": 39.848,
+   "eq": 1207.203,
+   "nci": 331.435,
+   "total_assets": 2961.516,
+   "total_liabilities": 1422.878,
+   "op_liab": 792.883,
+   "ic_org": 1696.152,
+   "debt_total": 567.081,
+   "cash_incl_pledged": 384.964,
+   "net_cash": -182.117,
+   "src": "RA08"
+  },
+  "FY2009": {
+   "period_end": "2009-12-31",
+   "ppe": 2216.638,
+   "prepaid_lease": 88.803,
+   "intangibles": 6.955,
+   "associates": 61.892,
+   "jce_or_jv": null,
+   "afs_or_other_fin": 3.408,
+   "dta": 5.379,
+   "fvtpl_or_current_fin": 4.026,
+   "inv": 212.923,
+   "ar": 115.591,
+   "prepay_other": 171.889,
+   "pledged": 9.358,
+   "cash": 510.831,
+   "held_for_sale": null,
+   "ap": 622.197,
+   "other_payables": 406.21,
+   "advances": 42.497,
+   "tax_payable": 18.968,
+   "cltd": 218.087,
+   "liab_held_for_sale": null,
+   "ltd": 116.983,
+   "other_nc_payables": 1.531,
+   "employee_benefit": 11.377,
+   "dtl": 60.779,
+   "eq": 1462.644,
+   "nci": 446.42,
+   "total_assets": 3407.693,
+   "total_liabilities": 1498.629,
+   "op_liab": 1070.904,
+   "ic_org": 1734.94,
+   "debt_total": 335.07,
+   "cash_incl_pledged": 520.189,
+   "net_cash": 185.119,
+   "src": "RA10 comparative"
+  },
+  "FY2010": {
+   "period_end": "2010-12-31",
+   "ppe": 2922.936,
+   "prepaid_lease": 117.799,
+   "intangibles": null,
+   "associates": null,
+   "jce_or_jv": null,
+   "afs_or_other_fin": 112.659,
+   "dta": 50.451,
+   "fvtpl_or_current_fin": 0.771,
+   "inv": 309.801,
+   "ar": 127.73,
+   "prepay_other": 280.704,
+   "pledged": 12.024,
+   "cash": 881.316,
+   "held_for_sale": 75.221,
+   "ap": 1083.913,
+   "other_payables": 572.249,
+   "advances": 86.94,
+   "tax_payable": 25.315,
+   "cltd": 456.876,
+   "liab_held_for_sale": 2.62,
+   "ltd": 177.259,
+   "other_nc_payables": 0.791,
+   "employee_benefit": 12.097,
+   "dtl": 104.165,
+   "eq": 1821.258,
+   "nci": 547.929,
+   "total_assets": 4891.412,
+   "total_liabilities": 2522.225,
+   "op_liab": 1743.102,
+   "ic_org": 2015.868,
+   "debt_total": 634.135,
+   "cash_incl_pledged": 893.34,
+   "net_cash": 259.205,
+   "src": "RA10; RA11",
+   "note": "held_for_sale 75.221 and liab_held_for_sale 2.620 kept out of ic_org"
+  },
+  "FY2011": {
+   "period_end": "2011-12-31",
+   "ppe": 4029.872,
+   "prepaid_lease": 186.276,
+   "intangibles": null,
+   "associates": null,
+   "jce_or_jv": null,
+   "afs_or_other_fin": 104.422,
+   "dta": 52.176,
+   "fvtpl_or_current_fin": 0.56,
+   "inv": 312.562,
+   "ar": 155.04,
+   "prepay_other": 367.814,
+   "pledged": 9.662,
+   "cash": 590.39,
+   "held_for_sale": null,
+   "ap": 974.113,
+   "other_payables": 660.995,
+   "advances": 66.501,
+   "tax_payable": 25.666,
+   "cltd": 700.695,
+   "liab_held_for_sale": null,
+   "ltd": 549.382,
+   "other_nc_payables": null,
+   "employee_benefit": 14.064,
+   "dtl": 131.092,
+   "eq": 2099.745,
+   "nci": 586.521,
+   "total_assets": 5808.774,
+   "total_liabilities": 3122.508,
+   "op_liab": 1701.609,
+   "ic_org": 3349.955,
+   "debt_total": 1250.077,
+   "cash_incl_pledged": 600.052,
+   "net_cash": -650.025,
+   "src": "RA11; RA12"
+  },
+  "FY2012": {
+   "period_end": "2012-12-31",
+   "ppe": 5001.736,
+   "prepaid_lease": 284.04,
+   "intangibles": 28.811,
+   "associates": 21.324,
+   "jce_or_jv": 63.114,
+   "afs_or_other_fin": 55.032,
+   "dta": 50.774,
+   "fvtpl_or_current_fin": 0.64,
+   "inv": 478.113,
+   "ar": 233.104,
+   "prepay_other": 418.677,
+   "pledged": 7.673,
+   "cash": 830.225,
+   "held_for_sale": null,
+   "ap": 1043.295,
+   "other_payables": 1110.292,
+   "advances": 82.294,
+   "tax_payable": 58.919,
+   "cltd": 499.711,
+   "liab_held_for_sale": null,
+   "ltd": 984.761,
+   "other_nc_payables": 0.22,
+   "employee_benefit": 18.06,
+   "dtl": 178.466,
+   "eq": 2550.933,
+   "nci": 946.312,
+   "total_assets": 7473.263,
+   "total_liabilities": 3976.018,
+   "op_liab": 2235.881,
+   "ic_org": 4179.789,
+   "debt_total": 1484.472,
+   "cash_incl_pledged": 837.898,
+   "net_cash": -646.574,
+   "src": "RA12; AR12 (summary)",
+   "note": "includes PepsiCo China bottling business consolidated from 31 Mar 2012; jce_or_jv = interests in jointly controlled entities"
+  },
+  "filed_ratios": {
+   "gearing_net_debt_to_owners_equity": {
+    "FY2007": 0.15,
+    "FY2008": 0.15,
+    "FY2009": -0.13,
+    "FY2010": -0.14,
+    "FY2011": 0.31,
+    "FY2012": 0.25,
+    "src": "RA08; RA10 (negative = net cash); RA12"
+   },
+   "debt_ratio_pct": {
+    "FY2012": 53.2,
+    "src": "AR12"
+   },
+   "current_ratio": {
+    "FY2012": 0.71,
+    "src": "AR12"
+   },
+   "finished_goods_turnover_days": {
+    "FY2012": 12.11,
+    "src": "AR12"
+   },
+   "trade_receivables_turnover_days": {
+    "FY2012": 7.69,
+    "src": "AR12"
+   },
+   "borrowings_currency_FY2012": "88% foreign currency, 12% RMB; US$500m 5-year 3.875% notes issued June 2012 (AR12)"
+  }
+ },
+ "non_operating_in_op_USD_million": {
+  "basis": "items inside op_profit as defined in notes.op; US$ million; sign as reported (gains positive, losses negative)",
+  "FY2003": {
+   "interest_income": 1.597,
+   "src": "AR04 "
+  },
+  "FY2004": {
+   "interest_income": 1.908,
+   "gain_disposal_partial_interests_in_subsidiaries": 272.955,
+   "gain_disposal_partial_interest_in_associate": 2.529,
+   "gain_deemed_disposal_of_associate": 2.419,
+   "impairment_ppe": -10.0,
+   "src": "AR04, note 28"
+  },
+  "FY2005": {
+   "interest_income": 3.274,
+   "gain_partial_disposal_associate": 0.235,
+   "fvtpl_gain": 0.062,
+   "impairment_ppe": -1.4,
+   "src": "AR06 note 31"
+  },
+  "FY2006": {
+   "interest_income": 5.015,
+   "gain_partial_disposal_associate": 0.938,
+   "fvtpl_gain": 4.893,
+   "impairment_ppe": -17.188,
+   "src": "AR06 note 31"
+  },
+  "FY2007": {
+   "interest_income": null,
+   "fvtpl_disposal_gain": 0.062,
+   "impairment_ppe": -3.241,
+   "src": "RA08 (other net income breakdown not given)"
+  },
+  "FY2008": {
+   "interest_income": null,
+   "exchange_gain_in_income_statement": 19.603,
+   "fvtpl_disposal_gain": 1.707,
+   "impairment_ppe": -15.742,
+   "src": "RA08, (other net income breakdown not given)"
+  },
+  "FY2009": {
+   "interest_income": 15.579,
+   "src": "RA10"
+  },
+  "FY2010": {
+   "interest_income": 21.479,
+   "gain_on_discontinuing_equity_accounting_for_an_associate": 68.653,
+   "src": "RA10"
+  },
+  "FY2011": {
+   "interest_income": 38.564,
+   "dividend_income": 1.573,
+   "exchange_gains": 15.811,
+   "government_grants": 28.521,
+   "gain_on_sale_of_scrap": 23.282,
+   "gain_on_disposal_held_for_sale_subsidiary_or_associate": 39.175,
+   "src": "RA12 "
+  },
+  "FY2012": {
+   "interest_income": 48.405,
+   "dividend_income": 1.595,
+   "exchange_gains": 6.269,
+   "government_grants": 35.978,
+   "gain_on_sale_of_scrap": 26.722,
+   "gain_on_bargain_purchase_net_of_expenses": 189.859,
+   "src": "RA12 "
+  },
+  "outside_op_profit": "share of results of associates/JCEs (annual.share_of_associates) and finance costs are below op_profit"
+ },
+ "stock_option_cost": {
+  "gaap": "HKFRS. Before 2008: AR06 notes state no dilutive potential ordinary shares for 2005 and 2006, and no share option scheme appeared in the AR06 notes read.",
+  "scheme": "Share option scheme approved 20 Mar 2008 (RA08; AR12).",
+  "grants": [
+   {
+    "options": 11760000,
+    "exercise_hkd": 9.28,
+    "year": "2008"
+   },
+   {
+    "options": 26688000,
+    "exercise_hkd": 9.38,
+    "year": "2009"
+   },
+   {
+    "options": 15044000,
+    "exercise_hkd": 18.57,
+    "year": "2010"
+   },
+   {
+    "options": 17702000,
+    "exercise_hkd": 19.96,
+    "year": "2011"
+   },
+   {
+    "options": 9700000,
+    "exercise_hkd": 20.54,
+    "year": "2012"
+   }
+  ],
+  "grants_src": "AR12 Directors' Report p61-62",
+  "exercised_2012": "2,784,000 options exercised in 2012 at weighted average exercise price HK$10.74 (AR12)",
+  "dilution_effect_shares": {
+   "FY2011": 24949000,
+   "FY2012": 19952000,
+   "src": "computed: diluted minus basic weighted average shares (RA12)"
+  },
+  "sbc_expense": null,
+  "sbc_expense_reason": "equity-settled share-based payment expense is not stated in RA08, RA10, RA11 or RA12; the AR notes that carry it are past the readable part of AR12"
+ },
+ "listed_subsidiaries": {
+  "finding": "No listed subsidiary was found in the documents read. The large non-controlling interests sit in the unlisted beverage holding companies (see structural.beverage_ownership); there is no market price for them."
+ },
+ "segments_by_year": {
+  "basis": "external turnover; 'result' = segment result after finance costs, before share of associates (RA10, RA11, RA12 segment notes). FY2009 'Bakery' was renamed 'Instant food' from FY2011. US$ million.",
+  "source": "RA10 (FY2009-10), RA11 (FY2010-11), RA12 (FY2011-12)",
+  "revenue": {
+   "Instant noodles": {
+    "FY2009": 2307.513,
+    "FY2010": 2931.555,
+    "FY2011": 3592.27,
+    "FY2012": 3959.782
+   },
+   "Beverages": {
+    "FY2009": 2541.962,
+    "FY2010": 3531.911,
+    "FY2011": 3998.702,
+    "FY2012": 4930.961
+   },
+   "Instant food (bakery)": {
+    "FY2009": 155.232,
+    "FY2010": 161.383,
+    "FY2011": 201.432,
+    "FY2012": 234.044
+   },
+   "Others": {
+    "FY2009": 76.406,
+    "FY2010": 56.633,
+    "FY2011": 74.176,
+    "FY2012": 87.065
+   }
+  },
+  "result": {
+   "Instant noodles": {
+    "FY2009": 325.521,
+    "FY2010": 372.698,
+    "FY2011": 418.044,
+    "FY2012": 464.268
+   },
+   "Beverages": {
+    "FY2009": 276.173,
+    "FY2010": 325.672,
+    "FY2011": 208.46,
+    "FY2012": 166.534
+   },
+   "Instant food (bakery)": {
+    "FY2009": 8.695,
+    "FY2010": 3.179,
+    "FY2011": 5.862,
+    "FY2012": 7.032
+   },
+   "Others": {
+    "FY2009": 5.932,
+    "FY2010": -30.098,
+    "FY2011": 35.459,
+    "FY2012": 1.902
+   },
+   "Elimination": {
+    "FY2009": -0.763,
+    "FY2010": -3.308,
+    "FY2011": -4.849,
+    "FY2012": -5.669
+   },
+   "reconciling_items": {
+    "FY2009": "+ associates 9.550 = PBT 625.108",
+    "FY2010": "+ gain on discontinuing equity accounting 68.653 + associates 9.978 = PBT 746.774",
+    "FY2011": "= PBT 662.976",
+    "FY2012": "+ bargain-purchase gain 189.859 + associates/JCEs 3.966 = PBT 827.892 (the gain is reported with the beverage segment in the note; the 166.534 above excludes it as read)"
+   }
+  },
+  "profit_for_year_by_segment": {
+   "FY2011": {
+    "Instant noodles": 305.824,
+    "Beverages": 159.208,
+    "Instant food": 6.192,
+    "Others": 33.329,
+    "Elimination": -4.849
+   },
+   "FY2012": {
+    "Instant noodles": 323.402,
+    "Beverages": 284.646,
+    "Instant food": 3.551,
+    "Others": -5.801,
+    "Elimination": -5.669
+   },
+   "src": "RA12"
+  },
+  "profit_attributable_to_owners_by_segment": {
+   "FY2007": {
+    "Instant noodles": 94.167,
+    "Beverages": 89.152,
+    "Bakery": 4.221,
+    "Others": 7.297,
+    "src": "RA08"
+   },
+   "FY2008": {
+    "Instant noodles": 151.876,
+    "Beverages": 99.316,
+    "Bakery": 5.901,
+    "Others": 3.311,
+    "src": "RA08"
+   },
+   "FY2010": {
+    "Instant noodles": 304.555,
+    "Beverages": 128.581,
+    "Bakery": 1.966,
+    "src": "RA10"
+   },
+   "FY2011": {
+    "Instant noodles": 303.633,
+    "Beverages": 77.172,
+    "Instant food": 6.457,
+    "Others": 32.282,
+    "src": "AR12 p61"
+   },
+   "FY2012": {
+    "Instant noodles": 320.992,
+    "Beverages": 137.942,
+    "Instant food": 3.587,
+    "Others": -7.35,
+    "src": "AR12 p61"
+   }
+  },
+  "segment_capex": {
+   "FY2010_note": "RA10 total includes a 5.921 inter-segment line as printed",
+   "FY2012": {
+    "Instant noodles": 337.123,
+    "Beverages": 519.012,
+    "Instant food": 20.026,
+    "Others": 5.361
+   },
+   "src": "RA10; RA12"
+  },
+  "older": {
+   "FY2004": {
+    "Beverages_segment_turnover": 480.138,
+    "src": "AR04 note 6"
+   },
+   "FY2007": {
+    "Instant noodles": [
+     1488.086,
+     110.306
+    ],
+    "Beverages": [
+     1519.194,
+     203.447
+    ],
+    "Bakery": [
+     109.66,
+     3.705
+    ],
+    "Others": [
+     98.464,
+     24.298
+    ],
+    "basis": "as FY2005",
+    "src": "RA08"
+   },
+   "FY2008": {
+    "Instant noodles": [
+     2084.83,
+     202.346
+    ],
+    "Beverages": [
+     1924.119,
+     253.364
+    ],
+    "Bakery": [
+     149.922,
+     6.059
+    ],
+    "Others": [
+     113.182,
+     32.932
+    ],
+    "basis": "as FY2005",
+    "src": "RA08"
+   }
+  },
+  "older_note": "FY2003-06 segment tables exist in AR04 note 6 and AR06 note 8 but were not transcribed (gap)"
+ },
+ "segments_R1": {
+  "window": "FY2009-FY2012 (3-year revenue CAGR)",
+  "source": "RA10, RA12",
+  "segments": [
+   {
+    "name": "Instant noodles",
+    "revenue_start": 2307.513,
+    "revenue_latest": 3959.782,
+    "profit_latest": 464.268
+   },
+   {
+    "name": "Beverages",
+    "revenue_start": 2541.962,
+    "revenue_latest": 4930.961,
+    "profit_latest": 166.534,
+    "note": "FY2012 includes PepsiCo bottling business from 31 Mar 2012 (402.073 revenue in Q2 2012 alone, IR12); profit excludes the 189.859 bargain-purchase gain"
+   },
+   {
+    "name": "Instant food (bakery)",
+    "revenue_start": 155.232,
+    "revenue_latest": 234.044,
+    "profit_latest": 7.032
+   },
+   {
+    "name": "Others",
+    "revenue_start": 76.406,
+    "revenue_latest": 87.065,
+    "profit_latest": 1.902
+   }
+  ],
+  "profit_basis": "segment result after finance costs, before associates and the 2012 bargain-purchase gain"
+ },
+ "structural": {
+  "beverage_disposal_2004": {
+   "fact": "In 2004 Tingyi sold 49.99% of its beverage subsidiaries to AI Beverage Holding Co. Ltd., a joint venture of Asahi Breweries and Itochu, for US$359.891m, and 49.99% of its logistics business to Itochu for US$9.999m; total gain on disposal of partial interests in subsidiaries US$272.955m, inside 2004 other net income. Beverage subsidiaries then held at 50.01%; logistics (Tingtong (Cayman Islands) Holding Corp.) at 50.01%.",
+   "src": "AR04 note 5 p61; principal subsidiaries p93-94; AR04 CF p48 (proceeds 369.890)",
+   "chairman": "AR04 Chairman's Statement p8-13 (read for context)"
+  },
+  "beverage_ownership": {
+   "FY2006": "Tingyi-Asahi-Itochu Beverages Holding Co. Ltd. consolidated as a subsidiary at 50.01% indirect (AR06 p108)",
+   "pre_PepsiCo_2011": "Tingyi held an indirect 50.005% of TAB (the beverage holding company); Ting Hsin held 17.999%; AIB (wholly owned by Asahi Group Holdings) also held shares, its pre-deal % not recorded; Itochu is not mentioned in AN111104 or the 2011-12 documents read (AN111104)",
+   "post_PepsiCo_announced": "Master Kong Beverage (BVI) ('MKB'): Tingyi 90.5%, FEB (PepsiCo) 9.5%. TAB: MKB 52.5%, AIB 30.4%, Ting Hsin 17.1% (AN111104)",
+   "post_completion_filed": "Group interest in TAB reduced from 50.005% to 47.5125% on completion, 31 Mar 2012 (IR12 note 11)",
+   "nci_reporting": "FY2012 NCI profit 144.958, NCI equity 946.312 (RA12); beverage segment FY2012 profit for the year 284.646 vs 137.942 attributable to owners (RA12; AR12 p61)",
+   "caveat": "shareholding percentages read from the Chinese announcement through a summarising reader; verify against AN111104 before use"
+  },
+  "pepsico_alliance_2012": {
+   "agreement": "4 Nov 2011: Contribution Agreement, commercial agreements and strategic alliance agreements between Tingyi and PepsiCo. PepsiCo's subsidiary FEB contributes CBL, holding PepsiCo's interests in 24 PRC bottlers, to TAB, in exchange for 9.5% of MKB, i.e. 5% indirect in TAB. Adjusted book value of the business to be acquired: US$600m at completion. FEB gets an option to raise its indirect TAB interest to 20% (fully diluted) until 31 Oct 2015, priced off a US$15bn valuation of the TAB group if exercised by 31 Oct 2013, rising 15% a year after. Deemed disposal of 9.5% of MKB and 2.5% of TAB on completion (AN111104; RA11 p17).",
+   "cbl_results_pre_deal": "CBL (US GAAP) losses: 2009 US$38.5m and US$45.5m, 2010 US$175.7m and US$175.6m (two loss measures per year as printed); TAB group net assets about US$1,120.378m at 30 Jun 2011 (AN111104)",
+   "estimated_gain_at_announcement": "US$257m on completion as estimated in AN111104 (not the booked figure)",
+   "approvals": "shareholders approved 17 Feb 2012 (RA11 p17); completed 31 Mar 2012 (IR12; RA12)",
+   "licences": "exclusive rights for PepsiCo CSD, Gatorade and Tropicana in China; Aquafina non-exclusive; Tropicana and Aquafina royalty-free (AN111104)",
+   "purchase_accounting_provisional_IR12": {
+    "consideration": {
+     "tab_5pct_shares_fair_value": 420.0,
+     "options_fair_value": 27.0,
+     "total": 447.0
+    },
+    "net_assets": {
+     "ppe": 534.507,
+     "prepaid_lease": 73.415,
+     "intangibles": 7.6,
+     "associates": 78.185,
+     "dta": 4.484,
+     "cash": 151.264,
+     "trade_and_other_receivables": 170.908,
+     "inventories": 120.087,
+     "indemnification_assets": 155.122,
+     "trade_and_other_payables": -342.448,
+     "borrowings": -254.616,
+     "dtl": -21.85,
+     "total_identifiable": 676.658,
+     "nci": -11.108
+    },
+    "gain": "provisional bargain-purchase gain 218.550 less acquisition costs 27.968 = 190.582 (IR12); final net gain in FY2012: 189.859 (RA12). Final fair values not read.",
+    "deemed_disposal": "carrying amount of 2.4925% TAB interest 239.532 moved to NCI; 180.468 credited to other reserve in equity, not income (IR12)",
+    "contribution": "revenue 402.073 from 31 Mar to 30 Jun 2012 (IR12)",
+    "src": "IR12 note 11"
+   },
+   "effect_FY2012": "computed from RA12: beverage turnover +23.31% to 4,930.961; beverage gross margin 29.62% (filed); distribution costs 20.26% of revenue (FY2011 16.82%); finance costs 32.673 (+23.301)",
+   "connected_transaction": "the Contribution Agreement is a connected transaction because Ting Hsin holds 17.999% of TAB; continuing connected transaction cap 12% of TAB turnover (AN111104)"
+  },
+  "currency": {
+   "reporting": "USD (US$'000) throughout (AR06 note 4(l) p62; RA12)",
+   "trading": "HKEX main board, stock code 0322, HKD; listed Feb 1996; Hang Seng Index constituent (AR12 p3)",
+   "operating": "most transactions in RMB (RA12 MD&A)",
+   "borrowings": "FY2012: 88% foreign currency, 12% RMB (AR12); FY2006: EUR 26.299m borrowings (AR06)",
+   "dividends": "declared in US cents (e.g. final 2012 US3.22 cents, RA12)",
+   "no_conversion": "nothing in this file is converted between USD, RMB and HKD"
+  },
+  "other_corporate_events": [
+   {
+    "fact": "2010: gain of 68.653 on discontinuing equity accounting for an associate; assets held for sale 75.221 at YE2010",
+    "src": "RA10; RA10"
+   },
+   {
+    "fact": "2011: gain of 39.175 on disposal of a subsidiary/associate held for sale",
+    "src": "RA12 "
+   }
+  ]
+ },
+ "moat_facts": {
+  "market_share_acnielsen": {
+   "instant_noodles": {
+    "Dec2006": {
+     "volume": 32.5,
+     "value": 43.3
+    },
+    "Dec2008": {
+     "volume": 37.9,
+     "value": 50.8
+    },
+    "Dec2010": {
+     "volume": 41.6,
+     "value": 55.8
+    },
+    "Dec2011": {
+     "volume": 40.9,
+     "value": 55.7
+    },
+    "Dec2012": {
+     "volume": 43.8,
+     "value": 56.0
+    },
+    "src": "AR06; RA08; RA10; RA11; RA12/AR12 MD&A"
+   },
+   "rtd_tea": {
+    "Dec2006": "53.6% value",
+    "Dec2008": "44.3% / 45.6% volume ",
+    "Dec2010": "51.9% value, 54.1% volume",
+    "Dec2011": "45.8% value / 50.0% volume ",
+    "Dec2012": "47.5%",
+    "src": "AR06; RA08; RA10; RA11; RA12"
+   },
+   "bottled_water": {
+    "Dec2006": "11.0%",
+    "Dec2008": "17.7% / 19.9% (two pages)",
+    "Dec2010": "20.8% value, 24.1% volume",
+    "Dec2011": "17.8% / 22.0% (two pages)",
+    "Dec2012": "20.6%"
+   },
+   "diluted_juice": {
+    "Dec2006": "17.1%, 3rd",
+    "Dec2010": "17.5% value, 19.7% volume",
+    "Dec2012": "27.0%"
+   },
+   "carbonated_soft_drinks": {
+    "Dec2012": "33.9% (after PepsiCo bottling added)",
+    "src": "RA12"
+   },
+   "sandwich_crackers": {
+    "Dec2006": "22.2% value",
+    "Dec2012": "22.8%"
+   },
+   "note": "several years print different shares for the same category on different pages (different measures); both kept as printed"
+  },
+  "gross_margins_filed": {
+   "group": {
+    "FY2005": "31.4 (implied from +0.9ppt)",
+    "FY2006": 32.3,
+    "FY2007": 31.58,
+    "FY2008": 32.18,
+    "FY2009": 34.63,
+    "FY2010": 28.43,
+    "FY2011": 26.54,
+    "FY2012": 29.9
+   },
+   "instant_noodles": {
+    "FY2006": 26.6,
+    "FY2008": 27.45,
+    "FY2010": 28.83,
+    "FY2012": 30.01
+   },
+   "beverages": {
+    "FY2006": 36.9,
+    "FY2008": 36.19,
+    "FY2010": 28.48,
+    "FY2012": 29.62
+   },
+   "bakery_instant_food": {
+    "FY2012": 39.01
+   },
+   "note": "FY2005 group = FY2006 less the printed change",
+   "src": "AR06; RA08; RA10; RA12"
+  },
+  "pricing": [
+   {
+    "fact": "container noodle price raised by RMB0.5 per unit (about 14%) from 1 Apr 2011",
+    "src": "RA10"
+   },
+   {
+    "fact": "raw material costs rose in 2010",
+    "src": "RA10"
+   }
+  ],
+  "scale": [
+   {
+    "fact": "employees: 25,273 (2005), 32,631 (2006), 45,990 (2007), 49,089 (2008), 50,023 (2009), 64,436 (2010), 79,419 (2012)",
+    "src": "AR06; RA08; RA10; RA12"
+   },
+   {
+    "fact": "81 plants and 457 production lines at Dec 2010; 119 plants and 607 lines at Dec 2012",
+    "src": "RA10; AR12"
+   }
+  ],
+  "returns_computed": "ROE / ROIC not filed; compute from annual and balance_sheet if needed"
+ },
+ "eq_facts": {
+  "one_time_items": [
+   {
+    "fact": "FY2004 PBT 296.389 includes 272.955 gain on disposal of 49.99% of beverage and logistics subsidiaries",
+    "src": "AR04 note 5 p61"
+   },
+   {
+    "fact": "FY2010 PBT includes 68.653 gain on discontinuing equity accounting for an associate",
+    "src": "RA10"
+   },
+   {
+    "fact": "FY2011 other net income includes 39.175 gain on disposal of held-for-sale subsidiary/associate",
+    "src": "RA12 "
+   },
+   {
+    "fact": "FY2012 other net income includes 189.859 bargain-purchase gain (net of 27.968 acquisition costs per IR12) on the PepsiCo bottling business; profit attributable up 8.49% including it (computed)",
+    "src": "RA12; AR12"
+   },
+   {
+    "fact": "PP&E impairment: 10.0 (2004), 1.4 (2005), 17.188 (2006), 3.241 (2007), 15.742 (2008)",
+    "src": "AR04; AR06; RA08"
+   }
+  ],
+  "tax": [
+   {
+    "fact": "effective tax: FY2003 17.8%, FY2004 2.9%, FY2005 9.3%, FY2006 10.1%, FY2007 11.4%, FY2008 19.9%, FY2009 19.9%, FY2010 18.0%, FY2011 24.6%, FY2012 27.5% (computed tax/PBT)",
+    "src": "annual"
+   },
+   {
+    "fact": "new PRC EIT transition from 1 Jan 2008: rates 18/20/22/24/25% over 2008-2012 for subsidiaries previously at 15%; tax holiday benefit 23.869 (2008) vs 18.120 (2007); withholding tax on PRC distributable profits: 23.100 (2008), 29.550 (2010), 23.764 (2011), 20.478 (2012)",
+    "src": "RA08; RA10; RA11; RA12"
+   },
+   {
+    "fact": "FY2012 tax: current 185.520, prior-year 8.082, deferred 13.683, withholding 20.478 = 227.763",
+    "src": "RA12"
+   }
+  ],
+  "dilution_and_buybacks": [
+   {
+    "fact": "shares 5,588,705,360 at YE2003-2006; weighted average 5,588,705,360 (2007), 5,588,264,856 (2008), 5,588,567k (2011), 5,591,945k basic / 5,611,897k diluted (2012)",
+    "src": "RA08; RA12; AR12 p62"
+   },
+   {
+    "fact": "issued capital US$27.943m (2003-2007), 27.934m (2008-2010), 27.951m (2011), 27.964m (2012) at US$0.005 par",
+    "src": "balance sheets"
+   }
+  ],
+  "working_capital_and_cash_conversion": [
+   {
+    "fact": "OCF / ni_total: FY2003 4.32, FY2004 0.41 (gain in profit), FY2005 1.82, FY2006 1.88, FY2007 1.73, FY2008 1.67, FY2009 2.00, FY2010 2.05 (computed)",
+    "src": "annual"
+   },
+   {
+    "fact": "net current assets (computed from balance sheets, negative = net current liabilities): FY2003 -95.342, FY2004 -104.1, FY2005 -67.287, FY2006 -217.552, FY2007 -277.922, FY2008 -416.887, FY2009 -283.341, FY2010 -540.346, FY2011 -991.942, FY2012 -826.079",
+    "src": "balance_sheet"
+   },
+   {
+    "fact": "trade payables 1,043.295 vs trade receivables 233.104 at YE2012",
+    "src": "RA12"
+   },
+   {
+    "fact": "EBITDA (filed): 651.612 (2008), 1,011.393 (2010), 955.025 (2011), 1,199.917 (2012)",
+    "src": "RA08; RA10; RA12"
+   }
+  ],
+  "capex_intensity": [
+   {
+    "fact": "segment capex / D&A: FY2010 3.45x, FY2011 4.20x, FY2012 2.27x (computed); capital commitments 372.600 at YE2012",
+    "src": "annual (computed); capital commitments RA12"
+   }
+  ],
+  "related_parties": [
+   {
+    "fact": "FY2006 (FY2005): purchases from associates 214.096 (168.939); guarantees for holding companies of a minority shareholder 83.568 (54.995)",
+    "src": "AR06 related party note"
+   },
+   {
+    "fact": "From 2012: PepsiCo commercial agreements are continuing connected transactions (cap 12% of TAB turnover); Ting Hsin holds a direct stake in TAB",
+    "src": "AN111104"
+   },
+   {
+    "fact": "FY2004 and FY2012 related-party amounts not transcribed",
+    "src": "gap"
+   }
+  ],
+  "acquisitions_and_goodwill": [
+   {
+    "fact": "no goodwill on the balance sheet FY2003-2012; 2012 PepsiCo bottling business produced a bargain-purchase gain, not goodwill; intangibles 28.811 at YE2012",
+    "src": "RA12; IR12 note 11"
+   }
+  ],
+  "investment_income": [
+   {
+    "fact": "interest income 48.405 and dividend income 1.595 in FY2012; available-for-sale financial assets 55.032 at YE2012",
+    "src": "RA12 "
+   }
+  ],
+  "dividends": [
+   {
+    "fact": "dividends for the year: 51.975 (2002), 63.712 (2004), 129.658 (2005), 136.923 (2006), 150.336 (2007, incl. special 59.799), 130.172 (2008), 191.627 (2009), 238.556 (2010), 209.629 (2011), 180.091 (2012; final US3.22 cents per share). Special dividend 59.799 proposed for 2005 and 2006 as well. Dividends paid in cash flow: 51.975 (2003), 63.152 (2004), 63.712 (2005), 129.658 (2006)",
+    "src": "AR06 Financial Summary; AR12 Financial Summary; AR04 and AR06 cash flow statements"
+   }
+  ],
+  "shareholders": [
+   {
+    "fact": "Sanyo Foods undertook to vote 1,854,827,866 shares (about 33.2%) in favour of the PepsiCo arrangements; Ting Hsin is a substantial shareholder and holder of 17.999% of TAB",
+    "src": "AN111104"
+   }
+  ]
+ },
+ "share_data": {
+  "shares_issued": {
+   "YE2003": 5588705360,
+   "YE2004": 5588705360,
+   "YE2005": 5588705360,
+   "YE2006": 5588705360,
+   "src": "AR04; AR06 "
+  },
+  "shares_YE2012": null,
+  "shares_YE2012_reason": "share count not printed in RA12 or the readable part of AR12; issued capital US$27.964m at US$0.005 par implies about 5,592.8m (computed, not filed)",
+  "w_basic_FY2012": 5591945000,
+  "w_diluted_FY2012": 5611897000,
+  "w_basic_FY2011": 5588567000,
+  "w_diluted_FY2011": 5613516000,
+  "eps_basic_FY2012_cents": 8.14,
+  "eps_diluted_FY2012_cents": 8.11,
+  "dps_final_FY2012_cents": 3.22,
+  "dps_final_FY2011_cents": 3.75,
+  "par_value_usd": 0.005,
+  "authorised_shares": 7000000000,
+  "src": "RA12; AR06 "
+ },
+ "market_cap": {
+  "published": [
+   {
+    "date": "2012-12-31",
+    "usd_bn": 15.5,
+    "price": null,
+    "source": "AR12 p3 ('market capitalisation of US$15.5 billion as at 31 December 2012')",
+    "note": "pre as-of; price and FX not stated"
+   }
+  ]
+ },
+ "yields": {
+  "us10y_2013-04-18": 0.0173,
+  "us10y_source": "MR130418 (aggregator, credited to FRED); official H.15/Treasury page not reached",
+  "hk10y": null,
+  "cn10y": null,
+  "local10y_reason": "HKD trading / RMB cash flows / USD reporting; no HK or PRC 10-year yield at as-of found in a reachable source"
+ },
+ "price": {
+  "date": "2013-04-18",
+  "close": 20.15,
+  "currency": "HKD",
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
+ },
+ "checks": [
+  "FY2003: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2004: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2005: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2006: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2007: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2008: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2009: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2010: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2011: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2012: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
+  "FY2003 balance sheet: assets 1290127 = liabilities 712006 + owners' equity + NCI (US$'000) = printed total assets",
+  "FY2004 balance sheet: assets 1402189 = liabilities 516783 + owners' equity + NCI (US$'000) = printed total assets",
+  "FY2005 balance sheet: assets 1548930 = liabilities 538557 + owners' equity + NCI (US$'000) = printed total assets",
+  "FY2006 balance sheet: assets 1840147 = liabilities 742158 + owners' equity + NCI (US$'000) = printed total assets",
+  "FY2007 balance sheet: assets 2334421 = liabilities 1052726 + owners' equity + NCI (US$'000)",
+  "FY2008 balance sheet: assets 2961516 = liabilities 1422878 + owners' equity + NCI (US$'000)",
+  "FY2009 balance sheet: assets 3407693 = liabilities 1498629 + owners' equity + NCI (US$'000) = printed total assets",
+  "FY2010 balance sheet: assets 4891412 = liabilities 2522225 + owners' equity + NCI (US$'000) = printed total assets",
+  "FY2011 balance sheet: assets 5808774 = liabilities 3122508 + owners' equity + NCI (US$'000) = printed total assets",
+  "FY2012 balance sheet: assets 7473263 = liabilities 3976018 + owners' equity + NCI (US$'000) = printed total assets"
+ ],
+ "gaps": [
+  "OCF FY2011 and FY2012: results announcements RA11 and RA12 carry no cash flow statement or OCF figure; AR12's cash flow statement and notes are past the ~62 pages the web reader returns. AR2011 not opened.",
+  "capex_cash (purchase of PP&E) FY2007-2012: no cash flow statement reachable; segment capex (additions) used.",
+  "interest income FY2007-2008 and other net income breakdown FY2005-2010: not given in RA08/RA10.",
+  "FY2003-2004 amortisation of land use rights: not shown separately (inside PP&E under old HK GAAP).",
+  "share-based payment expense FY2008-2012: not in announcements; AR notes unreadable.",
+  "YE2012 share count, substantial-shareholder percentages, connected-transaction amounts: in AR12 Directors' Report after p62, unreadable.",
+  "Tingyi's own % in beverage holding companies after 2012 from AR12 group chart: image only; IR12 figure 47.5125% used.",
+  "HK and PRC 10-year yields at as-of: not found. US 10-year from an aggregator, not H.15.",
+  "Final purchase-price allocation for the PepsiCo bottling business: not in RA12 (provisional IR12 figures recorded).",
+  "AR2008 and AR2010 full reports not opened (results announcements used)",
+  "Price close: awaiting Mike."
+ ],
+ "built": "2026-12-13 by evidence-pack thread; no document published after 2013-04-19 used"
+}

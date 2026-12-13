@@ -1,0 +1,363 @@
+{
+ "start_date": "2013-08-14",
+ "end_date": "2026-12-11",
+ "price_start": 81.25,
+ "price_end": 173.06,
+ "currency": "USD",
+ "dividends_per_share": 43.2945,
+ "dividends_per_start_share": 43.2945,
+ "dividend_count": 53,
+ "specials": [],
+ "split_factor": 1.0,
+ "splits": [],
+ "spin_offs": [],
+ "price_end_equivalent": null,
+ "exchange_offers_not_counted": [
+  {
+   "event": "Coty / Galleria split-off exchange offer (Beauty brands), expired 2016-09-29",
+   "terms": "voluntary: tender PG shares for 3.9033 Galleria (Coty) shares each; oversubscribed, proration 15.0123%",
+   "effect_on_non_tendering_holder": "none: no pro-rata or clean-up distribution of Galleria/Coty shares to P&G holders",
+   "source": "P&G Form 425 filings (SEC accession 0001193125-16-726783, d160465d425.htm; 0001193125-16-731510, d252660d425.htm): 'no shares of Galleria Company common stock are expected to be distributed to P&G shareholders as a pro rata dividend'"
+  },
+  {
+   "event": "Duracell exchange with Berkshire Hathaway, completed 2016-02-29",
+   "terms": "P&G exchanged Duracell (recapitalised with ~$1.8bn cash) for Berkshire's ~52 million P&G shares",
+   "effect_on_non_tendering_holder": "none: Berkshire was the only counterparty",
+   "source": "P&G press release Feb 2016 (Benzinga copy, benzinga.com/pressreleases/16/02/b6754413) ; P&G 8-K (SEC accession 0000080424-16-000171)"
+  }
+ ],
+ "price_end_sources": [
+  "https://markets.financialcontent.com/wedbush/quote?Symbol=ny%3Apg (Official Closing Price 4:10 PM EST, Dec 11, 2026: 173.06, -0.67 / -0.39%; prev close 173.73)",
+  "https://finance.yahoo.com/quote/pg (At close: December 11 at 4:02:08 PM EST: 173.06; previous close 173.73) ; also https://www.benzinga.com/quote/PG (At close: Dec 11, 4:00 PM EST: 173.06)"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2013-10-16",
+    "amount": 0.6015,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2014-01-22",
+    "amount": 0.6015,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2014-04-23",
+    "amount": 0.6436,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2014-07-16",
+    "amount": 0.6436,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2014-10-22",
+    "amount": 0.6436,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2015-01-21",
+    "amount": 0.6436,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2015-04-23",
+    "amount": 0.6629,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2015-07-22",
+    "amount": 0.6629,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2015-10-21",
+    "amount": 0.6629,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2016-01-20",
+    "amount": 0.6629,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2016-04-14",
+    "amount": 0.6695,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/ ; P&G 8-K April 2016 (dividendpressrelease.htm, SEC accession 0000080424-16-000174): 'increased quarterly dividend of $0.6695 per share', record April 18, payable May 16, 2016"
+   },
+   {
+    "ex_date": "2016-07-20",
+    "amount": 0.6695,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2016-10-19",
+    "amount": 0.6695,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2017-01-18",
+    "amount": 0.6695,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2017-04-19",
+    "amount": 0.6896,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2017-07-19",
+    "amount": 0.6896,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2017-10-19",
+    "amount": 0.6896,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2018-01-18",
+    "amount": 0.6896,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2018-04-19",
+    "amount": 0.7172,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2018-07-19",
+    "amount": 0.7172,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2018-10-18",
+    "amount": 0.7172,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2019-01-17",
+    "amount": 0.7172,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2019-04-17",
+    "amount": 0.7459,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2019-07-18",
+    "amount": 0.7459,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2019-10-17",
+    "amount": 0.7459,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2020-01-23",
+    "amount": 0.7459,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2020-04-23",
+    "amount": 0.7907,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2020-07-23",
+    "amount": 0.7907,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2020-10-22",
+    "amount": 0.7907,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2021-01-21",
+    "amount": 0.7907,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2021-04-22",
+    "amount": 0.8698,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2021-07-22",
+    "amount": 0.8698,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2021-10-21",
+    "amount": 0.8698,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2022-01-20",
+    "amount": 0.8698,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2022-04-21",
+    "amount": 0.9133,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2022-07-21",
+    "amount": 0.9133,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2022-10-20",
+    "amount": 0.9133,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2023-01-19",
+    "amount": 0.9133,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2023-04-20",
+    "amount": 0.9407,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2023-07-20",
+    "amount": 0.9407,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2023-10-19",
+    "amount": 0.9407,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2024-01-18",
+    "amount": 0.9407,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2024-04-18",
+    "amount": 1.0065,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2024-07-19",
+    "amount": 1.0065,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2024-10-18",
+    "amount": 1.0065,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2025-01-24",
+    "amount": 1.0065,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2025-04-21",
+    "amount": 1.0568,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2025-07-18",
+    "amount": 1.0568,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2025-10-24",
+    "amount": 1.0568,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2026-01-23",
+    "amount": 1.0568,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2026-04-24",
+    "amount": 1.0885,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2026-07-24",
+    "amount": 1.0885,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   },
+   {
+    "ex_date": "2026-10-23",
+    "amount": 1.0885,
+    "type": "regular quarterly cash",
+    "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+   }
+  ],
+  "price_end_total": 173.06,
+  "dividends_total": 43.2945,
+  "end_value_per_start_share": 216.3545,
+  "realized_annual_return": 0.076268,
+  "years": 13.32512
+ },
+ "notes": "Start: one P&G share at the 2013-08-14 close, 81.25 (Mike's unadjusted close). No split in the period (last split 2:1, 2004-06-21), no spin-off, no special dividend. Two exchange transactions add nothing to a holder who did nothing: the 2016 Coty/Galleria split-off was a voluntary exchange offer with no pro-rata or clean-up distribution, and the 2016 Duracell exchange was with Berkshire Hathaway alone (both listed under exchange_offers_not_counted, not spin_offs). End close 2026-12-11 (NYSE, unadjusted) 173.06 from FinancialContent, Yahoo and Benzinga, which agree; Dec 10 close 173.73. Stale StockAnalysis history copy (newest row Dec 4) rejected. Dividends: 53 regular quarterly cash dividends, ex 2013-10-16 to 2026-10-23, total $43.2945. Excluded: ex 2013-07-17 ($0.6015, before the start). P&G's own IR dividend-history page could not be fetched; 4-decimal amounts rest on Digrin, with 3-decimal amounts from DividendHistory.net and Trendlyne agreeing after rounding, StockAnalysis matching to 4 decimals for 2022-2026, and the April 2016 amount ($0.6695) confirmed by P&G's 8-K. Amounts for other years were not checked against P&G releases one by one; any rounding error would be under $0.01 per row. No reinvestment.",
+ "entered_at": "2026-12-13T11:29:42+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}

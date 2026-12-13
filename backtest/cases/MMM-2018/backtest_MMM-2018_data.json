@@ -1,0 +1,2325 @@
+{
+ "case": "MMM-2018",
+ "as_of": "2018-02-15",
+ "currency": "USD",
+ "company": "3M Company (NYSE: MMM), CIK 66740",
+ "anchor_filing": {
+  "doc": "10-K FY2017",
+  "accession": "0001558370-18-000535",
+  "accepted": "2018-02-08 17:14:52",
+  "as_of_rule": "filing date + 7 calendar days = 2018-02-15"
+ },
+ "documents": [
+  {
+   "id": "10K17",
+   "doc": "3M Form 10-K FY2017 (year ended 31 Dec 2017), accession 0001558370-18-000535, accepted 2018-02-08 17:14:52. Main document (cover, Items 1-6, MD&A) and the filing's XBRL viewer pages: R1 cover, R2 income statement, R4 balance sheet, R6 equity, R9 cash flows, R11/R58 acquisitions, R59 divestitures, R66 supplemental balance sheet, R75/R78 income tax, R17 cash paid, R18 pretax by geography, R114 contingencies, R119 stock-based compensation, R124 segments; Exhibit 21 subsidiaries",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837018000535/mmm-20171231x10k.htm",
+   "published": "2018-02-08"
+  },
+  {
+   "id": "8K180125",
+   "doc": "3M Form 8-K, Exhibit 99.1 fourth-quarter and full-year 2017 results release, accession 0001104659-18-003876, accepted 2018-01-25 07:35:51",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465918003876/a18-3781_1ex99d1.htm",
+   "published": "2018-01-25"
+  },
+  {
+   "id": "10K16",
+   "doc": "3M Form 10-K FY2016, accession 0001558370-17-000479, accepted 2017-02-09 16:56:52. XBRL R116 segments (2016-2014, 2016 basis); MD&A price and organic sales statements",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837017000479/mmm-20161231x10k.htm",
+   "published": "2017-02-09"
+  },
+  {
+   "id": "10K15",
+   "doc": "3M Form 10-K FY2015, accession 0001558370-16-003162, accepted 2016-02-11 17:16:40. XBRL R4 balance sheet (2015, 2014 recast); MD&A 2015 sales change and acquisitions",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000155837016003162/mmm-20151231x10k.htm",
+   "published": "2016-02-11"
+  },
+  {
+   "id": "10K14",
+   "doc": "3M Form 10-K FY2014, accession 0001104659-15-009560, accepted 2015-02-12 17:09:33. XBRL R2 income statement, R4 balance sheet, R9 cash flows, R99 segments (2014-2012, pre-2015 basis); MD&A",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465915009560/a15-1770_110k.htm",
+   "published": "2015-02-12"
+  },
+  {
+   "id": "10K13",
+   "doc": "3M Form 10-K FY2013, accession 0001104659-14-009773, accepted 2014-02-13 16:16:20. XBRL R4 balance sheet (2013, 2012); MD&A 2013/2012 sales change",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465914009773/a14-5644_110k.htm",
+   "published": "2014-02-13"
+  },
+  {
+   "id": "10K11",
+   "doc": "3M Form 10-K FY2011, accession 0001104659-12-010566, accepted 2012-02-16 15:42:31. XBRL R2 income statement, R4 balance sheet, R8 cash flows; MD&A 2011/2010 sales change",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465912010566/a11-31280_110k.htm",
+   "published": "2012-02-16"
+  },
+  {
+   "id": "10K10",
+   "doc": "3M Form 10-K FY2010, accession 0001104659-11-007845, accepted 2011-02-16 17:18:34. Only R2.xml (balance sheet, cut short) reachable; used as a cross-check of the 2009 balance sheet",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465911007845/a11-2060_110k.htm",
+   "published": "2011-02-16"
+  },
+  {
+   "id": "10K09",
+   "doc": "3M Form 10-K FY2009, accession 0001104659-10-007295, accepted 2010-02-16 15:07:30. XBRL R1.xml income statement, R2.xml balance sheet, R5.xml treasury shares, R7.xml cash flows; MD&A 2009/2008 sales change; Item 6 (five-year summary)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465910007295/a09-35783_110k.htm",
+   "published": "2010-02-16"
+  },
+  {
+   "id": "SHP3MI",
+   "doc": "3M India Limited, shareholding pattern as on 31 Dec 2017 (quarterly exchange filing, posted on 3M's site)",
+   "url": "https://multimedia.3m.com/mws/media/1580417O/shareholdingpattern-31122017-pdf.pdf",
+   "published": "2018-01 (quarter ended 2017-12-31; filed within 21 days of quarter end; exact date not on the document)"
+  },
+  {
+   "id": "BS180205",
+   "doc": "Business Standard (Capital Market feed), '3M India gains after declaring strong Q3 earning', first published 2018-02-05 10:15 IST",
+   "url": "https://www.business-standard.com/amp/article/news-cm/3m-india-gains-after-declaring-strong-q3-earning-118020500173_1.html",
+   "published": "2018-02-05"
+  },
+  {
+   "id": "WS180214",
+   "doc": "Wolf Street, Treasury market report, 2018-02-14 (intraday 10-year yield)",
+   "url": "https://wolfstreet.com/",
+   "published": "2018-02-14"
+  },
+  {
+   "id": "CNBC180214",
+   "doc": "CNBC, US Treasury yields report, 2018-02-14",
+   "url": "https://www.cnbc.com/",
+   "published": "2018-02-14"
+  }
+ ],
+ "notes": {
+  "op": "Operating profit = reported operating income. Inside: cost of sales, SG&A, R&D, stock-based compensation, restructuring charges (FY2008-FY2009, mostly in cost of sales) and, as a separate line, 'Gain on sale of businesses' (FY2015 47, FY2016 111, FY2017 586; FY2008 loss 23). Interest expense and interest income are below operating income in every year. One-time items are kept inside op_profit and listed in eq_facts.unusual_items.",
+  "year_source_rule": "Each year's figures come from the latest filing read that contains that year: FY2015-FY2017 from 10K17; FY2012-FY2014 income and cash flow from 10K14; FY2009-FY2011 from 10K11; FY2008 from 10K09. Balance sheets: FY2016-17 10K17, FY2014-15 10K15, FY2012-13 10K13/10K14, FY2010-11 10K11, FY2008-09 10K09.",
+  "restatements_between_filings": "Later 10-Ks reclassify some balance sheet lines (deferred tax and debt issuance costs): 2014 total assets 31,269 (10K14) vs 31,209 (10K15) vs 31,374 (10K16/17); 2015 32,718 (10K15) vs 32,883 (10K16/17); 2013 33,550 vs 33,304 (10K17 Item 6). Segment figures were recast in 2015, 2016 and 2017. Income statement and cash flow figures checked agree across the filings read.",
+  "ni": "ni = net income attributable to 3M; ni_incl_nci and nci_share_of_ni given separately.",
+  "da": "Depreciation and amortization from the cash flow statement.",
+  "capex": "Purchases of property, plant and equipment (PP&E).",
+  "ic": "See organic_capital_history.note.",
+  "debt": "stb_and_cpltd = short-term borrowings and current portion of long-term debt (one line on 3M's balance sheet); ltd = long-term debt. Total debt 13,949 (2017), 11,650 (2016).",
+  "sbc": "Stock-based compensation expense from the cash flow add-back; R119 detail for FY2015-FY2017.",
+  "tcja": "The FY2017 TCJA charge (762) sits in the provision for income taxes; tax and ni are as reported, with ex-TCJA figures given alongside (tax_excl_tcja, ni_excl_tcja). No bridge or adjustment made.",
+  "scott_safety": "Acquired in Q4 2017; recorded as given in eq_facts.acquisitions_and_goodwill.scott_safety. FY2017 includes about one quarter of Scott Safety; no pro forma adjustment made.",
+  "segments": "See segments_by_year.note.",
+  "page_numbers": "XBRL viewer page numbers (R#) are cited instead of printed page numbers, because the main 10-K documents could be read only to about the start of MD&A (fetch limit 120,000 characters; a later offset reached the MD&A text).",
+  "units": "USD millions unless stated; per-share in USD; percentages as decimals except where labelled pct or in worldwide_sales_change (percent).",
+  "after_as_of": "Nothing published after 2018-02-15 is used. The price block is left for Mike; price_provenance_MMM-2018.md in this folder was not opened."
+ },
+ "annual_USD_million": {
+  "FY2008": {
+   "period_end": "2008-12-31",
+   "revenue": 25269,
+   "op_profit": 5218,
+   "pretax": 5108,
+   "tax": 1588,
+   "ni": 3460,
+   "da": 1153,
+   "capex": 1471,
+   "ocf": 4533,
+   "src": "10K09 R1.xml income statement; 10K09 R7.xml cash flows",
+   "cost_of_revenue": 13379,
+   "gross_margin": 0.4705,
+   "op_margin": 0.2065,
+   "eff_tax": 0.3109,
+   "sga": 5245,
+   "rd": 1404,
+   "gain_on_sale_of_businesses_in_op_profit": -23,
+   "interest_expense": 215,
+   "interest_income": 105,
+   "other_income_below_op": -110,
+   "ni_incl_nci": 3520,
+   "nci_share_of_ni": 60,
+   "sbc_expense": 202,
+   "pension_expense": 105,
+   "pension_contributions": 474,
+   "deferred_tax_in_ocf": 99,
+   "eps_basic": 4.95,
+   "eps_diluted": 4.89,
+   "w_basic_m": 699.2,
+   "w_diluted_m": 707.2,
+   "dps_paid": 2.0,
+   "dps_declared": 2.0,
+   "buybacks_cash": 1631,
+   "treasury_issuance_cash": 289,
+   "dividends_cash": 1398,
+   "acquisitions_cash": 1394,
+   "sale_of_businesses_proceeds": 88,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.31
+  },
+  "FY2009": {
+   "period_end": "2009-12-31",
+   "revenue": 23123,
+   "op_profit": 4814,
+   "pretax": 4632,
+   "tax": 1388,
+   "ni": 3193,
+   "da": 1157,
+   "capex": 903,
+   "ocf": 4941,
+   "src": "10K11 R2 income statement; 10K11 R8 cash flows (2009 also in 10K09 R7.xml, same figures)",
+   "cost_of_revenue": 12109,
+   "gross_margin": 0.4763,
+   "op_margin": 0.2082,
+   "eff_tax": 0.2997,
+   "sga": 4907,
+   "rd": 1293,
+   "gain_on_sale_of_businesses_in_op_profit": 0,
+   "interest_expense": 219,
+   "interest_income": 37,
+   "other_income_below_op": -182,
+   "ni_incl_nci": 3244,
+   "nci_share_of_ni": 51,
+   "sbc_expense": 217,
+   "pension_expense": 223,
+   "pension_contributions": 792,
+   "deferred_tax_in_ocf": 701,
+   "eps_basic": 4.56,
+   "eps_diluted": 4.52,
+   "w_basic_m": 700.5,
+   "w_diluted_m": 706.7,
+   "dps_paid": 2.04,
+   "dps_declared": 2.04,
+   "buybacks_cash": 17,
+   "treasury_issuance_cash": 431,
+   "dividends_cash": 1431,
+   "acquisitions_cash": 69,
+   "sale_of_businesses_proceeds": 5,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.55
+  },
+  "FY2010": {
+   "period_end": "2010-12-31",
+   "revenue": 26662,
+   "op_profit": 5918,
+   "pretax": 5755,
+   "tax": 1592,
+   "ni": 4085,
+   "da": 1120,
+   "capex": 1091,
+   "ocf": 5174,
+   "src": "10K11 R2 income statement; 10K11 R8 cash flows",
+   "cost_of_revenue": 13831,
+   "gross_margin": 0.4812,
+   "op_margin": 0.222,
+   "eff_tax": 0.2766,
+   "sga": 5479,
+   "rd": 1434,
+   "gain_on_sale_of_businesses_in_op_profit": 0,
+   "interest_expense": 201,
+   "interest_income": 38,
+   "other_income_below_op": -163,
+   "ni_incl_nci": 4163,
+   "nci_share_of_ni": 78,
+   "sbc_expense": 274,
+   "pension_expense": 322,
+   "pension_contributions": 618,
+   "deferred_tax_in_ocf": -170,
+   "eps_basic": 5.72,
+   "eps_diluted": 5.63,
+   "w_basic_m": 713.7,
+   "w_diluted_m": 725.5,
+   "dps_paid": 2.1,
+   "dps_declared": null,
+   "buybacks_cash": 854,
+   "treasury_issuance_cash": 666,
+   "dividends_cash": 1500,
+   "acquisitions_cash": 1830,
+   "sale_of_businesses_proceeds": 0,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.27
+  },
+  "FY2011": {
+   "period_end": "2011-12-31",
+   "revenue": 29611,
+   "op_profit": 6178,
+   "pretax": 6031,
+   "tax": 1674,
+   "ni": 4283,
+   "da": 1236,
+   "capex": 1379,
+   "ocf": 5284,
+   "src": "10K11 R2 income statement; 10K11 R8 cash flows",
+   "cost_of_revenue": 15693,
+   "gross_margin": 0.47,
+   "op_margin": 0.2086,
+   "eff_tax": 0.2776,
+   "sga": 6170,
+   "rd": 1570,
+   "gain_on_sale_of_businesses_in_op_profit": 0,
+   "interest_expense": 186,
+   "interest_income": 39,
+   "other_income_below_op": -147,
+   "ni_incl_nci": 4357,
+   "nci_share_of_ni": 74,
+   "sbc_expense": 253,
+   "pension_expense": 555,
+   "pension_contributions": 582,
+   "deferred_tax_in_ocf": 177,
+   "eps_basic": 6.05,
+   "eps_diluted": 5.96,
+   "w_basic_m": 708.5,
+   "w_diluted_m": 719.0,
+   "dps_paid": 2.2,
+   "dps_declared": null,
+   "buybacks_cash": 2701,
+   "treasury_issuance_cash": 902,
+   "dividends_cash": 1555,
+   "acquisitions_cash": 649,
+   "sale_of_businesses_proceeds": 0,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.23
+  },
+  "FY2012": {
+   "period_end": "2012-12-31",
+   "revenue": 29904,
+   "op_profit": 6483,
+   "pretax": 6351,
+   "tax": 1840,
+   "ni": 4444,
+   "da": 1288,
+   "capex": 1484,
+   "ocf": 5300,
+   "src": "10K14 R2 income statement; 10K14 R9 cash flows",
+   "cost_of_revenue": 15685,
+   "gross_margin": 0.4755,
+   "op_margin": 0.2168,
+   "eff_tax": 0.2897,
+   "sga": 6102,
+   "rd": 1634,
+   "gain_on_sale_of_businesses_in_op_profit": 0,
+   "interest_expense": 171,
+   "interest_income": 39,
+   "other_income_below_op": -132,
+   "ni_incl_nci": 4511,
+   "nci_share_of_ni": 67,
+   "sbc_expense": 223,
+   "pension_expense": 650,
+   "pension_contributions": 1146,
+   "deferred_tax_in_ocf": 33,
+   "eps_basic": 6.4,
+   "eps_diluted": 6.32,
+   "w_basic_m": 693.9,
+   "w_diluted_m": 703.3,
+   "dps_paid": 2.36,
+   "dps_declared": null,
+   "buybacks_cash": 2204,
+   "treasury_issuance_cash": 1012,
+   "dividends_cash": 1635,
+   "acquisitions_cash": 1046,
+   "sale_of_businesses_proceeds": 0,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.19
+  },
+  "FY2013": {
+   "period_end": "2013-12-31",
+   "revenue": 30871,
+   "op_profit": 6666,
+   "pretax": 6562,
+   "tax": 1841,
+   "ni": 4659,
+   "da": 1371,
+   "capex": 1665,
+   "ocf": 5817,
+   "src": "10K14 R2 income statement; 10K14 R9 cash flows",
+   "cost_of_revenue": 16106,
+   "gross_margin": 0.4783,
+   "op_margin": 0.2159,
+   "eff_tax": 0.2806,
+   "sga": 6384,
+   "rd": 1715,
+   "gain_on_sale_of_businesses_in_op_profit": 0,
+   "interest_expense": 145,
+   "interest_income": 41,
+   "other_income_below_op": -104,
+   "ni_incl_nci": 4721,
+   "nci_share_of_ni": 62,
+   "sbc_expense": 240,
+   "pension_expense": 553,
+   "pension_contributions": 482,
+   "deferred_tax_in_ocf": -167,
+   "eps_basic": 6.83,
+   "eps_diluted": 6.72,
+   "w_basic_m": 681.9,
+   "w_diluted_m": 693.6,
+   "dps_paid": 2.54,
+   "dps_declared": 3.395,
+   "buybacks_cash": 5212,
+   "treasury_issuance_cash": 1609,
+   "dividends_cash": 1730,
+   "acquisitions_cash": 0,
+   "sale_of_businesses_proceeds": 8,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.25
+  },
+  "FY2014": {
+   "period_end": "2014-12-31",
+   "revenue": 31821,
+   "op_profit": 7135,
+   "pretax": 7026,
+   "tax": 2028,
+   "ni": 4956,
+   "da": 1408,
+   "capex": 1493,
+   "ocf": 6626,
+   "src": "10K14 R2 income statement; 10K14 R9 cash flows",
+   "cost_of_revenue": 16447,
+   "gross_margin": 0.4831,
+   "op_margin": 0.2242,
+   "eff_tax": 0.2886,
+   "sga": 6469,
+   "rd": 1770,
+   "gain_on_sale_of_businesses_in_op_profit": 0,
+   "interest_expense": 142,
+   "interest_income": 33,
+   "other_income_below_op": -109,
+   "ni_incl_nci": 4998,
+   "nci_share_of_ni": 42,
+   "sbc_expense": 280,
+   "pension_expense": 391,
+   "pension_contributions": 215,
+   "deferred_tax_in_ocf": -146,
+   "eps_basic": 7.63,
+   "eps_diluted": 7.49,
+   "w_basic_m": 649.2,
+   "w_diluted_m": 662.0,
+   "dps_paid": 3.42,
+   "dps_declared": 3.59,
+   "buybacks_cash": 5652,
+   "treasury_issuance_cash": 968,
+   "dividends_cash": 2216,
+   "acquisitions_cash": 94,
+   "sale_of_businesses_proceeds": 0,
+   "purchase_of_nci_cash": 861,
+   "ocf_to_ni": 1.34
+  },
+  "FY2015": {
+   "period_end": "2015-12-31",
+   "revenue": 30274,
+   "op_profit": 6946,
+   "pretax": 6823,
+   "tax": 1982,
+   "ni": 4833,
+   "da": 1435,
+   "capex": 1461,
+   "ocf": 6420,
+   "src": "10K17 R2 income statement; R14 interest; 10K17 R9 cash flows",
+   "cost_of_revenue": 15383,
+   "gross_margin": 0.4919,
+   "op_margin": 0.2294,
+   "eff_tax": 0.2905,
+   "sga": 6229,
+   "rd": 1763,
+   "gain_on_sale_of_businesses_in_op_profit": 47,
+   "interest_expense": 149,
+   "interest_income": 26,
+   "other_income_below_op": -123,
+   "ni_incl_nci": 4841,
+   "nci_share_of_ni": 8,
+   "sbc_expense": 276,
+   "pension_expense": 556,
+   "pension_contributions": 267,
+   "deferred_tax_in_ocf": 395,
+   "eps_basic": 7.72,
+   "eps_diluted": 7.58,
+   "w_basic_m": 625.6,
+   "w_diluted_m": 637.2,
+   "dps_paid": 4.1,
+   "dps_declared": 3.075,
+   "buybacks_cash": 5238,
+   "treasury_issuance_cash": 635,
+   "dividends_cash": 2561,
+   "acquisitions_cash": 2914,
+   "sale_of_businesses_proceeds": 123,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.33
+  },
+  "FY2016": {
+   "period_end": "2016-12-31",
+   "revenue": 30109,
+   "op_profit": 7223,
+   "pretax": 7053,
+   "tax": 1995,
+   "ni": 5050,
+   "da": 1474,
+   "capex": 1420,
+   "ocf": 6662,
+   "src": "10K17 R2 income statement; R14 interest; 10K17 R9 cash flows",
+   "cost_of_revenue": 15040,
+   "gross_margin": 0.5005,
+   "op_margin": 0.2399,
+   "eff_tax": 0.2829,
+   "sga": 6222,
+   "rd": 1735,
+   "gain_on_sale_of_businesses_in_op_profit": 111,
+   "interest_expense": 199,
+   "interest_income": 29,
+   "other_income_below_op": -170,
+   "ni_incl_nci": 5058,
+   "nci_share_of_ni": 8,
+   "sbc_expense": 298,
+   "pension_expense": 251,
+   "pension_contributions": 383,
+   "deferred_tax_in_ocf": 7,
+   "eps_basic": 8.35,
+   "eps_diluted": 8.16,
+   "w_basic_m": 604.7,
+   "w_diluted_m": 618.7,
+   "dps_paid": 4.44,
+   "dps_declared": 4.44,
+   "buybacks_cash": 3753,
+   "treasury_issuance_cash": 804,
+   "dividends_cash": 2678,
+   "acquisitions_cash": 16,
+   "sale_of_businesses_proceeds": 142,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.32
+  },
+  "FY2017": {
+   "period_end": "2017-12-31",
+   "revenue": 31657,
+   "op_profit": 7820,
+   "pretax": 7548,
+   "tax": 2679,
+   "ni": 4858,
+   "da": 1544,
+   "capex": 1373,
+   "ocf": 6240,
+   "src": "10K17 R2 income statement; R14 interest; 10K17 R9 cash flows",
+   "cost_of_revenue": 16001,
+   "gross_margin": 0.4946,
+   "op_margin": 0.247,
+   "eff_tax": 0.3549,
+   "sga": 6572,
+   "rd": 1850,
+   "gain_on_sale_of_businesses_in_op_profit": 586,
+   "interest_expense": 322,
+   "interest_income": 50,
+   "other_income_below_op": -272,
+   "ni_incl_nci": 4869,
+   "nci_share_of_ni": 11,
+   "sbc_expense": 324,
+   "pension_expense": 333,
+   "pension_contributions": 967,
+   "deferred_tax_in_ocf": 107,
+   "eps_basic": 8.13,
+   "eps_diluted": 7.93,
+   "w_basic_m": 597.5,
+   "w_diluted_m": 612.7,
+   "dps_paid": 4.7,
+   "dps_declared": 4.7,
+   "buybacks_cash": 2068,
+   "treasury_issuance_cash": 734,
+   "dividends_cash": 2803,
+   "acquisitions_cash": 2023,
+   "sale_of_businesses_proceeds": 1065,
+   "purchase_of_nci_cash": 0,
+   "ocf_to_ni": 1.28,
+   "tcja_charge_in_tax": 762,
+   "tax_excl_tcja": 1917,
+   "ni_excl_tcja": 5620
+  }
+ },
+ "balance_sheet_USD_million": {
+  "FY2008": {
+   "ppe": 6886,
+   "ar": 3195,
+   "inv": 3013,
+   "oca": 1168,
+   "op_liab": 4287,
+   "ic_org": 9975,
+   "cash": 1849,
+   "sti": 373,
+   "marketable_securities_noncurrent": 352,
+   "investments": 111,
+   "stb_and_cpltd": 1552,
+   "ltd": 5166,
+   "net_cash": -4144,
+   "eq": 9880,
+   "nci": 424,
+   "src": "10K09 R2.xml balance sheet (31 Dec 2008 comparative)",
+   "detail": {
+    "accounts_payable": 1301,
+    "accrued_payroll": 644,
+    "accrued_income_taxes": 350,
+    "other_current_liabilities": 1992,
+    "goodwill": 5753,
+    "intangible_assets_net": 1398,
+    "prepaid_pension_benefits": 36,
+    "other_assets": 1659,
+    "pension_and_postretirement_liabilities": 2847,
+    "other_liabilities": 1637,
+    "total_liabilities": 15489,
+    "total_assets": 25793,
+    "shares_outstanding": 693543287
+   }
+  },
+  "FY2009": {
+   "ppe": 7000,
+   "ar": 3250,
+   "inv": 2639,
+   "oca": 1122,
+   "op_liab": 4284,
+   "ic_org": 9727,
+   "cash": 3040,
+   "sti": 744,
+   "marketable_securities_noncurrent": 825,
+   "investments": 103,
+   "stb_and_cpltd": 613,
+   "ltd": 5097,
+   "net_cash": -1101,
+   "eq": 12764,
+   "nci": 538,
+   "src": "10K09 R2.xml balance sheet (10K10 R2.xml comparative agrees)",
+   "detail": {
+    "accounts_payable": 1453,
+    "accrued_payroll": 680,
+    "accrued_income_taxes": 252,
+    "other_current_liabilities": 1899,
+    "goodwill": 5832,
+    "intangible_assets_net": 1342,
+    "prepaid_pension_benefits": 78,
+    "other_assets": 1275,
+    "pension_and_postretirement_liabilities": 2227,
+    "other_liabilities": 1727,
+    "total_liabilities": 13948,
+    "total_assets": 27250,
+    "shares_outstanding": 710599119
+   }
+  },
+  "FY2010": {
+   "ppe": 7279,
+   "ar": 3615,
+   "inv": 3155,
+   "oca": 967,
+   "op_liab": 4820,
+   "ic_org": 10196,
+   "cash": 3377,
+   "sti": 1101,
+   "marketable_securities_noncurrent": 540,
+   "investments": 146,
+   "stb_and_cpltd": 1269,
+   "ltd": 4183,
+   "net_cash": -434,
+   "eq": 15663,
+   "nci": 354,
+   "src": "10K11 R4 balance sheet (31 Dec 2010 comparative)",
+   "detail": {
+    "accounts_payable": 1662,
+    "accrued_payroll": 778,
+    "accrued_income_taxes": 358,
+    "other_current_liabilities": 2022,
+    "goodwill": 6820,
+    "intangible_assets_net": 1820,
+    "prepaid_pension_benefits": 74,
+    "other_assets": 1262,
+    "pension_and_postretirement_liabilities": 2013,
+    "other_liabilities": 1854,
+    "total_liabilities": 14139,
+    "total_assets": 30156,
+    "shares_outstanding": 711977608
+   }
+  },
+  "FY2011": {
+   "ppe": 7666,
+   "ar": 3867,
+   "inv": 3416,
+   "oca": 1277,
+   "op_liab": 4759,
+   "ic_org": 11467,
+   "cash": 2219,
+   "sti": 1461,
+   "marketable_securities_noncurrent": 896,
+   "investments": 155,
+   "stb_and_cpltd": 682,
+   "ltd": 4484,
+   "net_cash": -590,
+   "eq": 15420,
+   "nci": 442,
+   "src": "10K11 R4 balance sheet",
+   "detail": {
+    "accounts_payable": 1643,
+    "accrued_payroll": 676,
+    "accrued_income_taxes": 355,
+    "other_current_liabilities": 2085,
+    "goodwill": 7047,
+    "intangible_assets_net": 1916,
+    "prepaid_pension_benefits": 40,
+    "other_assets": 1656,
+    "pension_and_postretirement_liabilities": 3972,
+    "other_liabilities": 1857,
+    "total_liabilities": 15754,
+    "total_assets": 31616,
+    "shares_outstanding": 694970041
+   }
+  },
+  "FY2012": {
+   "ppe": 8378,
+   "ar": 4061,
+   "inv": 3837,
+   "oca": 1201,
+   "op_liab": 5115,
+   "ic_org": 12362,
+   "cash": 2883,
+   "sti": 1648,
+   "marketable_securities_noncurrent": 1162,
+   "investments": 163,
+   "stb_and_cpltd": 1085,
+   "ltd": 4916,
+   "net_cash": -308,
+   "eq": 17575,
+   "nci": 465,
+   "src": "10K13 R4 balance sheet (31 Dec 2012 comparative)",
+   "detail": {
+    "accounts_payable": 1762,
+    "accrued_payroll": 701,
+    "accrued_income_taxes": 371,
+    "other_current_liabilities": 2281,
+    "goodwill": 7385,
+    "intangible_assets_net": 1925,
+    "prepaid_pension_benefits": 16,
+    "other_assets": 1217,
+    "pension_and_postretirement_liabilities": 3086,
+    "other_liabilities": 1634,
+    "total_liabilities": 15836,
+    "total_assets": 33876,
+    "shares_outstanding": 687091650
+   }
+  },
+  "FY2013": {
+   "ppe": 8652,
+   "ar": 4253,
+   "inv": 3864,
+   "oca": 1279,
+   "op_liab": 5815,
+   "ic_org": 12233,
+   "cash": 2581,
+   "sti": 756,
+   "marketable_securities_noncurrent": 1453,
+   "investments": 122,
+   "stb_and_cpltd": 1683,
+   "ltd": 4326,
+   "net_cash": -1219,
+   "eq": 17502,
+   "nci": 446,
+   "src": "10K14 R4 balance sheet (same as 10K13 R4); 10K17 Item 6 shows 2013 total assets 33,304 after later reclassification",
+   "detail": {
+    "accounts_payable": 1799,
+    "accrued_payroll": 708,
+    "accrued_income_taxes": 417,
+    "other_current_liabilities": 2891,
+    "goodwill": 7345,
+    "intangible_assets_net": 1688,
+    "prepaid_pension_benefits": 577,
+    "other_assets": 980,
+    "pension_and_postretirement_liabilities": 1794,
+    "other_liabilities": 1984,
+    "total_liabilities": 15602,
+    "total_assets": 33550,
+    "shares_outstanding": 663296239
+   }
+  },
+  "FY2014": {
+   "ppe": 8489,
+   "ar": 4238,
+   "inv": 3706,
+   "oca": 1023,
+   "op_liab": 5858,
+   "ic_org": 11598,
+   "cash": 1897,
+   "sti": 1439,
+   "marketable_securities_noncurrent": 15,
+   "investments": 102,
+   "stb_and_cpltd": 106,
+   "ltd": 6705,
+   "net_cash": -3460,
+   "eq": 13109,
+   "nci": 33,
+   "src": "10K15 R4 balance sheet (31 Dec 2014 as recast; 10K14 original: marketable securities current 626 / non-current 828, other current assets 1298, other assets 1554, other current liabilities 2918, LTD 6731, total assets 31269)",
+   "detail": {
+    "accounts_payable": 1807,
+    "accrued_payroll": 732,
+    "accrued_income_taxes": 435,
+    "other_current_liabilities": 2884,
+    "goodwill": 7050,
+    "intangible_assets_net": 1435,
+    "prepaid_pension_benefits": 46,
+    "other_assets": 1769,
+    "pension_and_postretirement_liabilities": 3843,
+    "other_liabilities": 1555,
+    "total_liabilities": 18067,
+    "total_assets": 31209,
+    "shares_outstanding": 635134594
+   }
+  },
+  "FY2015": {
+   "ppe": 8515,
+   "ar": 4154,
+   "inv": 3518,
+   "oca": 1398,
+   "op_liab": 5074,
+   "ic_org": 12511,
+   "cash": 1798,
+   "sti": 118,
+   "marketable_securities_noncurrent": 9,
+   "investments": 117,
+   "stb_and_cpltd": 2044,
+   "ltd": 8753,
+   "net_cash": -8872,
+   "eq": 11708,
+   "nci": 39,
+   "src": "10K15 R4 balance sheet (later 10-Ks show total assets 32,883 after reclassifications; not re-read)",
+   "detail": {
+    "accounts_payable": 1694,
+    "accrued_payroll": 644,
+    "accrued_income_taxes": 332,
+    "other_current_liabilities": 2404,
+    "goodwill": 9249,
+    "intangible_assets_net": 2601,
+    "prepaid_pension_benefits": 188,
+    "other_assets": 1053,
+    "pension_and_postretirement_liabilities": 3520,
+    "other_liabilities": 1580,
+    "total_liabilities": 20971,
+    "total_assets": 32718,
+    "shares_outstanding": 609330124
+   }
+  },
+  "FY2016": {
+   "ppe": 8516,
+   "ar": 4392,
+   "inv": 3385,
+   "oca": 1271,
+   "op_liab": 5247,
+   "ic_org": 12317,
+   "cash": 2398,
+   "sti": 280,
+   "marketable_securities_noncurrent": 0,
+   "investments": 0,
+   "stb_and_cpltd": 972,
+   "ltd": 10678,
+   "net_cash": -8972,
+   "eq": 10298,
+   "nci": 45,
+   "src": "10K17 R4 balance sheet (31 Dec 2016 comparative); other current assets = prepaids 821 + other 450; prepaid pension 52 inside other assets (R66)",
+   "detail": {
+    "accounts_payable": 1798,
+    "accrued_payroll": 678,
+    "accrued_income_taxes": 299,
+    "other_current_liabilities": 2472,
+    "goodwill": 9166,
+    "intangible_assets_net": 2320,
+    "prepaid_pension_benefits": null,
+    "other_assets": 1178,
+    "pension_and_postretirement_liabilities": 4018,
+    "other_liabilities": 1648,
+    "total_liabilities": 22563,
+    "total_assets": 32906,
+    "shares_outstanding": 596726278,
+    "other_liabilities_components_R66": {
+     "long_term_income_taxes_payable": 244,
+     "employee_benefits": 256,
+     "contingent_liability_claims_and_other": 719,
+     "capital_lease_obligations": 45,
+     "deferred_income": 15,
+     "deferred_income_taxes": 145,
+     "other": 224
+    }
+   }
+  },
+  "FY2017": {
+   "ppe": 8866,
+   "ar": 4911,
+   "inv": 4034,
+   "oca": 1203,
+   "op_liab": 5834,
+   "ic_org": 13180,
+   "cash": 3053,
+   "sti": 1076,
+   "marketable_securities_noncurrent": 0,
+   "investments": 0,
+   "stb_and_cpltd": 1853,
+   "ltd": 12096,
+   "net_cash": -9820,
+   "eq": 11563,
+   "nci": 59,
+   "src": "10K17 R4 balance sheet; other current assets = prepaids 937 + other current assets 266; prepaid pension 237 sits inside other assets (R66)",
+   "detail": {
+    "accounts_payable": 1945,
+    "accrued_payroll": 870,
+    "accrued_income_taxes": 310,
+    "other_current_liabilities": 2709,
+    "goodwill": 10513,
+    "intangible_assets_net": 2936,
+    "prepaid_pension_benefits": null,
+    "other_assets": 1395,
+    "pension_and_postretirement_liabilities": 3620,
+    "other_liabilities": 2962,
+    "total_liabilities": 26365,
+    "total_assets": 37987,
+    "shares_outstanding": 594884237,
+    "other_current_liabilities_components_R66": {
+     "accrued_trade_payables": 516,
+     "deferred_income": 513,
+     "derivative_liabilities": 135,
+     "employee_benefits_and_withholdings": 208,
+     "contingent_liability_claims_and_other": 179,
+     "property_sales_and_related_taxes": 277,
+     "pension_and_postretirement": 69,
+     "other": 812
+    },
+    "other_liabilities_components_R66": {
+     "long_term_income_taxes_payable": 1287,
+     "employee_benefits": 319,
+     "contingent_liability_claims_and_other": 727,
+     "capital_lease_obligations": 60,
+     "deferred_income": 37,
+     "deferred_income_taxes": 235,
+     "other": 297
+    },
+    "other_assets_components_R66": {
+     "deferred_income_taxes": 511,
+     "prepaid_pension_benefits": 237,
+     "insurance_related_receivables": 63,
+     "cash_surrender_value_life_insurance": 241,
+     "equity_method_investments": 70,
+     "cost_method_investments": 80,
+     "other": 193
+    }
+   }
+  }
+ },
+ "non_operating_in_op_profit": {
+  "by_year": {
+   "FY2008": 0,
+   "FY2009": 0,
+   "FY2010": 0,
+   "FY2011": 0,
+   "FY2012": 0,
+   "FY2013": 0,
+   "FY2014": 0,
+   "FY2015": 0,
+   "FY2016": 0,
+   "FY2017": 0
+  },
+  "basis": "3M reports interest expense and interest income below operating income ('Interest expense and income' to 2015; 'Other expense (income), net' from the FY2017 10-K, which then held only interest). No investment income or share of associates is presented inside operating income, so non-operating = 0 in every year.",
+  "gains_on_sale_of_businesses_inside_op_profit": {
+   "by_year": {
+    "FY2017": 586,
+    "FY2016": 111,
+    "FY2015": 47,
+    "FY2014": 0,
+    "FY2013": 0,
+    "FY2012": 0,
+    "FY2011": 0,
+    "FY2010": 0,
+    "FY2009": 0,
+    "FY2008": -23
+   },
+   "note": "A separate line 'Gain on sale of businesses' sits inside operating expenses and so inside operating income in FY2015-FY2017 (and a 23 loss in FY2008; FY2007 gain 849 is outside the window). These are disposal gains, not investment income; they are listed here so the valuing agent can decide whether to remove them.",
+   "src": "10K17 R2; 10K09 R1.xml"
+  },
+  "other_income_below_op_by_year": {
+   "FY2008": -110,
+   "FY2009": -182,
+   "FY2010": -163,
+   "FY2011": -147,
+   "FY2012": -132,
+   "FY2013": -104,
+   "FY2014": -109,
+   "FY2015": -123,
+   "FY2016": -170,
+   "FY2017": -272
+  },
+  "equity_method_results": "Not presented on the face of the income statement; equity-method investments 70 (2017) / 60 (2016) sit in other assets (10K17 R66). Where their income is recorded was not read.",
+  "src": "income statements as in annual_USD_million src"
+ },
+ "stock_option_cost": {
+  "pre_2005_years_in_window": [],
+  "note": "Every year in the window (FY2008-FY2017) began after 15 Jun 2005, so no SFAS 123/148 pro forma lines are needed. The SBC expense line is recorded for every year.",
+  "sbc_expense_by_year": {
+   "FY2008": 202,
+   "FY2009": 217,
+   "FY2010": 274,
+   "FY2011": 253,
+   "FY2012": 223,
+   "FY2013": 240,
+   "FY2014": 280,
+   "FY2015": 276,
+   "FY2016": 298,
+   "FY2017": 324
+  },
+  "sbc_detail_FY2015_2017": {
+   "expense": {
+    "FY2017": 324,
+    "FY2016": 298,
+    "FY2015": 276
+   },
+   "income_tax_benefit": {
+    "FY2017": 327,
+    "FY2016": 272,
+    "FY2015": 87
+   },
+   "of_which_ASU_2016_09_excess_tax_benefit": {
+    "FY2017": 228,
+    "FY2016": 184
+   },
+   "net_of_tax": {
+    "FY2017": -3,
+    "FY2016": 26,
+    "FY2015": 189
+   },
+   "by_line": {
+    "cost_of_sales": {
+     "FY2017": 49,
+     "FY2016": 47,
+     "FY2015": 46
+    },
+    "sga": {
+     "FY2017": 229,
+     "FY2016": 206,
+     "FY2015": 185
+    },
+    "rd": {
+     "FY2017": 46,
+     "FY2016": 45,
+     "FY2015": 45
+    }
+   },
+   "src": "10K17 R119"
+  },
+  "src": "cash flow statements (stock-based compensation add-back) as in annual_USD_million src; 10K17 R119"
+ },
+ "listed_subsidiaries": {
+  "nci_book": {
+   "FY2017": 59,
+   "FY2016": 45
+  },
+  "subsidiaries": [
+   {
+    "name": "3M India Limited",
+    "listing": "Indian exchanges (scrip 3MINDIA; BSE 523395)",
+    "parent_holding": "8,448,802 shares, 75.00%, held by 3M COMPANY",
+    "minority_pct": 0.25,
+    "minority_shares": 2816268,
+    "total_shares": 11265070,
+    "as_of_holding": "2017-12-31",
+    "src": "SHP3MI",
+    "market_price": {
+     "date": "2018-02-05 09:59 IST (intraday, BSE)",
+     "price_inr": 19030,
+     "quote": "3M India rose 3.66% to Rs 19,030 at 09:59 IST.",
+     "src": "BS180205",
+     "note": "Closest dated price found before as-of; the 2018-02-14 close was not found. Same article: record high Rs 20,097 on 2017-12-28."
+    },
+    "minority_value_inr_m_at_that_price": 53594,
+    "note": "The 10-K's Exhibit 21 lists 3M India Limited without an ownership percentage. INR/USD rate at as-of not sourced."
+   }
+  ],
+  "other": "Sumitomo 3M (Japan) was 75% owned until 3M bought the remaining 25% on 1 Sep 2014 (10K14 MD&A), which explains NCI falling from 446 (2013) to 33 (2014) and the 861 purchase of NCI in the 2014 cash flow. Sumitomo 3M was not listed (not stated in filings read).",
+  "src": "SHP3MI; BS180205; 10K14 MD&A and R9"
+ },
+ "segments_by_year": {
+  "source": "10K17 R124 (FY2015-FY2017, segment basis as of the FY2017 10-K); 10K16 R116 (FY2014-FY2016, 2016 basis); 10K14 R99 (FY2012-FY2014, pre-2015 basis). Segment operating income is management basis; 'Elimination of Dual Credit' removes sales and profit credited to two segments. Totals equal reported net sales and operating income.",
+  "basis_10K17": {
+   "FY2017": {
+    "Industrial": {
+     "revenue": 10911,
+     "operating_income": 2289,
+     "assets": 9895,
+     "da": 432,
+     "capex": 435
+    },
+    "Safety and Graphics": {
+     "revenue": 6148,
+     "operating_income": 2067,
+     "assets": 9874,
+     "da": 275,
+     "capex": 184
+    },
+    "Health Care": {
+     "revenue": 5813,
+     "operating_income": 1781,
+     "assets": 4757,
+     "da": 246,
+     "capex": 83
+    },
+    "Electronics and Energy": {
+     "revenue": 5159,
+     "operating_income": 1254,
+     "assets": 4395,
+     "da": 175,
+     "capex": 165
+    },
+    "Consumer": {
+     "revenue": 4589,
+     "operating_income": 993,
+     "assets": 2706,
+     "da": 112,
+     "capex": 109
+    },
+    "Corporate and Unallocated": {
+     "revenue": 1,
+     "operating_income": -352,
+     "assets": 6360,
+     "da": 304,
+     "capex": 397
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -964,
+     "operating_income": -212
+    },
+    "Total": {
+     "revenue": 31657,
+     "operating_income": 7820
+    }
+   },
+   "FY2016": {
+    "Industrial": {
+     "revenue": 10399,
+     "operating_income": 2395,
+     "assets": 9140,
+     "da": 407,
+     "capex": 360
+    },
+    "Safety and Graphics": {
+     "revenue": 5881,
+     "operating_income": 1423,
+     "assets": 7626,
+     "da": 277,
+     "capex": 228
+    },
+    "Health Care": {
+     "revenue": 5566,
+     "operating_income": 1763,
+     "assets": 4293,
+     "da": 175,
+     "capex": 136
+    },
+    "Electronics and Energy": {
+     "revenue": 4643,
+     "operating_income": 1041,
+     "assets": 4418,
+     "da": 229,
+     "capex": 200
+    },
+    "Consumer": {
+     "revenue": 4484,
+     "operating_income": 1065,
+     "assets": 2497,
+     "da": 114,
+     "capex": 109
+    },
+    "Corporate and Unallocated": {
+     "revenue": 7,
+     "operating_income": -272,
+     "assets": 4932,
+     "da": 272,
+     "capex": 387
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -871,
+     "operating_income": -192
+    },
+    "Total": {
+     "revenue": 30109,
+     "operating_income": 7223
+    }
+   },
+   "FY2015": {
+    "Industrial": {
+     "revenue": 10388,
+     "operating_income": 2277,
+     "assets": 9205,
+     "da": 374,
+     "capex": 317
+    },
+    "Safety and Graphics": {
+     "revenue": 5736,
+     "operating_income": 1332,
+     "assets": 7709,
+     "da": 258,
+     "capex": 207
+    },
+    "Health Care": {
+     "revenue": 5449,
+     "operating_income": 1730,
+     "assets": 4391,
+     "da": 179,
+     "capex": 168
+    },
+    "Electronics and Energy": {
+     "revenue": 5069,
+     "operating_income": 1083,
+     "assets": 4645,
+     "da": 279,
+     "capex": 203
+    },
+    "Consumer": {
+     "revenue": 4429,
+     "operating_income": 1048,
+     "assets": 2386,
+     "da": 108,
+     "capex": 124
+    },
+    "Corporate and Unallocated": {
+     "revenue": -2,
+     "operating_income": -349,
+     "assets": 4547,
+     "da": 237,
+     "capex": 442
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -795,
+     "operating_income": -175
+    },
+    "Total": {
+     "revenue": 30274,
+     "operating_income": 6946
+    }
+   }
+  },
+  "basis_10K16": {
+   "FY2016": {
+    "Industrial": {
+     "revenue": 10313,
+     "operating_income": 2376
+    },
+    "Safety and Graphics": {
+     "revenue": 5660,
+     "operating_income": 1390
+    },
+    "Health Care": {
+     "revenue": 5527,
+     "operating_income": 1754
+    },
+    "Electronics and Energy": {
+     "revenue": 4826,
+     "operating_income": 1075
+    },
+    "Consumer": {
+     "revenue": 4482,
+     "operating_income": 1064
+    },
+    "Corporate and Unallocated": {
+     "revenue": 9,
+     "operating_income": -280
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -708,
+     "operating_income": -156
+    },
+    "Total": {
+     "revenue": 30109,
+     "operating_income": 7223
+    }
+   },
+   "FY2015": {
+    "Industrial": {
+     "revenue": 10295,
+     "operating_income": 2256
+    },
+    "Safety and Graphics": {
+     "revenue": 5515,
+     "operating_income": 1305
+    },
+    "Health Care": {
+     "revenue": 5420,
+     "operating_income": 1724
+    },
+    "Electronics and Energy": {
+     "revenue": 5253,
+     "operating_income": 1109
+    },
+    "Consumer": {
+     "revenue": 4422,
+     "operating_income": 1046
+    },
+    "Corporate and Unallocated": {
+     "revenue": 1,
+     "operating_income": -355
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -632,
+     "operating_income": -139
+    },
+    "Total": {
+     "revenue": 30274,
+     "operating_income": 6946
+    }
+   },
+   "FY2014": {
+    "Industrial": {
+     "revenue": 10985,
+     "operating_income": 2381
+    },
+    "Safety and Graphics": {
+     "revenue": 5732,
+     "operating_income": 1296
+    },
+    "Health Care": {
+     "revenue": 5572,
+     "operating_income": 1724
+    },
+    "Electronics and Energy": {
+     "revenue": 5608,
+     "operating_income": 1122
+    },
+    "Consumer": {
+     "revenue": 4523,
+     "operating_income": 995
+    },
+    "Corporate and Unallocated": {
+     "revenue": 5,
+     "operating_income": -250
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -604,
+     "operating_income": -133
+    },
+    "Total": {
+     "revenue": 31821,
+     "operating_income": 7135
+    }
+   }
+  },
+  "basis_10K14": {
+   "FY2014": {
+    "Industrial": {
+     "revenue": 10990,
+     "operating_income": 2389,
+     "assets": 8508,
+     "da": 383,
+     "capex": 395
+    },
+    "Safety and Graphics": {
+     "revenue": 5732,
+     "operating_income": 1296,
+     "assets": 4939,
+     "da": 234,
+     "capex": 221
+    },
+    "Electronics and Energy": {
+     "revenue": 5604,
+     "operating_income": 1115,
+     "assets": 5116,
+     "da": 271,
+     "capex": 232
+    },
+    "Health Care": {
+     "revenue": 5572,
+     "operating_income": 1724,
+     "assets": 4344,
+     "da": 181,
+     "capex": 169
+    },
+    "Consumer": {
+     "revenue": 4523,
+     "operating_income": 995,
+     "assets": 2434,
+     "da": 108,
+     "capex": 111
+    },
+    "Corporate and Unallocated": {
+     "revenue": 4,
+     "operating_income": -251,
+     "assets": 5928,
+     "da": 231,
+     "capex": 365
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -604,
+     "operating_income": -133
+    },
+    "Total": {
+     "revenue": 31821,
+     "operating_income": 7135
+    }
+   },
+   "FY2013": {
+    "Industrial": {
+     "revenue": 10657,
+     "operating_income": 2307,
+     "assets": 8833,
+     "da": 373,
+     "capex": 511
+    },
+    "Safety and Graphics": {
+     "revenue": 5584,
+     "operating_income": 1227,
+     "assets": 5122,
+     "da": 255,
+     "capex": 207
+    },
+    "Electronics and Energy": {
+     "revenue": 5393,
+     "operating_income": 954,
+     "assets": 5336,
+     "da": 260,
+     "capex": 261
+    },
+    "Health Care": {
+     "revenue": 5334,
+     "operating_income": 1672,
+     "assets": 4329,
+     "da": 171,
+     "capex": 120
+    },
+    "Consumer": {
+     "revenue": 4435,
+     "operating_income": 945,
+     "assets": 2516,
+     "da": 106,
+     "capex": 128
+    },
+    "Corporate and Unallocated": {
+     "revenue": 8,
+     "operating_income": -321,
+     "assets": 7414,
+     "da": 206,
+     "capex": 438
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -540,
+     "operating_income": -118
+    },
+    "Total": {
+     "revenue": 30871,
+     "operating_income": 6666
+    }
+   },
+   "FY2012": {
+    "Industrial": {
+     "revenue": 10008,
+     "operating_income": 2244,
+     "assets": 8614,
+     "da": 324,
+     "capex": 416
+    },
+    "Safety and Graphics": {
+     "revenue": 5406,
+     "operating_income": 1210,
+     "assets": 5085,
+     "da": 237,
+     "capex": 189
+    },
+    "Electronics and Energy": {
+     "revenue": 5458,
+     "operating_income": 1026,
+     "assets": 5512,
+     "da": 266,
+     "capex": 350
+    },
+    "Health Care": {
+     "revenue": 5138,
+     "operating_income": 1641,
+     "assets": 4296,
+     "da": 169,
+     "capex": 113
+    },
+    "Consumer": {
+     "revenue": 4386,
+     "operating_income": 943,
+     "assets": 2445,
+     "da": 110,
+     "capex": 105
+    },
+    "Corporate and Unallocated": {
+     "revenue": 4,
+     "operating_income": -472,
+     "assets": 7924,
+     "da": 182,
+     "capex": 311
+    },
+    "Elimination of Dual Credit": {
+     "revenue": -496,
+     "operating_income": -109
+    },
+    "Total": {
+     "revenue": 29904,
+     "operating_income": 6483
+    }
+   }
+  },
+  "note": "Bases differ: 3M realigned segments in 2015, 2016 and 2017 (business moves between Industrial, Safety and Graphics, and Electronics and Energy, and changes in the dual-credit allocation). Last four years FY2014-FY2017 are covered by combining the FY2017 basis (2015-2017) with the FY2016 basis (2014)."
+ },
+ "segments_R1": {
+  "window": "FY2015-FY2017 (2-year revenue CAGR) on one consistent basis (10K17 R124)",
+  "source": "10K17 R124",
+  "segments": [
+   {
+    "name": "Industrial",
+    "revenue_start": 10388,
+    "revenue_latest": 10911,
+    "profit_latest": 2289
+   },
+   {
+    "name": "Safety and Graphics",
+    "revenue_start": 5736,
+    "revenue_latest": 6148,
+    "profit_latest": 2067
+   },
+   {
+    "name": "Health Care",
+    "revenue_start": 5449,
+    "revenue_latest": 5813,
+    "profit_latest": 1781
+   },
+   {
+    "name": "Electronics and Energy",
+    "revenue_start": 5069,
+    "revenue_latest": 5159,
+    "profit_latest": 1254
+   },
+   {
+    "name": "Consumer",
+    "revenue_start": 4429,
+    "revenue_latest": 4589,
+    "profit_latest": 993
+   }
+  ],
+  "corporate_and_reconciling": {
+   "corporate_unallocated": {
+    "revenue_start": -2,
+    "revenue_latest": 1,
+    "profit_latest": -352
+   },
+   "elimination_of_dual_credit": {
+    "revenue_start": -795,
+    "revenue_latest": -964,
+    "profit_latest": -212
+   }
+  },
+  "alternative_window": "FY2014-FY2016 on the FY2016 basis is in segments_by_year.basis_10K16; FY2014 and FY2017 are not on one basis.",
+  "note": "Safety and Graphics FY2017 includes Scott Safety from Q4 2017 (acquisitions added 2.2% to the segment's sales) and divestitures took 4.3% off; its FY2017 operating income 2,067 includes most of the 586 gain on sale of businesses (Identity Management, Tolling/ALPR, electronic monitoring, prescription safety eyewear). Electronics and Energy organic growth 11.0% in 2017."
+ },
+ "moat_facts": {
+  "gross_margin_series": {
+   "FY2008": 0.4705,
+   "FY2009": 0.4763,
+   "FY2010": 0.4812,
+   "FY2011": 0.47,
+   "FY2012": 0.4755,
+   "FY2013": 0.4783,
+   "FY2014": 0.4831,
+   "FY2015": 0.4919,
+   "FY2016": 0.5005,
+   "FY2017": 0.4946
+  },
+  "op_margin_series": {
+   "FY2008": 0.2065,
+   "FY2009": 0.2082,
+   "FY2010": 0.222,
+   "FY2011": 0.2086,
+   "FY2012": 0.2168,
+   "FY2013": 0.2159,
+   "FY2014": 0.2242,
+   "FY2015": 0.2294,
+   "FY2016": 0.2399,
+   "FY2017": 0.247
+  },
+  "op_profit_to_ic_org": {
+   "FY2008": 0.523,
+   "FY2009": 0.495,
+   "FY2010": 0.58,
+   "FY2011": 0.539,
+   "FY2012": 0.524,
+   "FY2013": 0.545,
+   "FY2014": 0.615,
+   "FY2015": 0.555,
+   "FY2016": 0.586,
+   "FY2017": 0.593
+  },
+  "op_profit_to_ic_org_note": "Reported operating income over year-end ic_org (pre-tax, includes disposal gains in FY2015-FY2017). Arithmetic on the recorded figures, not a filed number.",
+  "segment_op_margins_FY2017": {
+   "Industrial": 0.21,
+   "Safety and Graphics": 0.336,
+   "Health Care": 0.306,
+   "Electronics and Energy": 0.243,
+   "Consumer": 0.216
+  },
+  "worldwide_sales_change": {
+   "FY2017": {
+    "organic_volume": 5.2,
+    "price": 0.0,
+    "organic_local_currency": 5.2,
+    "acquisitions": 0.4,
+    "divestitures": -1.0,
+    "translation": 0.5,
+    "total": 5.1,
+    "src": "10K17 MD&A; 8K180125"
+   },
+   "FY2016": {
+    "organic_local_currency": -0.1,
+    "price": 0.7,
+    "acquisitions": 1.2,
+    "divestitures": -0.4,
+    "translation": -1.2,
+    "total": -0.5,
+    "src": "10K16 MD&A (total = 30,109 vs 30,274)"
+   },
+   "FY2015": {
+    "organic_volume": 0.2,
+    "price": 1.1,
+    "organic_local_currency": 1.3,
+    "acquisitions": 0.8,
+    "divestitures": -0.2,
+    "translation": -6.8,
+    "total": -4.9,
+    "src": "10K15 MD&A"
+   },
+   "FY2014": {
+    "organic_volume": 3.9,
+    "price": 1.0,
+    "organic_local_currency": 4.9,
+    "acquisitions": 0.1,
+    "translation": -1.9,
+    "total": 3.1,
+    "src": "10K14 MD&A"
+   },
+   "FY2013": {
+    "organic_volume": 2.5,
+    "price": 0.9,
+    "organic_local_currency": 3.4,
+    "acquisitions": 1.4,
+    "divestitures": 0.0,
+    "translation": -1.6,
+    "total": 3.2,
+    "src": "10K14 MD&A"
+   },
+   "FY2012": {
+    "organic_volume": 1.2,
+    "price": 1.4,
+    "organic_local_currency": 2.6,
+    "acquisitions": 0.8,
+    "divestitures": 0.0,
+    "translation": -2.4,
+    "total": 1.0,
+    "src": "10K14 MD&A"
+   },
+   "FY2011": {
+    "organic_volume": 3.7,
+    "price": 1.0,
+    "acquisitions": 3.3,
+    "translation": 3.1,
+    "total": 11.1,
+    "src": "10K11 MD&A"
+   },
+   "FY2010": {
+    "organic_volume": 13.7,
+    "price": -0.2,
+    "local_currency": 14.4,
+    "acquisitions": 0.9,
+    "translation": 1.0,
+    "total": 15.3,
+    "src": "10K11 MD&A"
+   },
+   "FY2009": {
+    "organic_volume": -9.5,
+    "acquisition_volume": 2.1,
+    "price": 1.8,
+    "local_currency": -5.6,
+    "divestitures": -0.1,
+    "translation": -2.8,
+    "total": -8.5,
+    "src": "10K09 MD&A"
+   },
+   "FY2008": {
+    "organic_volume": -2.4,
+    "acquisition_volume": 3.3,
+    "price": 0.5,
+    "local_currency": 1.4,
+    "divestitures": -0.3,
+    "translation": 2.2,
+    "total": 3.3,
+    "src": "10K09 MD&A"
+   }
+  },
+  "worldwide_sales_change_note": "Percent. FY2016 organic volume not read separately (organic local currency -0.1 with price +0.7 implies volume about -0.8). FY2014 total from reported sales (31,821 vs 30,871).",
+  "segment_organic_local_currency_FY2017": {
+   "Industrial": 4.9,
+   "Safety and Graphics": 6.1,
+   "Health Care": 3.9,
+   "Electronics and Energy": 11.0,
+   "Consumer": 1.7,
+   "src": "10K17 MD&A"
+  },
+  "pricing_quotes": [
+   {
+    "quote": "Selling prices were flat year-on-year for 2017.",
+    "src": "10K17 MD&A"
+   },
+   {
+    "quote": "Worldwide selling prices rose by 0.7 percent in 2016, and 1.1 percent in 2015.",
+    "src": "10K16 MD&A"
+   },
+   {
+    "quote": "Selling prices continue to be supported by technology innovation, which is a key fundamental strength of the Company",
+    "src": "10K16 MD&A"
+   },
+   {
+    "quote": "Worldwide selling prices rose 1.0 percent in 2014.",
+    "src": "10K14 MD&A"
+   },
+   {
+    "quote": "Worldwide selling prices rose 0.9 percent in 2013 and 1.4 percent in 2012.",
+    "src": "10K14 MD&A"
+   }
+  ],
+  "rd": {
+   "rd_to_sales": {
+    "FY2008": 0.0556,
+    "FY2009": 0.0559,
+    "FY2010": 0.0538,
+    "FY2011": 0.053,
+    "FY2012": 0.0546,
+    "FY2013": 0.0556,
+    "FY2014": 0.0556,
+    "FY2015": 0.0582,
+    "FY2016": 0.0576,
+    "FY2017": 0.0584
+   },
+   "FY2017_rd_usd_bn": 1.85,
+   "patents": "Item 1: patents are important to the business but no single patent is essential (10K17 Item 1, paraphrased)"
+  },
+  "scale": {
+   "employees_FY2017": 91536,
+   "src": "10K17 Item 1"
+  },
+  "not_captured": "No market-share figures or customer retention data are given in the parts of the filings that could be read; Item 1 text beyond employees, R&D and patents was not extracted."
+ },
+ "eq_facts": {
+  "unusual_items": [
+   {
+    "year": "FY2017",
+    "item": "Gain on sale of businesses (Identity Management with Tolling/ALPR: proceeds 833, pre-tax gain 458; electronic monitoring: price 201, gain 98; prescription safety eyewear gain 29)",
+    "amount": 586,
+    "where": "inside operating income (separate line)",
+    "src": "10K17 R2, R59"
+   },
+   {
+    "year": "FY2017",
+    "item": "Tax Cuts and Jobs Act net tax expense: transition tax on unremitted non-US earnings, net of remeasurement of deferred taxes; provisional",
+    "amount": 762,
+    "where": "provision for income taxes (below operating income); 623 recorded as 'TCJA non-current transition tax provision' in current tax; long-term income taxes payable rose from 244 to 1,287",
+    "quotes": [
+     "3M recorded a net tax expense of $762 million related to the enactment of the Tax Cuts and Jobs Act",
+     "The expense is primarily related to the TCJA's transition tax on previously unremitted earnings of non-U.S. subsidiaries",
+     "is net of remeasurement of 3M's deferred tax assets and liabilities considering the TCJA's newly enacted tax rates",
+     "This provisional amount is subject to adjustment during the measurement period of up to one year"
+    ],
+    "effect": "ETR 35.5% reported, 25.4% excluding TCJA; NI 4,858 reported, 5,620 excluding; diluted EPS 7.93 reported, 9.17 excluding; $1.25 per diluted share in Q4 2017",
+    "src": "10K17 MD&A, R75, R78, R66; 8K180125"
+   },
+   {
+    "year": "FY2017",
+    "item": "Scott Safety acquisition: transaction and integration costs and financing interest",
+    "amount": null,
+    "where": "operating income and interest expense",
+    "quote": "The net impact related to Scott Safety was equivalent to a year-on-year decrease of 7 cents per diluted share.",
+    "note": "plus financing interest equivalent to 2 cents per diluted share",
+    "src": "10K17 MD&A"
+   },
+   {
+    "year": "FY2016",
+    "item": "Gain on sale of businesses (temporary protective films, cathode battery technology licence, library systems and others)",
+    "amount": 111,
+    "where": "inside operating income",
+    "src": "10K17 R2, R59"
+   },
+   {
+    "year": "FY2015",
+    "item": "Gain on sale of businesses",
+    "amount": 47,
+    "where": "inside operating income",
+    "src": "10K17 R2"
+   },
+   {
+    "year": "FY2009",
+    "item": "Restructuring and other items (net), after tax",
+    "amount": -119,
+    "where": "mostly cost of sales and SG&A; restructuring 209 pre-tax of which 110 in cost of sales",
+    "src": "10K09 Item 6 and MD&A"
+   },
+   {
+    "year": "FY2008",
+    "item": "Restructuring, exit activities and loss on sale of businesses (net), after tax",
+    "amount": -194,
+    "where": "inside operating income (restructuring 122 in cost of sales; loss on sale of businesses 23 separate line)",
+    "src": "10K09 Item 6, R1.xml, MD&A"
+   }
+  ],
+  "unusual_items_summary_inside_op_profit": {
+   "FY2017": 586,
+   "FY2016": 111,
+   "FY2015": 47,
+   "FY2008": -23,
+   "note": "Gains (losses) on sale of businesses only; FY2008/FY2009 restructuring charges are inside cost lines and given after tax in unusual_items."
+  },
+  "stock_based_compensation": {
+   "by_year": {
+    "FY2008": 202,
+    "FY2009": 217,
+    "FY2010": 274,
+    "FY2011": 253,
+    "FY2012": 223,
+    "FY2013": 240,
+    "FY2014": 280,
+    "FY2015": 276,
+    "FY2016": 298,
+    "FY2017": 324
+   },
+   "sbc_to_revenue_FY2017": 0.0102,
+   "note": "ASU 2016-09 excess tax benefits 228 (2017) and 184 (2016) lower the tax line; share-based items lowered the ETR by 3.2 points in 2017 and 2.8 in 2016 (10K17 R78).",
+   "src": "cash flow statements; 10K17 R119, R78"
+  },
+  "share_count": {
+   "period_end_shares": {
+    "FY2008": 693543287,
+    "FY2009": 710599119,
+    "FY2010": 711977608,
+    "FY2011": 694970041,
+    "FY2012": 687091650,
+    "FY2013": 663296239,
+    "FY2014": 635134594,
+    "FY2015": 609330124,
+    "FY2016": 596726278,
+    "FY2017": 594884237
+   },
+   "cover_2018-01-31": 595500000.0,
+   "w_diluted_m": {
+    "FY2008": 707.2,
+    "FY2009": 706.7,
+    "FY2010": 725.5,
+    "FY2011": 719.0,
+    "FY2012": 703.3,
+    "FY2013": 693.6,
+    "FY2014": 662.0,
+    "FY2015": 637.2,
+    "FY2016": 618.7,
+    "FY2017": 612.7
+   },
+   "note": "Shares outstanding fell from about 693.5m (end 2008) to 594.9m (end 2017).",
+   "src": "balance sheets; 10K17 R1"
+  },
+  "repurchases": {
+   "cash_by_year": {
+    "FY2008": 1631,
+    "FY2009": 17,
+    "FY2010": 854,
+    "FY2011": 2701,
+    "FY2012": 2204,
+    "FY2013": 5212,
+    "FY2014": 5652,
+    "FY2015": 5238,
+    "FY2016": 3753,
+    "FY2017": 2068
+   },
+   "reissuance_cash_by_year": {
+    "FY2008": 289,
+    "FY2009": 431,
+    "FY2010": 666,
+    "FY2011": 902,
+    "FY2012": 1012,
+    "FY2013": 1609,
+    "FY2014": 968,
+    "FY2015": 635,
+    "FY2016": 804,
+    "FY2017": 734
+   },
+   "authorization": "February 2016 $10bn programme; $5,070m remaining at 31 Dec 2017; Q4 2017 bought 2,179,423 shares at an average $228.08",
+   "src": "cash flows; 10K17 Item 5"
+  },
+  "dividends": {
+   "cash_by_year": {
+    "FY2008": 1398,
+    "FY2009": 1431,
+    "FY2010": 1500,
+    "FY2011": 1555,
+    "FY2012": 1635,
+    "FY2013": 1730,
+    "FY2014": 2216,
+    "FY2015": 2561,
+    "FY2016": 2678,
+    "FY2017": 2803
+   },
+   "dps_paid": {
+    "FY2008": 2.0,
+    "FY2009": 2.04,
+    "FY2010": 2.1,
+    "FY2011": 2.2,
+    "FY2012": 2.36,
+    "FY2013": 2.54,
+    "FY2014": 3.42,
+    "FY2015": 4.1,
+    "FY2016": 4.44,
+    "FY2017": 4.7
+   },
+   "dps_declared": {
+    "2017": 4.7,
+    "2016": 4.44,
+    "2015": 3.075,
+    "2014": 3.59,
+    "2013": 3.395,
+    "2009": 2.04,
+    "2008": 2.0
+   },
+   "quarterly_2017": 1.175,
+   "quarterly_2016": 1.11,
+   "note": "Declared and paid differ in 2012-2015 because some first-quarter dividends were declared the previous December. The 8K180125 release states the Board approved a 16% increase in the Q1 2018 dividend (per-share amount not extracted).",
+   "src": "10K17 R2, Item 5, Item 6; 8K180125"
+  },
+  "cash_conversion": {
+   "ocf_to_ni": {
+    "FY2008": 1.31,
+    "FY2009": 1.55,
+    "FY2010": 1.27,
+    "FY2011": 1.23,
+    "FY2012": 1.19,
+    "FY2013": 1.25,
+    "FY2014": 1.34,
+    "FY2015": 1.33,
+    "FY2016": 1.32,
+    "FY2017": 1.28
+   },
+   "capex_to_da": {
+    "FY2008": 1.28,
+    "FY2009": 0.78,
+    "FY2010": 0.97,
+    "FY2011": 1.12,
+    "FY2012": 1.15,
+    "FY2013": 1.21,
+    "FY2014": 1.06,
+    "FY2015": 1.02,
+    "FY2016": 0.96,
+    "FY2017": 0.89
+   },
+   "fcf": {
+    "FY2008": 3062,
+    "FY2009": 4038,
+    "FY2010": 4083,
+    "FY2011": 3905,
+    "FY2012": 3816,
+    "FY2013": 4152,
+    "FY2014": 5133,
+    "FY2015": 4959,
+    "FY2016": 5242,
+    "FY2017": 4867
+   },
+   "note": "FY2017 OCF includes pension contributions of 967 (vs 383 in 2016) and a +967 change in accrued income taxes that reflects the TCJA accrual.",
+   "src": "cash flows"
+  },
+  "pensions": {
+   "contributions": {
+    "FY2008": 474,
+    "FY2009": 792,
+    "FY2010": 618,
+    "FY2011": 582,
+    "FY2012": 1146,
+    "FY2013": 482,
+    "FY2014": 215,
+    "FY2015": 267,
+    "FY2016": 383,
+    "FY2017": 967
+   },
+   "expense": {
+    "FY2008": 105,
+    "FY2009": 223,
+    "FY2010": 322,
+    "FY2011": 555,
+    "FY2012": 650,
+    "FY2013": 553,
+    "FY2014": 391,
+    "FY2015": 556,
+    "FY2016": 251,
+    "FY2017": 333
+   },
+   "net_liability_on_balance_sheet": {
+    "FY2008": 2847,
+    "FY2009": 2227,
+    "FY2010": 2013,
+    "FY2011": 3972,
+    "FY2012": 3086,
+    "FY2013": 1794,
+    "FY2014": 3843,
+    "FY2015": 3520,
+    "FY2016": 4018,
+    "FY2017": 3620
+   },
+   "note": "Pension and postretirement liabilities are kept out of op_liab and ic_org; a debt-like item for the valuing agent. Funded status detail not read.",
+   "src": "cash flows; balance sheets"
+  },
+  "acquisitions_and_goodwill": {
+   "cash_by_year": {
+    "FY2008": 1394,
+    "FY2009": 69,
+    "FY2010": 1830,
+    "FY2011": 649,
+    "FY2012": 1046,
+    "FY2013": 0,
+    "FY2014": 94,
+    "FY2015": 2914,
+    "FY2016": 16,
+    "FY2017": 2023
+   },
+   "goodwill_by_year": {
+    "FY2008": 5753,
+    "FY2009": 5832,
+    "FY2010": 6820,
+    "FY2011": 7047,
+    "FY2012": 7385,
+    "FY2013": 7345,
+    "FY2014": 7050,
+    "FY2015": 9249,
+    "FY2016": 9166,
+    "FY2017": 10513
+   },
+   "scott_safety": {
+    "seller": null,
+    "timing": "fourth quarter 2017",
+    "quote": "relate primarily to the acquisition of Scott Safety (fourth quarter 2017)",
+    "accounting": "business combination; purchase price allocation: accounts receivable 100, inventory 79, other current assets 10, PP&E 74, customer intangibles 439, other technology 125, definite-lived tradenames 285, goodwill 1,296, accounts payable and other liabilities -100, deferred tax liability -297; net assets acquired 2,011 = cash paid 2,020 less cash acquired 9",
+    "annual_sales_before_acquisition": "about 570",
+    "intangible_lives_years": {
+     "customer": 15,
+     "technology": 10,
+     "tradenames": 17
+    },
+    "segment": "Safety and Graphics (segment assets 7,626 to 9,874; acquisitions added 2.2% to segment sales in 2017)",
+    "financing": "debt; interest on financing equivalent to 2 cents per diluted share in 2017 (10K17 MD&A); total debt rose from 11,650 to 13,949",
+    "src": "10K17 R11, R58, R124, MD&A",
+    "seller_note": "Seller not named in the parts of the FY2017 10-K that could be read; left null."
+   },
+   "other": [
+    {
+     "year": "FY2015",
+     "item": "Capital Safety (fall protection), early August 2015: net cash 1,724 (cash paid 1,758 less cash acquired 34), goodwill 1,764, indefinite-lived intangibles 520, debt assumed 766, deferred tax liability 464",
+     "src": "10K17 R58; 10K15 MD&A"
+    },
+    {
+     "year": "FY2015",
+     "item": "Polypore Separations Media, late August 2015: 1,037, goodwill 636",
+     "src": "10K17 R58; 10K15 MD&A"
+    },
+    {
+     "year": "FY2014",
+     "item": "Remaining 25% of Sumitomo 3M bought 1 Sep 2014 (861 purchase of NCI, financing cash flow)",
+     "src": "10K14 MD&A, R9"
+    },
+    {
+     "year": "FY2012",
+     "item": "Ceradyne, November 2012 (acquisitions cash 1,046)",
+     "src": "10K14 MD&A, R9"
+    },
+    {
+     "year": "FY2010-2011",
+     "item": "Cogent, Arizant, Attenti (2010, acquisitions cash 1,830); Winterthur Technologie (2011)",
+     "src": "10K11 MD&A"
+    }
+   ],
+   "divestitures": [
+    {
+     "year": "FY2017",
+     "item": "Identity Management and Tolling/ALPR (sales about 205 and 40): proceeds 833, gain 458; electronic monitoring (sales 95): price 201, gain 98; prescription safety eyewear gain 29",
+     "src": "10K17 R59"
+    },
+    {
+     "year": "FY2017 (announced)",
+     "item": "Sale of Communication Markets Division announced: price about $900m, sales about 400, expected pre-tax gain about 500 (disclosed in the FY2017 10-K, filed 2018-02-08)",
+     "src": "10K17 R59"
+    },
+    {
+     "year": "FY2016",
+     "item": "Temporary protective films and cathode battery technology licence: price 86, gain 71; library systems and others gain 40",
+     "src": "10K17 R59"
+    }
+   ]
+  },
+  "taxes": {
+   "eff_tax": {
+    "FY2008": 0.3109,
+    "FY2009": 0.2997,
+    "FY2010": 0.2766,
+    "FY2011": 0.2776,
+    "FY2012": 0.2897,
+    "FY2013": 0.2806,
+    "FY2014": 0.2886,
+    "FY2015": 0.2905,
+    "FY2016": 0.2829,
+    "FY2017": 0.3549
+   },
+   "etr_reconciliation_pct": {
+    "FY2017": {
+     "statutory": 35.0,
+     "state": 0.8,
+     "international": -6.3,
+     "tcja_net": 10.1,
+     "rd_credit": -0.7,
+     "reserves": 2.2,
+     "domestic_manufacturing": -1.8,
+     "share_based": -3.2,
+     "other": -0.6,
+     "etr": 35.5
+    },
+    "FY2016": {
+     "statutory": 35.0,
+     "state": 0.9,
+     "international": -2.7,
+     "rd_credit": -0.5,
+     "reserves": 0.2,
+     "domestic_manufacturing": -1.8,
+     "share_based": -2.8,
+     "etr": 28.3
+    },
+    "FY2015": {
+     "statutory": 35.0,
+     "state": 1.1,
+     "international": -3.9,
+     "rd_credit": -0.5,
+     "reserves": -1.0,
+     "domestic_manufacturing": -1.8,
+     "share_based": -0.1,
+     "other": 0.3,
+     "etr": 29.1
+    }
+   },
+   "pretax_us_international": {
+    "FY2017": [
+     4149,
+     3399
+    ],
+    "FY2016": [
+     4366,
+     2687
+    ],
+    "FY2015": [
+     4399,
+     2424
+    ]
+   },
+   "cash_taxes": {
+    "FY2017": 1604,
+    "FY2016": 1888,
+    "FY2015": 2331
+   },
+   "provision_components_FY2017": {
+    "current_federal": 1022,
+    "current_state": 59,
+    "current_international": 722,
+    "tcja_noncurrent_transition_tax": 623,
+    "deferred_federal": 162,
+    "deferred_state": 15,
+    "deferred_international": 76
+   },
+   "src": "10K17 R75, R78, R18, R17"
+  },
+  "interest": {
+   "cash_interest": {
+    "FY2017": 214,
+    "FY2016": 194,
+    "FY2015": 134
+   },
+   "src": "10K17 R17"
+  },
+  "legal_contingencies": {
+   "as_disclosed_in": "10K17 R114 (contingencies note, filed 2018-02-08)",
+   "respirator_mask_asbestos": {
+    "claimants_end_2017": 2230,
+    "claimants_end_2016": 2660,
+    "accrual_excl_Aearo_2017": 608,
+    "accrual_excl_Aearo_2016": 595,
+    "Aearo_accrual": 30,
+    "2017_increase_in_liability": 71,
+    "2017_payments": 58
+   },
+   "environmental": {
+    "remediation_accrual": 28,
+    "insurance_receivable": 8,
+    "other_environmental_litigation_accrual": 25
+   },
+   "minnesota_state_pfas_suit": {
+    "accrued": 0,
+    "state_damages_expert_report_usd_bn": 5,
+    "note": "Case pending at the filing date; nothing after 2018-02-15 is recorded here."
+   },
+   "aqueous_film_forming_foam_suits": "several pending suits (count as given in R114)",
+   "note": "Amounts in USD millions unless stated."
+  },
+  "employees": {
+   "FY2017": {
+    "total": 91536,
+    "us": 36958,
+    "international": 54578
+   },
+   "src": "10K17 Item 1"
+  },
+  "holders": {
+   "record_holders_2018-01-31": 78331,
+   "src": "10K17 Item 5"
+  },
+  "not_captured": [
+   "Off-balance-sheet arrangements and lease commitments (notes beyond the reachable part of the 10-K)",
+   "Related-party transactions",
+   "Pension funded status, discount rates and asset returns",
+   "Q1 2018 dividend per share (only the 16% increase was captured)",
+   "Communication Markets Division sale terms beyond the R59 table"
+  ]
+ },
+ "share_data": {
+  "cover_shares_2018-01-31": 595500000.0,
+  "period_end_shares_2017": 594884237,
+  "w_basic_m": 597.5,
+  "w_diluted_m": 612.7,
+  "eps_basic": 8.13,
+  "eps_diluted": 7.93,
+  "eps_diluted_excl_tcja": 9.17,
+  "non_affiliate_market_value_2017-06-30_usd_bn": 124.2,
+  "dps_declared_FY2017": 4.7,
+  "quarterly_dividend_2017": 1.175,
+  "src": "10K17 R1, R2, R4, Item 5; 8K180125"
+ },
+ "market_cap": {
+  "published": [
+   {
+    "date": "2017-06-30",
+    "usd_bn": 124.2,
+    "source": "10K17 cover (R1)",
+    "note": "non-affiliate holdings only, at the 30 Jun 2017 close"
+   }
+  ],
+  "cover_other_value": {
+   "usd_bn": 149.2,
+   "note": "The XBRL cover page also shows a value of 149.2 (billion) in the column dated 31 Jan 2018; its label could not be confirmed from the stored copy, so it is not used as a market cap."
+  },
+  "context_prices": {
+   "2017_quarterly_ranges": {
+    "Q1": [
+     173.55,
+     193.5
+    ],
+    "Q2": [
+     188.62,
+     214.57
+    ],
+    "Q3": [
+     197.17,
+     214.65
+    ],
+    "Q4": [
+     210.03,
+     244.23
+    ]
+   },
+   "src": "10K17 Item 5"
+  },
+  "note": "No published market capitalisation struck at a stated price near as-of was found; the valuing agent can use cover shares (595.5m at 2018-01-31) times Mike's close."
+ },
+ "yields": {
+  "us10y_2018-02-14_intraday": 0.0291,
+  "quotes": [
+   {
+    "text": "the 10-year yield jumped 9 basis points to 2.91% by early afternoon",
+    "src": "WS180214"
+   },
+   {
+    "text": "touching 2.91 percent, the highest since January 2014",
+    "src": "CNBC180214"
+   }
+  ],
+  "local10y": "USD case: local = US",
+  "note": "Federal Reserve H.15 could not be reached from this environment, so the official 2018-02-14 constant-maturity close is not recorded. Both reports put the 2018-02-14 move at +9bp to 2.91% intraday (implying about 2.82-2.83% on 2018-02-13). A third-party FRED mirror showed 2.83 published on 2018-02-14, which looks like the previous day's value; not used."
+ },
+ "price": {
+  "date": "2018-02-14",
+  "close": 232.0,
+  "currency": "USD",
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
+ },
+ "organic_capital_history": {
+  "year_ends_reachable": [
+   "FY2008",
+   "FY2009",
+   "FY2010",
+   "FY2011",
+   "FY2012",
+   "FY2013",
+   "FY2014",
+   "FY2015",
+   "FY2016",
+   "FY2017"
+  ],
+  "count": 10,
+  "earliest": "2008-12-31",
+  "note": "All ten year-end balance sheets (31 Dec 2008 to 31 Dec 2017) read from 10-Ks filed 2010-2018; every one balances (total assets = total liabilities + 3M equity + NCI). ic_org = PP&E + receivables + inventories + other current assets (incl. prepaids) - (accounts payable + accrued payroll + accrued income taxes + other current liabilities). Prepaid pension, other non-current assets, goodwill, intangibles, marketable securities, investments and cash are excluded; pension liabilities and other non-current liabilities are not netted.",
+  "ic_org_by_year": {
+   "FY2008": 9975,
+   "FY2009": 9727,
+   "FY2010": 10196,
+   "FY2011": 11467,
+   "FY2012": 12362,
+   "FY2013": 12233,
+   "FY2014": 11598,
+   "FY2015": 12511,
+   "FY2016": 12317,
+   "FY2017": 13180
+  }
+ },
+ "gaps": [
+  {
+   "field": "Item 8 printed page numbers",
+   "years": "all",
+   "where_looked": "sec.gov 10-K main documents (fetch stops near MD&A)",
+   "resolution": "src cites XBRL R pages"
+  },
+  {
+   "field": "FY2010 10-K statements",
+   "years": "FY2010 filing",
+   "where_looked": "10K10 R*.htm (client error), R2.xml (balance sheet only, cut short)",
+   "resolution": "FY2010 and FY2009 figures taken from 10K11 and 10K09 instead; nothing missing"
+  },
+  {
+   "field": "US 10-year Treasury official close 2018-02-14",
+   "years": "as-of",
+   "where_looked": "federalreserve.gov H.15 (not reachable); news reports",
+   "resolution": "intraday 2.91% from two reports recorded; official close null"
+  },
+  {
+   "field": "3M India market price at as-of",
+   "years": "2018-02-14",
+   "where_looked": "news search",
+   "resolution": "2018-02-05 intraday Rs 19,030 recorded instead; INR/USD not sourced"
+  },
+  {
+   "field": "published market cap near as-of",
+   "years": "2018-02",
+   "where_looked": "10-K cover, results release",
+   "resolution": "only 30 Jun 2017 non-affiliate value; see market_cap.note"
+  },
+  {
+   "field": "Scott Safety seller and exact closing date",
+   "years": "FY2017",
+   "where_looked": "10K17 R11/R58 (narrative not in stored copy), MD&A",
+   "resolution": "timing recorded as 'fourth quarter 2017'; seller null"
+  },
+  {
+   "field": "TCJA note narrative (R18 text)",
+   "years": "FY2017",
+   "where_looked": "10K17 R18 stored copy holds only the pretax table",
+   "resolution": "amount, location and quotes taken from 10K17 MD&A, R75, R78 and 8K180125"
+  },
+  {
+   "field": "FY2016 organic volume; dps_declared FY2010-FY2012",
+   "years": "FY2010-FY2012, FY2016",
+   "where_looked": "10K16 MD&A, 10K11, 10K14",
+   "resolution": "null / not split"
+  },
+  {
+   "field": "Notes beyond the reachable part of each 10-K (leases, pensions funded status, related parties, off-balance-sheet)",
+   "years": "all",
+   "where_looked": "main documents (fetch limit)",
+   "resolution": "listed in eq_facts.not_captured"
+  }
+ ]
+}

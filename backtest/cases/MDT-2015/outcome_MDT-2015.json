@@ -1,0 +1,309 @@
+{
+ "start_date": "2015-06-29",
+ "end_date": "2026-12-11",
+ "price_start": 73.3,
+ "price_end": 91.3,
+ "currency": "USD",
+ "dividends_per_share": 26.26,
+ "dividends_per_start_share": 26.26,
+ "dividend_count": 45,
+ "specials": [],
+ "split_factor": 1.0,
+ "splits": [],
+ "spin_offs": [],
+ "price_end_equivalent": null,
+ "exchange_offers_not_counted": [
+  {
+   "event": "MiniMed (Diabetes) split-off exchange offer, expired 2026-10-09, completed 2026-10-15",
+   "terms": "after the MiniMed IPO (2026-03-05, Nasdaq: MMED, Medtronic kept ~90%), a voluntary exchange offer at 4.5939 MiniMed shares per MDT share; oversubscribed (297.5m MDT tendered, 55.0m accepted, proration 18.289133%), so Medtronic's whole MiniMed stake went through the exchange",
+   "effect_on_non_tendering_holder": "none: no pro-rata or clean-up distribution; a holder who did nothing still holds one MDT share",
+   "source": "Medtronic Form 425 filings: launch 2026-09-14 ('The exchange offer is voluntary for Medtronic shareholders'), final ratio 2026-10-07, final results 2026-10-14 ; Medtronic 8-K exhibit 99.1, 2026-10-15 (separation complete, no MiniMed shares retained) ; Medtronic release 2026-03-05 (IPO pricing)"
+  }
+ ],
+ "price_end_sources": [
+  "https://ca.marketscreener.com/quote/stock/MEDTRONIC-PLC-20661655/ (Market Closed - NYSE 16:00:02 2026-12-11 EST: 91.30, +1.60%; previous close 89.86 on 2026-12-10)",
+  "https://www.fool.com/quote/nyse/medtronic-plc/mdt/ (last close 2026-12-11: $91.30, +1.44 / +1.60%; the page's 'previous close' field also reads 91.30, which contradicts its own +1.44 change and is ignored)"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2015-09-23",
+    "amount": 0.38,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2015-12-22",
+    "amount": 0.38,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2016-03-22",
+    "amount": 0.38,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2016-07-06",
+    "amount": 0.43,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2016-09-27",
+    "amount": 0.43,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2016-12-21",
+    "amount": 0.43,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2017-03-22",
+    "amount": 0.43,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2017-07-05",
+    "amount": 0.46,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2017-09-28",
+    "amount": 0.46,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2017-12-28",
+    "amount": 0.46,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2018-03-22",
+    "amount": 0.46,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2018-07-05",
+    "amount": 0.5,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2018-09-27",
+    "amount": 0.5,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/ ; Medtronic release 2018-08-24: $0.50, record 2018-09-28, payable 2018-10-19"
+   },
+   {
+    "ex_date": "2018-12-27",
+    "amount": 0.5,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2019-03-21",
+    "amount": 0.5,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2019-07-05",
+    "amount": 0.54,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2019-09-26",
+    "amount": 0.54,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2019-12-26",
+    "amount": 0.54,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2020-03-26",
+    "amount": 0.54,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2020-06-25",
+    "amount": 0.58,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2020-09-24",
+    "amount": 0.58,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2020-12-21",
+    "amount": 0.58,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2021-03-25",
+    "amount": 0.58,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2021-06-24",
+    "amount": 0.63,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2021-09-23",
+    "amount": 0.63,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2021-12-21",
+    "amount": 0.63,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2022-03-24",
+    "amount": 0.63,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2022-06-23",
+    "amount": 0.68,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2022-09-22",
+    "amount": 0.68,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2022-12-20",
+    "amount": 0.68,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2023-03-23",
+    "amount": 0.68,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2023-06-22",
+    "amount": 0.69,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2023-09-21",
+    "amount": 0.69,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2023-12-19",
+    "amount": 0.69,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2024-03-21",
+    "amount": 0.69,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2024-06-28",
+    "amount": 0.7,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2024-09-27",
+    "amount": 0.7,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2024-12-27",
+    "amount": 0.7,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2025-03-28",
+    "amount": 0.7,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2025-06-27",
+    "amount": 0.71,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2025-09-26",
+    "amount": 0.71,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2025-12-26",
+    "amount": 0.71,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2026-03-27",
+    "amount": 0.71,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2026-06-26",
+    "amount": 0.72,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   },
+   {
+    "ex_date": "2026-09-25",
+    "amount": 0.72,
+    "type": "regular quarterly cash",
+    "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+   }
+  ],
+  "price_end_total": 91.3,
+  "dividends_total": 26.26,
+  "end_value_per_start_share": 117.56,
+  "realized_annual_return": 0.04211,
+  "years": 11.45243
+ },
+ "notes": "Start: one Medtronic plc share at the 2015-06-29 close, 73.30 (Mike's unadjusted close). The share is Medtronic plc throughout: the one-for-one exchange of Medtronic Inc shares into Medtronic plc happened at the Covidien combination in January 2015, before the start, so it needs no adjustment. No split (last 1999), no spin-off, no special dividend in the period. The MiniMed separation (2026) was an IPO followed by a voluntary, oversubscribed split-off exchange offer with no pro-rata or clean-up distribution, so it adds nothing to a holder who did nothing (listed under exchange_offers_not_counted). The planned Patient Monitoring / Respiratory Interventions separation was dropped in Feb 2024; nothing was distributed. End close 2026-12-11 (NYSE, unadjusted) 91.30 from MarketScreener and Motley Fool; Dec 10 close 89.86. Stale copies rejected: Yahoo (Oct 29), StockAnalysis history (Nov 27). Dividends: 45 regular quarterly cash dividends, ex 2015-09-23 to 2026-09-25, total $26.26. Excluded: ex 2015-06-25 ($0.38, ex-date before the start-price date, so a buyer at the 2015-06-29 close did not receive it) and ex 2026-12-23 ($0.72, declared 2026-12-03, after the end). Medtronic has no single IR dividend-history page that loaded; rows come from FullRatio and CompaniesMarketCap (which omits 2018-09-27; Medtronic's own release confirms it), with record/pay dates from GuruFocus and Medtronic releases. No reinvestment.",
+ "entered_at": "2026-12-13T11:30:36+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}

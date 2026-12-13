@@ -1,0 +1,932 @@
+{
+ "meta": {
+  "ticker": "CL",
+  "listing": "NYSE",
+  "analysis_date": "2013-02-28",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "US GAAP",
+  "moat_evidence_cutoff": "2013-02-28",
+  "blind_scoring": true,
+  "moat_score": 24,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 30,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Colgate-Palmolive Form 10-K FY2012, accession 0001445305-13-000275, filed/accepted 2013-02-21 15:51:04. XBRL viewer pages R1 (cover), R2 (income), R4-R5 (balance sheet), R6 (equity), R7 (cash flow), R48 (acquisitions/divestitures), R62 (stock compensation), R64-R65 (retirement plans), R67 (EPS), R70 (segments), R71 (other expense, interest, R&D, advertising), R72-R73 (supplemental balance sheet); main document read to ~120,000 characters (Items 1, 1A, 5, part of MD&A); Exhibit 21",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000144530513000275/cl-12312012x10k.htm",
+   "period": "10K12",
+   "published": "2013-02-21",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR4Q12",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 8-K Ex.99, fourth-quarter and full-year 2012 results press release dated 2013-01-31, accession 0001157523-13-000392",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000021665/000115752313000392/a50547690-ex99.htm",
+   "period": "PR4Q12",
+   "published": "2013-01-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2010, accession 0001140361-11-011883, filed/accepted 2011-02-24 15:10:51. XBRL viewer pages (R*.xml): income statement, balance sheet, cash flow, segment and supplemental notes",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000114036111011883/",
+   "period": "10K10",
+   "published": "2011-02-24",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2009, accession 0001140361-10-008522, filed/accepted 2010-02-25 17:18:01. XBRL viewer pages (R*.xml): income statement, balance sheet, cash flow, segment and supplemental notes (2008 and 2007 columns recast for SFAS 160)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000114036110008522/",
+   "period": "10K09",
+   "published": "2010-02-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K08",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2008, accession 0001193125-09-041029, filed/accepted 2009-02-27 16:30:47; readable to ~120,000 characters (cover, Items 1-5, MD&A); Item 8 and the Historical Financial Summary not reachable",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312509041029/",
+   "period": "10K08",
+   "published": "2009-02-27",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2007, accession 0001193125-08-041526, filed/accepted 2008-02-28 14:37:24; readable to ~120,000 characters (cover, Items 1-5, MD&A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312508041526/",
+   "period": "10K07",
+   "published": "2008-02-28",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K06",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2006, accession 0001193125-07-038190, filed/accepted 2007-02-23 14:08:28; readable to ~120,000 characters (cover, Items 1-5, MD&A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507038190/",
+   "period": "10K06",
+   "published": "2007-02-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K05",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2005, accession 0001193125-06-038891, filed/accepted 2006-02-24 16:27:11; readable to ~120,000 characters (cover, Items 1-5, MD&A); the notes (incl. Note 8 stock-based compensation pro forma) not reachable",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506038891/",
+   "period": "10K05",
+   "published": "2006-02-24",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K04",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2004, accession 0001193125-05-037145, filed/accepted 2005-02-25 14:33:44; readable through the income statement and most of the balance sheet; notes not reachable",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505037145/",
+   "period": "10K04",
+   "published": "2005-02-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K03",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2003, accession 0001193125-04-040431, filed/accepted 2004-03-12 15:27:47; readable through income statement, balance sheet, cash flow and statement of changes in capital accounts; notes not reachable",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504040431/",
+   "period": "10K03",
+   "published": "2004-03-12",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K02",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Form 10-K FY2002 (investor-site copy; SEC accession 0000950130-03-002310 not opened): Note 2 stock-based compensation pro forma FY2000-FY2002",
+   "url": "https://investor.colgatepalmolive.com/static-files/65230cb7-a7c4-47b3-b423-b17708f76351",
+   "period": "10K02",
+   "published": "2003-03-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR4Q08",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 8-K Ex.99, Q4/FY2008 results press release dated 2009-01-29, accession 0001157523-09-000626 (unaudited, original pre-SFAS 160 presentation)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752309000626/",
+   "period": "PR4Q08",
+   "published": "2009-01-29",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR4Q07",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 8-K Ex.99, Q4/FY2007 results press release dated 2008-01-31, accession 0001193125-08-016125",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312508016125/",
+   "period": "PR4Q07",
+   "published": "2008-01-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR4Q06",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 8-K Ex.99, Q4/FY2006 results press release dated 2007-01-30, accession 0001193125-07-015853",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507015853/",
+   "period": "PR4Q06",
+   "published": "2007-01-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR4Q05",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 8-K Ex.99, Q4/FY2005 results press release dated 2006-01-25, accession 0001193125-06-011241",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506011241/",
+   "period": "PR4Q05",
+   "published": "2006-01-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR4Q04",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 8-K Ex.99, Q4/FY2004 results press release dated 2005-01-27, accession 0001193125-05-012724",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505012724/",
+   "period": "PR4Q04",
+   "published": "2005-01-27",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR4Q03",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 8-K Ex.99, Q4/FY2003 results press release dated 2004-02-03, accession 0001193125-04-013329",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504013329/",
+   "period": "PR4Q03",
+   "published": "2004-02-03",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q109",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q1 2009, accession 0001193125-09-094469: 31 Dec 2008 balance sheet column",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312509094469/",
+   "period": "Q109",
+   "published": "2009-04-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q108",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q1 2008, accession 0001193125-08-097148: 31 Dec 2007 balance sheet column and inventory detail",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312508097148/",
+   "period": "Q108",
+   "published": "2008-04-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q107",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q1 2007, accession 0001193125-07-091705: 31 Dec 2006 balance sheet column",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507091705/",
+   "period": "Q107",
+   "published": "2007-04-26",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q106",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q1 2006, accession 0001193125-06-093176: 31 Dec 2005 balance sheet column; SFAS 123R adoption note",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506093176/",
+   "period": "Q106",
+   "published": "2006-04-28",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q105",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q1 2005, accession 0001193125-05-090269: 31 Dec 2004 balance sheet column; Q1 pro forma",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505090269/",
+   "period": "Q105",
+   "published": "2005-04-29",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q305",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q3 2005, accession 0001193125-05-216935: nine-month SFAS 123 pro forma",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505216935/",
+   "period": "Q305",
+   "published": "2005-11-04",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q304",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q3 2004, accession 0001193125-04-186112: nine-month SFAS 123 pro forma",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504186112/",
+   "period": "Q304",
+   "published": "2004-11-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q303",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q3 2003, accession 0001193125-03-075116: nine-month SFAS 123 pro forma",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312503075116/",
+   "period": "Q303",
+   "published": "2003-11-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q204",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Form 10-Q Q2 2004, accession 0001193125-04-134219: GABA acquisition note",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504134219/",
+   "period": "Q204",
+   "published": "2004-08-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CPI12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Colgate-Palmolive (India) Limited Annual Report 2011-12 (dated 2012-05-30): share capital and shareholding at 31 Mar 2012",
+   "url": "https://colgateinvestors.co.in/media/1618/annual-report-2011-12.pdf",
+   "period": "CPI12",
+   "published": "2012-05-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "H15",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Federal Reserve H.15 Selected Interest Rates, weekly release of 2013-02-25 (daily rates 19-22 Feb 2013)",
+   "url": "https://www.federalreserve.gov/releases/h15/20130225/",
+   "period": "H15",
+   "published": "2013-02-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "BB130228",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "The Bond Buyer weekly index story, week ending 28 Feb 2013: US 10-year 1.89%",
+   "url": "https://www.bondbuyer.com/news/bond-buyer-indexes-mixed-BB1049215",
+   "period": "2013-02-28",
+   "published": "2013-02-28",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K05N2",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Colgate-Palmolive 10-K FY2005, Note 2 (SFAS 123 pro forma table)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506038891/",
+   "period": "FY2005",
+   "published": "2006-02-24",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "NSECOLPAL",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "NSE close 2013-02-27, Colgate-Palmolive (India) Ltd (COLPAL), Rs 1,298.40, actual unadjusted (via Mike; Yahoo's 649.20 is restated for the Sept 2015 1:1 bonus), on the pre-bonus share count 135,992,817",
+   "url": "",
+   "period": "2013-02-27",
+   "published": "2013-02-27",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "RBIREF",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "RBI reference rate 2013-02-27: Rs 53.8350 per USD (RBI reference-rate archive, via Mike)",
+   "url": "",
+   "period": "2013-02-27",
+   "published": "2013-02-27",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CMC",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "companiesmarketcap.com, Colgate-Palmolive end-of-year market cap table",
+   "url": "https://companiesmarketcap.com/colgate-palmolive/marketcap/",
+   "period": "2012-12-31",
+   "published": "2012-12-31",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 467.696711,
+    "source": "10K12 cover: 467,696,711 shares outstanding at 31 Jan 2013"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 467.696711,
+  "period_end_date": "2013-01-31",
+  "dilutive": 4.0,
+  "valuation_count": 471.7,
+  "weighted_avg_basic": 476.1,
+  "senior_instrument": {
+   "classification": "none",
+   "note": "Series B preference stock fully converted in 2010 (10K12 R6); none at 31 Dec 2012"
+  },
+  "ni_attributable": 2472,
+  "eps_basic": 5.19,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 2189,
+  "dps": 2.44,
+  "dividends_declared": 1168,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com end-of-year 2012 market cap $48.91bn",
+    "value": 48910,
+    "currency": "USD",
+    "struck_at_price": 104.54,
+    "struck_on": "2012-12-31",
+    "basis_note": "provider figure at end-2012, struck at the actual NYSE close 104.54 on 31 Dec 2012 (unadjusted: Yahoo's 52.27 is restated for the May 2013 2:1 split); implied 467.9m shares vs 467.7m at 31 Jan 2013"
+   }
+  ]
+ },
+ "price": {
+  "value": 114.46,
+  "currency": "USD",
+  "date": "2013-02-27",
+  "basis": "ordinary",
+  "p1_timestamp": "2013-02-27 NYSE close, the last close before the 2013-02-28 as-of; actual unadjusted close supplied by Mike",
+  "sources": [
+   {
+    "name": "NYSE close 2013-02-27, unadjusted (via Mike)",
+    "value": 114.46,
+    "date": "2013-02-27"
+   }
+  ],
+  "on_file": [],
+  "move_event": ""
+ },
+ "treasury": {
+  "as_of": "2012-12-31",
+  "cash": 884,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   54,
+   250,
+   4926
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [
+  {
+   "from": "INR",
+   "to": "USD",
+   "rate": 0.01857528,
+   "date": "2013-02-27",
+   "basis": "fixing",
+   "source": "RBI reference rate 2013-02-27: Rs 53.8350 per USD (RBI reference-rate archive, via Mike); used only for the Colgate-Palmolive (India) minority"
+  }
+ ],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2003",
+    "period_end": "2003-12-31",
+    "basis": "filed",
+    "source": "10K04 and 10K03 income statement; 10K03 cash flow statement; shares PR4Q04/PR4Q03",
+    "revenue": 9903.4,
+    "op_profit": 2211.2,
+    "non_operating": 147.1,
+    "pretax": 2041.9,
+    "tax": 620.6,
+    "ni": 1421.3,
+    "da": 315.5,
+    "capex": 302.1,
+    "ocf": 1767.7,
+    "invested_capital_organic": 2929.8,
+    "bs_source": "10K04 and 10K03 balance sheets (identical)",
+    "op_profit_basis": "operating profit before minority interest (minority interest sat inside other (income) expense until the FY2009 10-K recast)",
+    "non_operating_note": "inside op, taken out: equity_income -0.3, gains_on_non_core_product_lines -107.2, investment_income -39.6",
+    "option_cost_after_tax": 44.2,
+    "option_cost_basis": "footnote",
+    "option_cost_note": "FY2005 10-K Note 2 pro forma table: 'Less: pro forma stock option compensation expense, net of tax' 2005 42.9, 2004 42.3, 2003 44.2 (net income as reported 1,351.4 / 1,327.1 / 1,421.3)"
+   },
+   {
+    "fy": "FY2004",
+    "period_end": "2004-12-31",
+    "basis": "filed",
+    "source": "10K04 income statement; PR4Q04 condensed cash flow (10-K cash flow statement past the reader limit)",
+    "revenue": 10584.2,
+    "op_profit": 2170.0,
+    "non_operating": 43.9,
+    "pretax": 2002.4,
+    "tax": 675.3,
+    "ni": 1327.1,
+    "da": 327.8,
+    "capex": 348.1,
+    "ocf": 1754.3,
+    "invested_capital_organic": 3076.0,
+    "bs_source": "10K04 balance sheet (read to treasury stock); Q105 Dec 2004 column complete and identical",
+    "op_profit_basis": "operating profit before minority interest (minority interest sat inside other (income) expense until the FY2009 10-K recast)",
+    "non_operating_note": "inside op, taken out: equity_income -8.5, gains_on_non_core_product_lines -26.7, investment_income -8.7",
+    "option_cost_after_tax": 42.3,
+    "option_cost_basis": "footnote",
+    "option_cost_note": "FY2005 10-K Note 2 pro forma table: 'Less: pro forma stock option compensation expense, net of tax' 2005 42.9, 2004 42.3, 2003 44.2 (net income as reported 1,351.4 / 1,327.1 / 1,421.3)"
+   },
+   {
+    "fy": "FY2005",
+    "period_end": "2005-12-31",
+    "basis": "filed",
+    "source": "PR4Q05 and PR4Q06 income statement and condensed cash flow (unaudited); 10K05/10K06 MD&A totals (sales, operating profit, net income, EPS) agree",
+    "revenue": 11396.9,
+    "op_profit": 2270.3,
+    "non_operating": 130.2,
+    "pretax": 2079.0,
+    "tax": 727.6,
+    "ni": 1351.4,
+    "da": 329.3,
+    "capex": 389.2,
+    "ocf": 1784.4,
+    "invested_capital_organic": 2961.2,
+    "bs_source": "Q106 (31 Dec 2005 column)",
+    "op_profit_basis": "operating profit before minority interest (minority interest sat inside other (income) expense until the FY2009 10-K recast)",
+    "non_operating_note": "inside op, taken out: equity_income -2, gains_on_non_core_product_lines -147.9, investment_losses 19.7",
+    "option_cost_after_tax": 42.9,
+    "option_cost_basis": "footnote",
+    "option_cost_note": "FY2005 10-K Note 2 pro forma table: 'Less: pro forma stock option compensation expense, net of tax' 2005 42.9, 2004 42.3, 2003 44.2 (net income as reported 1,351.4 / 1,327.1 / 1,421.3)"
+   },
+   {
+    "fy": "FY2006",
+    "period_end": "2006-12-31",
+    "basis": "filed",
+    "source": "PR4Q06 income statement and condensed cash flow (unaudited); 10K06/10K07 MD&A totals agree",
+    "revenue": 12237.7,
+    "op_profit": 2218.0,
+    "non_operating": 55.6,
+    "pretax": 2001.8,
+    "tax": 648.4,
+    "ni": 1353.4,
+    "da": 328.7,
+    "capex": 476.4,
+    "ocf": 1821.5,
+    "invested_capital_organic": 3150.8,
+    "bs_source": "Q107 (31 Dec 2006 column); total assets and equity agree with PR4Q06",
+    "op_profit_basis": "operating profit before minority interest (minority interest sat inside other (income) expense until the FY2009 10-K recast)",
+    "non_operating_note": "inside op, taken out: equity_income -3.4, gains_on_non_core_product_lines -46.5, investment_income -5.7"
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-12-31",
+    "basis": "filed",
+    "source": "10K09 R1 (income), R5 (cash flow)",
+    "revenue": 13790,
+    "op_profit": 2720,
+    "non_operating": 53.8,
+    "pretax": 2563,
+    "tax": 759,
+    "ni": 1737,
+    "da": 334,
+    "capex": 583,
+    "ocf": 2252,
+    "invested_capital_organic": 3599.0,
+    "bs_source": "Q108 (31 Dec 2007 column, original presentation)",
+    "op_profit_basis": "reported operating profit",
+    "non_operating_note": "inside op, taken out: equity_income -3.7, gains_on_non_core_product_lines -48.6, investment_income -1.5"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "10K10 R2 (income), R5 (cash flow); 10K09 R1, R5 agree",
+    "revenue": 15330,
+    "op_profit": 3101,
+    "non_operating": -21.3,
+    "pretax": 3005,
+    "tax": 968,
+    "ni": 1957,
+    "da": 348,
+    "capex": 684,
+    "ocf": 2302,
+    "invested_capital_organic": 3792,
+    "bs_source": "10K09 R pages (recast for SFAS 160: NCI 121 moved out of other liabilities)",
+    "op_profit_basis": "reported operating profit",
+    "non_operating_note": "inside op, taken out: equity_income -3.8, investment_losses 25.1"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "10K10 R2, R5; 10K09 R1, R5 agree",
+    "revenue": 15327,
+    "op_profit": 3615,
+    "non_operating": 10,
+    "pretax": 3538,
+    "tax": 1141,
+    "ni": 2291,
+    "da": 351,
+    "capex": 575,
+    "ocf": 3277,
+    "invested_capital_organic": 3875,
+    "bs_source": "10K10 R3",
+    "op_profit_basis": "reported operating profit",
+    "non_operating_note": "inside op, taken out: gains_on_non_core_product_lines -5, equity_income -5",
+    "net_cash_end": -2582
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "10K12 R2, R7, R67; 10K10 R2, R5 agree",
+    "revenue": 15564,
+    "op_profit": 3489,
+    "non_operating": 55,
+    "pretax": 3430,
+    "tax": 1117,
+    "ni": 2203,
+    "da": 376,
+    "capex": 550,
+    "ocf": 3211,
+    "invested_capital_organic": 4086,
+    "bs_source": "10K10 R3",
+    "op_profit_basis": "reported operating profit",
+    "non_operating_note": "inside op, taken out: gains_on_non_core_product_lines -50, equity_income -5",
+    "net_cash_end": -2934,
+    "cash_begin": 600,
+    "icf": -658,
+    "cff": -2624,
+    "fx_effect": -39,
+    "cash_end": 490,
+    "acquisitions": 0,
+    "equity_begin": 3116,
+    "equity_end": 2675,
+    "dividends": 1031,
+    "buybacks": 2020,
+    "issuance": 209,
+    "oci_and_other": 198,
+    "equity_note": "10K12 R6: OCI -19, stock-based compensation +121, other +96 (APIC 64, unearned compensation 34, treasury -2; restricted stock awards (-60/+60) and preference conversion (-169 -813 +982) net to zero)",
+    "other_cash_uses": 171,
+    "cash_note": "cash flow: dividends paid 1142 (incl. noncontrolling interests), treasury purchases 2020, option proceeds 242; the row carries the equity-statement amounts and other_cash_uses absorbs the difference"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "10K12 R2, R7, R67",
+    "revenue": 16734,
+    "op_profit": 3841,
+    "non_operating": 213,
+    "pretax": 3789,
+    "tax": 1235,
+    "ni": 2431,
+    "da": 421,
+    "capex": 537,
+    "ocf": 2896,
+    "invested_capital_organic": 4248,
+    "bs_source": "10K12 R4, R5",
+    "op_profit_basis": "reported operating profit",
+    "non_operating_note": "inside op, taken out: gains_on_non_core_product_lines -207, equity_income -6",
+    "net_cash_end": -3932,
+    "cash_begin": 490,
+    "icf": -1213,
+    "cff": -1242,
+    "fx_effect": -53,
+    "cash_end": 878,
+    "acquisitions": 966,
+    "equity_begin": 2675,
+    "equity_end": 2375,
+    "dividends": 1111,
+    "buybacks": 1806,
+    "issuance": 339,
+    "oci_and_other": -153,
+    "equity_note": "10K12 R6: OCI -360, stock-based compensation +122, other +85 (APIC 47, unearned compensation 39, treasury -1)",
+    "other_cash_uses": -187,
+    "cash_note": "cash flow: dividends paid 1203 (incl. noncontrolling interests), treasury purchases 1806, option proceeds 353; the row carries the equity-statement amounts and other_cash_uses absorbs the difference"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "10K12 R2, R7, R67",
+    "revenue": 17085,
+    "op_profit": 3889,
+    "non_operating": 7,
+    "pretax": 3874,
+    "tax": 1243,
+    "ni": 2472,
+    "da": 425,
+    "capex": 565,
+    "ocf": 3196,
+    "invested_capital_organic": 4336,
+    "bs_source": "10K12 R4, R5",
+    "op_profit_basis": "reported operating profit",
+    "non_operating_note": "inside op, taken out: equity_income -7",
+    "net_cash_end": -4346,
+    "cash_begin": 878,
+    "icf": -865,
+    "cff": -2301,
+    "fx_effect": -24,
+    "cash_end": 884,
+    "acquisitions": 29,
+    "equity_begin": 2375,
+    "equity_end": 2189,
+    "dividends": 1168,
+    "buybacks": 1943,
+    "issuance": 396,
+    "oci_and_other": 57,
+    "equity_note": "10K12 R6: OCI -146, stock-based compensation +120, other +83 (APIC 66, unearned compensation 19, treasury -2)",
+    "other_cash_uses": 301,
+    "cash_note": "cash flow: dividends paid 1277 (incl. noncontrolling interests), treasury purchases 1943, option proceeds 478; the row carries the equity-statement amounts and other_cash_uses absorbs the difference"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2010": {
+    "op_profit": 3489,
+    "non_operating": 55,
+    "da": 376,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3204,
+    "maintenance_capex": 495.6
+   },
+   "FY2011": {
+    "op_profit": 3841,
+    "non_operating": 213,
+    "da": 421,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3204,
+    "maintenance_capex": 421
+   },
+   "FY2012": {
+    "op_profit": 3889,
+    "non_operating": 7,
+    "da": 425,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3204,
+    "maintenance_capex": 488.1
+   }
+  },
+  "adjustments": [],
+  "value": 2507.6458,
+  "non_operating_note": "equity income, investment income or losses and gains on sales of non-core product lines inside operating profit are taken out (as disposal gains were in MDT-2015, 0322-2013 and MMM-2018): FY2010 55; FY2011 213; FY2012 7",
+  "maintenance_capex_basis": "Greenwald (capital expenditures less prior-year PP&E, net / prior-year revenue x revenue change), floored at depreciation and amortization, capped at capital expenditures; detail {'FY2010': {'capex': 550, 'growth_capex': 54.4, 'floor_da': 376, 'maintenance': 495.6}, 'FY2011': {'capex': 537, 'growth_capex': 277.6, 'floor_da': 421, 'maintenance': 421}, 'FY2012': {'capex': 565, 'growth_capex': 76.9, 'floor_da': 425, 'maintenance': 488.1}}",
+  "tax_rate_basis": "3-year average provision for income taxes / operating profit = 32.04%"
+ },
+ "notes": {
+  "op": "op = reported operating profit (FY2007-12 on the recast basis with noncontrolling interests below pretax); FY2003-06 = op_profit_before_minority (minority interest added back) so the ten years share one basis. Interest below op.",
+  "ic": "organic invested capital as in the evidence pack",
+  "history": "FY2003-08 from MD&A totals, next-quarter 10-Q balance sheets, Q4 releases and the FY2009 10-K recast (evidence notes.access); FY2009-12 from XBRL statements. Sanex acquired 2011.",
+  "cyclical": "meta.cyclical false: household and personal products",
+  "D3.mcap": "published cap: companiesmarketcap.com end-of-2012 market cap $48.91bn, struck at the actual close 104.54 on 31 Dec 2012 (actual unadjusted close supplied by Mike 2026-12-13, checked against at least two sources), so D3.mcap tests the share count only (COST-2013, MCO-2014 precedent)",
+  "D3.weighted": "FY2012 weighted basic 476.1m vs 467.7m at 31 Jan 2013: buybacks (1,943 in 2012)",
+  "D5.dates": "share count from the 10-K cover at 31 Jan 2013 (the balance sheet does not print shares outstanding); treasury at 31 Dec 2012",
+  "D6.cumulative": "3-year window FY2010-12 (10K12 R7); net cash = cash - (notes and loans payable + current portion + long-term debt) from FY2009",
+  "D7.tax": "FY2010 32.0%, FY2011 32.2%, FY2012 32.0%",
+  "D13": "component years FY2010-12 after 2005: stock compensation expensed, not added back. FY2003-05 carry the after-tax option cost from the SFAS 123 footnote (statements.years[].option_cost_after_tax) for the eligibility gate's NOPAT.",
+  "treasury": "cash 884; debt = notes and loans payable 54 + current portion of long-term debt 250 + long-term debt 4,926",
+  "minority": "Colgate-Palmolive (India) Ltd (listed): 49% minority = 66,636,481 shares x Rs 1,298.4 (close 2013-02-27) / 53.835 INR per USD = US$1607.1m at market (S1 addendum amendment 2), plus the balance-sheet noncontrolling interests 201 at book for the unlisted subsidiaries. The book figure also contains India's book NCI, so India is counted twice by that small amount: conservative.",
+  "shares": "valuation count = 467.7m (cover, 31 Jan 2013) + dilution 4.0m (weighted diluted - basic)",
+  "ronic": "lower of 5-year average organic ROIC 59.0% and incremental 112.1% (FY2007-FY2012), house cap 60%",
+  "yields": "US 10-year 1.89% (Bond Buyer weekly index story of Thursday 28 Feb 2013, the as-of date; the H.15 of 25 Feb gives 1.97% for 22 Feb, the last official daily before the 27 Feb price date). The terminal-growth cap binds on the yield either way.",
+  "moat_sensitivity": "blind scorer: moat 24/30 wide with trend 3; files only 20/30 (narrow). D12 E1 passes on the scored reading and fails on the files-only reading."
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 cover (R1)",
+   "quote": "There were 467,696,711 shares of Colgate-Palmolive Company Common Stock outstanding as of January 31, 2013",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 467.696711,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R4 Consolidated Balance Sheets, Dec. 31, 2012",
+   "quote": "Cash and cash equivalents $ 884",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 884,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].da": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R7 Consolidated Statements of Cash Flows, 2012",
+   "quote": "Depreciation and amortization 425",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 425,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].capex": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R7 Consolidated Statements of Cash Flows, 2012",
+   "quote": "Capital expenditures (565)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 565,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].ocf": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R7 Consolidated Statements of Cash Flows, 2012",
+   "quote": "Net cash provided by operations 3,196",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3196,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R2 Consolidated Statements of Income, 2012",
+   "quote": "Net income attributable to Colgate-Palmolive Company $ 2,472",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2472,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R4 Consolidated Balance Sheets, Dec. 31, 2012",
+   "quote": "no short-term investment line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R4 Consolidated Balance Sheets, Dec. 31, 2012",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R4 Consolidated Balance Sheets, Dec. 31, 2012",
+   "quote": "Notes and loans payable 54",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 54,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R4 Consolidated Balance Sheets, Dec. 31, 2012",
+   "quote": "Current portion of long-term debt 250",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 250,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R4 Consolidated Balance Sheets, Dec. 31, 2012",
+   "quote": "Long-term debt 4,926",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4926,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R4 Consolidated Balance Sheets, Dec. 31, 2012",
+   "quote": "Total Colgate-Palmolive Company shareholders' equity 2,189",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2189,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R2 Consolidated Statements of Income, 2012",
+   "quote": "Earnings per common share, basic $ 5.19",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5.19,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].revenue": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R2 Consolidated Statements of Income, 2012",
+   "quote": "Net sales $ 17,085",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 17085,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].op_profit": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R2 Consolidated Statements of Income, 2012",
+   "quote": "Operating profit 3,889",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3889,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2012].ni": {
+   "basis": "filed",
+   "source": "10K12",
+   "page": "10K12 R2 Consolidated Statements of Income, 2012",
+   "quote": "Net income attributable to Colgate-Palmolive Company $ 2,472",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2472,
+    "asked_as": "label only: Colgate-Palmolive 10-K FY2012 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}

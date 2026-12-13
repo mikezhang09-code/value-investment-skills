@@ -1,0 +1,294 @@
+{
+  "ticker": "PG",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 27,
+    "NOTE": 0,
+    "FLAG": 2,
+    "SKIP": 5,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 10841.0088,
+    "owner_earnings_alternative": null,
+    "valuation_count": 2930.0,
+    "net_debt": 25596,
+    "price": 81.25,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 81.25,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 2742.3,
+    "usable_history": [
+      "FY2004",
+      "FY2005",
+      "FY2006",
+      "FY2007",
+      "FY2008",
+      "FY2009",
+      "FY2010",
+      "FY2011",
+      "FY2012",
+      "FY2013"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2004-FY2013",
+      "tax_rate_used": 0.2371,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.5607,
+      "organic_incremental": 0.3339,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 10,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY2004": 0.6252,
+        "FY2005": 0.6177,
+        "FY2006": 0.5804,
+        "FY2007": 0.6095,
+        "FY2008": 0.5135,
+        "FY2009": 0.533,
+        "FY2010": 0.6207,
+        "FY2011": 0.5099,
+        "FY2012": 0.4686,
+        "FY2013": 0.4998
+      },
+      "passed": [
+        "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E5 incremental organic ROIC FY2004-FY2013 = 36.4% (need >= 15.0%)",
+        "E7 3-year free cash flow 30,209 vs NOPAT 33,009.2 (92%, need >= 50%); latest year 10,865",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15",
+        "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "16 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 2,742.3 vs period-end count 2,742.3 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 2,930 vs period-end 2,742.3 + dilution 187.7"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 11,312 − senior 244) ÷ EPS 4.04 = 2,739.6 vs weighted average 2,742.9 (gap 0.12%); passes at ±0.124% resolution; senior gate = equity"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.02%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "DPS × shares vs dividends declared: 6,281.24 vs 6,275 (gap 0.10%)"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × 67.89 (price the cap was struck at, 2012-12-31) vs published market cap (companiesmarketcap.com end-of-year 2012 market cap $185.45bn): 186,175 vs 185,450 (gap 0.39%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: 2013-08-14 NYSE close, the last close before the 2013-08-15 as-of; actual unadjusted close supplied by Mike"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 1 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "move vs last price on file (82.54, 2013-06-30): -1.6%"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (NYSE close 2013-08-14, unadjusted (via Mike)) — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 5,947 − debt 31,543 + subsequent events 0 = net cash -25,596; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2013-06-30"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2004', 'FY2005', 'FY2006', 'FY2007', 'FY2008', 'FY2009', 'FY2010', 'FY2011', 'FY2012', 'FY2013']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2011",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2011 cash roll-forward: 13,330 vs 13,330 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2011",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2011 equity roll-forward: 67,640 vs 67,640 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2012",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2012 cash roll-forward: 13,284 vs 13,284 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2012",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2012 equity roll-forward: 63,439 vs 63,439 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2013",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2013 cash roll-forward: 14,873 vs 14,873 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2013",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2013 equity roll-forward: 68,064 vs 68,064 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "3-year free cash flow 30,209 vs distributions, acquisitions and change in net cash 30,209: 30,209 vs 30,209 (gap 0.00%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 10,841 vs computed (latest revenue 84,167 × 3-year average owner-earnings margin) 10,841 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 10,841 vs average free cash flow 10,069.7"
+    },
+    {
+      "id": "D13",
+      "status": "SKIP",
+      "affects": "stock-option cost in owner earnings",
+      "detail": "every component year expensed option cost (US: fiscal years from 2005-06-15); no stock-compensation add-back"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15; E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    }
+  ],
+  "inputs_file": "inputs_PG-2013.json",
+  "inputs_sha256": "ceed6bb6f085d5197a80773022d62b7722992d89306dcbe89c3fd08b6e2ea6ed"
+}

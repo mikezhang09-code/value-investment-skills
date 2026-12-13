@@ -589,6 +589,21 @@ to an existing one** (strict rule, adopted 2026-12-11):
 | Below R, price at or below fair value | **WATCHLIST** — entry zone = price at which MoS reaches R | **HOLD** — keep, do not add |
 | Price above fair value | **PASS** | **HOLD**, or trim / sell per Step 8 sell criteria |
 
+**S1 trial starter — the one exception, adopted as a trial rule on 2026-12-13 (Mike).** A name **not owned** may take a
+**starter position of 1–2% of the portfolio** below R when all of these hold:
+1. Validator D12 prints **ELIGIBLE** (E1–E8: VERIFIED data, moat ≥ 24 wide on the full reading with trend ≥ 3, EQ ≥ 28
+   with the Step 3.5 gate not fired). Set `meta.compounder_candidate` true for any name that might qualify.
+2. The **implied return at the price** (Base case, `implied_return_pct`) is **≥ r − 4 points**.
+3. Size: **2%** if the moat's files-only total is also ≥ 24, otherwise **1%** (`moat-analysis.md`, "Two readings").
+
+The verdict word does not change (WATCHLIST or PASS from the table above), and nor do the fair value, entry zone and
+position cap. The report and summary print one extra line, "S1 trial starter: 1% / 2% / not eligible (reason)", and the
+command-center note carries "S1 1%" or "S1 2%". The starter is never added to below R: further money waits for the
+table above. Once owned, the name follows the "Already owned" column like any holding. Every time S1 fires, or misses
+by under 1 point, add a row to `references/s1-trial-log.md` the same day. Mike reviews the rule from that log and amends
+it on the first wrong call. Background: backtest addendum `backtest/intrinsic-value-ADDENDUM_2026-12-11_S1.md`. The
+trial is backed by 3 counted eligible winners but only 1 eligible trap, hence the small size.
+
 ---
 
 ## Step 8: Risk Assessment & Sell Criteria Check
@@ -785,7 +800,8 @@ Read these when needed — don't load all at once:
 | `assets/inputs-template.json` | Step 2 — a passing synthetic inputs file to copy |
 | `references/earnings-quality-and-distortions.md` | Step 3.5 — distortion checks (one-time items, dilution, investment portfolios, RPTs, etc.) |
 | `references/frameworks.md` | Steps 3–6 — applying investment checklists; includes per-share scorecard |
-| `references/moat-analysis.md` | Step 4 — competitive analysis |
+| `references/moat-analysis.md` | Step 4 — competitive analysis; the moat scorecard's two readings (files-only and full) |
+| `references/s1-trial-log.md` | Step 7 — only when the S1 trial starter fires or misses by under 1 point: add the row the same day |
 | `references/disruption-scenarios.md` | Step 4 → 6 — when a technology/regulation could hit a segment's revenue line; per-segment Deflation Sign Test and four probability-weighted scenarios |
 | `references/quarterly-profit-bridge.md` | Step 3.5, thesis refresh and earnings reaction — when a quarter's profit diverges from revenue or surprises consensus |
 | `scripts/scenario_dcf.py` | Step 6 — scenario DCF on operating owner earnings with reinvestment; one `fair_value`; reverse DCF, implied return, terminal-value share, per-share bridge, sensitivity grid |
