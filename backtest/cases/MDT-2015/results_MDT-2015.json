@@ -1,0 +1,100 @@
+{
+  "id": "MDT-2015",
+  "role": "trap",
+  "as_of": "2015-06-30",
+  "frozen_at": "2026-12-13T09:07:45+00:00",
+  "inputs_sha256": "e50bb1bb084202d7743861046816325e9632c732a118cd7cec03d77efa95c466",
+  "dcf_sha256": "dd9fdeffad7b65b98326dd4ece22d0c20b2ac183a21daf0076947ab86aebd882",
+  "data_status": "QUALIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2006": 0.533,
+      "FY2007": 0.57,
+      "FY2008": 0.4628,
+      "FY2009": 0.4303,
+      "FY2010": 0.605,
+      "FY2011": 0.5752,
+      "FY2012": 0.5566,
+      "FY2013": 0.6237,
+      "FY2014": 0.6375,
+      "FY2015": 0.3261
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E7 3-year free cash flow 13,379 vs NOPAT 9,627.17 (139%, need >= 50%); latest year 4,331"
+    ],
+    "failed": [
+      "E1 moat 16/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2015-06-30, on or before analysis date 2015-06-30",
+      "E5 incremental organic ROIC FY2006-FY2015 = 12.6% (need >= 15.0%)",
+      "E6 EQ 26/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T09:07:45+00:00",
+    "growth": {
+      "g_driver": 0.034063448071823925,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Cardiac and Vascular Group",
+          "weight": 0.5701,
+          "cagr": 0.0334,
+          "cagr_used": 0.0334
+        },
+        {
+          "name": "Restorative Therapies Group",
+          "weight": 0.3319,
+          "cagr": 0.0276,
+          "cagr_used": 0.0276
+        },
+        {
+          "name": "Diabetes Group",
+          "weight": 0.098,
+          "cagr": 0.0596,
+          "cagr_used": 0.0596
+        }
+      ],
+      "years": 3,
+      "op_cagr5": -0.0211,
+      "g1": 0.0341,
+      "window": "FY2012-FY2015 (3-year revenue CAGR)",
+      "sources": "10K14 R87, P15 R92",
+      "excluded": "Minimally Invasive Therapies Group (acquired with Covidien; no start-year revenue)",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 15.86,
+    "mos_pct": -362.2,
+    "implied_return_pct": 5.53,
+    "signal": false
+  },
+  "discount_rate": 0.12,
+  "zero_growth": {
+    "value": 13.0,
+    "price_per_share": 73.3,
+    "multiple": 5.6385
+  },
+  "current": {
+    "fair_value": 13.11,
+    "mos_pct": -459.1,
+    "implied_return_pct": 4.89,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 16/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2015-06-30, on or before analysis date 2015-06-30",
+      "E5 incremental organic ROIC FY2006-FY2015 = 12.6% (need >= 15.0%)",
+      "E6 EQ 26/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ]
+  }
+}

@@ -1,0 +1,712 @@
+{
+ "meta": {
+  "ticker": "MDT",
+  "listing": "NYSE",
+  "analysis_date": "2015-06-30",
+  "fiscal_year_end": "04-24",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "US GAAP",
+  "moat_evidence_cutoff": "2015-06-30",
+  "blind_scoring": true,
+  "moat_score": 16,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 26,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "P15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic plc Form 10-K FY2015 (52 weeks ended 24 Apr 2015), CIK 1613103, accession 0001613103-15-000028, accepted 2015-06-23 16:23:19; cover names Medtronic, Inc. (CIK 64670) as predecessor registrant. Main document (cover, Item 1; stored copy readable to 120,000 characters only) and XBRL report pages R1 (cover data), R2 (income), R5 (balance sheet), R8 (cash flow), R9, R10, R26, R47-R49 (acquisitions, Covidien allocation), R54-R55 (special and litigation charges), R62 (goodwill), R74 (equity), R76 (SBC), R80 (income taxes), R92 (segments)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310315000028/mdt-2015424x10k.htm",
+   "period": "P15",
+   "published": "2015-06-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K14",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2014 (ended 25 Apr 2014): Item 1/1A (first 120,000 characters) and XBRL R pages (statements, SBC, segments R87, interest, litigation, subsequent events incl. pending Covidien), accession 0000064670-14-000010",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000006467014000010/mdt-2014425x10k.htm",
+   "period": "10K14",
+   "published": "2014-06-20",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2013 (ended 26 Apr 2013): Item 1 and XBRL R pages (statements, SBC, segments), accession 0000064670-13-000006",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000006467013000006/mdt-2013426x10k.htm",
+   "period": "10K13",
+   "published": "2013-06-24",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2012 (ended 27 Apr 2012): Item 1/1A and XBRL R pages (statements re-presented with Physio-Control discontinued, interest note, SBC, policies), accession 0000897101-12-001054",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710112001054/medtronic122599_10k.htm",
+   "period": "10K12",
+   "published": "2012-06-26",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2011 (ended 29 Apr 2011): main document and Exhibit 13 (MD&A first part; statements via XBRL R pages), accession 0000897101-11-001132",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710111001132/medtronic113060s1_10k.htm",
+   "period": "10K11",
+   "published": "2011-06-28",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2010 (ended 30 Apr 2010, 53 weeks): Item 1/1A, Exhibit 12.1, XBRL R1-R26.xml (statements; FY2008-09 restated for FSP APB 14-1 and two-class EPS; interest note; goodwill/intangibles; acquisitions), accession 0000897101-10-001328",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710110001328/medtronic103067s1_10k.htm",
+   "period": "10K10",
+   "published": "2010-06-29",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2009 (ended 24 Apr 2009): Item 1, Exhibit 13 MD&A (first 120,000 characters), Exhibit 12.1; audited statements not readable, accession 0000897101-09-001266",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710109001266/medtronic092639s2_10k.htm",
+   "period": "10K09",
+   "published": "2009-06-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K08",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2008 (ended 25 Apr 2008): Item 1 and Exhibit 13 MD&A (first 120,000 characters); statements not readable, accession 0000897101-08-001392",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710108001392/medtronic082604s1_10k.htm",
+   "period": "10K08",
+   "published": "2008-06-24",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2007 (ended 27 Apr 2007): Item 1 and Exhibit 13 MD&A (first 120,000 characters); statements and SFAS 123 note not readable, accession 0000897101-07-001326",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710107001326/medtronic072487s1_10k.htm",
+   "period": "10K07",
+   "published": "2007-06-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K06",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Medtronic, Inc. Form 10-K FY2006 (ended 28 Apr 2006): Item 1 and Exhibit 13 MD&A (first 120,000 characters); statements and SFAS 123 pro forma note not readable, accession 0000897101-06-001326",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710106001326/medtronic062430s1_10k.htm",
+   "period": "10K06",
+   "published": "2006-06-28",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "ER4Q06",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Medtronic, Inc. Form 8-K Exhibit 99.1, Q4 and fiscal 2006 results release (full-year statements of earnings, balance sheet, cash flow FY2006/FY2005), accession 0000950134-06-010470",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095013406010470/c05583exv99w1.htm",
+   "period": "ER4Q06",
+   "published": "2006-05-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "ER4Q07",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Medtronic, Inc. Form 8-K Exhibit 99.1, Q4 and fiscal 2007 results release (statements FY2007/FY2006; FY2006 stock-compensation pro forma), accession 0000950137-07-007862",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095013707007862/c15367exv99w1.htm",
+   "period": "ER4Q07",
+   "published": "2007-05-22",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "ER4Q08",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Medtronic, Inc. Form 8-K Exhibit 99.1, Q4 and fiscal 2008 results release (statements FY2008/FY2007), accession 0000950134-08-009916",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095013408009916/c26866exv99w1.htm",
+   "period": "ER4Q08",
+   "published": "2008-05-20",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "ER4Q09",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Medtronic, Inc. Form 8-K Exhibit 99.1, Q4 and fiscal 2009 results release (statements FY2009/FY2008, as reported before the FY2010 restatement), accession 0000950152-09-005423",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095015209005423/c51366exv99w1.htm",
+   "period": "ER4Q09",
+   "published": "2009-05-19",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "H15",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Federal Reserve H.15 Selected Interest Rates, release of 29 Jun 2015 (daily 10-year Treasury constant maturity, week ending 26 Jun 2015)",
+   "url": "https://www.federalreserve.gov/releases/h15/20150629/",
+   "period": "H15",
+   "published": "2015-06-29",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "ordinary",
+    "count": 1421.648,
+    "source": "P15 R5: 1,421,648,005 ordinary shares outstanding at 24 Apr 2015"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 1421.648,
+  "period_end_date": "2015-04-24",
+  "dilutive": 13.5,
+  "valuation_count": 1435.1,
+  "weighted_avg_basic": 1095.5,
+  "senior_instrument": {
+   "classification": "none",
+   "note": "ordinary shares only; no preferred in P15 R5"
+  },
+  "ni_attributable": 2675,
+  "eps_basic": 2.44,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 53230,
+  "dps": 1.22,
+  "dividends_declared": 1337,
+  "per_share_currency": "USD",
+  "published_market_caps": []
+ },
+ "price": {
+  "value": 73.3,
+  "currency": "USD",
+  "date": "2015-06-29",
+  "basis": "ordinary",
+  "p1_timestamp": "2015-06-29 NYSE close, the last close before the 2015-06-30 as-of; actual unadjusted close supplied by Mike",
+  "sources": [
+   {
+    "name": "NYSE close 2015-06-29, unadjusted (via Mike)",
+    "value": 73.3,
+    "date": "2015-06-29"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "10K14 cover non-affiliate value price",
+    "value": 57.36,
+    "date": "2013-10-25"
+   }
+  ],
+  "move_event": ""
+ },
+ "treasury": {
+  "as_of": "2015-04-24",
+  "cash": 4843,
+  "short_term_investments": 14637,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   2434,
+   33752
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2006",
+    "period_end": "2006-04-28",
+    "basis": "filed",
+    "source": "ER4Q07 FY2006 column (statement of earnings, cash flow); op_profit = pretax 3,161 less net interest income 87 (derived, no subtotal reported)",
+    "revenue": 11292,
+    "op_profit": 3074,
+    "non_operating": 0,
+    "pretax": 3161,
+    "tax": 614,
+    "ni": 2547,
+    "da": 544,
+    "capex": 407,
+    "ocf": 2220,
+    "invested_capital_organic": 4452,
+    "bs_source": "ER4Q07 balance sheet (2006-04-28 as re-presented; ER4Q06 slightly different, e.g. receivables 2,438.1, equity 9,389.1)",
+    "op_profit_basis": "Medtronic, Inc., includes Physio-Control; pre-SFAS 123R (no option expense in earnings); not restated for FSP APB 14-1",
+    "option_cost_after_tax": 126,
+    "option_cost_basis": "release",
+    "basis_note": "pre-SFAS 123(R): after-tax option cost 126 from the FY2007 Q4 release's FY2006 pro forma table (incremental after-tax expense); the 10-K footnote is past the reader limit. Used only in the compounder gate's NOPAT."
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-04-27",
+    "basis": "filed",
+    "source": "ER4Q08 FY2007 column (same in ER4Q07); op_profit = pretax 3,515 less net interest income 154 (derived)",
+    "revenue": 12299,
+    "op_profit": 3361,
+    "non_operating": 0,
+    "pretax": 3515,
+    "tax": 713,
+    "ni": 2802,
+    "da": 583,
+    "capex": 573,
+    "ocf": 2979,
+    "invested_capital_organic": 4793,
+    "bs_source": "ER4Q08 (same in ER4Q07)",
+    "op_profit_basis": "Medtronic, Inc., includes Physio-Control; first year under SFAS 123R; not restated for FSP APB 14-1 (FY2010 10-K restated FY2008-09 only)"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-04-25",
+    "basis": "filed",
+    "source": "10K10 Exhibit 13 statements via XBRL (FY2008 as adjusted for FSP APB 14-1); op_profit = pretax 2,740 + interest expense, net 36 (derived)",
+    "revenue": 13515,
+    "op_profit": 2776,
+    "non_operating": 0,
+    "pretax": 2740,
+    "tax": 602,
+    "ni": 2138,
+    "da": 637,
+    "capex": 513,
+    "ocf": 3489,
+    "invested_capital_organic": 4876,
+    "bs_source": "ER4Q09 / ER4Q08 (as reported before the FSP APB 14-1 restatement; 10K10 does not present this balance sheet)",
+    "op_profit_basis": "Medtronic, Inc., includes Physio-Control; as adjusted"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-04-24",
+    "basis": "filed",
+    "source": "10K10 statements via XBRL (FY2009 as adjusted); op_profit = pretax 2,440 + interest expense, net 183 (derived)",
+    "revenue": 14599,
+    "op_profit": 2623,
+    "non_operating": 0,
+    "pretax": 2440,
+    "tax": 370,
+    "ni": 2070,
+    "da": 699,
+    "capex": 498,
+    "ocf": 3878,
+    "invested_capital_organic": 4955,
+    "bs_source": "10K10 balance sheet (2009-04-24 as adjusted)",
+    "op_profit_basis": "Medtronic, Inc., includes Physio-Control; as adjusted"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-04-30",
+    "basis": "filed",
+    "source": "10K12 R2/R6 (FY2010 re-presented, Physio-Control discontinued); op_profit = continuing pretax 3,944 + interest expense, net 246 (derived)",
+    "revenue": 15392,
+    "op_profit": 4190,
+    "non_operating": 0,
+    "pretax": 3944,
+    "tax": 861,
+    "ni": 3099,
+    "da": 772,
+    "capex": 573,
+    "ocf": 4131,
+    "invested_capital_organic": 5630,
+    "bs_source": "10K11 balance sheet (2010-04-30; includes Physio-Control)",
+    "op_profit_basis": "continuing operations (Physio-Control in discontinued ops; ni includes 16 from discontinued); cash flow is total company"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-04-29",
+    "basis": "filed",
+    "source": "10K12 R2/R6 (re-presented, Physio-Control discontinued); op_profit = continuing pretax 3,664 + interest expense, net 278 (derived)",
+    "revenue": 15508,
+    "op_profit": 3942,
+    "non_operating": 0,
+    "pretax": 3664,
+    "tax": 609,
+    "ni": 3096,
+    "da": 804,
+    "capex": 501,
+    "ocf": 3741,
+    "invested_capital_organic": 5571,
+    "bs_source": "10K12 balance sheet (2011-04-29 re-presented; Physio-Control held for sale: assets 258, liabilities 88, excluded)",
+    "op_profit_basis": "continuing operations; ni includes 41 from discontinued; cash flow is total company"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-04-27",
+    "basis": "filed",
+    "source": "10K14 R2/R8 (same as 10K12/10K13); op_profit = continuing pretax 4,145 + interest expense, net 149 (derived)",
+    "revenue": 16184,
+    "op_profit": 4294,
+    "non_operating": 0,
+    "pretax": 4145,
+    "tax": 730,
+    "ni": 3617,
+    "da": 833,
+    "capex": 484,
+    "ocf": 4470,
+    "invested_capital_organic": 6271,
+    "bs_source": "10K13 balance sheet (2012-04-27; investments shown as one current line 8,178)",
+    "op_profit_basis": "continuing operations; ni includes 202 from discontinued (incl. 204 after-tax gain on Physio-Control sale)",
+    "net_cash_end": -1283
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-04-26",
+    "basis": "filed",
+    "source": "P15 R2/R8 (reported 'Operating profit' 4,402; same as 10K14)",
+    "revenue": 16590,
+    "op_profit": 4402,
+    "non_operating": 0,
+    "pretax": 4251,
+    "tax": 784,
+    "ni": 3467,
+    "da": 819,
+    "capex": 457,
+    "ocf": 4942,
+    "invested_capital_organic": 5737,
+    "bs_source": "10K14 balance sheet (2013-04-26 as presented in 10K14)",
+    "op_profit_basis": "Medtronic, Inc. history as presented by Medtronic plc",
+    "net_cash_end": 479,
+    "cash_begin": 1172,
+    "icf": -3101,
+    "cff": -2101,
+    "fx_effect": 7,
+    "cash_end": 919,
+    "dividends": 1055,
+    "buybacks": 1247,
+    "issuance": 267,
+    "acquisitions": 820,
+    "other_cash_uses": -132,
+    "equity_begin": 17113,
+    "equity_end": 18671,
+    "oci_and_other": 126,
+    "equity_note": "itemised from P15 R7: other comprehensive income -19, stock-based compensation +152, tax benefit from awards -7"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-04-25",
+    "basis": "filed",
+    "source": "P15 R2/R8 (reported 'Operating profit' 3,813; same as 10K14)",
+    "revenue": 17005,
+    "op_profit": 3813,
+    "non_operating": 0,
+    "pretax": 3705,
+    "tax": 640,
+    "ni": 3065,
+    "da": 850,
+    "capex": 396,
+    "ocf": 4959,
+    "invested_capital_organic": 4862,
+    "bs_source": "P15 R5 (same as 10K14)",
+    "op_profit_basis": "Medtronic, Inc. history as presented by Medtronic plc",
+    "net_cash_end": 2313,
+    "cash_begin": 919,
+    "icf": -3594,
+    "cff": -918,
+    "fx_effect": 37,
+    "cash_end": 1403,
+    "dividends": 1116,
+    "buybacks": 2553,
+    "issuance": 1307,
+    "acquisitions": 385,
+    "other_cash_uses": -18,
+    "equity_begin": 18671,
+    "equity_end": 19443,
+    "oci_and_other": 69,
+    "equity_note": "itemised from P15 R7: other comprehensive income -105, stock-based compensation +145, tax benefit from awards +29"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-04-24",
+    "basis": "filed",
+    "source": "P15 R2/R8 (reported 'Operating profit' 3,766)",
+    "revenue": 20261,
+    "op_profit": 3766,
+    "non_operating": 138,
+    "pretax": 3486,
+    "tax": 811,
+    "ni": 2675,
+    "da": 1306,
+    "capex": 571,
+    "ocf": 4902,
+    "invested_capital_organic": 9043,
+    "non_operating_note": "investment gains inside special (gains) charges: sale of an equity-method investment 97 and of a product line 41 (P15 R54)",
+    "bs_source": "P15 R5 (includes Covidien at acquisition-date fair values)",
+    "op_profit_basis": "Medtronic, Inc. for 9 months plus Medtronic plc consolidated with Covidien from 26 Jan 2015 (one quarter of Covidien)",
+    "net_cash_end": -16706,
+    "cash_begin": 1403,
+    "icf": -17058,
+    "cff": 15949,
+    "fx_effect": -353,
+    "cash_end": 4843,
+    "dividends": 1337,
+    "buybacks": 1920,
+    "issuance": 649,
+    "acquisitions": 14884,
+    "other_cash_uses": 5858,
+    "equity_begin": 19443,
+    "equity_end": 53230,
+    "oci_and_other": 33720,
+    "equity_note": "itemised from P15 R7: other comprehensive income -587, stock-based compensation +439, tax benefit from awards +81, ordinary shares issued for Covidien net of taxes +33,787"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2013": {
+    "op_profit": 4402,
+    "non_operating": 0,
+    "da": 819,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1871,
+    "maintenance_capex": 457
+   },
+   "FY2014": {
+    "op_profit": 3813,
+    "non_operating": 0,
+    "da": 850,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1871,
+    "maintenance_capex": 396
+   },
+   "FY2015": {
+    "op_profit": 3766,
+    "non_operating": 138,
+    "da": 1306,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1871,
+    "maintenance_capex": 571,
+    "non_operating_note": "investment gains: equity-method investment sale 97, product line sale 41 (P15 R54)"
+   }
+  },
+  "non_operating_note": "FY2015: investment gains inside special (gains) charges, sale of an equity-method investment 97 and of a product line 41 (P15 R54); FY2013-14 none identified",
+  "adjustments": [],
+  "value": 4243.5038,
+  "maintenance_capex_basis": "Greenwald (capital expenditures less prior-year PP&E, net / prior-year revenue x revenue change), floored at depreciation and amortization, capped at capital expenditures (PP&E depreciation not split); detail {'FY2013': {'capex': 457, 'growth_capex': 62.0, 'floor_da': 819, 'maintenance': 457}, 'FY2014': {'capex': 396, 'growth_capex': 62.3, 'floor_da': 850, 'maintenance': 396}, 'FY2015': {'capex': 571, 'growth_capex': 458.0, 'floor_da': 1306, 'maintenance': 571}}",
+  "tax_rate_basis": "3-year average provision for income taxes / operating profit = 18.71%"
+ },
+ "notes": {
+  "op": "op = 'Operating profit' as printed by Medtronic plc for FY2013-15 (P15 R2); FY2006-12 derived as pretax plus net interest expense (evidence pack notes.op). Interest is below op every year. non_operating FY2015 = gains on sale of an equity-method investment 97 and of a product line 41 inside special (gains) charges (P15 R54); FX hedge results in other expense treated as operating.",
+  "ic": "organic invested capital as defined in the evidence pack (PP&E + receivables + inventories + prepaid and other current assets - accounts payable - accrued compensation - other accrued expenses); goodwill and Covidien intangibles excluded",
+  "history": "FY2006-14 are Medtronic, Inc. (predecessor registrant); FY2015 is Medtronic plc with Covidien consolidated from 26 Jan 2015 (one quarter: revenue 2,683, P15 R47). Physio-Control in discontinued operations from FY2010.",
+  "acquisition_basis": "Basis mismatch, recorded and not adjusted: FY2015 revenue and the owner-earnings base carry one quarter of Covidien, while the share count, debt and cash carry all of it. The rules forbid annualising a part-year figure, so the mechanical value understates the combined company. Sensitivity only: scaling Covidien's quarter to four at the same margins gives owner earnings 5,929 (vs 4,244); see dcf.mechanical_note.",
+  "cyclical": "meta.cyclical false: medical devices",
+  "D3.mcap": "no published total market capitalisation struck near as-of found (10-K covers give non-affiliate float only); left as a gap.",
+  "D3.weighted": "weighted basic 1,095.5m vs 1,421.6m at 24 Apr 2015: ordinary shares issued for Covidien on 26 Jan 2015 (P15 R7 33,787 net of taxes) counted for one quarter in the weighted average",
+  "D5.dates": "treasury and share count both at 24 Apr 2015",
+  "D6.cumulative": "window FY2014-15 (short-term borrowings for FY2013 and earlier not split in the evidence pack, so net cash starts FY2014; FY2014 needs FY2013 debt and is therefore excluded); net cash = cash + current investments - debt",
+  "D7.tax": "FY2013 17.8%, FY2014 16.8%, FY2015 21.5%",
+  "D13": "component years FY2013-15 began after 15 Jun 2005; stock compensation expensed and not added back. FY2006 carries its after-tax option cost (126, release basis) for the gate's NOPAT.",
+  "treasury": "cash 4,843 + current investments 14,637 (marketable securities, P15 R5); debt = short-term borrowings 2,434 + long-term 33,752",
+  "minority": "no noncontrolling interest on any balance sheet read; no listed subsidiary",
+  "shares": "valuation count = 1,421.6m at 24 Apr 2015 + dilution of 13.5m (weighted diluted - basic)",
+  "ronic": "lower of 5-year average organic ROIC 54.4% and incremental -13.4% (FY2010-FY2015), house cap 60%",
+  "yields": "US 10-year 2.49% on 26 Jun 2015 (H.15 dated 29 Jun 2015, published before the 30 Jun as-of)",
+  "segments_R1": "R1 driver excludes Minimally Invasive Therapies (Covidien, no FY2012 base)",
+  "moat_sensitivity": "blind scorer: moat 16/30 none; files only 15/30; D12 E1 fails on both readings."
+ },
+ "provenance": {
+  "shares.classes[ordinary].count": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R5 Consolidated Balance Sheets, Apr. 24, 2015",
+   "quote": "Ordinary shares, shares outstanding 1,421,648,005",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 1421.648005,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R2 Consolidated Statements of Income, FY2015",
+   "quote": "Net income $ 2,675",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2675,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R2 Consolidated Statements of Income, FY2015",
+   "quote": "Basic earnings per share $ 2.44",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2.44,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R5 Consolidated Balance Sheets, Apr. 24, 2015",
+   "quote": "Total shareholders' equity 53,230",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 53230,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R5 Consolidated Balance Sheets, Apr. 24, 2015",
+   "quote": "Cash and cash equivalents $ 4,843",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4843,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R5 Consolidated Balance Sheets, Apr. 24, 2015",
+   "quote": "Investments 14,637",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 14637,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R5 Consolidated Balance Sheets, Apr. 24, 2015",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R5 Consolidated Balance Sheets, Apr. 24, 2015",
+   "quote": "Short-term borrowings 2,434",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2434,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R5 Consolidated Balance Sheets, Apr. 24, 2015",
+   "quote": "Long-term debt 33,752",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 33752,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2015].revenue": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R2 Consolidated Statements of Income, FY2015",
+   "quote": "Net sales $ 20,261",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 20261,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2015].op_profit": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R2 Consolidated Statements of Income, FY2015",
+   "quote": "Operating profit 3,766",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3766,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2015].ni": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R2 Consolidated Statements of Income, FY2015",
+   "quote": "Net income 2,675",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2675,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2015].da": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R8 Consolidated Statements of Cash Flows, FY2015",
+   "quote": "Depreciation and amortization 1,306",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1306,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2015].capex": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R8 Consolidated Statements of Cash Flows, FY2015",
+   "quote": "Additions to property, plant, and equipment (571)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 571,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2015].ocf": {
+   "basis": "filed",
+   "source": "P15",
+   "page": "P15 R8 Consolidated Statements of Cash Flows, FY2015",
+   "quote": "Net cash provided by operating activities 4,902",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4902,
+    "asked_as": "label only: Medtronic plc 10-K FY2015 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}

@@ -534,7 +534,7 @@
       "anchor_filing": "10-K FY2015 (FYE 24 Apr 2015) filed 2015-06-23, accepted 16:23:19 by Medtronic plc (CIK 1613103; predecessor Medtronic, Inc., CIK 64670; Covidien acquired 26 Jan 2015) (accession 0001613103-15-000028); price = 29 Jun 2015 NYSE close (awaiting Mike)",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "device switching costs; organic capital excludes the Covidien goodwill",
       "as_of": "2015-06-30"
     },

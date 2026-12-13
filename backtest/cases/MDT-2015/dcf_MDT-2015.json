@@ -1,0 +1,134 @@
+{
+ "ticker": "MDT",
+ "validation": "validation_MDT-2015.json",
+ "owner_earnings": 4243.5038,
+ "treasury": {
+  "cash": 4843,
+  "short_term_investments": 14637,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   2434,
+   33752
+  ]
+ },
+ "diluted_shares": 1435.1,
+ "price": 73.3,
+ "price_date": "2015-06-29",
+ "currency": "USD",
+ "discount_rate": 0.12,
+ "discount_rate_reason": "USD base 10%; Step 3b: variability +0.5 (1 operating-profit falls >15% in FY2006-FY2015), leverage +1.0 (net debt / EBITDA 3.29x), cyclical 0; moat add-on: blind score 16/30 none -> +1.0; total capped at +2; r 12.0%",
+ "terminal_growth_cap": 0.0249,
+ "terminal_growth_cap_reason": "min(r - 7 points = 5.00%, US 10-year 2.49% on 26 Jun 2015)",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": false,
+  "moat": "none",
+  "net_debt_ebitda": 3.294,
+  "cyclical": false,
+  "window": "FY2006-FY2015"
+ },
+ "reinvestment": {
+  "ronic": 0.5438,
+  "terminal_ronic": 0.12,
+  "basis": "lower of 5-year average organic ROIC 54.4% and incremental -13.4% (FY2010-FY2015), house cap 60%; terminal by blind moat class none"
+ },
+ "bridge": [],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0149,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0249,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.03,
+   "g2": 0.018,
+   "tg": 0.0249,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0149,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0341,
+   "g2": 0.0205,
+   "tg": 0.0249,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0641,
+   "g2": 0.0385,
+   "tg": 0.0249,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.034063448071823925,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Cardiac and Vascular Group",
+    "weight": 0.5701,
+    "cagr": 0.0334,
+    "cagr_used": 0.0334
+   },
+   {
+    "name": "Restorative Therapies Group",
+    "weight": 0.3319,
+    "cagr": 0.0276,
+    "cagr_used": 0.0276
+   },
+   {
+    "name": "Diabetes Group",
+    "weight": 0.098,
+    "cagr": 0.0596,
+    "cagr_used": 0.0596
+   }
+  ],
+  "years": 3,
+  "op_cagr5": -0.0211,
+  "g1": 0.0341,
+  "window": "FY2012-FY2015 (3-year revenue CAGR)",
+  "sources": "10K14 R87, P15 R92",
+  "excluded": "Minimally Invasive Therapies Group (acquired with Covidien; no start-year revenue)",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY2010-FY2015 -2.11% -> g1 0.00%; R1: driver 3.41% -> g1 3.41%. Owner earnings margins FY2013 23.8%, FY2014 20.9%, FY2015 18.2%. Covidien basis mismatch (notes.acquisition_basis): owner earnings with Covidien scaled to a full year 5,929, sensitivity only.",
+ "price_note": "NYSE close 2015-06-29 USD 73.3, actual unadjusted (via Mike)"
+}
