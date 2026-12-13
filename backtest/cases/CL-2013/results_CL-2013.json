@@ -1,0 +1,126 @@
+{
+  "id": "CL-2013",
+  "role": "trap",
+  "as_of": "2013-02-28",
+  "frozen_at": "2026-12-13T11:16:19+00:00",
+  "inputs_sha256": "18d4369b1bffce060ec8334894bd1f903600ca3258144e08e66d47f87a4839c4",
+  "dcf_sha256": "27609754cb6e0eb99fd7dde07f6f2c23ce21cbc47a8d6e2238b9299b1eee7aab",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": true,
+    "cap_years": 10,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2003": 0.4637,
+      "FY2004": 0.456,
+      "FY2005": 0.4767,
+      "FY2006": 0.4664,
+      "FY2007": 0.5035,
+      "FY2008": 0.5596,
+      "FY2009": 0.6322,
+      "FY2010": 0.5712,
+      "FY2011": 0.5804,
+      "FY2012": 0.6084
+    },
+    "passed": [
+      "E1 moat 24/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2013-02-28, on or before analysis date 2013-02-28",
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2003-FY2012 = 91.0% (need >= 15.0%)",
+      "E6 EQ 30/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 7,651 vs NOPAT 7,437.54 (103%, need >= 50%); latest year 2,631",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T11:16:19+00:00",
+    "growth": {
+      "g_driver": 0.03904511119564073,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "North America",
+          "weight": 0.1859,
+          "cagr": 0.0162,
+          "cagr_used": 0.0162
+        },
+        {
+          "name": "Latin America",
+          "weight": 0.3188,
+          "cagr": 0.0435,
+          "cagr_used": 0.0435
+        },
+        {
+          "name": "Europe/South Pacific",
+          "weight": 0.1665,
+          "cagr": 0.0147,
+          "cagr_used": 0.0147
+        },
+        {
+          "name": "Greater Asia/Africa",
+          "weight": 0.1975,
+          "cagr": 0.097,
+          "cagr_used": 0.097
+        },
+        {
+          "name": "Hill's Pet Nutrition",
+          "weight": 0.1313,
+          "cagr": 0.0044,
+          "cagr_used": 0.0044
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.0741,
+      "g1": 0.039,
+      "window": "FY2009-FY2012 (3-year revenue CAGR)",
+      "sources": "10K10 R22, 10K12 R70",
+      "excluded": "Corporate",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 46.18,
+    "mos_pct": -147.9,
+    "implied_return_pct": 6.12,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "zero_growth": {
+    "value": 37.58,
+    "price_per_share": 114.46,
+    "multiple": 3.0458
+  },
+  "current": {
+    "fair_value": 45.78,
+    "mos_pct": -150.0,
+    "implied_return_pct": 6.07,
+    "signal": false
+  },
+  "track": {
+    "eligible": true,
+    "cap_years": 10,
+    "fair_value": 45.78,
+    "mos_pct": -150.0,
+    "implied_return_pct": 6.07,
+    "signal": false,
+    "signal_kind": null,
+    "step_table": [
+      {
+        "step": "current method (10 years, lower-of)",
+        "fair_value": 45.78
+      },
+      {
+        "step": "+ C1 advantage period 10 years (lower-of kept)",
+        "fair_value": 45.78,
+        "change": 0.0
+      },
+      {
+        "step": "+ C2 probability-weighted fair value",
+        "fair_value": 45.78,
+        "change": 0.0
+      }
+    ]
+  }
+}
