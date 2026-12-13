@@ -114,7 +114,7 @@
       "as_of": "2011-11-14",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "Berkshire disclosure; buyback-funded EPS 'roadmap'",
       "fetch": [
         "FY2010 10-K",
