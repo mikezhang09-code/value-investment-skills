@@ -955,9 +955,10 @@
  },
  "price": {
   "date": "2017-02-23",
-  "close": null,
+  "close": 92.94,
   "currency": "USD",
-  "source": "awaiting Mike"
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "No split since 2000; Yahoo and stockspricehistory both 92.94 (adj factor 0.6206 is dividends only)."
  },
  "gaps": [
   "Ten-year window: Kraft Heinz exists only from 2 Jul 2015; reachable as the company = FY2014 (Heinz alone), FY2015 (part-combined, 53 weeks), FY2016. FY2007-FY2013 null; predecessor figures in pre_merger_history only",
