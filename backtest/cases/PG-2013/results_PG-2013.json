@@ -1,0 +1,111 @@
+{
+  "id": "PG-2013",
+  "role": "trap",
+  "as_of": "2013-08-15",
+  "frozen_at": "2026-12-13T09:04:50+00:00",
+  "inputs_sha256": "b5a0ab7b85ab249974304555bbcb3af5e3feee24bcd15a42cac0bcba47427976",
+  "dcf_sha256": "c3639baf5f77a693dedc000cda10f75715c38f9fe13efafee43c0a15ae55c3e2",
+  "data_status": "QUALIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2004": 0.6252,
+      "FY2005": 0.6177,
+      "FY2006": 0.5804,
+      "FY2007": 0.6095,
+      "FY2008": 0.5135,
+      "FY2009": 0.533,
+      "FY2010": 0.6207,
+      "FY2011": 0.5099,
+      "FY2012": 0.4686,
+      "FY2013": 0.4998
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2004-FY2013 = 36.4% (need >= 15.0%)",
+      "E7 3-year free cash flow 30,209 vs NOPAT 33,009.2 (92%, need >= 50%); latest year 10,865"
+    ],
+    "failed": [
+      "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15",
+      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T09:04:50+00:00",
+    "growth": {
+      "g_driver": 0.025702333573916887,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Beauty",
+          "weight": 0.1916,
+          "cagr": 0.0119,
+          "cagr_used": 0.0119
+        },
+        {
+          "name": "Grooming",
+          "weight": 0.1465,
+          "cagr": 0.0073,
+          "cagr_used": 0.0073
+        },
+        {
+          "name": "Health Care",
+          "weight": 0.1651,
+          "cagr": 0.0374,
+          "cagr_used": 0.0374
+        },
+        {
+          "name": "Fabric Care and Home Care",
+          "weight": 0.2876,
+          "cagr": 0.0239,
+          "cagr_used": 0.0239
+        },
+        {
+          "name": "Baby Care and Family Care",
+          "weight": 0.2092,
+          "cagr": 0.0445,
+          "cagr_used": 0.0445
+        }
+      ],
+      "years": 3,
+      "op_cagr5": -0.0195,
+      "g1": 0.0257,
+      "window": "FY2010-FY2013 (3-year revenue CAGR)",
+      "sources": "10K12 R74, 10K13 R83",
+      "excluded": "Corporate (negative revenue and profit)",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 28.32,
+    "mos_pct": -186.9,
+    "implied_return_pct": 6.0,
+    "signal": false
+  },
+  "discount_rate": 0.11,
+  "zero_growth": {
+    "value": 24.68,
+    "price_per_share": 81.25,
+    "multiple": 3.2921
+  },
+  "current": {
+    "fair_value": 25.35,
+    "mos_pct": -220.5,
+    "implied_return_pct": 5.45,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15",
+      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ]
+  }
+}

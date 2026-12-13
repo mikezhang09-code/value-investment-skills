@@ -508,7 +508,7 @@
       "anchor_filing": "10-K FY2013 (FYE 30 Jun 2013) filed 2013-08-08, accepted 06:24:28 (accession 0000080424-13-000063); price = 14 Aug 2013 NYSE close (awaiting Mike)",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "brand and scale moat with ten years of filings; lagged the hurdle by common account",
       "as_of": "2013-08-15"
     },

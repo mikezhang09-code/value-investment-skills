@@ -1,0 +1,153 @@
+{
+ "ticker": "PG",
+ "validation": "validation_PG-2013.json",
+ "owner_earnings": 10841.0088,
+ "treasury": {
+  "cash": 5947,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   12432,
+   19111
+  ]
+ },
+ "diluted_shares": 2930.0,
+ "price": 81.25,
+ "price_date": "2013-08-14",
+ "currency": "USD",
+ "discount_rate": 0.11,
+ "discount_rate_reason": "USD base 10%; Step 3b: variability +0.0 (0 operating-profit falls >15% in FY2004-13), leverage +0.5 (net debt / EBITDA 1.47x), cyclical 0; moat add-on: blind score 19/30 narrow -> +0.5; r 11.0%",
+ "terminal_growth_cap": 0.0257,
+ "terminal_growth_cap_reason": "min(r - 7 points = 4.00%, US 10-year 2.57% on 9 Aug 2013)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 1.466,
+  "cyclical": false,
+  "window": "FY2004-FY2013"
+ },
+ "reinvestment": {
+  "ronic": 0.5264,
+  "terminal_ronic": 0.13,
+  "basis": "lower of 5-year average organic ROIC 52.6% and incremental 69.9% (FY2008-13), house cap 60%; terminal by blind moat class narrow"
+ },
+ "bridge": [
+  {
+   "label": "Noncontrolling interest (book)",
+   "amount": -645,
+   "reason": "book fallback (see notes.minority)"
+  }
+ ],
+ "bridge_note": "ESOP preferred valued as common through the diluted count",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0157,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0257,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.03,
+   "g2": 0.018,
+   "tg": 0.0257,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0157,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0257,
+   "g2": 0.0154,
+   "tg": 0.0257,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0557,
+   "g2": 0.0334,
+   "tg": 0.0257,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.025702333573916887,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Beauty",
+    "weight": 0.1916,
+    "cagr": 0.0119,
+    "cagr_used": 0.0119
+   },
+   {
+    "name": "Grooming",
+    "weight": 0.1465,
+    "cagr": 0.0073,
+    "cagr_used": 0.0073
+   },
+   {
+    "name": "Health Care",
+    "weight": 0.1651,
+    "cagr": 0.0374,
+    "cagr_used": 0.0374
+   },
+   {
+    "name": "Fabric Care and Home Care",
+    "weight": 0.2876,
+    "cagr": 0.0239,
+    "cagr_used": 0.0239
+   },
+   {
+    "name": "Baby Care and Family Care",
+    "weight": 0.2092,
+    "cagr": 0.0445,
+    "cagr_used": 0.0445
+   }
+  ],
+  "years": 3,
+  "op_cagr5": -0.0195,
+  "g1": 0.0257,
+  "window": "FY2010-FY2013 (3-year revenue CAGR)",
+  "sources": "10K12 R74, 10K13 R83",
+  "excluded": "Corporate (negative revenue and profit)",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY2008-13 -1.95% -> g1 0.00%; R1: driver 2.57% -> g1 2.57%. Owner earnings margins FY2011 14.6%, FY2012 12.0%, FY2013 12.0%",
+ "price_note": "NYSE close 2013-08-14 USD 81.25, actual unadjusted (via Mike)"
+}

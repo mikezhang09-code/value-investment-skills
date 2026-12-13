@@ -1,0 +1,712 @@
+{
+ "meta": {
+  "ticker": "PG",
+  "listing": "NYSE",
+  "analysis_date": "2013-08-15",
+  "fiscal_year_end": "06-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "US GAAP",
+  "moat_evidence_cutoff": "2013-08-15",
+  "blind_scoring": true,
+  "moat_score": 19,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 27,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "P&G Form 10-K FY2013 (year ended 30 Jun 2013), accession 0000080424-13-000063, accepted 2013-08-08 06:24:28 (directory timestamp). Main document (Items 1-6 and MD&A to segment results; fetch stops at 120,000 characters) and XBRL viewer pages R1 (cover), R2 (earnings), R5 (balance sheet), R8 (cash flow), R11 (PP&E), R15 (EPS), R21/R84 (discontinued operations), R57/R58 (stock-based compensation), R62/R63 (postretirement), R83 (segments); exhibit 21",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042413000063/fy201310kannualreport.htm",
+   "period": "10K13",
+   "published": "2013-08-08",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "P&G Form 10-K FY2012, accession 0000080424-12-000063, filed 2012-08-08: XBRL pages R2 (earnings FY2010-12), R3 (balance sheet 2012/2011), R4, R5 (equity statement FY2009-12), R7 (cash flow FY2010-12), R74 (segments FY2010-12)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042412000063/R2.htm",
+   "period": "10K12",
+   "published": "2012-08-08",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "P&G Form 10-K FY2011, accession 0000080424-11-000014, filed 2011-08-10: R4 (balance sheet parenthetical, share counts 2011/2010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042411000014/R4.htm",
+   "period": "10K11",
+   "published": "2011-08-10",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "P&G Form 10-K FY2010, accession 0001193125-10-188769, filed 2010-08-13: XBRL pages R2.xml (earnings FY2008-10), R3.xml (balance sheet 2010/2009, read to the AOCI line), R7.xml (cash flow FY2008-10, read to treasury purchases), R19.xml (discontinued operations: coffee, pharmaceuticals)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312510188769/R2.xml",
+   "period": "10K10",
+   "published": "2010-08-13",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "P&G Form 10-K FY2009, accession 0001193125-09-175986, EX-13 annual report (letter and MD&A to Grooming segment; statements beyond the 120,000-character limit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312509175986/dex13.htm",
+   "period": "10K09",
+   "published": "2009-08-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "P&G Form 10-K FY2007, accession 0000950152-07-007152, EX-13 annual report: Financial Highlights five-year table, letter, MD&A start",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000095015207007152/l27490aexv13.htm",
+   "period": "10K07",
+   "published": "2007-08-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K06",
+   "tier": "filing",
+   "annual": true,
+   "doc": "P&G Form 10-K FY2006, accession 0000950152-06-007291, EX-13 annual report: Financial Summary, letter, MD&A to Health Care segment (Gillette acquisition, SFAS 123R adoption, market shares)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000095015206007291/l21828aexv13.htm",
+   "period": "10K06",
+   "published": "2006-08-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "REL08",
+   "tier": "filing",
+   "annual": false,
+   "doc": "P&G 8-K Ex.99 news release dated 2008-08-05 (fiscal 2008 results: earnings, cash flow, balance sheet, segments)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042408000072/amj2008earningspressrel.htm",
+   "period": "REL08",
+   "published": "2008-08-05",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "REL07",
+   "tier": "filing",
+   "annual": false,
+   "doc": "P&G 8-K Ex.99 news release dated 2007-08-03 (fiscal 2007 results)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042407000131/x991.htm",
+   "period": "REL07",
+   "published": "2007-08-03",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "REL06",
+   "tier": "filing",
+   "annual": false,
+   "doc": "P&G 8-K news release tables dated 2006-08-02 (fiscal 2006 results; FY2005 restated for stock option expensing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042406000096/amj06tbl.txt",
+   "period": "REL06",
+   "published": "2006-08-02",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "REL05",
+   "tier": "filing",
+   "annual": false,
+   "doc": "P&G 8-K news release dated 2005-08-01 (fiscal 2005 results, FY2004 comparatives, FY2005 pro forma stock option table)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042405000102/amj05rel.txt",
+   "period": "REL05",
+   "published": "2005-08-01",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "GIL8K",
+   "tier": "filing",
+   "annual": false,
+   "doc": "P&G 8-K exhibit on completion of the Gillette acquisition (refers to 8-K filed 2005-10-03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042405000187/deal993.txt",
+   "period": "GIL8K",
+   "published": "2005-10-03",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "H15_0812",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Federal Reserve H.15 Selected Interest Rates, release dated 2013-08-12 (5-9 Aug 2013)",
+   "url": "https://www.federalreserve.gov/releases/h15/20130812/",
+   "period": "H15_0812",
+   "published": "2013-08-12",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 2742.3,
+    "source": "10K13 R5: 4,009.2m issued - 1,266.9m treasury at 30 Jun 2013"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 2742.3,
+  "period_end_date": "2013-06-30",
+  "dilutive": 187.7,
+  "valuation_count": 2930.0,
+  "weighted_avg_basic": 2742.9,
+  "senior_instrument": {
+   "classification": "equity",
+   "distribution": 244,
+   "note": "Series A and B ESOP convertible Class A preferred (1,137 in equity); preferred dividends net of tax 244 come before basic EPS; the diluted count includes conversion, so the preferred is valued as common and not deducted in the bridge"
+  },
+  "ni_attributable": 11312,
+  "eps_basic": 4.04,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 68064,
+  "dps": 2.29,
+  "dividends_declared": 6275,
+  "per_share_currency": "USD",
+  "published_market_caps": []
+ },
+ "price": {
+  "value": 81.25,
+  "currency": "USD",
+  "date": "2013-08-14",
+  "basis": "ordinary",
+  "p1_timestamp": "2013-08-14 NYSE close, the last close before the 2013-08-15 as-of; actual unadjusted close supplied by Mike",
+  "sources": [
+   {
+    "name": "NYSE close 2013-08-14, unadjusted (via Mike)",
+    "value": 81.25,
+    "date": "2013-08-14"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "Q4 FY2013 trading range (10K13 Item 5)",
+    "value": 82.54,
+    "date": "2013-06-30"
+   }
+  ],
+  "move_event": ""
+ },
+ "treasury": {
+  "as_of": "2013-06-30",
+  "cash": 5947,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   12432,
+   19111
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2004",
+    "period_end": "2004-06-30",
+    "basis": "filed",
+    "source": "IS: REL05 (as first reported, before stock option restatement); CF: REL05 (Wella acquisition in FY2004)",
+    "revenue": 51407,
+    "op_profit": 9827,
+    "non_operating": 0,
+    "pretax": 9350,
+    "tax": 2869,
+    "ni": 6481,
+    "da": 1733,
+    "capex": 2024,
+    "ocf": 9362,
+    "invested_capital_organic": 11471,
+    "bs_source": "REL05 (as first reported, before stock option restatement)",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0",
+    "option_cost_after_tax": 325,
+    "option_cost_basis": "footnote",
+    "basis_note": "as first reported (APB 25, no option expense); after-tax option cost 325 = reported 6,481 - restated 6,156 under SFAS 123(R) modified retrospective (10K07 EX-13), the pro forma amount"
+   },
+   {
+    "fy": "FY2005",
+    "period_end": "2005-06-30",
+    "basis": "filed",
+    "source": "IS: REL06 (restated for stock option expensing, modified retrospective, adopted 1 Jul 2005); CF: REL06 (restated)",
+    "revenue": 56741,
+    "op_profit": 10469,
+    "non_operating": 0,
+    "pretax": 9981,
+    "tax": 3058,
+    "ni": 6923,
+    "da": 1884,
+    "capex": 2181,
+    "ocf": 8679,
+    "invested_capital_organic": 12930,
+    "bs_source": "REL06 (restated); REL05 as first reported: other liabilities 6,124, equity 17,477",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0",
+    "basis_note": "restated for SFAS 123(R) (modified retrospective): option expense already inside operating income"
+   },
+   {
+    "fy": "FY2006",
+    "period_end": "2006-06-30",
+    "basis": "filed",
+    "source": "IS: REL06, REL07; Gillette from 1 Oct 2005; CF: REL06 (acquisitions +171: Gillette cash acquired exceeded cash paid)",
+    "revenue": 68222,
+    "op_profit": 13249,
+    "non_operating": 0,
+    "pretax": 12413,
+    "tax": 3729,
+    "ni": 8684,
+    "da": 2627,
+    "capex": 2667,
+    "ocf": 11375,
+    "invested_capital_organic": 17416,
+    "bs_source": "REL06, REL07",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0",
+    "break_note": "revenue +20%: Gillette acquired 1 Oct 2005 (acquisition, stock-funded)"
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-06-30",
+    "basis": "filed",
+    "source": "IS: REL07 and REL08 (identical), incl coffee and Pringles; CF: REL07/REL08",
+    "revenue": 76476,
+    "op_profit": 15450,
+    "non_operating": 0,
+    "pretax": 14710,
+    "tax": 4370,
+    "ni": 10340,
+    "da": 3130,
+    "capex": 2945,
+    "ocf": 13435,
+    "invested_capital_organic": 19337,
+    "bs_source": "REL08 (REL07 prints accrued 9,585, debt due 12,040)",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-06-30",
+    "basis": "filed",
+    "source": "IS: 10K10 R2; CF: 10K10 R7; REL08 printed OCF 15,814 and change in short-term debt 1,844 (10K10: 2,650)",
+    "revenue": 79257,
+    "op_profit": 15979,
+    "non_operating": 0,
+    "pretax": 14885,
+    "tax": 3594,
+    "ni": 11291,
+    "da": 3166,
+    "capex": 3046,
+    "ocf": 15008,
+    "invested_capital_organic": 23740,
+    "bs_source": "REL08 (before coffee separation)",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-06-30",
+    "basis": "filed",
+    "source": "IS: 10K10 R2; CF: 10K10 R7 (cash flow not split for disc ops)",
+    "revenue": 76694,
+    "op_profit": 15374,
+    "non_operating": 0,
+    "pretax": 14413,
+    "tax": 3733,
+    "ni": 10680,
+    "da": 3082,
+    "capex": 3238,
+    "ocf": 14919,
+    "invested_capital_organic": 22005,
+    "bs_source": "10K10 R3; NCI, preferred, total equity from 10K12 R5 equity statement",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-06-30",
+    "basis": "filed",
+    "source": "IS: 10K12 R2 (FY2010 restated for Pringles disc ops); CF: 10K12 R7",
+    "revenue": 77567,
+    "op_profit": 15732,
+    "non_operating": 0,
+    "pretax": 14868,
+    "tax": 4017,
+    "ni": 10851,
+    "da": 3108,
+    "capex": 3067,
+    "ocf": 16131,
+    "invested_capital_organic": 19337,
+    "bs_source": "10K10 R3; NCI, preferred, total equity from 10K12 R5 equity statement",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0",
+    "net_cash_end": -26953
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-06-30",
+    "basis": "filed",
+    "source": "IS: 10K13 R2 (restated for Pringles disc ops); CF: 10K13 R8",
+    "revenue": 81104,
+    "op_profit": 15495,
+    "non_operating": 0,
+    "pretax": 14997,
+    "tax": 3299,
+    "ni": 11698,
+    "da": 2838,
+    "capex": 3306,
+    "ocf": 13330,
+    "invested_capital_organic": 23183,
+    "bs_source": "10K12 R3",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0",
+    "net_cash_end": -29246,
+    "cash_begin": 2879,
+    "icf": -3482,
+    "cff": -10122,
+    "fx_effect": 163,
+    "cash_end": 2768,
+    "dividends": 5767,
+    "buybacks": 7039,
+    "issuance": 1203,
+    "acquisitions": 474,
+    "other_cash_uses": 240,
+    "equity_begin": 61115,
+    "equity_end": 67640,
+    "oci_and_other": 6430,
+    "equity_note": "back-solved; includes other comprehensive income +5,768 (10K13 R7, total incl. NCI), employee-plan issuance recorded above cash proceeds, ESOP debt impacts, NCI earnings and the difference between net earnings attributable to P&G (incl. discontinued) and the continuing-operations ni shown"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-06-30",
+    "basis": "filed",
+    "source": "IS: 10K13 R2; CF: 10K13 R8",
+    "revenue": 83680,
+    "op_profit": 13292,
+    "non_operating": 0,
+    "pretax": 12785,
+    "tax": 3468,
+    "ni": 9317,
+    "da": 3204,
+    "capex": 3964,
+    "ocf": 13284,
+    "invested_capital_organic": 21642,
+    "bs_source": "10K13 R5",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0",
+    "net_cash_end": -25342,
+    "cash_begin": 2768,
+    "icf": -1093,
+    "cff": -10410,
+    "fx_effect": -113,
+    "cash_end": 4436,
+    "dividends": 6139,
+    "buybacks": 4024,
+    "issuance": 1729,
+    "acquisitions": 134,
+    "other_cash_uses": -3152,
+    "equity_begin": 67640,
+    "equity_end": 63439,
+    "oci_and_other": -5084,
+    "equity_note": "back-solved; includes other comprehensive income -7,279 (10K13 R7, total incl. NCI), employee-plan issuance recorded above cash proceeds, ESOP debt impacts, NCI earnings and the difference between net earnings attributable to P&G (incl. discontinued) and the continuing-operations ni shown"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-06-30",
+    "basis": "filed",
+    "source": "IS: 10K13 R2; CF: 10K13 R8",
+    "revenue": 84167,
+    "op_profit": 14481,
+    "non_operating": 0,
+    "pretax": 14843,
+    "tax": 3441,
+    "ni": 11402,
+    "da": 2982,
+    "capex": 4008,
+    "ocf": 14873,
+    "invested_capital_organic": 22104,
+    "bs_source": "10K13 R5",
+    "op_profit_basis": "reported operating income; interest expense and other non-operating income are below it, so non_operating = 0",
+    "net_cash_end": -25596,
+    "cash_begin": 4436,
+    "icf": -6295,
+    "cff": -7071,
+    "fx_effect": 4,
+    "cash_end": 5947,
+    "dividends": 6519,
+    "buybacks": 5986,
+    "issuance": 3449,
+    "acquisitions": 1145,
+    "other_cash_uses": 918,
+    "equity_begin": 63439,
+    "equity_end": 68064,
+    "oci_and_other": 2279,
+    "equity_note": "back-solved; includes other comprehensive income +1,834 (10K13 R7, total incl. NCI), employee-plan issuance recorded above cash proceeds, ESOP debt impacts, NCI earnings and the difference between net earnings attributable to P&G (incl. discontinued) and the continuing-operations ni shown"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2011": {
+    "op_profit": 15495,
+    "non_operating": 0,
+    "da": 2838,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2371,
+    "maintenance_capex": 2838
+   },
+   "FY2012": {
+    "op_profit": 13292,
+    "non_operating": 0,
+    "da": 3204,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2371,
+    "maintenance_capex": 3287.7
+   },
+   "FY2013": {
+    "op_profit": 14481,
+    "non_operating": 0,
+    "da": 2982,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2371,
+    "maintenance_capex": 3889.4
+   }
+  },
+  "adjustments": [],
+  "value": 10841.0088,
+  "maintenance_capex_basis": "Greenwald (capital expenditures less prior-year PP&E, net / prior-year revenue x revenue change), floored at depreciation and amortization (PP&E depreciation not split in the pages read); detail {'FY2011': {'capex': 3306, 'growth_capex': 877.5, 'floor_da': 2838, 'maintenance': 2838}, 'FY2012': {'capex': 3964, 'growth_capex': 676.3, 'floor_da': 3204, 'maintenance': 3287.7}, 'FY2013': {'capex': 4008, 'growth_capex': 118.6, 'floor_da': 2982, 'maintenance': 3889.4}}",
+  "tax_rate_basis": "3-year average of income taxes on continuing operations / operating income = 23.71%"
+ },
+ "notes": {
+  "op": "op = reported operating income (after goodwill and indefinite-lived intangible impairments: FY2012 1,576, FY2013 308); FY2012-13 continuing operations exclude snacks (Pringles, sold FY2012)",
+  "ic": "organic invested capital as defined in the evidence pack (PP&E + receivables + inventories + other current assets - accounts payable - accrued liabilities)",
+  "history": "Ten fiscal years FY2004-13: FY2004-09 from year-end earnings releases and 10K10 XBRL (10-K notes past the reader limit), FY2010-13 from 10-K XBRL. Gillette consolidated from 1 Oct 2005; Folgers split off FY2009; Pringles sold FY2012.",
+  "basis": "operating profit as most recently restated in the sources read: FY2008-09 from 10K10 (ex coffee and pharmaceuticals, snacks still in), FY2010 from 10K12 and FY2011-13 from 10K13 (ex snacks). FY2008 ex-snacks was not printed in the documents read; the R0 5-year CAGR is negative on either basis, so g1 is 0 either way.",
+  "cyclical": "meta.cyclical false: household and personal products; no operating-profit fall >15% in FY2004-13 (FY2012 -14.2%).",
+  "D3.mcap": "no published total market capitalisation with its price found before as-of (the 10-K cover gives only the non-affiliate float, $185bn at 31 Dec 2012, without the price). Left as a gap.",
+  "D3.weighted": "FY2013 weighted basic 2,742.9m vs 2,742.3m at 30 Jun 2013",
+  "D3.dps": "dividends declared = common dividends 6,275 (10K13 R7); preferred dividends net of tax 244 excluded; cash-flow dividends 6,519 include both",
+  "D5.dates": "treasury and share count both at 30 Jun 2013",
+  "D6.cumulative": "3-year window FY2011-13 (cash-flow totals read from 10K13 R8); net cash from FY2010 as the base year; FY2004-09 investing and financing totals not read",
+  "D7.tax": "FY2011 21.3%, FY2012 26.1%, FY2013 23.8%",
+  "D13": "component years FY2011-13 began after 15 Jun 2005; stock compensation expensed and not added back. FY2004 carries its after-tax option cost (325) for the gate's NOPAT; FY2005 is already restated with option expense.",
+  "treasury": "debt = due within one year 12,432 + long-term 19,111 at 30 Jun 2013. Available-for-sale securities bought in FY2013 (1,605) are not on the balance-sheet face (inside other non-current assets): not added.",
+  "minority": "noncontrolling interest 645 at book. Listed subsidiaries (P&G Hygiene & Health Care India, Gillette India, P&G Nigeria, Gillette Pakistan) appear in Exhibit 21 without ownership or listing data in the documents read, so the listed-minority-at-market rule (S1 addendum amendment 2) could not be applied: data gap, book fallback.",
+  "shares": "valuation count = 2,742.3m at 30 Jun 2013 + dilution of 187.7m (weighted diluted - basic, incl. ESOP preferred conversion)",
+  "ronic": "lower of 5-year average organic ROIC 52.6% and incremental 69.9% (FY2008-13), house cap 60%",
+  "yields": "US 10-year 2.57% on 9 Aug 2013 (H.15 dated 12 Aug 2013): the latest pre-as-of value found; Bond Buyer's 15 Aug index story gives no Treasury line",
+  "moat_sensitivity": "blind scorer: moat 19/30 narrow; files only 18/30; narrow on both readings, so D12 E1 fails and the trap does not reach the price test."
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Consolidated Balance Sheets, Jun. 30, 2013",
+   "quote": "Common stock shares issued 4,009.2; Treasury stock shares 1,266.9",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2742.3,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   },
+   "quoted_values": [
+    4009.2,
+    -1266.9
+   ]
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Consolidated Statements of Earnings, FY2013",
+   "quote": "Net earnings attributable to Procter & Gamble 11,312",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11312,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Consolidated Statements of Earnings, FY2013",
+   "quote": "Basic net earnings per common share $ 4.04",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4.04,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.senior_instrument.distribution": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R7 Consolidated Statements of Shareholders' Equity, FY2013",
+   "quote": "Dividends to shareholders: Preferred dividends, net of tax benefits (244)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 244,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Consolidated Balance Sheets, Jun. 30, 2013",
+   "quote": "Total shareholders' equity 68,709; Noncontrolling interest 645",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 68064,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   },
+   "quoted_values": [
+    68709,
+    -645
+   ]
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Consolidated Balance Sheets, Jun. 30, 2013",
+   "quote": "Cash and cash equivalents $ 5,947",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5947,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5",
+   "quote": "no investment-securities line on the balance-sheet face",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Consolidated Balance Sheets, Jun. 30, 2013",
+   "quote": "Debt due within one year 12,432",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12432,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Consolidated Balance Sheets, Jun. 30, 2013",
+   "quote": "Long-term debt 19,111",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 19111,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].revenue": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Consolidated Statements of Earnings, FY2013",
+   "quote": "Net sales $ 84,167",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 84167,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].op_profit": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Consolidated Statements of Earnings, FY2013",
+   "quote": "Operating income 14,481",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 14481,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].ni": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Consolidated Statements of Earnings, FY2013",
+   "quote": "Net earnings 11,402",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11402,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].da": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R8 Consolidated Statements of Cash Flows, FY2013",
+   "quote": "Depreciation and amortization 2,982",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2982,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].capex": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R8 Consolidated Statements of Cash Flows, FY2013",
+   "quote": "Capital expenditures (4,008)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4008,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].ocf": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R8 Consolidated Statements of Cash Flows, FY2013",
+   "quote": "Total operating activities 14,873",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 14873,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}
