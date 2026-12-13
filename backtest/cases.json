@@ -492,11 +492,12 @@
       "role": "trap",
       "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
       "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
-      "anchor_filing": "10-K FY2012",
+      "anchor_filing": "10-K FY2012 (FYE 31 Dec 2012) filed 2013-02-21, accepted 15:51:04 (accession 0001445305-13-000275); price = 27 Feb 2013 NYSE close (awaiting Mike)",
       "currency": "USD",
       "non_us": false,
       "status": "PENDING_DATA",
-      "why": "global oral-care share and very high organic ROIC; a decade below the hurdle by common account"
+      "why": "global oral-care share and very high organic ROIC; a decade below the hurdle by common account",
+      "as_of": "2013-02-28"
     },
     {
       "id": "PG-2013",
@@ -504,11 +505,12 @@
       "role": "trap",
       "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
       "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
-      "anchor_filing": "10-K FY2013 (FYE 30 Jun 2013)",
+      "anchor_filing": "10-K FY2013 (FYE 30 Jun 2013) filed 2013-08-08, accepted 06:24:28 (accession 0000080424-13-000063); price = 14 Aug 2013 NYSE close (awaiting Mike)",
       "currency": "USD",
       "non_us": false,
       "status": "PENDING_DATA",
-      "why": "brand and scale moat with ten years of filings; lagged the hurdle by common account"
+      "why": "brand and scale moat with ten years of filings; lagged the hurdle by common account",
+      "as_of": "2013-08-15"
     },
     {
       "id": "MMM-2018",
@@ -516,11 +518,12 @@
       "role": "trap",
       "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
       "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
-      "anchor_filing": "10-K FY2017",
+      "anchor_filing": "10-K FY2017 (FYE 31 Dec 2017) filed 2018-02-08, accepted 17:14:52 (accession 0001558370-18-000535); price = 14 Feb 2018 NYSE close (awaiting Mike)",
       "currency": "USD",
       "non_us": false,
       "status": "PENDING_DATA",
-      "why": "innovation and scale moat with high organic ROIC, filed before the PFAS settlements"
+      "why": "innovation and scale moat with high organic ROIC, filed before the PFAS settlements",
+      "as_of": "2018-02-15"
     },
     {
       "id": "MDT-2015",
@@ -528,11 +531,12 @@
       "role": "trap",
       "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
       "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
-      "anchor_filing": "10-K FY2015 (FYE late Apr 2015)",
+      "anchor_filing": "10-K FY2015 (FYE 24 Apr 2015) filed 2015-06-23, accepted 16:23:19 by Medtronic plc (CIK 1613103; predecessor Medtronic, Inc., CIK 64670; Covidien acquired 26 Jan 2015) (accession 0001613103-15-000028); price = 29 Jun 2015 NYSE close (awaiting Mike)",
       "currency": "USD",
       "non_us": false,
       "status": "PENDING_DATA",
-      "why": "device switching costs; organic capital excludes the Covidien goodwill"
+      "why": "device switching costs; organic capital excludes the Covidien goodwill",
+      "as_of": "2015-06-30"
     },
     {
       "id": "0322-2013",
@@ -540,11 +544,12 @@
       "role": "trap",
       "group": "S1+G confirmation, Tranche B (registered 2026-12-13T03:23:23+00:00)",
       "as_of_rule": "steady-state: as_of = 7 calendar days after the annual report for the named year was filed (date confirmed from the filing before any data is read)",
-      "anchor_filing": "Annual Report FY2012 (Tingyi (Cayman Islands) Holding)",
+      "anchor_filing": "Annual Report 2012 published on HKEXnews 2013-04-12 (ltn20130412217; annual results announced 2013-03-18, ltn20130318310; annual-report date used, as for 1044-2018 and NESN-2017); price = 18 Apr 2013 HKEX close in HKD (awaiting Mike)",
       "currency": "USD",
       "non_us": true,
       "status": "PENDING_DATA",
-      "why": "about half of China's instant-noodle market, listed since 1996; reports in USD, cash flows in RMB"
+      "why": "about half of China's instant-noodle market, listed since 1996; reports in USD, cash flows in RMB",
+      "as_of": "2013-04-19"
     },
     {
       "id": "0151-2013",
