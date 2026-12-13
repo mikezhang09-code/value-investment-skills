@@ -57,6 +57,7 @@ history, so the budget is spent on the documents that carry notes.
 | Full deep dive | about 16 | history 1–2 · latest annual report 1 · two prior annual reports (ties the latest three years) 2 · latest interim / quarterly 1–2 · quarterly series 1–2 · two call transcripts 2 · share-count return 1 · price ×2 · FX fixing 1 · peers and consensus 2 |
 | Quick thesis | about 8 | history 1 · latest annual report 1 · latest quarterly 1 · transcript 1 · share count 1 · price ×2 · FX 1 |
 | Thesis refresh / earnings reaction | about 6 | new filing, issuer release, transcript, price and its second source, FX |
+| Moat evidence (`moat-analysis.md`, "Two readings") | up to 3 more, any scope | only when the files-only moat total is 20 or more, so the full reading could reach 24: dated, independent sources for knowledge points |
 | Second pass (`data-inputs.md` §4) | re-reads of sources already fetched | not counted |
 | Stage 6 and deliverable building | no new fetches except the live-price check | |
 

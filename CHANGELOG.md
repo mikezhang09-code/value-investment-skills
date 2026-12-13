@@ -19,6 +19,10 @@
   class, r, terminal RONIC and E1; files-only sets the S1 size (2% if ≥ 24, else 1%). (3) `data-inputs.md` D12 and
   `checks-index.md` reworded: ELIGIBLE opens the S1 starter, never the verdict word or data status. G, the compounder
   track's valuation and R1 stay not adopted. No script changed. Backtest record: `backtest/intrinsic-value-ADDENDUM_2026-12-11_S1.md`.
+  Added before merge (Mike, 13:33 UTC): where a dated moat source comes from (issuer documents, competitors' filings,
+  regulators, industry data in dated reports; never the model's own knowledge), a moat-evidence allowance of up to 3
+  extra fetches when the files-only total is 20 or more (`working-conventions.md` §3), and a note in the S1 log that the
+  backtest's knowledge points were unsourced.
 
 - **2026-12-13 (c)** — **Backtest scorer reads `price_end_equivalent`. A measurement fix, not a method change.**
   `backtest/run_backtest.py` `realized_cagr` now uses an outcome's `price_end_equivalent` (end-date close plus the

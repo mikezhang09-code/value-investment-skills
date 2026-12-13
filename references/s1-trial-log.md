@@ -10,6 +10,10 @@
 > (Colgate-2013: implied return 6.07% vs the 6.5% bar). That is too thin to adopt the rule at full size. Mike chose not to
 > enlarge the sample and to test the rule in live work instead, at a small size, amending it on the first wrong call.
 
+**Difference from the backtest.** The backtest's full moat scores (e.g. CL-2013 24, Moutai-2014 26) included
+knowledge points without a dated source; the live rule requires one. Live full scores will therefore tend to be lower
+and S1 to fire less often. Record both moat totals in each row so the first live cases show what the requirement costs.
+
 ## How to log
 
 Add a row the same day whenever S1 **fires**, or **misses by under 1 point** (implied return within 1 point below

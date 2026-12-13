@@ -230,6 +230,14 @@ Score every dimension twice and print both totals in the report:
   report, a pricing announcement). A knowledge point with no dated source does not count, so that dimension keeps its
   files-only score.
 
+**Where a dated source comes from.** A document that can be opened, with a publisher and a date: (1) the issuer's own
+investor-day decks, call transcripts and annual-report narrative (these are files and count in both readings);
+(2) competitors' filings that describe the market or the share each holds; (3) competition-authority decisions, merger
+reviews, pricing investigations; (4) industry data (Euromonitor, Nielsen, IDC, Gartner and the like) as reported in a dated
+article or report. The model's own background knowledge is not a source: it has no date and cannot be checked.
+**Budget:** up to 3 extra fetches for moat evidence, at any scope, only when the files-only total is 20 or more, so that
+the full reading could reach 24 (`working-conventions.md` §3).
+
 The **full** total sets the class (wide / narrow / none), the discount-rate add-on, the terminal RONIC and validator E1.
 The **files-only** total sets the S1 trial size (SKILL.md Step 7: 2% if it is also ≥ 24, else 1%).
 
