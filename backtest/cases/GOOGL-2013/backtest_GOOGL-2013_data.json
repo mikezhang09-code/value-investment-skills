@@ -1153,6 +1153,6 @@
   "currency": "USD",
   "source": "Mike, supplied 2026-12-13 (unadjusted close)",
   "note": "last trading day before as-of (Fri 2013-02-15 is the as-of date itself); pre-split Class A close",
-  "verification": "Pre-split Class A. Factor (~40.1x: April 2014 Class C distribution + July 2022 20:1 split) anchored on Google's 2013 10-K Class A close of $1,120.71 at 2013-12-31; GOOG and GOOGL back-series both give 787.82. Yahoo 'close' 19.62: not used."
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
  }
 }
