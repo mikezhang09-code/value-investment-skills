@@ -1,0 +1,124 @@
+{
+ "case": "0322-2013",
+ "evidence_cutoff": "2013-04-19",
+ "scored_from": [
+  "backtest/cases/0322-2013/backtest_0322-2013_data.json",
+  "references/moat-analysis.md (Moat Scorecard)",
+  "references/earnings-quality-and-distortions.md (Gate condition; Report Section Requirements)"
+ ],
+ "scorer_note": "Blind score from the evidence file and the two rubric sections only. price_provenance_0322-2013.md, other case folders, inputs, valuation, results, outcomes and the web were not opened. ROIC here is computed by the scorer from the file: NOPAT = (op_profit less the one-off gains listed in non_operating_in_op) x (1 - tax/PBT), over year-end ic_org; it is on a 100% basis (includes the share owed to non-controlling interests). The rubric needs a discount rate that the file does not give (it gives only a US 10-year yield of 1.73%); an 8-10% hurdle for a USD-reporting, RMB-earning HK listing is assumed and is the main general-knowledge input to the returns score. Gaps the brief named (FY2011-12 operating cash flow, FY2007-12 cash capex, option expense, AR2012 notes past p.62) are scored as unverified, not filled in.",
+ "moat": {
+  "pricing_power": {
+   "score": 2,
+   "files_only_score": 2,
+   "basis": "files",
+   "evidence": "Between anchors 1 and 3. Group gross margin swung 8.1 points over the cycle: 34.6% FY2009 to 26.5% FY2011, back to 29.9% FY2012 (moat_facts.gross_margins_filed; RA10 says raw material costs rose in 2010), which meets the anchor-1 test of a swing above 5 points. Against that, the noodle business shows real pricing: container noodles were raised RMB0.5 (about 14%) from 1 Apr 2011 (RA10), noodle gross margin rose from 26.6% (FY2006) to 30.0% (FY2012), and noodle value share (56.0%) runs 12 points above volume share (43.8%) at Dec 2012, i.e. a price premium. Beverages did not hold price against costs: gross margin 36.9% (FY2006) to 29.6% (FY2012). Not 3 because the group margin is not within +/-3 points over ten years."
+  },
+  "customer_retention": {
+   "score": 3,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "The file has no repeat-purchase or customer data, so the file-only reading is 2 (data gap). Indirect support only: noodle volume share rose from 32.5% (Dec 2006) to 43.8% (Dec 2012) (AC Nielsen, AR06 to RA12), which is hard to do without repeat buyers; receivable days of 7.7 (AR12) say sales go to a broad trade, not a few tendered customers. With general knowledge dated before as-of (Master Kong is a habitual, low-ticket staple brand bought repeatedly through mass retail), purchases are repeat rather than one-off, which puts it at anchor 3; there is no switching cost, so not above 3."
+  },
+  "market_share_stability": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "evidence": "Between anchors 3 and 5. Instant noodles meet anchor 5: AC Nielsen value share 43.3% (Dec 2006), 50.8% (2008), 55.8% (2010), 55.7% (2011), 56.0% (2012), volume 32.5% to 43.8%, gaining in most years and above 40% of a defined market. RTD tea is still above 40% but lost about 6 points of value share, 53.6% (Dec 2006) to 47.5% (Dec 2012), with a dip to 45.8% in 2011, which is anchor-1 behaviour for that category. Bottled water (11.0% to 20.6%) and diluted juice (17.1% to 27.0%) gained. Several categories print two different shares on different pages (moat_facts note), so the beverage readings are less firm than the noodle ones."
+  },
+  "returns_vs_peers": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Between anchors 3 and 5. Scorer-computed ROIC on ic_org, one-off gains removed: FY2003 5.6%, FY2004 3.8%, FY2005 18.2%, FY2006 19.3%, FY2007 20.9%, FY2008 22.4%, FY2009 29.0%, FY2010 27.5%, FY2011 14.2%, FY2012 11.6%; ten-year average about 17%, FY2005-12 about 20%. Against an assumed 8-10% hurdle (not in the file) that is 7-9 points above the rate on average, more than anchor 3's 0-5 points, but the file has no peer data, so the anchor-5 test (above peer median in 8 of 10 years) cannot be met, and the last two years (11.6-14.2%) sit only 2-6 points above the rate. ROE on owners' equity tells the same story: 26.2% FY2009-10 falling to 17.8% FY2012 (FY2004 35.9% is inflated by the disposal gain)."
+  },
+  "barriers_to_entry": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files",
+   "evidence": "Anchor 3. The file shows scale and distribution: 119 plants and 607 production lines at Dec 2012 (81 and 457 at Dec 2010), 79,419 employees (AR12), a Hang Seng Index constituent with US$15.5bn market capitalisation (AR12 p3). Rising noodle share 2006-12 means no entrant took noodle share in that window. Beverages are contested: RTD tea lost about 6 points of value share to others, and PepsiCo's own China bottlers lost US$175.7m in 2010 before handing them to Tingyi (AN111104), which shows that capital and a global brand alone did not make money there. No structural barrier (network, regulation, switching cost) is in the file. General knowledge before as-of (strong incumbents such as Uni-President in noodles and several large domestic beverage groups) does not change the reading."
+  },
+  "moat_trend": {
+   "score": 2,
+   "files_only_score": 2,
+   "basis": "files",
+   "evidence": "Between anchors 1 and 3. Margins fell for three years: operating margin ex one-off gains 12.4% (FY2009), 10.1% (FY2010), 8.0% (FY2011), 7.2% (FY2012); beverage segment result fell from 325.7 (FY2010) to 208.5 (FY2011) and 166.5 (FY2012) while beverage revenue rose 40%, and beverage distribution costs rose to 20.3% of revenue in FY2012 from 16.8% (computed in structural.pepsico_alliance_2012.effect_FY2012). Share did not fall across the board: noodle value share was flat to up (55.8% to 56.0%), so the anchor-1 test (margins and share both falling) is only met in beverages (RTD tea 51.9% to 47.5%). The file shows management citing input costs rather than competition."
+  }
+ },
+ "moat_total": 18,
+ "moat_total_files_only": 17,
+ "moat_class": "narrow",
+ "moat_class_files_only": "none",
+ "eq": {
+  "one_time_items": {
+   "score": 2,
+   "files_only_score": 2,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Material. One-off gains sit inside reported profit in each of the last three years, all disclosed: FY2010 gain on discontinuing equity accounting 68.653 (9% of PBT), FY2011 gain on disposal of a held-for-sale subsidiary/associate 39.175 (6% of PBT), FY2012 bargain-purchase gain on the PepsiCo bottlers 189.859 net of costs (23% of PBT). PBT without them is 678.1 (FY2010), 623.8 (FY2011), 638.0 (FY2012): roughly flat-to-down, while reported profit attributable rose 8.49% in FY2012 (eq_facts). The FY2012 gain is booked for taking over a business that lost US$175.7m in 2010 (AN111104), so it says nothing about earning power. FY2004 PBT of 296.4 was 92% disposal gain (272.955). PP&E impairments recur most years (10.0, 1.4, 17.2, 3.2, 15.7 over FY2004-08). Each item is separable from the filings, so normalisation is possible, but reported growth needs it."
+  },
+  "dilution": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Share count essentially flat for ten years: 5,588,705,360 shares at YE2003-06, weighted basic 5,591.9m in FY2012 (issued capital 27.943 to 27.964 at US$0.005 par). Options granted since the 2008 scheme total about 80.9m (1.4% of shares); diluted minus basic 19.95m shares in FY2012 (0.4%). No buybacks. Not 5 because owners' economic share of the beverage business has been diluted at subsidiary level: 49.99% sold in 2004, a further 2.49% of TAB passed to non-controlling interests in 2012 (group interest 50.005% to 47.5125%, IR12 note 11), and PepsiCo holds an option to lift its indirect TAB stake to 20% (AN111104). Per-share profit for owners therefore grows slower than group profit (NCI share of profit 24% in FY2012)."
+  },
+  "investment_income": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Small and disclosed: FY2012 interest income 48.405 and dividend income 1.595 (6% of PBT combined), available-for-sale financial assets 55.032 and FVTPL 0.64 at YE2012. Interest income is included inside the file's op_profit line, so operating returns are slightly flattered, but it is separately stated in FY2003-06 and FY2009-12. FY2007-08 interest income and the FY2005-10 breakdown of other net income are not given (gap), so not 5."
+  },
+  "working_capital": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Strong where verifiable. OCF/total profit 1.82 (FY2005), 1.88, 1.73, 1.67, 2.00, 2.05 (FY2010); OCF exceeds net profit plus D&A in most of these years. Negative working capital funded by suppliers every year (net current liabilities 67 to 992); YE2012 trade payables 1,043.3 vs receivables 233.1; filed FY2012 receivable turnover 7.7 days and finished goods 12.1 days (AR12). Two cautions: FY2011-12 operating cash flow is not in any reachable document, so the two most recent years are unverified on cash conversion; and trade payables did not grow with costs (22.7% of COGS FY2010 vs 16.2% FY2012) while other payables doubled to 1,110.3, partly from the consolidated bottlers. Held at 4, not 5, for the missing years."
+  },
+  "sbc": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": true,
+   "basis": "files",
+   "evidence": "Unverified. A share option scheme exists from 20 Mar 2008 with grants of 11.76m, 26.69m, 15.04m, 17.70m and 9.70m options in 2008-12 at HK$9.28-20.54 (AR12 p61-62), but the share-based payment expense is not stated in RA08, RA10, RA11 or RA12 and the AR notes that carry it were unreadable (stock_option_cost.sbc_expense null). Scale looks small (about 1.4% of shares granted in five years), but without the expense line it cannot score above 3."
+  },
+  "related_parties": {
+   "score": 2,
+   "files_only_score": 2,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Material. Ting Hsin, a substantial shareholder of Tingyi, also holds 17.999% (17.1% after the PepsiCo deal) directly in TAB, the beverage holding company, so part of the beverage profit goes to a shareholder group at subsidiary level, and the PepsiCo Contribution Agreement was a connected transaction for that reason (AN111104). FY2006 related-party note shows purchases from associates of 214.1 (about 14% of cost of sales) and guarantees given for holding companies of a minority shareholder of 83.6 (55.0 in FY2005) (AR06). From 2012 the PepsiCo commercial agreements are continuing connected transactions capped at 12% of TAB turnover. Sanyo Foods holds about 33.2%. FY2004 and FY2012 related-party amounts were not transcribed (gap)."
+  },
+  "off_balance_sheet": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": true,
+   "basis": "files",
+   "evidence": "Partly unverified. Disclosed items: capital commitments 372.6 at YE2012 (RA12); guarantees for holding companies of a minority shareholder 83.6 at YE2006 (AR06); PepsiCo's option to raise its indirect TAB interest to 20% at a US$15bn group valuation until Oct 2015, fair valued at 27.0 in the provisional purchase accounting; indemnification assets of 155.1 receivable from PepsiCo (IR12 note 11). The FY2012 contingent-liability, guarantee and lease notes are past the readable part of AR12, and the final purchase-price allocation was not read, so the current position cannot be confirmed; held at 3."
+  },
+  "acquisitions": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Growth was overwhelmingly organic: revenue 1,260.7 (FY2003) to 7,866.6 (FY2011), about 26% a year, with no goodwill on the balance sheet at any year end FY2003-12 and capex of 2.3-4.2x D&A building plants (81 to 119). The one acquisition, PepsiCo's China bottlers from 31 Mar 2012, contributed 402.1 of revenue in one quarter (IR12), so roughly 13% of FY2012 group revenue and most of FY2012 beverage growth (+23.3%); it was paid in subsidiary shares, booked a bargain-purchase gain rather than goodwill, and brought a loss-making business (CBL losses US$175.7m in 2010). FY2012 organic growth is therefore lower than reported, which keeps this at 4, not 5."
+  }
+ },
+ "eq_total": 26,
+ "eq_total_files_only": 26,
+ "gate": "Gate: 2 classes <=2 (one-time items, related parties), composite 26/40 -> does not fire.",
+ "data_gaps": [
+  "Customer retention: no repeat-purchase or customer data in the file (file-only scored 2).",
+  "Returns vs peers: no peer ROIC in the file; discount rate not in the file (8-10% assumed).",
+  "Operating cash flow FY2011-12 and cash capex FY2007-12 missing; cash conversion for the two latest years unverified.",
+  "Share-based payment expense FY2008-12 not stated (SBC unverified).",
+  "FY2012 contingent liabilities, guarantees and leases (AR12 notes past p.62) not read (off-balance-sheet unverified).",
+  "FY2004 and FY2012 related-party amounts not transcribed; connected-transaction amounts for 2012 not read.",
+  "Final purchase-price allocation for the PepsiCo bottlers not read (provisional IR12 figures only).",
+  "Beverage market shares print two figures for some years (different measures)."
+ ],
+ "hindsight_caveat": "I recognise the company. From general knowledge after the as-of date I know Tingyi's profit and revenue fell in the years after 2013 and the shares spent long periods below their 2013 level. I scored from the file and from knowledge dated on or before 2013-04-19 only; the knowledge points used are the habitual-purchase nature of the Master Kong brand (customer retention, +1 over file-only) and the hurdle rate assumed for the returns test."
+}
