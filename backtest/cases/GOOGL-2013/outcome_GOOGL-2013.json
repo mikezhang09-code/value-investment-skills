@@ -1,0 +1,137 @@
+{
+ "start_date": "2013-02-14",
+ "end_date": "2026-12-11",
+ "price_start": 787.82,
+ "price_end": 268.85,
+ "currency": "USD",
+ "dividends_per_share": 2.3,
+ "dividends_per_start_share": 46.0,
+ "dividend_count": 11,
+ "specials": [],
+ "split_factor": 20.0,
+ "splits": [
+  {
+   "date": "2022-07-18",
+   "ratio": "20-for-1 (GOOGL and GOOG alike; first split-adjusted trading day)",
+   "source": "https://stockanalysis.com/stocks/googl/statistics/ ; https://stockanalysis.com/stocks/goog/statistics/ (both: forward split Jul 18, 2022, 20:1)"
+  }
+ ],
+ "spin_offs": [
+  {
+   "name": "Class C capital stock (GOOG) distribution - a class distribution, not a split of GOOGL",
+   "ratio": "1 Class C share per Class A/B share",
+   "record_date": "2014-03-27",
+   "distribution_date": "2014-04-02",
+   "ex_date": "2014-04-03",
+   "end_shares_per_start_share": 20.0,
+   "source": "https://press.spglobal.com/2014-02-03-Treatment-of-Google-Stock-Split-in-the-S-P-100-and-S-P-500 (dividend of one share of new class per outstanding share; payable 2014-04-02, ex 2014-04-03) ; https://ir.nasdaq.com/node/81631 (record 2014-03-27, payment 2014-04-02, ex/regular-way GOOG and GOOG->GOOGL ticker change 2014-04-03) ; https://www.sec.gov/Archives/edgar/data/0001288776/000128877615000021/googq12015exhibit991.htm (record 2014-03-27, payment 2014-04-02)"
+  },
+  {
+   "name": "Class C Adjustment Payment (paid in Class C shares)",
+   "ratio": "0.0027455 GOOG per GOOG share held (cash only in lieu of fractions)",
+   "record_date": "2015-04-02",
+   "ex_date": "2015-04-27",
+   "payable_date": "2015-05-04",
+   "total_company_value": "$522 million ($475m in shares + $47m cash, incl. cash in lieu)",
+   "end_shares_per_start_share": 0.05491,
+   "source": "https://www.dtcc.com/-/media/Files/pdf/2015/4/27/0775-15.pdf (stock distribution 0.0027455 Class C per share, record 04/02/2015, ex 04/27/2015, payable 05/04/2015) ; https://miaxglobal.com/sites/default/files/alert-files/GOOG_Distribution_36629.pdf (same ratio and dates) ; https://www.sec.gov/Archives/edgar/data/0001288776/000128877615000021/googq12015exhibit991.htm ($522m, board 2015-04-22 approved payment in Class C shares ~2015-05-04) ; https://www.sec.gov/Archives/edgar/data/1288776/000128877615000035/goog10-qq22015.htm ($475m shares issued, $47m cash)"
+  },
+  {
+   "name": "Combined Class C holding at end",
+   "end_shares_per_start_share": 20.05491,
+   "goog_close_end_date": 264.8,
+   "goog_close_sources": [
+    "https://finance.yahoo.com/quote/GOOG/ (At close: December 11 at 4:00:01 PM EST, 264.80; prev close 268.34)",
+    "https://stockanalysis.com/stocks/goog/history/ (Dec 11, 2026 close 264.80, adj 264.80; O 262.97 H 266.09 L 259.08)"
+   ],
+   "goog_dividends_per_goog_end_share": 2.3,
+   "goog_dividends_per_start_share": 46.126293,
+   "value_per_start_share_ex_dividends": 5310.5402,
+   "value_per_start_share_incl_dividends": 5356.6665
+  }
+ ],
+ "price_end_sources": [
+  "https://uk.marketscreener.com/quote/stock/ALPHABET-INC-24203373/quotes/ (11/12/2026 last 268.85, -1.15%, 21:00:00 GMT, market closed; O 266.22 H 269.72 L 262.07)",
+  "https://stockanalysis.com/stocks/googl/statistics/ (At close: December 11, 2026 4:00 PM EST, 268.85, -3.13 / -1.15%) ; also https://stockanalysis.com/stocks/googl/history/ (Dec 11 close 268.85)"
+ ],
+ "price_end_equivalent": 536.683323,
+ "price_end_equivalent_note": "price_end + (GOOG holding value + dividends on the GOOG holding) per END GOOGL share = 268.85 + (5310.5402 + 46.1263)/20. With dividends_per_share=2.30 (GOOGL only) and split_factor 20 this reproduces end_value. Ex-GOOG-dividend variant (price_end + GOOG value only per end share) = 534.377008.",
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2024-06-10",
+    "amount": 0.2,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2024-09-09",
+    "amount": 0.2,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2024-12-09",
+    "amount": 0.2,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2025-03-10",
+    "amount": 0.2,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2025-06-09",
+    "amount": 0.21,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2025-09-08",
+    "amount": 0.21,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2025-12-08",
+    "amount": 0.21,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2026-03-09",
+    "amount": 0.21,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2026-06-08",
+    "amount": 0.22,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2026-09-04",
+    "amount": 0.22,
+    "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+    "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+   },
+   {
+    "ex_date": "2026-12-07",
+    "amount": 0.22,
+    "type": "regular quarterly cash (identical on GOOGL and GOOG)",
+    "source": "https://marketchameleon.com/Overview/GOOGL/Dividends (ex 7-Dec-2026, $0.22, pay 14-Dec-2026) ; https://stockanalysis.com/stocks/googl/history/ and https://stockanalysis.com/stocks/goog/history/ (adjusted close diverges from close on Dec 4 and not Dec 7: GOOGL 285.39 vs 285.17, GOOG 281.75 vs 281.53, i.e. $0.22 ex on 2026-12-07)"
+   }
+  ],
+  "price_end_total": 10687.5402,
+  "dividends_total": 92.1263,
+  "end_value_per_start_share": 10779.6665,
+  "realized_annual_return": 0.208394,
+  "years": 13.820671
+ },
+ "notes": "Position per start share (one pre-2014 Google Class A share bought 2013-02-14 at 787.82): kept 1 Class A and received 1 Class C in the April 2014 class distribution (record 2014-03-27, paid 2014-04-02, ex 2014-04-03; recorded under spin_offs, not as a split of GOOGL - the scorer formula does not read spin_offs). The 2015 Class C Adjustment Payment ($522m total, owed because GOOG traded below GOOGL over the 365-day lookback ending 2015-04-02) was paid in Class C shares at 0.0027455 GOOG per GOOG held (record 2015-04-02, ex 2015-04-27, paid 2015-05-04; cash only in lieu of fractions, which a single-share holder would actually have received - treated here as shares, valued at the end-date GOOG close as instructed). Alphabet reorganization (effective 2015-10-02/05): each Google share converted one-for-one into the equivalent Alphabet share, tickers unchanged (https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2015-156; Alphabet 10-K FY2015) - no value effect. 20-for-1 split of both classes, first split-adjusted trading 2022-07-18. End holding per start share: 20 GOOGL + 20.05491 GOOG (20 from the 2014 distribution, 0.05491 from the adjustment payment). End closes 2026-12-11 (unadjusted, Nasdaq): GOOGL 268.85 (MarketScreener and StockAnalysis agree; volume 44.9m vs 44.8m, minor feed difference only); GOOG 264.80 (Yahoo Finance and StockAnalysis history agree). Note GOOG closed about 1.5% below GOOGL on the end date; both classes are confirmed by two sources each. Yahoo's GOOGL page and Google Finance/Investing GOOG pages were stale stored copies (Oct-Nov 2026) and were not used. Dividends: Alphabet paid none before June 2024. 11 regular quarterly cash dividends (ex 2024-06-10 to 2026-12-07), all after the 2022 split, $2.30 per share in total, identical amounts and dates on GOOGL and GOOG (StockAnalysis dividend pages for both classes; rows match ref_GOOGL-2018). Dec 2026 $0.22 ex-date 2026-12-07 (on or before 2026-12-11) per MarketChameleon, confirmed by the adjusted-close break between Dec 4 and Dec 7 on StockAnalysis history for both classes ($0.22 implied). MarketChameleon TTM $0.87 = 0.21+0.22+0.22+0.22 consistent. No specials. Counts: 2024 3, 2025 4, 2026 4. dividends_per_share (2.30) is per GOOGL end share only; dividends_per_start_share 46.00 counts the GOOGL holding only; dividends_total (92.1263) adds the GOOG holding's dividends (2.30 x 20.05491 = 46.1263). Because the scorer computes (price_end + dividends_per_share) x split_factor and ignores spin_offs, use price_end_equivalent = 536.683323 = 268.85 + (5310.5402 GOOG value + 46.1263 GOOG dividends)/20, which reproduces end_value 10779.6665 per start share; the variant excluding GOOG dividends is 534.377008. Realized annual return 20.84% over 13.82 years (no reinvestment).",
+ "entered_at": "2026-12-13T07:27:21+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}
