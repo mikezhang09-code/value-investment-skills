@@ -1,0 +1,348 @@
+{
+ "start_date": "2013-08-29",
+ "end_date": "2026-12-11",
+ "price_start": 33.55,
+ "price_end": 439.91,
+ "currency": "USD",
+ "dividends_per_share": 29.3,
+ "dividends_per_start_share": 29.3,
+ "dividend_count": 53,
+ "specials": [],
+ "split_factor": 1.0,
+ "splits": [],
+ "spin_offs": [],
+ "price_end_sources": [
+  "https://www.marketscreener.com/quote/stock/MICROSOFT-CORPORATION-4835/quotes/ (Market Closed - Nasdaq 04:00:00 2026-12-11 pm EST, 439.91; stored copy 2026-12-12 14:44 UTC; 5-day table Dec 10 close 441.60)",
+  "https://finance.yahoo.com/quote/MSFT?webview=1 (At close: December 11 at 4:00:01 PM EST, 439.91; previous close 441.60)"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2013-11-19",
+    "amount": 0.28,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2014-02-18",
+    "amount": 0.28,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2014-05-13",
+    "amount": 0.28,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2014-08-19",
+    "amount": 0.28,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2014-11-18",
+    "amount": 0.31,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2015-02-17",
+    "amount": 0.31,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2015-05-19",
+    "amount": 0.31,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2015-08-18",
+    "amount": 0.31,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2015-11-17",
+    "amount": 0.36,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2016-02-16",
+    "amount": 0.36,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2016-05-17",
+    "amount": 0.36,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2016-08-16",
+    "amount": 0.36,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2016-11-15",
+    "amount": 0.39,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2017-02-14",
+    "amount": 0.39,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2017-05-16",
+    "amount": 0.39,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2017-08-15",
+    "amount": 0.39,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2017-11-15",
+    "amount": 0.42,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2018-02-14",
+    "amount": 0.42,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2018-05-16",
+    "amount": 0.42,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2018-08-15",
+    "amount": 0.42,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2018-11-14",
+    "amount": 0.46,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2019-02-20",
+    "amount": 0.46,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2019-05-15",
+    "amount": 0.46,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2019-08-14",
+    "amount": 0.46,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2019-11-20",
+    "amount": 0.51,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2020-02-19",
+    "amount": 0.51,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2020-05-20",
+    "amount": 0.51,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2020-08-19",
+    "amount": 0.51,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2020-11-18",
+    "amount": 0.56,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2021-02-17",
+    "amount": 0.56,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2021-05-19",
+    "amount": 0.56,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2021-08-18",
+    "amount": 0.56,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2021-11-17",
+    "amount": 0.62,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2022-02-16",
+    "amount": 0.62,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2022-05-18",
+    "amount": 0.62,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2022-08-17",
+    "amount": 0.62,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2022-11-16",
+    "amount": 0.68,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2023-02-15",
+    "amount": 0.68,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2023-05-17",
+    "amount": 0.68,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2023-08-16",
+    "amount": 0.68,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2023-11-15",
+    "amount": 0.75,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2024-02-14",
+    "amount": 0.75,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2024-05-15",
+    "amount": 0.75,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2024-08-15",
+    "amount": 0.75,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2024-11-21",
+    "amount": 0.83,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2025-02-20",
+    "amount": 0.83,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2025-05-15",
+    "amount": 0.83,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2025-08-21",
+    "amount": 0.83,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2025-11-20",
+    "amount": 0.91,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2026-02-19",
+    "amount": 0.91,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2026-05-21",
+    "amount": 0.91,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2026-08-20",
+    "amount": 0.91,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   },
+   {
+    "ex_date": "2026-11-19",
+    "amount": 0.98,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+   }
+  ],
+  "price_end_total": 439.91,
+  "dividends_total": 29.3,
+  "end_value_per_start_share": 469.21,
+  "realized_annual_return": 0.219676,
+  "years": 13.2841
+ },
+ "notes": "End price US$439.91 = Nasdaq regular-session close 2026-12-11 (unadjusted). MarketScreener quotes page (header 'Market Closed - Nasdaq 04:00:00 2026-12-11 pm EST', stored copy 2026-12-12 14:44 UTC) and Yahoo Finance ('At close: December 11 at 4:00:01 PM EST') agree exactly; both give the Dec 10 close as 441.60. Dividends: 53 regular quarterly cash dividends, ex-dates 2013-11-19 through 2026-11-19, sum US$29.30 per share, no reinvestment; 1 in 2013 and 4 in every year 2014-2026. The $0.23 dividend with ex-date 2013-08-13 precedes the 2013-08-29 start and is excluded. The latest $0.98 (ex 2026-11-19, payable 2026-12-10) is included. Sources: 2013-11-19..2017-05-16 (15 rows) from TopForeignStocks, cross-checked row by row against CompaniesMarketCap (stored copy 2026-12-11 04:18 UTC); identical ex-dates and amounts. 2017-08-15..2026-11-19 (38 rows) reused from ref_MSFT-2017.json (TopForeignStocks to 2021-11-17, StockAnalysis from 2022-02-16); spot-check: all 38 rows match CompaniesMarketCap dates and amounts, and the 20 StockAnalysis rows 2022-02-16..2026-11-19 were re-read from StockAnalysis (stored copy 2026-11-26) and match. CompaniesMarketCap's annual totals (2014 1.15 ... 2026 3.71) are consistent with the rows. No special dividend in window: the only outlier in either table is 2004-11-15 (CompaniesMarketCap 3.08 = $3.00 special + $0.08 regular; Microsoft IR lists the $3.00 special, ex 2004-11-15). No split in window: Microsoft IR states the ninth (last) split was 2-for-1 effective 2003-02-18; split_factor 1.0. No spin-off. Realized annual return computed over (2026-12-11 - 2013-08-29)/365.25 = 13.2841 years.",
+ "entered_at": "2026-12-13T07:27:20+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}
