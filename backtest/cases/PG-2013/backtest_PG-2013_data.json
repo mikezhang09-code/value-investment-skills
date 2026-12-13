@@ -1,0 +1,1439 @@
+{
+  "case": "PG-2013",
+  "as_of": "2013-08-15",
+  "currency": "USD",
+  "company": "The Procter & Gamble Company (NYSE: PG), CIK 80424",
+  "anchor_filing": "10-K FY2013 (FYE 30 Jun 2013), accession 0000080424-13-000063, filed and accepted 2013-08-08 06:24:28; as-of = filing date + 7 days = 2013-08-15",
+  "documents": [
+    {
+      "id": "10K13",
+      "doc": "P&G Form 10-K FY2013 (year ended 30 Jun 2013), accession 0000080424-13-000063, accepted 2013-08-08 06:24:28 (directory timestamp). Main document (Items 1-6 and MD&A to segment results; fetch stops at 120,000 characters) and XBRL viewer pages R1 (cover), R2 (earnings), R5 (balance sheet), R8 (cash flow), R11 (PP&E), R15 (EPS), R21/R84 (discontinued operations), R57/R58 (stock-based compensation), R62/R63 (postretirement), R83 (segments); exhibit 21",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042413000063/fy201310kannualreport.htm",
+      "published": "2013-08-08"
+    },
+    {
+      "id": "10K12",
+      "doc": "P&G Form 10-K FY2012, accession 0000080424-12-000063, filed 2012-08-08: XBRL pages R2 (earnings FY2010-12), R3 (balance sheet 2012/2011), R4, R5 (equity statement FY2009-12), R7 (cash flow FY2010-12), R74 (segments FY2010-12)",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042412000063/R2.htm",
+      "published": "2012-08-08"
+    },
+    {
+      "id": "10K11",
+      "doc": "P&G Form 10-K FY2011, accession 0000080424-11-000014, filed 2011-08-10: R4 (balance sheet parenthetical, share counts 2011/2010)",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042411000014/R4.htm",
+      "published": "2011-08-10"
+    },
+    {
+      "id": "10K10",
+      "doc": "P&G Form 10-K FY2010, accession 0001193125-10-188769, filed 2010-08-13: XBRL pages R2.xml (earnings FY2008-10), R3.xml (balance sheet 2010/2009, read to the AOCI line), R7.xml (cash flow FY2008-10, read to treasury purchases), R19.xml (discontinued operations: coffee, pharmaceuticals)",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312510188769/R2.xml",
+      "published": "2010-08-13"
+    },
+    {
+      "id": "10K09",
+      "doc": "P&G Form 10-K FY2009, accession 0001193125-09-175986, EX-13 annual report (letter and MD&A to Grooming segment; statements beyond the 120,000-character limit)",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312509175986/dex13.htm",
+      "published": "2009-08 (filed August 2009; exact acceptance not read)"
+    },
+    {
+      "id": "10K07",
+      "doc": "P&G Form 10-K FY2007, accession 0000950152-07-007152, EX-13 annual report: Financial Highlights five-year table, letter, MD&A start",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000095015207007152/l27490aexv13.htm",
+      "published": "2007-08 (filed August 2007; exact acceptance not read)"
+    },
+    {
+      "id": "10K06",
+      "doc": "P&G Form 10-K FY2006, accession 0000950152-06-007291, EX-13 annual report: Financial Summary, letter, MD&A to Health Care segment (Gillette acquisition, SFAS 123R adoption, market shares)",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000095015206007291/l21828aexv13.htm",
+      "published": "2006-08 (filed August 2006; exact acceptance not read)"
+    },
+    {
+      "id": "REL08",
+      "doc": "P&G 8-K Ex.99 news release dated 2008-08-05 (fiscal 2008 results: earnings, cash flow, balance sheet, segments)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042408000072/amj2008earningspressrel.htm",
+      "published": "2008-08-05"
+    },
+    {
+      "id": "REL07",
+      "doc": "P&G 8-K Ex.99 news release dated 2007-08-03 (fiscal 2007 results)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042407000131/x991.htm",
+      "published": "2007-08-03"
+    },
+    {
+      "id": "REL06",
+      "doc": "P&G 8-K news release tables dated 2006-08-02 (fiscal 2006 results; FY2005 restated for stock option expensing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042406000096/amj06tbl.txt",
+      "published": "2006-08-02"
+    },
+    {
+      "id": "REL05",
+      "doc": "P&G 8-K news release dated 2005-08-01 (fiscal 2005 results, FY2004 comparatives, FY2005 pro forma stock option table)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042405000102/amj05rel.txt",
+      "published": "2005-08-01"
+    },
+    {
+      "id": "GIL8K",
+      "doc": "P&G 8-K exhibit on completion of the Gillette acquisition (refers to 8-K filed 2005-10-03)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000080424/000008042405000187/deal993.txt",
+      "published": "2005-10-03"
+    },
+    {
+      "id": "H15_0812",
+      "doc": "Federal Reserve H.15 Selected Interest Rates, release dated 2013-08-12 (5-9 Aug 2013)",
+      "url": "https://www.federalreserve.gov/releases/h15/20130812/",
+      "published": "2013-08-12"
+    }
+  ],
+  "notes": {
+    "op": "op_profit = reported operating income. Inside: cost of products sold, SG&A (restructuring spending sits in SG&A per 10K13 MD&A), and from FY2012 a separate goodwill and indefinite-lived intangible impairment line (FY2012 1,576; FY2013 308). Outside (below operating income): interest expense, interest income (separate from FY2011 in 10K13; inside other non-operating income before), other non-operating income/(expense) incl. divestiture gains and the FY2013 Iberian JV holding gain.",
+    "ni": "ni = net earnings from continuing operations before noncontrolling interests where the source splits continuing and discontinued (FY2008-FY2013); FY2004-FY2007 = total net earnings as reported (all businesses included as reported). ni_attrib_pg and ni_discontinued given where printed.",
+    "ic": "ic_org = net PP&E + accounts receivable + inventories + other current assets (current deferred taxes and prepaid/other) - accounts payable - accrued and other liabilities (- taxes payable FY2004-FY2008, where the release shows it separately; FY2009+ it sits inside accrued). Excludes goodwill, trademarks and intangibles, other noncurrent assets/liabilities, cash, investment securities and debt.",
+    "history": "ten fiscal years FY2004-FY2013 (June year end), all with income statement, cash flow and balance sheet. Sources differ by year and so do the bases (see each year's basis): FY2011-13 10K13; FY2010 10K12; FY2008-09 10K10; FY2004-07 year-end earnings releases (REL05-REL08). 10-K Item 8 for FY2004-FY2009 lies beyond the fetch tool's 120,000-character limit, so the year-end releases were used. No bridging across bases was done.",
+    "structural_breaks": "(1) Gillette acquired 1 Oct 2005 (FY2006): FY2004-05 exclude Gillette, FY2006 has 9 months, FY2007+ full. (2) Stock option expensing adopted 1 Jul 2005 by modified retrospective method: FY2005 and later restated; FY2004 here as first reported (restated values in restated_10K07). (3) Coffee (Folgers) split-off Nov 2008 (FY2009): discontinued operations; FY2008-09 in 10K10 exclude it, FY2004-07 include it. (4) Pharmaceuticals sold to Warner Chilcott Oct 2009 (FY2010): discontinued; excluded from FY2008-10 continuing ops in 10K10/10K12. (5) Snacks (Pringles) sold to Kellogg 31 May 2012 (FY2012): discontinued; excluded from FY2010-13 continuing ops (10K12, 10K13) but included in FY2004-09 here.",
+    "nci": "noncontrolling interests in equity from FY2010 presentation (SFAS 160): 283 (FY2009), 324 (FY2010), 361 (FY2011), 596 (FY2012), 645 (FY2013). NCI net earnings 110/130/148/90 FY2010/11/12/13. Before FY2010 minority interest is not shown separately in the documents read.",
+    "preferred": "Series A and B ESOP convertible preferred stock inside equity (1,137 at FY2013, 1,195 FY2012, 1,234 FY2011, 1,277 FY2010, 1,324 FY2009); diluted EPS assumes conversion (116.8m shares FY2013)."
+  },
+  "annual_USD_million": {
+    "FY2004": {
+      "period_end": "2004-06-30",
+      "revenue": 51407,
+      "op_profit": 9827,
+      "pretax": 9350,
+      "tax": 2869,
+      "ni": 6481,
+      "da": 1733,
+      "capex": 2024,
+      "ocf": 9362,
+      "src": "IS: REL05 (as first reported, before stock option restatement); CF: REL05 (Wella acquisition in FY2004)",
+      "cogs": 25076,
+      "sga": 16504,
+      "interest_expense": 629,
+      "other_nonop_incl_interest_income": 152,
+      "eps_basic": 2.46,
+      "eps_diluted": 2.32,
+      "dps": 0.93,
+      "diluted_shares_m": 2790.1,
+      "sbc_pretax": null,
+      "gross_margin": 0.5122,
+      "op_margin": 0.1912,
+      "eff_tax": 0.3068,
+      "ocf_to_ni": 1.44,
+      "acquisitions_cash": 7476,
+      "asset_sale_proceeds": 230,
+      "dividends_paid": 2539,
+      "treasury_purchases": 4070,
+      "basis": "as first reported in REL05, before the stock option restatement; includes coffee, pharmaceuticals and snacks (Pringles)",
+      "restated_10K07": {
+        "op_profit": 9382,
+        "ni": 6156,
+        "eps_basic": 2.34,
+        "eps_diluted": 2.2,
+        "src": "10K07 EX-13 Financial Highlights (five-year table, unaudited), restated for stock option expensing; pretax and tax for the restated year not reached"
+      },
+      "acquisitions_note": "acquisitions 7,476 in FY2004 (REL05 cash flow), mainly Wella"
+    },
+    "FY2005": {
+      "period_end": "2005-06-30",
+      "revenue": 56741,
+      "op_profit": 10469,
+      "pretax": 9981,
+      "tax": 3058,
+      "ni": 6923,
+      "da": 1884,
+      "capex": 2181,
+      "ocf": 8679,
+      "src": "IS: REL06 (restated for stock option expensing, modified retrospective, adopted 1 Jul 2005); CF: REL06 (restated)",
+      "cogs": 27872,
+      "sga": 18400,
+      "interest_expense": 834,
+      "other_nonop_incl_interest_income": 346,
+      "eps_basic": 2.7,
+      "eps_diluted": 2.53,
+      "dps": 1.03,
+      "diluted_shares_m": 2737.1,
+      "sbc_pretax": 524,
+      "gross_margin": 0.5088,
+      "op_margin": 0.1845,
+      "eff_tax": 0.3064,
+      "ocf_to_ni": 1.25,
+      "acquisitions_cash": 572,
+      "asset_sale_proceeds": 517,
+      "dividends_paid": 2731,
+      "treasury_purchases": 5026,
+      "basis": "REL06, restated for stock option expensing; includes coffee, pharmaceuticals and snacks; pre-Gillette",
+      "as_first_reported_REL05": {
+        "cogs": 27804,
+        "sga": 18010,
+        "op_profit": 10927,
+        "pretax": 10439,
+        "tax": 3182,
+        "ni": 7257,
+        "eps_diluted": 2.66,
+        "ocf": 8722,
+        "src": "REL05"
+      }
+    },
+    "FY2006": {
+      "period_end": "2006-06-30",
+      "revenue": 68222,
+      "op_profit": 13249,
+      "pretax": 12413,
+      "tax": 3729,
+      "ni": 8684,
+      "da": 2627,
+      "capex": 2667,
+      "ocf": 11375,
+      "src": "IS: REL06, REL07; Gillette from 1 Oct 2005; CF: REL06 (acquisitions +171: Gillette cash acquired exceeded cash paid)",
+      "cogs": 33125,
+      "sga": 21848,
+      "interest_expense": 1119,
+      "other_nonop_incl_interest_income": 283,
+      "eps_basic": 2.79,
+      "eps_diluted": 2.64,
+      "dps": 1.15,
+      "diluted_shares_m": 3285.9,
+      "sbc_pretax": 585,
+      "gross_margin": 0.5145,
+      "op_margin": 0.1942,
+      "eff_tax": 0.3004,
+      "ocf_to_ni": 1.31,
+      "acquisitions_cash": -171,
+      "asset_sale_proceeds": 882,
+      "dividends_paid": 3703,
+      "treasury_purchases": 16830,
+      "basis": "REL06/REL07; Gillette consolidated from 1 Oct 2005 (9 months); includes coffee, pharmaceuticals and snacks",
+      "cash_flow_note": "acquisitions line printed as +171 (an inflow) in REL06; Gillette consideration was P&G shares (0.975 per Gillette share)"
+    },
+    "FY2007": {
+      "period_end": "2007-06-30",
+      "revenue": 76476,
+      "op_profit": 15450,
+      "pretax": 14710,
+      "tax": 4370,
+      "ni": 10340,
+      "da": 3130,
+      "capex": 2945,
+      "ocf": 13435,
+      "src": "IS: REL07 and REL08 (identical), incl coffee and Pringles; CF: REL07/REL08",
+      "cogs": 36686,
+      "sga": 24340,
+      "interest_expense": 1304,
+      "other_nonop_incl_interest_income": 564,
+      "eps_basic": 3.22,
+      "eps_diluted": 3.04,
+      "dps": 1.28,
+      "diluted_shares_m": 3398.6,
+      "sbc_pretax": 668,
+      "gross_margin": 0.5203,
+      "op_margin": 0.202,
+      "eff_tax": 0.2971,
+      "ocf_to_ni": 1.3,
+      "acquisitions_cash": 492,
+      "asset_sale_proceeds": 281,
+      "dividends_paid": 4209,
+      "treasury_purchases": 5578,
+      "basis": "REL07/REL08; includes coffee, pharmaceuticals and snacks"
+    },
+    "FY2008": {
+      "period_end": "2008-06-30",
+      "revenue": 79257,
+      "op_profit": 15979,
+      "pretax": 14885,
+      "tax": 3594,
+      "ni": 11291,
+      "da": 3166,
+      "capex": 3046,
+      "ocf": 15008,
+      "src": "IS: 10K10 R2; CF: 10K10 R7; REL08 printed OCF 15,814 and change in short-term debt 1,844 (10K10: 2,650)",
+      "cogs": 39261,
+      "sga": 24017,
+      "interest_expense": 1467,
+      "other_nonop_incl_interest_income": 373,
+      "ni_discontinued": 784,
+      "ni_total": 12075,
+      "eps_basic": 3.86,
+      "eps_diluted": 3.64,
+      "eps_diluted_cont": 3.4,
+      "dps": 1.45,
+      "sbc_pretax": 555,
+      "gross_margin": 0.5046,
+      "op_margin": 0.2016,
+      "eff_tax": 0.2415,
+      "ocf_to_ni": 1.24,
+      "acquisitions_cash": 381,
+      "asset_sale_proceeds": 928,
+      "dividends_paid": 4655,
+      "treasury_purchases": 10047,
+      "basis": "10K10: continuing operations exclude coffee (Folgers) and pharmaceuticals; snacks still included",
+      "cash_flow_note": "REL08 printed OCF 15,814 (change in short-term debt 1,844); 10K10 prints OCF 15,008 (short-term debt 2,650). 10K10 used; difference not explained in the pages read",
+      "ocf_to_ni_basis": "OCF (includes discontinued operations) / total net earnings incl. disc ops and NCI"
+    },
+    "FY2009": {
+      "period_end": "2009-06-30",
+      "revenue": 76694,
+      "op_profit": 15374,
+      "pretax": 14413,
+      "tax": 3733,
+      "ni": 10680,
+      "da": 3082,
+      "capex": 3238,
+      "ocf": 14919,
+      "src": "IS: 10K10 R2; CF: 10K10 R7 (cash flow not split for disc ops)",
+      "cogs": 38690,
+      "sga": 22630,
+      "interest_expense": 1358,
+      "other_nonop_incl_interest_income": 397,
+      "ni_discontinued": 2756,
+      "ni_total": 13436,
+      "eps_basic": 4.49,
+      "eps_diluted": 4.26,
+      "eps_diluted_cont": 3.39,
+      "dps": 1.64,
+      "sbc_pretax": 516,
+      "gross_margin": 0.4955,
+      "op_margin": 0.2005,
+      "eff_tax": 0.259,
+      "ocf_to_ni": 1.11,
+      "acquisitions_cash": 368,
+      "asset_sale_proceeds": 1087,
+      "dividends_paid": 5044,
+      "treasury_purchases": 6370,
+      "basis": "10K10: continuing operations exclude coffee and pharmaceuticals; snacks still included",
+      "restated_10K13_item6": {
+        "revenue": 75295,
+        "gross_profit": 37644,
+        "op_profit": 15188,
+        "ni_cont": 10645,
+        "ni_discontinued": 2877,
+        "src": "10K13 Item 6 Selected Financial Data (FY2009 restated for snacks)"
+      },
+      "ocf_to_ni_basis": "OCF (includes discontinued operations) / total net earnings incl. disc ops and NCI"
+    },
+    "FY2010": {
+      "period_end": "2010-06-30",
+      "revenue": 77567,
+      "op_profit": 15732,
+      "pretax": 14868,
+      "tax": 4017,
+      "ni": 10851,
+      "da": 3108,
+      "capex": 3067,
+      "ocf": 16131,
+      "src": "IS: 10K12 R2 (FY2010 restated for Pringles disc ops); CF: 10K12 R7",
+      "cogs": 37042,
+      "sga": 24793,
+      "impairment_in_op": 0,
+      "interest_expense": 946,
+      "other_nonop_incl_interest_income": 82,
+      "ni_discontinued": 1995,
+      "ni_total": 12846,
+      "nci_ni": 110,
+      "ni_attrib_pg": 12736,
+      "eps_basic": 4.32,
+      "eps_diluted": 4.11,
+      "eps_diluted_cont": 3.47,
+      "dps": 1.8,
+      "sbc_pretax": 453,
+      "gross_margin": 0.5225,
+      "op_margin": 0.2028,
+      "eff_tax": 0.2702,
+      "ocf_to_ni": 1.26,
+      "acquisitions_cash": 425,
+      "asset_sale_proceeds": 3068,
+      "dividends_paid": 5458,
+      "treasury_purchases": 6004,
+      "basis": "10K12: continuing operations exclude pharmaceuticals and snacks (Pringles)",
+      "as_first_reported_10K10": {
+        "revenue": 78938,
+        "op_profit": 16021,
+        "pretax": 15047,
+        "ni_cont": 10946,
+        "ni_discontinued": 1790,
+        "ni_total": 12736,
+        "src": "10K10 R2"
+      },
+      "ocf_to_ni_basis": "OCF (includes discontinued operations) / total net earnings incl. disc ops and NCI"
+    },
+    "FY2011": {
+      "period_end": "2011-06-30",
+      "revenue": 81104,
+      "op_profit": 15495,
+      "pretax": 14997,
+      "tax": 3299,
+      "ni": 11698,
+      "da": 2838,
+      "capex": 3306,
+      "ocf": 13330,
+      "src": "IS: 10K13 R2 (restated for Pringles disc ops); CF: 10K13 R8",
+      "cogs": 39859,
+      "sga": 25750,
+      "impairment_in_op": 0,
+      "interest_expense": 831,
+      "interest_income": 62,
+      "other_nonop": 271,
+      "ni_discontinued": 229,
+      "ni_total": 11927,
+      "nci_ni": 130,
+      "ni_attrib_pg": 11797,
+      "eps_basic": 4.12,
+      "eps_diluted": 3.93,
+      "eps_diluted_cont": 3.85,
+      "dps": 1.97,
+      "sbc_pretax": 414,
+      "gross_margin": 0.5085,
+      "op_margin": 0.1911,
+      "eff_tax": 0.22,
+      "ocf_to_ni": 1.12,
+      "acquisitions_cash": 474,
+      "asset_sale_proceeds": 225,
+      "dividends_paid": 5767,
+      "treasury_purchases": 7039,
+      "basis": "10K13: continuing operations exclude snacks (Pringles)",
+      "ocf_to_ni_basis": "OCF (includes discontinued operations) / total net earnings incl. disc ops and NCI"
+    },
+    "FY2012": {
+      "period_end": "2012-06-30",
+      "revenue": 83680,
+      "op_profit": 13292,
+      "pretax": 12785,
+      "tax": 3468,
+      "ni": 9317,
+      "da": 3204,
+      "capex": 3964,
+      "ocf": 13284,
+      "src": "IS: 10K13 R2; CF: 10K13 R8",
+      "cogs": 42391,
+      "sga": 26421,
+      "impairment_in_op": 1576,
+      "interest_expense": 769,
+      "interest_income": 77,
+      "other_nonop": 185,
+      "ni_discontinued": 1587,
+      "ni_total": 10904,
+      "nci_ni": 148,
+      "ni_attrib_pg": 10756,
+      "eps_basic": 3.82,
+      "eps_diluted": 3.66,
+      "eps_diluted_cont": 3.12,
+      "dps": 2.14,
+      "sbc_pretax": 377,
+      "gross_margin": 0.4934,
+      "op_margin": 0.1588,
+      "eff_tax": 0.2713,
+      "ocf_to_ni": 1.22,
+      "acquisitions_cash": 134,
+      "asset_sale_proceeds": 2893,
+      "dividends_paid": 6139,
+      "treasury_purchases": 4024,
+      "basis": "10K13: continuing operations exclude snacks (Pringles)",
+      "ocf_to_ni_basis": "OCF (includes discontinued operations) / total net earnings incl. disc ops and NCI"
+    },
+    "FY2013": {
+      "period_end": "2013-06-30",
+      "revenue": 84167,
+      "op_profit": 14481,
+      "pretax": 14843,
+      "tax": 3441,
+      "ni": 11402,
+      "da": 2982,
+      "capex": 4008,
+      "ocf": 14873,
+      "src": "IS: 10K13 R2; CF: 10K13 R8",
+      "cogs": 42428,
+      "sga": 26950,
+      "impairment_in_op": 308,
+      "interest_expense": 667,
+      "interest_income": 87,
+      "other_nonop": 942,
+      "ni_discontinued": 0,
+      "ni_total": 11402,
+      "nci_ni": 90,
+      "ni_attrib_pg": 11312,
+      "eps_basic": 4.04,
+      "eps_diluted": 3.86,
+      "dps": 2.29,
+      "sbc_pretax": 346,
+      "gross_margin": 0.4959,
+      "op_margin": 0.1721,
+      "eff_tax": 0.2318,
+      "ocf_to_ni": 1.3,
+      "acquisitions_cash": 1145,
+      "asset_sale_proceeds": 584,
+      "dividends_paid": 6519,
+      "treasury_purchases": 5986,
+      "basis": "10K13: continuing operations exclude snacks (Pringles)",
+      "ocf_to_ni_basis": "OCF (includes discontinued operations) / total net earnings incl. disc ops and NCI"
+    }
+  },
+  "balance_sheet_USD_million": {
+    "FY2004": {
+      "ppe": 14108,
+      "ar": 4062,
+      "inv": 4400,
+      "oca": 2761,
+      "op_liab": 13860,
+      "ap": 3617,
+      "accrued": 7689,
+      "taxes_payable": 2554,
+      "cash": 4232,
+      "sti": 1660,
+      "std": 8287,
+      "ltd": 12554,
+      "goodwill_and_intangibles": 23900,
+      "other_noncurrent_assets": 1925,
+      "other_liabilities": 5069,
+      "total_assets": 57048,
+      "total_liabilities": 39770,
+      "eq": 17278,
+      "nci": null,
+      "src": "REL05 (as first reported, before stock option restatement)",
+      "ic_org": 11471,
+      "net_debt": 14949,
+      "nci_note": "no separate minority-interest line in the release balance sheet"
+    },
+    "FY2005": {
+      "ppe": 14332,
+      "ar": 4185,
+      "inv": 5006,
+      "oca": 3005,
+      "op_liab": 13598,
+      "ap": 3802,
+      "accrued": 7531,
+      "taxes_payable": 2265,
+      "cash": 6389,
+      "sti": 1744,
+      "std": 11441,
+      "ltd": 12887,
+      "goodwill_and_intangibles": 24163,
+      "other_noncurrent_assets": 2703,
+      "other_liabilities": 5126,
+      "total_assets": 61527,
+      "total_liabilities": 43052,
+      "eq": 18475,
+      "nci": null,
+      "src": "REL06 (restated); REL05 as first reported: other liabilities 6,124, equity 17,477",
+      "ic_org": 12930,
+      "net_debt": 16195,
+      "nci_note": "release balance sheet shows no minority-interest line"
+    },
+    "FY2006": {
+      "ppe": 18770,
+      "ar": 5725,
+      "inv": 6291,
+      "oca": 4487,
+      "op_liab": 17857,
+      "ap": 4910,
+      "accrued": 9587,
+      "taxes_payable": 3360,
+      "cash": 6693,
+      "sti": 1133,
+      "std": 2128,
+      "ltd": 35976,
+      "goodwill_and_intangibles": 89027,
+      "other_noncurrent_assets": 3569,
+      "other_liabilities": 16826,
+      "total_assets": 135695,
+      "total_liabilities": 72787,
+      "eq": 62908,
+      "nci": null,
+      "src": "REL06, REL07",
+      "ic_org": 17416,
+      "net_debt": 30278,
+      "nci_note": "release balance sheet shows no minority-interest line"
+    },
+    "FY2007": {
+      "ppe": 19540,
+      "ar": 6629,
+      "inv": 6819,
+      "oca": 5027,
+      "op_liab": 18678,
+      "ap": 5710,
+      "accrued": 9586,
+      "taxes_payable": 3382,
+      "cash": 5354,
+      "sti": 202,
+      "std": 12039,
+      "ltd": 23375,
+      "goodwill_and_intangibles": 90178,
+      "other_noncurrent_assets": 4265,
+      "other_liabilities": 17162,
+      "total_assets": 138014,
+      "total_liabilities": 71254,
+      "eq": 66760,
+      "nci": null,
+      "src": "REL08 (REL07 prints accrued 9,585, debt due 12,040)",
+      "ic_org": 19337,
+      "net_debt": 29858,
+      "nci_note": "release balance sheet shows no minority-interest line"
+    },
+    "FY2008": {
+      "ppe": 20640,
+      "ar": 6761,
+      "inv": 8416,
+      "oca": 5797,
+      "op_liab": 17874,
+      "ap": 6775,
+      "accrued": 10154,
+      "taxes_payable": 945,
+      "cash": 3313,
+      "sti": 228,
+      "std": 13084,
+      "ltd": 23581,
+      "goodwill_and_intangibles": 94000,
+      "other_noncurrent_assets": 4837,
+      "other_liabilities": 19959,
+      "total_assets": 143992,
+      "total_liabilities": 74498,
+      "eq": 69494,
+      "nci": null,
+      "src": "REL08 (before coffee separation)",
+      "ic_org": 23740,
+      "net_debt": 33124,
+      "nci_note": "release balance sheet shows no minority-interest line"
+    },
+    "FY2009": {
+      "ppe": 19462,
+      "ar": 5836,
+      "inv": 6880,
+      "oca": 4408,
+      "op_liab": 14581,
+      "ap": 5980,
+      "accrued": 8601,
+      "cash": 4781,
+      "sti": null,
+      "std": 16320,
+      "ltd": 20652,
+      "goodwill": 56512,
+      "intangibles": 32606,
+      "other_noncurrent_assets": 4348,
+      "deferred_tax_liab": 10752,
+      "other_noncurrent_liab": 9146,
+      "total_assets": 134833,
+      "total_liabilities": 71451,
+      "eq": 63099,
+      "nci": 283,
+      "eq_incl_nci": 63382,
+      "preferred_in_eq": 1324,
+      "src": "10K10 R3; NCI, preferred, total equity from 10K12 R5 equity statement",
+      "ic_org": 22005,
+      "net_debt": 32191
+    },
+    "FY2010": {
+      "ppe": 19244,
+      "ar": 5335,
+      "inv": 6384,
+      "oca": 4184,
+      "op_liab": 15810,
+      "ap": 7251,
+      "accrued": 8559,
+      "cash": 2879,
+      "sti": null,
+      "std": 8472,
+      "ltd": 21360,
+      "goodwill": 54012,
+      "intangibles": 31636,
+      "other_noncurrent_assets": 4498,
+      "deferred_tax_liab": 10902,
+      "other_noncurrent_liab": 10189,
+      "total_assets": 128172,
+      "total_liabilities": 66733,
+      "eq": 61115,
+      "nci": 324,
+      "eq_incl_nci": 61439,
+      "preferred_in_eq": 1277,
+      "src": "10K10 R3; NCI, preferred, total equity from 10K12 R5 equity statement",
+      "ic_org": 19337,
+      "net_debt": 26953
+    },
+    "FY2011": {
+      "ppe": 21293,
+      "ar": 6275,
+      "inv": 7379,
+      "oca": 5548,
+      "op_liab": 17312,
+      "ap": 8022,
+      "accrued": 9290,
+      "cash": 2768,
+      "sti": null,
+      "std": 9981,
+      "ltd": 22033,
+      "goodwill": 57562,
+      "intangibles": 32620,
+      "other_noncurrent_assets": 4909,
+      "deferred_tax_liab": 11070,
+      "other_noncurrent_liab": 9957,
+      "total_assets": 138354,
+      "total_liabilities": 70353,
+      "eq": 67640,
+      "nci": 361,
+      "eq_incl_nci": 68001,
+      "preferred_in_eq": 1234,
+      "src": "10K12 R3",
+      "ic_org": 23183,
+      "net_debt": 29246
+    },
+    "FY2012": {
+      "ppe": 20377,
+      "ar": 6068,
+      "inv": 6721,
+      "oca": 4685,
+      "op_liab": 16209,
+      "ap": 7920,
+      "accrued": 8289,
+      "cash": 4436,
+      "sti": null,
+      "std": 8698,
+      "ltd": 21080,
+      "goodwill": 53773,
+      "intangibles": 30988,
+      "other_noncurrent_assets": 5196,
+      "deferred_tax_liab": 10132,
+      "other_noncurrent_liab": 12090,
+      "total_assets": 132244,
+      "total_liabilities": 68209,
+      "eq": 63439,
+      "nci": 596,
+      "eq_incl_nci": 64035,
+      "preferred_in_eq": 1195,
+      "src": "10K13 R5",
+      "ic_org": 21642,
+      "net_debt": 25342
+    },
+    "FY2013": {
+      "ppe": 21666,
+      "ar": 6508,
+      "inv": 6909,
+      "oca": 4626,
+      "op_liab": 17605,
+      "ap": 8777,
+      "accrued": 8828,
+      "cash": 5947,
+      "sti": null,
+      "std": 12432,
+      "ltd": 19111,
+      "goodwill": 55188,
+      "intangibles": 31572,
+      "other_noncurrent_assets": 6847,
+      "deferred_tax_liab": 10827,
+      "other_noncurrent_liab": 10579,
+      "total_assets": 139263,
+      "total_liabilities": 70554,
+      "eq": 68064,
+      "nci": 645,
+      "eq_incl_nci": 68709,
+      "preferred_in_eq": 1137,
+      "src": "10K13 R5",
+      "ic_org": 22104,
+      "net_debt": 25596,
+      "available_for_sale_note": "FY2013 cash flow shows purchases of available-for-sale securities 1,605; no separate investment line on the balance sheet face"
+    }
+  },
+  "non_operating_in_op_profit": {
+    "note": "P&G reports interest income and other non-operating income below operating income; no investment gains or associate income identified inside operating income in the pages read.",
+    "below_op_by_year": {
+      "FY2004": {
+        "other_nonop_incl_interest_income": 152
+      },
+      "FY2005": {
+        "other_nonop_incl_interest_income": 346
+      },
+      "FY2006": {
+        "other_nonop_incl_interest_income": 283
+      },
+      "FY2007": {
+        "other_nonop_incl_interest_income": 564
+      },
+      "FY2008": {
+        "other_nonop_incl_interest_income": 373
+      },
+      "FY2009": {
+        "other_nonop_incl_interest_income": 397
+      },
+      "FY2010": {
+        "other_nonop_incl_interest_income": 82
+      },
+      "FY2011": {
+        "interest_income": 62,
+        "other_nonop": 271
+      },
+      "FY2012": {
+        "interest_income": 77,
+        "other_nonop": 185
+      },
+      "FY2013": {
+        "interest_income": 87,
+        "other_nonop": 942
+      }
+    },
+    "FY2013_other_nonop_detail": "10K13 MD&A: other non-operating income increased $757 million to $942 million, driven by a $631 million holding gain on buying the rest of the Iberian Baby Care and Feminine Care joint venture and about $250 million gain on selling the Italian bleach business; prior year included a $130 million PUR divestiture gain.",
+    "inside_op": {
+      "FY2012": "goodwill and indefinite-lived intangible impairments 1,576 (Appliances and Salon Professional; $1.5bn after tax)",
+      "FY2013": "impairments 308 (Appliances goodwill and Braun trade name; $290m after tax)",
+      "restructuring": "restructuring programme of more than $3.5 billion before tax over five years (10K13 MD&A); FY2012 restructuring spending up $510 million inside SG&A; year-by-year amounts not reached"
+    },
+    "src": "10K13 R2, 10K12 R2, 10K10 R2, REL05-REL08, 10K13 MD&A"
+  },
+  "stock_option_cost": {
+    "pre_2005_years_in_window": [
+      "FY2004 (began 2003-07-01)",
+      "FY2005 (began 2004-07-01)"
+    ],
+    "method": "P&G adopted SFAS 123(R) effective 1 July 2005 using the modified retrospective method; prior periods were retrospectively revised to include stock-based compensation (10K06 EX-13 MD&A). REL05 (2005-08-01): \"Effective July 1, the company adopted stock option expensing using the modified retrospective methodology.\"",
+    "FY2005": {
+      "reported_ni": 7257,
+      "deduct_fair_value_expense_net_of_tax": 334,
+      "pro_forma_ni": 6923,
+      "reported_eps_diluted": 2.66,
+      "pro_forma_eps_diluted": 2.53,
+      "src": "REL05 pro forma table (quarterly and FY2005); REL06 shows FY2005 restated NI 6,923, equal to the pro forma figure"
+    },
+    "FY2004": {
+      "reported_ni": 6481,
+      "restated_ni": 6156,
+      "difference": 325,
+      "src": "reported: REL05; restated: 10K07 EX-13 Financial Highlights. The SFAS 123/148 footnote with the FY2004 pro forma line lies in the FY2004/FY2005 10-K notes, which were not reached; difference = reported - restated (computed here, not printed)",
+      "pro_forma_line": null
+    },
+    "later_years_sbc_pretax": {
+      "FY2005": 524,
+      "FY2006": 585,
+      "FY2007": 668,
+      "FY2008": 555,
+      "FY2009": 516,
+      "FY2010": 453,
+      "FY2011": 414,
+      "FY2012": 377,
+      "FY2013": 346
+    },
+    "FY2011_13_split": {
+      "options": {
+        "FY2011": 358,
+        "FY2012": 317,
+        "FY2013": 249
+      },
+      "rsu_and_other": {
+        "FY2011": 56,
+        "FY2012": 60,
+        "FY2013": 97
+      },
+      "tax_benefit": {
+        "FY2011": 117,
+        "FY2012": 102,
+        "FY2013": 96
+      },
+      "src": "10K13 R57"
+    },
+    "valuation_inputs_FY2013": {
+      "volatility": 0.15,
+      "expected_life_years": 8.9,
+      "src": "10K13 R16"
+    },
+    "shares_authorized_m": 180,
+    "shares_available_m": 56,
+    "option_proceeds": {
+      "cash_received_from_exercise": {
+        "FY2011": 1237,
+        "FY2012": 1735,
+        "FY2013": 3294
+      },
+      "src": "10K13 R57"
+    }
+  },
+  "listed_subsidiaries": {
+    "nci_book_FY2013": 645,
+    "subsidiaries_named_in_ex21": [
+      "Procter & Gamble Hygiene & Health Care Limited [India]",
+      "Gillette India Limited [India]",
+      "Procter & Gamble Nigeria Limited [Nigeria]",
+      "Gillette Pakistan Limited [Pakistan]"
+    ],
+    "minority_pct": null,
+    "subsidiary_shares": null,
+    "market_price_as_of": null,
+    "note": "Exhibit 21 (10K13) lists subsidiaries without ownership percentages or listing status. The filings read do not say which subsidiaries are listed or what minority each carries, so no market-value deduction can be sourced here; total NCI book value is 645 (0.9% of equity). Listing status, minority % and as-of prices not recorded (not in documents read).",
+    "src": "10K13 exhibit 21, R5"
+  },
+  "segments_by_year": {
+    "source": "10K12 R74 (FY2010-12), 10K13 R83 (FY2011-13; FY2011-12 identical in both)",
+    "revenue": {
+      "Beauty": {
+        "FY2010": 19258,
+        "FY2011": 19937,
+        "FY2012": 20318,
+        "FY2013": 19956
+      },
+      "Grooming": {
+        "FY2010": 7864,
+        "FY2011": 8245,
+        "FY2012": 8339,
+        "FY2013": 8038
+      },
+      "Health Care": {
+        "FY2010": 11493,
+        "FY2011": 12033,
+        "FY2012": 12421,
+        "FY2013": 12830
+      },
+      "Fabric Care and Home Care": {
+        "FY2010": 25570,
+        "FY2011": 26536,
+        "FY2012": 27254,
+        "FY2013": 27448
+      },
+      "Baby Care and Family Care": {
+        "FY2010": 14736,
+        "FY2011": 15606,
+        "FY2012": 16493,
+        "FY2013": 16790
+      },
+      "Corporate": {
+        "FY2010": -1354,
+        "FY2011": -1253,
+        "FY2012": -1145,
+        "FY2013": -895
+      }
+    },
+    "earnings_before_income_taxes": {
+      "Beauty": {
+        "FY2010": 3444,
+        "FY2011": 3415,
+        "FY2012": 3196,
+        "FY2013": 3215
+      },
+      "Grooming": {
+        "FY2010": 2211,
+        "FY2011": 2375,
+        "FY2012": 2395,
+        "FY2013": 2458
+      },
+      "Health Care": {
+        "FY2010": 2809,
+        "FY2011": 2720,
+        "FY2012": 2718,
+        "FY2013": 2769
+      },
+      "Fabric Care and Home Care": {
+        "FY2010": 5405,
+        "FY2011": 4867,
+        "FY2012": 4645,
+        "FY2013": 4825
+      },
+      "Baby Care and Family Care": {
+        "FY2010": 3270,
+        "FY2011": 3181,
+        "FY2012": 3351,
+        "FY2013": 3509
+      },
+      "Corporate": {
+        "FY2010": -2271,
+        "FY2011": -1561,
+        "FY2012": -3520,
+        "FY2013": -1933
+      }
+    },
+    "net_earnings_cont": {
+      "Beauty": {
+        "FY2010": 2568,
+        "FY2013": 2474
+      },
+      "Grooming": {
+        "FY2010": 1621,
+        "FY2013": 1837
+      },
+      "Health Care": {
+        "FY2010": 1860,
+        "FY2013": 1898
+      },
+      "Fabric Care and Home Care": {
+        "FY2010": 3547,
+        "FY2013": 3126
+      },
+      "Baby Care and Family Care": {
+        "FY2010": 2049,
+        "FY2013": 2242
+      },
+      "Corporate": {
+        "FY2010": -794,
+        "FY2013": -175
+      },
+      "note": "FY2011-12 segment net earnings not recorded"
+    },
+    "FY2013_other": {
+      "da": {
+        "Beauty": 375,
+        "Grooming": 603,
+        "Health Care": 380,
+        "Fabric Care and Home Care": 695,
+        "Baby Care and Family Care": 648,
+        "Corporate": 281
+      },
+      "capex": {
+        "Beauty": 541,
+        "Grooming": 378,
+        "Health Care": 529,
+        "Fabric Care and Home Care": 1115,
+        "Baby Care and Family Care": 1278,
+        "Corporate": 167
+      },
+      "total_assets": {
+        "Beauty": 8396,
+        "Grooming": 23971,
+        "Health Care": 8400,
+        "Fabric Care and Home Care": 12018,
+        "Baby Care and Family Care": 8460,
+        "Corporate": 78018
+      }
+    },
+    "note": "P&G reports segment earnings before income taxes, not operating income. Segment structure FY2010-13 constant (five reportable segments); snacks removed from FY2010 in 10K12.",
+    "older_structures": "REL05-REL08 carry segment tables under earlier structures (FY2006 adds Gillette Blades and Razors 3,499 and Duracell and Braun 2,924 net sales; FY2008 moves to the Beauty/Grooming/Health Care/Fabric and Home/Baby and Family/Snacks, Coffee and Pet Care structure); not recorded line by line here because the bases differ from FY2010-13"
+  },
+  "segments_R1": {
+    "window": "FY2010-FY2013 (3-year revenue CAGR)",
+    "source": "10K12 R74, 10K13 R83",
+    "segments": [
+      {
+        "name": "Beauty",
+        "revenue_start": 19258,
+        "revenue_latest": 19956,
+        "profit_latest": 3215
+      },
+      {
+        "name": "Grooming",
+        "revenue_start": 7864,
+        "revenue_latest": 8038,
+        "profit_latest": 2458
+      },
+      {
+        "name": "Health Care",
+        "revenue_start": 11493,
+        "revenue_latest": 12830,
+        "profit_latest": 2769
+      },
+      {
+        "name": "Fabric Care and Home Care",
+        "revenue_start": 25570,
+        "revenue_latest": 27448,
+        "profit_latest": 4825
+      },
+      {
+        "name": "Baby Care and Family Care",
+        "revenue_start": 14736,
+        "revenue_latest": 16790,
+        "profit_latest": 3509
+      }
+    ],
+    "corporate": {
+      "revenue_start": -1354,
+      "revenue_latest": -895,
+      "profit_latest": -1933
+    },
+    "basis": "profit_latest = FY2013 segment earnings from continuing operations before income taxes (sum incl. Corporate 14,843 = consolidated pretax); FY2010 on the ex-snacks basis of 10K12"
+  },
+  "moat_facts": {
+    "market_share_FY2006": {
+      "hair care": "about 24% global",
+      "fabric care": "about 33% global",
+      "baby care": "about 36% global",
+      "feminine care": "about 36%",
+      "blades and razors": "about 72% global",
+      "alkaline batteries": "about 45% global",
+      "Prilosec OTC": "38% US",
+      "src": "10K06 EX-13 MD&A"
+    },
+    "market_share_FY2007": {
+      "fabric care": "34% global, nearly double the next competitor",
+      "Crest": "38% US",
+      "Always": "more than 55% US",
+      "Tampax": "above 50% US",
+      "blades and razors": "over 70% global",
+      "alkaline batteries": "about 45% global",
+      "Bounty / Charmin": "over 40% / over 25% US",
+      "coffee": "about one-third of US market",
+      "src": "10K07 EX-13 letter and MD&A"
+    },
+    "market_share_FY2009": {
+      "statement": "global blades and razors share about 70%",
+      "src": "10K09 EX-13"
+    },
+    "market_share_FY2013": {
+      "statement": "The impact of overall global market growth was partially offset by market share declines in certain categories (FY2013 and FY2012 MD&A). Segment shares FY2013: Beauty -0.5 pt global, Grooming +0.4 pt, Health Care -0.3 pt",
+      "src": "10K13 MD&A"
+    },
+    "organic_sales_growth": {
+      "FY2005": "8% (REL05: volume +8, FX +2, price +1, mix -1, total +10)",
+      "FY2006": "7% (10K06)",
+      "FY2007": "5% (REL07: 12% total less 2 FX less 5 acq/div)",
+      "FY2008": "5% (REL08)",
+      "FY2009": "2%; price increases added 5% to sales (10K09 EX-13)",
+      "FY2012": "3% (10K13: volume flat, price +4%, mix -1%, FX 0)",
+      "FY2013": "3% (10K13: volume +2%, price +1%, FX -2%)",
+      "FY2010_FY2011": null
+    },
+    "pricing": "FY2009: increased prices to recover higher commodity costs and FX (10K09 letter); FY2012 price +4%; FY2013 price +1% (10K13)",
+    "gross_margin_series": {
+      "FY2004": 0.5122,
+      "FY2005": 0.5088,
+      "FY2006": 0.5145,
+      "FY2007": 0.5203,
+      "FY2008": 0.5046,
+      "FY2009": 0.4955,
+      "FY2010": 0.5225,
+      "FY2011": 0.5085,
+      "FY2012": 0.4934,
+      "FY2013": 0.4959
+    },
+    "advertising_and_rd": {
+      "advertising": {
+        "FY2009": 7453,
+        "FY2010": 8475,
+        "FY2011": 9210,
+        "FY2012": 9345,
+        "FY2013": 9729
+      },
+      "r_and_d": {
+        "FY2009": 1844,
+        "FY2010": 1931,
+        "FY2011": 1982,
+        "FY2012": 2029,
+        "FY2013": 2023
+      },
+      "src": "10K13 Item 6"
+    },
+    "customer_concentration": "Sales to Wal-Mart Stores, Inc. and affiliates about 14% of total revenue in 2013 and 2012, 15% in 2011 (10K13 Item 1)",
+    "employees": {
+      "FY2011": 129000,
+      "FY2012": 126000,
+      "FY2013": 121000,
+      "src": "10K13 Item 1"
+    },
+    "risk_factors_FY2013": "Item 1A has 12 risk-factor headings (text not recorded here)",
+    "gillette_synergies_FY2007": "dilution $0.10-0.12 a share; cost synergies at top end of $1.0-1.2bn target; revenue synergies about $750m next fiscal year (10K07 letter)",
+    "gillette_FY2008": "Gillette was modestly accretive to earnings per share results in 2008 (10K09 EX-13)"
+  },
+  "eq_facts": {
+    "one_time_items": {
+      "FY2004": "acquisitions 7,476 cash (REL05)",
+      "FY2005": "restated for stock option expensing (NI 7,257 -> 6,923)",
+      "FY2006": "Gillette acquired 1 Oct 2005 for about $53.43bn, 0.975 P&G share per Gillette share, 962m P&G shares issued; $352m intangible amortization from revaluing Gillette intangibles (10K06)",
+      "FY2008": "effective tax rate 24.9% vs 29.7% FY2007 (computed from REL08 as first reported: 4,003/16,078 and 4,370/14,710)",
+      "FY2009": "coffee split-off: after-tax gain $2,011m in discontinued operations; 38.7m P&G shares tendered and exchanged, treasury stock +$2,466m (10K10 R19)",
+      "FY2010": "pharmaceuticals sold to Warner Chilcott Oct 2009 for $2.8bn cash; after-tax gain $1,464m in discontinued operations (10K10 R19)",
+      "FY2012": "snacks (Pringles) sold to Kellogg 31 May 2012 for $2.7bn cash; after-tax gain $1.4bn in discontinued operations (10K13 R84); impairments 1,576; restructuring up $510m",
+      "FY2013": "Iberian JV holding gain $631m and Italian bleach sale gain about $250m in other non-operating income; impairments 308(10K13 MD&A)"
+    },
+    "non_gaap": "Core EPS FY2013 $4.05 vs $3.85 FY2012; organic sales growth; free cash flow productivity 95% FY2013 (10K13 MD&A)",
+    "share_count": {
+      "w_basic_m": {
+        "FY2011": 2804.0,
+        "FY2012": 2751.3,
+        "FY2013": 2742.9
+      },
+      "w_diluted_m": {
+        "FY2004": 2790.1,
+        "FY2005": 2737.1,
+        "FY2006": 3285.9,
+        "FY2007": 3398.6,
+        "FY2011": 3001.9,
+        "FY2012": 2941.2,
+        "FY2013": 2930.6
+      },
+      "dilution_components_FY2013": {
+        "preferred_conversion": 116.8,
+        "options_and_unvested": 70.9
+      },
+      "shares_outstanding_m": {
+        "FY2009": 2917.035,
+        "FY2010": 2843.471,
+        "FY2011": null,
+        "FY2012": 2748.0,
+        "FY2013": 2742.3
+      },
+      "treasury_purchases": {
+        "FY2013": 5986,
+        "FY2012": 4024,
+        "FY2011": 7039,
+        "FY2010": 6004,
+        "FY2009": 6370,
+        "FY2008": 10047,
+        "FY2007": 5578,
+        "FY2006": 16830,
+        "FY2005": 5026,
+        "FY2004": 4070
+      },
+      "repurchase_programmes": "Gillette-related programme completed July 2006 with cumulative repurchases of $20.1bn; $16.8bn repurchased in FY2006 (10K06). FY2013: $6.0bn under the plan; plan expired 30 Jun 2013; 12,705,488 shares bought Apr-Jun 2013 at $77.68-$79.40 average (10K13 Item 5)",
+      "src": "10K13 R15, R5; 10K12 R5 equity statement; releases; FY2008-FY2010 weighted shares not reached"
+    },
+    "dividends": "dividends per share FY2004 0.93, FY2005 1.03, FY2006 1.15, FY2007 1.28, FY2008 1.45, FY2009 1.64, FY2010 1.80, FY2011 1.97, FY2012 2.14, FY2013 2.29; preferred dividends net of tax 244 (FY2013), 256 (FY2012), 233 (FY2011)",
+    "investments": "interest income 87 (FY2013), 77 (FY2012), 62 (FY2011); investment securities 1,660 (FY2004), 1,744 (FY2005), 1,133 (FY2006), 202 (FY2007), 228 (FY2008); FY2013 bought 1,605 available-for-sale securities",
+    "working_capital": {
+      "FY2004": {
+        "ar": 4062,
+        "inv": 4400,
+        "ap": 3617
+      },
+      "FY2005": {
+        "ar": 4185,
+        "inv": 5006,
+        "ap": 3802
+      },
+      "FY2006": {
+        "ar": 5725,
+        "inv": 6291,
+        "ap": 4910
+      },
+      "FY2007": {
+        "ar": 6629,
+        "inv": 6819,
+        "ap": 5710
+      },
+      "FY2008": {
+        "ar": 6761,
+        "inv": 8416,
+        "ap": 6775
+      },
+      "FY2009": {
+        "ar": 5836,
+        "inv": 6880,
+        "ap": 5980
+      },
+      "FY2010": {
+        "ar": 5335,
+        "inv": 6384,
+        "ap": 7251
+      },
+      "FY2011": {
+        "ar": 6275,
+        "inv": 7379,
+        "ap": 8022
+      },
+      "FY2012": {
+        "ar": 6068,
+        "inv": 6721,
+        "ap": 7920
+      },
+      "FY2013": {
+        "ar": 6508,
+        "inv": 6909,
+        "ap": 8777
+      }
+    },
+    "ocf_vs_ni": {
+      "FY2004": 1.44,
+      "FY2005": 1.25,
+      "FY2006": 1.31,
+      "FY2007": 1.3,
+      "FY2008": 1.24,
+      "FY2009": 1.11,
+      "FY2010": 1.26,
+      "FY2011": 1.12,
+      "FY2012": 1.22,
+      "FY2013": 1.3
+    },
+    "acquisitions_goodwill": {
+      "goodwill_and_intangibles": {
+        "FY2004": 23900,
+        "FY2005": 24163,
+        "FY2006": 89027,
+        "FY2007": 90178,
+        "FY2008": 94000,
+        "FY2009": 89118,
+        "FY2010": 85648,
+        "FY2011": 90182,
+        "FY2012": 84761,
+        "FY2013": 86760
+      },
+      "share_of_total_assets_FY2013": 0.623,
+      "note": "jump FY2005 24,163 -> FY2006 89,027 = Gillette purchase accounting"
+    },
+    "pensions": {
+      "FY2013": {
+        "pension_obligation": 14514,
+        "pension_assets": 8561,
+        "pension_funded_status": -5953,
+        "retiree_obligation": 5289,
+        "retiree_assets": 3553,
+        "retiree_funded_status": -1736
+      },
+      "FY2012": {
+        "pension_obligation": 13573,
+        "pension_assets": 7974,
+        "pension_funded_status": -5599,
+        "retiree_obligation": 6006,
+        "retiree_assets": 2713,
+        "retiree_funded_status": -3293
+      },
+      "src": "10K13 R62, R63"
+    },
+    "tax": {
+      "FY2004": 0.3068,
+      "FY2005": 0.3064,
+      "FY2006": 0.3004,
+      "FY2007": 0.2971,
+      "FY2008": 0.2415,
+      "FY2009": 0.259,
+      "FY2010": 0.2702,
+      "FY2011": 0.22,
+      "FY2012": 0.2713,
+      "FY2013": 0.2318
+    },
+    "related_parties": "not recorded (proxy not read)",
+    "leases_off_balance_sheet": "not recorded (commitments note pages not read)",
+    "auditor_restatement": "stock option restatement (modified retrospective, FY2006); disc-ops recasts for coffee (FY2009), pharmaceuticals (FY2010), snacks (FY2012); no error restatement seen"
+  },
+  "share_data": {
+    "cover_shares_2013-07-31": 2738760542,
+    "period_end_shares_m": 2742.3,
+    "w_basic_m": 2742.9,
+    "w_diluted_m": 2930.6,
+    "eps_basic": 4.04,
+    "eps_diluted": 3.86,
+    "eps_diluted_cont": 3.86,
+    "non_affiliate_value_2012-12-31_usd_bn": 185,
+    "dps_FY2013": 2.29,
+    "price_range_FY2013": {
+      "Q1 (Sep 2012)": [
+        60.78,
+        69.97
+      ],
+      "Q2 (Dec 2012)": [
+        65.84,
+        70.99
+      ],
+      "Q3 (Mar 2013)": [
+        68.35,
+        77.82
+      ],
+      "Q4 (Jun 2013)": [
+        75.1,
+        82.54
+      ]
+    },
+    "src": "10K13 R1, R2, R5, R15, Item 5"
+  },
+  "market_cap": {
+    "published": [
+      {
+        "date": "2012-12-31",
+        "usd_bn": 185,
+        "source": "10K13",
+        "note": "aggregate market value held by non-affiliates (cover), not total market cap; price not stated"
+      }
+    ],
+    "gap": "no published total market capitalisation near as-of found in the documents read"
+  },
+  "yields": {
+    "us10y_2013-08-09": 0.0257,
+    "us10y_week_ending_2013-08-09_avg": 0.0262,
+    "daily_2013-08-05_to_08-09": [
+      0.0267,
+      0.0267,
+      0.0261,
+      0.0258,
+      0.0257
+    ],
+    "local10y": "USD case: local = US",
+    "source": "H15_0812 (published 2013-08-12)",
+    "note": "latest value published on or before as-of found = 2013-08-09; values for 12-14 Aug appear in the H.15 dated 2013-08-19, published after as-of, not used"
+  },
+  "price": {
+    "date": "2013-08-14",
+    "close": null,
+    "currency": "USD",
+    "source": "awaiting Mike"
+  },
+  "organic_capital_history": {
+    "note": "ten balance sheets FY2004-FY2013 all reached; ic_org from each year's face statement (see notes.ic). FY2004-08 from year-end releases (condensed: other current assets not split), FY2009-13 from XBRL statements.",
+    "ic_org": {
+      "FY2004": 11471,
+      "FY2005": 12930,
+      "FY2006": 17416,
+      "FY2007": 19337,
+      "FY2008": 23740,
+      "FY2009": 22005,
+      "FY2010": 19337,
+      "FY2011": 23183,
+      "FY2012": 21642,
+      "FY2013": 22104
+    }
+  },
+  "gaps": [
+    {
+      "field": "10-K Item 8 notes FY2004-FY2009",
+      "years": "FY2004-FY2009",
+      "where_looked": "sec.gov EX-13 documents for FY2006, FY2007, FY2009 (fetch tool stops at 120,000 characters, before the statements); shell access to sec.gov blocked",
+      "resolution": "year-end earnings releases (REL05-REL08) and 10K10 XBRL used for statements; notes detail (SBC split, pensions, leases, tax) not recorded for those years"
+    },
+    {
+      "field": "SFAS 123/148 pro forma footnote for FY2004",
+      "years": "FY2004",
+      "where_looked": "REL05 (gives FY2005 only), 10K06/10K07 EX-13 first 120,000 characters",
+      "resolution": "reported 6,481 and restated 6,156 recorded; footnote pro forma line null"
+    },
+    {
+      "field": "FY2004 SBC pretax",
+      "years": "FY2004",
+      "where_looked": "REL05 cash flow has no SBC line",
+      "resolution": "null"
+    },
+    {
+      "field": "weighted basic/diluted shares FY2008-FY2010; basic FY2004-07",
+      "years": "FY2004-FY2010",
+      "where_looked": "releases give diluted shares FY2004-07 only; 10K10 EPS note not read",
+      "resolution": "null where missing"
+    },
+    {
+      "field": "FY2010-11 organic sales growth",
+      "years": "FY2010-FY2011",
+      "where_looked": "10K13 MD&A gives FY2012-13 only; FY2010/11 10-K MD&A not read",
+      "resolution": "null"
+    },
+    {
+      "field": "minority interest before FY2009",
+      "years": "FY2004-FY2008",
+      "where_looked": "release balance sheets (condensed)",
+      "resolution": "null; inside other liabilities"
+    },
+    {
+      "field": "listed subsidiaries: minority % and as-of prices",
+      "years": "as-of",
+      "where_looked": "10K13 exhibit 21",
+      "resolution": "not in documents read; NCI book 645"
+    },
+    {
+      "field": "restructuring costs by year",
+      "years": "FY2012-FY2013",
+      "where_looked": "10K13 MD&A (first 120,000 characters)",
+      "resolution": "programme total (>$3.5bn over five years) recorded; yearly amounts null"
+    },
+    {
+      "field": "filing dates of 10K06, 10K07, 10K09",
+      "years": "FY2006, FY2007, FY2009",
+      "where_looked": "EDGAR index pages blocked to the fetch tool",
+      "resolution": "recorded as August of the year; all well before as-of"
+    },
+    {
+      "field": "options and other financing line; PP&E gross detail",
+      "years": "FY2009 (options line), FY2004-FY2012 (gross PP&E)",
+      "where_looked": "10K10 R7.xml cut off; releases condensed",
+      "resolution": "null"
+    },
+    {
+      "field": "FY2011-FY2012 segment net earnings",
+      "years": "FY2011-FY2012",
+      "where_looked": "10K13 R83 read for sales and EBT",
+      "resolution": "not recorded"
+    },
+    {
+      "field": "related parties, leases, purchase obligations",
+      "years": "all",
+      "where_looked": "not read",
+      "resolution": "null"
+    },
+    {
+      "field": "published total market cap near as-of",
+      "years": "as-of",
+      "where_looked": "10K13 cover (non-affiliate value at 2012-12-31 only)",
+      "resolution": "non-affiliate value recorded"
+    }
+  ]
+}
