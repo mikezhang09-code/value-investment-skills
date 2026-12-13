@@ -1,8 +1,10 @@
 # intrinsic-value.md — ADDENDUM 2026-12-11: S1 starter signal for admitted compounders / 复利企业试探仓信号
 
-> **Status: PROPOSED · BACKTEST REGISTERED · NOT BINDING.** Written down on 2026-12-11 at 10:59 UTC, before any of the
-> cases below was read. Nothing here moves a verdict, conviction, fair value or entry zone until the backtest passes
-> and Mike adopts it. Builds on the compounder track (ADDENDUM 2026-12-10, not adopted) and uses its gate unchanged.
+> **Status (2026-12-13, Mike): S1 ADOPTED AS A TRIAL RULE at k = 4, starter 1–2% only, logged case by case in live
+> work (`references/s1-trial-log.md`); amended on the first wrong call.** The sample is not enlarged further to reach the
+> three-trap bar. G (growth-premium cap) is not adopted; its multiple is printed only. The compounder track's valuation
+> and R1 stay not adopted. Written down on 2026-12-11 at 10:59 UTC, before any of the cases below was read; builds on the
+> compounder track (ADDENDUM 2026-12-10) and uses its gate unchanged.
 
 ## Why
 
@@ -120,6 +122,22 @@ every case registered from now on; frozen cases, results files and tally rows ar
 Not adopted (stay method notes): measuring the realized return in the hurdle's currency (ULVR 3), like-for-like R1
 growth (ULVR 4), incremental ROIC before one-off charges (MCD). Not decided: the Step 3b max-not-sum wording (CSCO 2)
 and the evidence-erratum protocol (CSCO 4).
+
+## Decision 2026-12-13 — trial rule (Mike, after Tranche B was scored)
+
+Mike's words: "不再为凑满三个陷阱扩大样本。把 S1 定为 k = 4 的试行规则，只用于 1–2% 的小仓位，以后在实际分析里逐笔记录，有错再改。护城河读法照样要定，因为它决定技能以后怎么打分。"
+
+1. **No further cases** are registered to reach the three-trap bar (reserve 0151-2013 not added). The bar stays printed by
+   `run_backtest.py` as a record; it is not met (eligible winners 3/3, eligible traps 1/3).
+2. **S1 at k = 4 becomes a live trial rule** (SKILL.md Step 7): ELIGIBLE and implied return ≥ r − 4 → a starter of
+   1–2% below the required margin; verdict word, fair value and entry zone unchanged; every firing and near-miss logged
+   in `references/s1-trial-log.md`; amended on the first wrong call.
+3. **Moat reading** (Mike chose the recommended option): every dimension is scored twice, files-only and full (files +
+   general knowledge dated on or before the analysis date). A knowledge point counts only with a dated source; the full
+   total sets the class, r, terminal RONIC and E1; the files-only total sets the S1 size (2% if also ≥ 24, else 1%).
+   `moat-analysis.md`, "Two readings". Evidence: knowledge lifted winners about 5 points and traps about 2; the files
+   alone took no case to 24.
+4. G is not adopted (S1 + G stays PROVISIONAL at m = 3.0, winners 1/3): its multiple is printed only.
 
 ## Horizon (settled 2026-12-11, before any trap was admitted)
 
@@ -363,3 +381,18 @@ are vacuous: no trap reached the price test. Two traps (WMT, DGE) missed wide by
   replaces China Mobile as the reserve, on the second agent's suggestion): Tranche A = the six unvalued 2026-12-10 cases;
   Tranche B = CL-2013, PG-2013, MMM-2018, MDT-2015, 0322-2013; reserve 0151-2013. Added to `backtest_cases.json`
   (`s1g_tranche_b`). Briefs for the evidence, blind-scoring and outcome agents in `backtest/briefs/`.
+- **2026-12-13** — **Tranche A frozen and scored** (PR #6, merged): 600519-2014 VERIFIED, ELIGIBLE, current and track TP
+  (MoS 36.3%, implied 17.95%; realized 23.5% a year); MSFT-2013, GOOGL-2013 and V-2013 not eligible (FN); IBM-2011 and
+  KHC-2017 not eligible (TN). No eligible trap. S1 PROVISIONAL at k = 4; bar winners 3/3, traps 0/3.
+- **2026-12-13** — **Tranche B frozen** (branch `backtest/tranche-b`). PG-2013 and 0322-2013 first frozen QUALIFIED,
+  then re-frozen at 11:16Z with Mike's approval, before any Tranche B outcome existed, with published year-end caps (the
+  COST/MCO method); CL-2013 and MMM-2018 frozen in the same run; MDT-2015 left as frozen (its only pre-as-of year end
+  predates the Covidien shares). Listed minorities at market: Colgate-Palmolive India 49% (US$1.6bn), 3M India 25%
+  (US$0.9bn). **CL-2013: VERIFIED, ELIGIBLE** (moat 24 wide, files only 20, trend 3; EQ 30): current $45.78 vs $114.46,
+  implied return 6.07% vs r − 4 = 6.5% → no signal at any k; G multiple 3.05×. PG, MMM, MDT, 0322 not eligible (E1).
+- **2026-12-13** — **Tranche B outcomes** (separate agent, entered 11:29-11:31Z, after the freeze): CL 5.6% a year, PG 7.6%,
+  MMM 0.9% (with 0.25 Solventum per share), MDT 4.2%, 0322 0.5% (HKD) → all TN. CL is the first counted eligible trap and S1
+  rejected it (TN at k = 2, 3, 4). Decisions: S1 PROVISIONAL at k = 4 (winners 3/3, traps 1/3); S1 + G PROVISIONAL at
+  k = 4, m = 3.0 (winners 1/3, traps 1/3); compounder track DO NOT ADOPT (0 of 13 misses recovered); R1 NOT YET SHOWN.
+- **2026-12-13** — **Trial decision** (section "Decision 2026-12-13" above): S1 at k = 4 adopted as a 1–2% trial rule in
+  SKILL.md Step 7, moat two-reading rule in `moat-analysis.md`, log `references/s1-trial-log.md`; no further cases.

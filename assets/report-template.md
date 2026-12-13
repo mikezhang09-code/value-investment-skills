@@ -494,7 +494,7 @@ Produce these, in this order. Omit one only if the analysis genuinely has no con
 
 | # | Section | 中文 | Must contain |
 |---|---|---|---|
-| 1 | Header + verdict box | 标题与结论 | Verdict, conviction, price (+vintage), base FV with bear/bull, MoS, **discount rate + basis + terminal growth, implied return at price**, entry zone, aggressive, floor, position cap, next review |
+| 1 | Header + verdict box | 标题与结论 | Verdict, conviction, price (+vintage), base FV with bear/bull, MoS, **discount rate + basis + terminal growth, implied return at price**, entry zone, aggressive, floor, position cap, next review; the **S1 trial starter** line (1% / 2% / not eligible, with reason) when `meta.compounder_candidate` is true (SKILL.md Step 7) |
 | 2 | **Anchoring / framing correction** | **锚定偏差修正** | **Mandatory whenever the request arrived with a frame attached** ("crash", "plummeted", "cheap"). State the correction and the chronology table. Skip only if no frame was supplied |
 | 3 | One-sentence thesis | 一句话论点 | The single sentence from §8, both languages, as a blockquote |
 | 4 | What the business is | 业务本质 | 2–4 paragraphs. Plain language. How it actually makes money |
@@ -533,6 +533,7 @@ Use Simplified throughout. Match the coverage book, which is 简体. Gloss each 
 | Fade | 衰减 | Appraisal value | 评估价值 |
 | Watchlist / Accumulate / Pass | 观察名单 / 逐步买入 / 放弃 | Conviction | 信心度 |
 | Position cap | 仓位上限 | Entry zone | 建仓区间 |
+| S1 trial starter | S1 试行试探仓 | Files-only / full moat reading | 护城河仅文件读法 / 完整读法 |
 | Sum-of-the-parts (SOTP) | 分部估值 | Owner earnings | 所有者收益 |
 | Combined ratio | 综合成本率 | Net interest margin (NIM) | 净息差 |
 | Book value per share | 每股账面价值 | Free cash flow | 自由现金流 |

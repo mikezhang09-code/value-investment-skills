@@ -221,6 +221,22 @@ list it as a data gap, not 3.
 
 (For the discount rate and terminal RONIC: ≥24 wide · 18–23 narrow · <18 none.)
 
+### Two readings (adopted 2026-12-13, Mike)
+
+Score every dimension twice and print both totals in the report:
+- **Files-only:** what the filings, results and data in the source trail show.
+- **Full:** the files plus general knowledge **dated on or before the analysis date**. A point above the files-only
+  score must cite a dated source in the evidence line (title, publisher, date: e.g. a market-share study, a regulator's
+  report, a pricing announcement). A knowledge point with no dated source does not count, so that dimension keeps its
+  files-only score.
+
+The **full** total sets the class (wide / narrow / none), the discount-rate add-on, the terminal RONIC and validator E1.
+The **files-only** total sets the S1 trial size (SKILL.md Step 7: 2% if it is also ≥ 24, else 1%).
+
+Why: in the backtest, general knowledge lifted the moat score of winners by about 5 points (Moutai, Google, Microsoft,
+Moody's, Hermès) but traps by about 2, and the files alone took no case to 24. Knowledge can be real insight or
+hindsight; asking for a dated source keeps the first and screens out the second.
+
 ---
 
 ## The Munger Inversion: Moat Stress Test

@@ -9,6 +9,17 @@
 
 ## Cross-file
 
+- **2026-12-13 (d)** — **S1 adopted as a trial rule; moat scored on two readings (Mike).** After Tranche B was scored
+  (CL-2013 the first eligible trap, correctly rejected; eligible winners 3/3, traps 1/3), Mike chose not to enlarge the
+  sample. (1) SKILL.md Step 7: the **S1 trial starter**, the one exception to "no new money below R": a name not owned,
+  D12 ELIGIBLE, implied return ≥ r − 4 → 1–2% starter; the verdict word, fair value and entry zone are unchanged; the
+  report prints an "S1 trial starter" line and the command-center note "S1 1%/2%"; every firing and near-miss is logged in
+  the new `references/s1-trial-log.md`; amended on the first wrong call. (2) `moat-analysis.md` "Two readings": files-only
+  and full (files + general knowledge dated before the analysis); a knowledge point needs a dated source; full sets the
+  class, r, terminal RONIC and E1; files-only sets the S1 size (2% if ≥ 24, else 1%). (3) `data-inputs.md` D12 and
+  `checks-index.md` reworded: ELIGIBLE opens the S1 starter, never the verdict word or data status. G, the compounder
+  track's valuation and R1 stay not adopted. No script changed. Backtest record: `backtest/intrinsic-value-ADDENDUM_2026-12-11_S1.md`.
+
 - **2026-12-13 (c)** — **Backtest scorer reads `price_end_equivalent`. A measurement fix, not a method change.**
   `backtest/run_backtest.py` `realized_cagr` now uses an outcome's `price_end_equivalent` (end-date close plus the
   end-date value of shares distributed to holders, per current share) in place of `price_end` when it is present and
