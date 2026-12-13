@@ -9,6 +9,12 @@
 
 ## Cross-file
 
+- **2026-12-13 (e)** — **`scripts/compounder_track.py` added; first S1 trial-log row.** `validate_inputs.py` imports
+  `compounder_track` from its own directory for check D12, but the module lived only in `backtest/`, so a live run with
+  `meta.compounder_candidate` true stopped on the import. The same file is now in `scripts/` (copied unchanged; it imports
+  `scenario_dcf`, which is already there). Project Knowledge must carry it under `claude/` beside the other scripts.
+  `references/s1-trial-log.md`: first entry, Kweichow Moutai 600519.SH quick thesis of 2026-12-13 — S1 fired at 1%
+  (D12 ELIGIBLE, implied return 6.34% ≥ 4.0%, moat full 25 / files-only 21), verdict PASS, FV ¥1,155.17.
 - **2026-12-13 (d)** — **S1 adopted as a trial rule; moat scored on two readings (Mike).** After Tranche B was scored
   (CL-2013 the first eligible trap, correctly rejected; eligible winners 3/3, traps 1/3), Mike chose not to enlarge the
   sample. (1) SKILL.md Step 7: the **S1 trial starter**, the one exception to "no new money below R": a name not owned,
