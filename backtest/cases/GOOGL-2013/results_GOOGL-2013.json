@@ -1,0 +1,86 @@
+{
+  "id": "GOOGL-2013",
+  "role": "winner",
+  "as_of": "2013-02-15",
+  "frozen_at": "2026-12-13T05:29:33+00:00",
+  "inputs_sha256": "20fc4300094efacd269c03ca469b532cc5e76239cdc4719ccd15d6a99139c8c7",
+  "dcf_sha256": "e3d31f39cb3936bc6afcaba15c323f1de2d420ce8b7d9e19534325aa54215cc8",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2003": 1.3864,
+      "FY2004": 0.9313,
+      "FY2005": 1.3394,
+      "FY2006": 0.9444,
+      "FY2007": 0.7986,
+      "FY2008": 0.6976,
+      "FY2009": 1.0061,
+      "FY2010": 0.848,
+      "FY2011": 0.7853,
+      "FY2012": 0.6951
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2003-FY2012 = 68.6% (need >= 15.0%)",
+      "E7 3-year free cash flow 31,536 vs NOPAT 27,386.6 (115%, need >= 50%); latest year 13,346",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 23/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2013-02-15, on or before analysis date 2013-02-15",
+      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T05:29:33+00:00",
+    "growth": {
+      "g_driver": 0.24860611611388528,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Google (advertising and other)",
+          "weight": 1.0,
+          "cagr": 0.2486,
+          "cagr_used": 0.2486
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.202,
+      "g1": 0.15,
+      "window": "FY2009-FY2012 (3-year revenue CAGR)",
+      "sources": "PR10, 10K12 R41, R87",
+      "excluded": "Motorola Mobile (acquired May 2012: no FY2009 revenue, segment operating loss 393, weight 0 in any case)",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 766.96,
+    "mos_pct": -2.7,
+    "implied_return_pct": 11.26,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "zero_growth": {
+    "value": 465.3,
+    "price_per_share": 787.82,
+    "multiple": 1.6931
+  },
+  "current": {
+    "fair_value": 645.6,
+    "mos_pct": -22.0,
+    "implied_return_pct": 9.39,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 23/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2013-02-15, on or before analysis date 2013-02-15",
+      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    ]
+  }
+}

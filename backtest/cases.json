@@ -53,7 +53,7 @@
       "as_of": "2013-02-15",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "Buffett's self-described miss; mobile-search fears",
       "fetch": [
         "FY2012 10-K",
