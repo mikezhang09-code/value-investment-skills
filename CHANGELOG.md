@@ -9,6 +9,17 @@
 
 ## Cross-file
 
+- **2026-12-13 (c)** — **Backtest scorer reads `price_end_equivalent`. A measurement fix, not a method change.**
+  `backtest/run_backtest.py` `realized_cagr` now uses an outcome's `price_end_equivalent` (end-date close plus the
+  end-date value of shares distributed to holders, per current share) in place of `price_end` when it is present and
+  numeric; `split_factor` still applies, and a missing, null or non-numeric value falls back to `price_end`. Hurdles,
+  `FN_MARGIN`, classifications, the S1 / G / adoption-bar logic and all timestamps are unchanged, and no frozen file was
+  edited or re-run. Realized returns that move: GOOGL-2013 14.98% → 20.84% a year (+5.86 points; the 2014 Class C
+  distribution and the 2015 adjustment shares were missing) and IBM-2011 4.46% → 4.52% (+0.06 points; the 2021
+  Kyndryl shares). No other case carries `price_end_equivalent`, and no TP / FN / TN / FP label or DECISION line
+  changes. `backtest/briefs/outcome-entry.md` now says spin-off value goes in `price_end_equivalent`, not in
+  `dividends_per_share`, with `price_end` kept as the plain close. One test added; 173 tests pass.
+
 - **2026-12-13 (b)** — **Option-cost rule adopted (Mike); S1 adoption bar.** (1) `validate_inputs.py` check **D13**
   and `oe_year`: for a fiscal year that began before stock options were expensed (US 15 Jun 2005; IFRS 1 Jan 2005), owner
   earnings deduct the after-tax option cost from the SFAS 123 / 148 footnote (`option_cost_after_tax`, basis footnote /
