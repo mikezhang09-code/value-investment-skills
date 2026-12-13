@@ -1,0 +1,118 @@
+{
+  "case": "PG-2013",
+  "evidence_cutoff": "2013-08-15",
+  "scored_at": "2026-12-13",
+  "scorer_note": "Blind score per backtest/briefs/blind-scoring.md. Opened only backtest/cases/PG-2013/backtest_PG-2013_data.json (commit 73b017a), references/moat-analysis.md (Moat Scorecard) and references/earnings-quality-and-distortions.md (Gate condition, Report Section Requirements). No web, no other case, no price file.",
+  "moat": {
+    "pricing_power": {
+      "score": 3,
+      "files_only_score": 3,
+      "basis": "files",
+      "evidence": "Gross margin FY2004-FY2013 ranged 49.34% (FY2012) to 52.25% (FY2010), all within about ±1.5 points of a 50.8% midpoint, so inside the ±3-point anchor for 3 (moat_facts.gross_margin_series). Price moves recorded in the file are cost recovery rather than real price gains: FY2009 prices raised 'to recover higher commodity costs and FX' (+5% to sales, organic +2%, so volume fell about 3%), FY2012 price +4% with volume flat, FY2013 price +1% with volume +2%, FY2005 price +1% (moat_facts.organic_sales_growth, pricing). Gross margin drifted down from 52.25% (FY2010) to 49.6% (FY2013). No evidence of above-inflation pricing with rising volume in most years, so not 5; margin stability rules out 1. Anchor 3."
+    },
+    "customer_retention": {
+      "score": 3,
+      "files_only_score": 2,
+      "basis": "files+knowledge",
+      "evidence": "The file has no repeat-purchase or retention data. It shows the largest customer, Wal-Mart, at about 14% of revenue in FY2013 and FY2012 and 15% in FY2011 (moat_facts.customer_concentration), i.e. a stable top customer for three years, short of the 5+ years in anchor 3; products are frequently repurchased household consumables, not one-off or tendered purchases, so not anchor 1. File-only: 2, between 1 and 3. With general knowledge dated before as-of (the Wal-Mart relationship dates from the late 1980s, and laundry, diaper, razor-blade and paper purchases are habitual repeat buys), top customers have been stable well over 5 years: 3."
+    },
+    "market_share_stability": {
+      "score": 4,
+      "files_only_score": 4,
+      "basis": "files",
+      "evidence": "Shares where measured held within about ±2 points: global blades and razors about 72% (FY2006), over 70% (FY2007), about 70% (FY2009); global fabric care about 33% (FY2006) and 34% (FY2007, 'nearly double the next competitor'); baby care about 36%, feminine care about 36%; Always over 55% US, Tampax above 50% US, Bounty over 40% US (moat_facts.market_share_FY2006/FY2007/FY2009). Several categories hold above 40% of a defined market (anchor 5 wording), but the FY2012 and FY2013 MD&A cite 'market share declines in certain categories' (Beauty -0.5 pt, Health Care -0.3 pt, Grooming +0.4 pt in FY2013), and no year-by-year gains are shown. Between 3 and 5: 4. Share data after FY2009 is by segment only, and the 40%+ shares cover a minority of sales."
+    },
+    "returns_vs_peers": {
+      "score": 4,
+      "files_only_score": 4,
+      "basis": "files+knowledge",
+      "evidence": "Computed from the file (NOPAT = operating income before impairment × (1 − tax/pretax)): return on organic invested capital (organic_capital_history.ic_org) was 50-59% in every year FY2004-FY2013, far above any discount rate. Including goodwill and intangibles, return fell from about 19% (FY2004-05) to 8.7-10.9% after Gillette (FY2006-FY2013), only about 0-3 points above a typical 8-9% rate. The file has no peer data, so 'above peer median in 8 of 10 years' cannot be checked. File-only: 4, between 3 (incl. goodwill) and 5 (organic). General knowledge before as-of: P&G's returns were broadly in line with large household-products peers and below Colgate's, which keeps it at 4, not 5."
+    },
+    "barriers_to_entry": {
+      "score": 3,
+      "files_only_score": 3,
+      "basis": "files",
+      "evidence": "Barriers in the file are scale and distribution: advertising $9.7bn and R&D $2.0bn in FY2013, both rising since FY2009 (moat_facts.advertising_and_rd); leading shares in fabric care, baby care, feminine care and blades (moat_facts); Wal-Mart 14% of sales shows reliance on, and access to, the largest retailer. These are scale and brand barriers, not structural ones (network, regulation, switching cost), so not 5. The file names no new entrant either way; the FY2012-13 share declines are not attributed. Anchor 3: scale and distribution deter most entrants."
+    },
+    "moat_trend": {
+      "score": 2,
+      "files_only_score": 2,
+      "basis": "files",
+      "evidence": "Operating margin before impairments fell from 20.3% (FY2010) to 19.1% (FY2011), 17.8% (FY2012) and 17.6% (FY2013); gross margin fell from 52.25% to 49.6% over the same years (annual_USD_million, moat_facts.gross_margin_series). Fabric and Home Care pretax earnings fell from 5,405 (FY2010) to 4,645 (FY2012) before 4,825 (FY2013) (segments_by_year). The FY2012 and FY2013 MD&A cite market share declines in certain categories; a >$3.5bn five-year restructuring programme and headcount cuts from 129,000 to 121,000 (FY2011-13) followed; FY2012-13 impairments of 1,884 hit acquired businesses. Margins falling three years and share falling two years, with the cause not shown to be purely cyclical (commodity costs are part of it, per the FY2009 and FY2012 pricing notes): between 1 and 3, so 2."
+    }
+  },
+  "moat_total": 19,
+  "moat_total_files_only": 18,
+  "moat_class": "narrow",
+  "moat_class_files_only": "narrow",
+  "moat_knowledge_points": "Two dimensions use general knowledge dated before 2013-08-15: customer_retention +1 (long-standing Wal-Mart relationship, habitual repeat purchase) and returns_vs_peers (peer returns, no change to the score). File-only total 18 sits on the narrow/none boundary.",
+  "eq": {
+    "one_time_items": {
+      "score": 3,
+      "files_only_score": 3,
+      "unverified": false,
+      "evidence": "Large divestiture gains are kept in discontinued operations (coffee split-off $2,011m after tax FY2009, pharmaceuticals $1,464m FY2010, Pringles $1.4bn FY2012; eq_facts.one_time_items). But continuing earnings carry recurring 'one-offs': FY2013 other non-operating income 942 includes a $631m Iberian JV holding gain and about $250m Italian bleach sale gain (about 6% of FY2013 continuing pretax of 14,843), FY2012 a $130m PUR gain; impairments 1,576 (FY2012) and 308 (FY2013) sit inside operating income; restructuring of more than $3.5bn over five years sits in SG&A with yearly amounts not disclosed in the file (non_operating_in_op_profit). Effective tax rate swung 22.0%-30.7% (eq_facts.tax). Management reports non-GAAP Core EPS ($4.05 vs GAAP $3.86 FY2013). All items identifiable, but normalisation is needed every year, and the restructuring is policy-contingent and recurring: 3."
+    },
+    "dilution": {
+      "score": 3,
+      "files_only_score": 3,
+      "unverified": false,
+      "evidence": "Gillette was paid in stock: 962m P&G shares issued (FY2006), lifting diluted shares from 2,737m (FY2005) to 3,399m (FY2007). Buybacks of about $71bn over FY2004-FY2013 (eq_facts.share_count.treasury_purchases, including $16.8bn in FY2006) brought diluted shares to 2,931m by FY2013, still about 5% above FY2004 (2,790m). Diluted EPS rose from $2.20 (FY2004 restated) to $3.86 (FY2013), about 6.4% a year, slightly below continuing net income growth of about 7.1% a year (6,156 restated to 11,402). Option exercise proceeds of $1.2-3.3bn a year (FY2011-13) show part of the buyback only offsets options. Per-share value roughly kept pace, at a high cash cost: 3. Weighted shares FY2008-10 missing (gaps)."
+    },
+    "investment_income": {
+      "score": 4,
+      "files_only_score": 4,
+      "unverified": false,
+      "evidence": "Interest income is small (62-87, FY2011-13) and reported below operating income; investment securities were 1,660 (FY2004) falling to 228 (FY2008); no investment gains or associate income found inside operating income (non_operating_in_op_profit.note). FY2013 purchases of available-for-sale securities 1,605 have no separate balance-sheet line. The one notable non-operating gain (FY2013 JV holding gain) is acquisition-related and counted under one-time items. Transparent and immaterial; 4 rather than 5 because the AFS holding and the pre-FY2011 combined interest/other line are not broken out."
+    },
+    "working_capital": {
+      "score": 4,
+      "files_only_score": 4,
+      "unverified": false,
+      "evidence": "Operating cash flow exceeded net earnings every year, 1.11x-1.44x (eq_facts.ocf_vs_ni). Receivables held at about 7.7-8.4% of revenue (4,062 on 51,407 in FY2004; 6,508 on 84,167 in FY2013) and inventory at about 8-9% (4,400 to 6,909; FY2008 peak 8,416). Part of the cash conversion came from stretching payables, up from 3,617 (FY2004) to 8,777 (FY2013), a 2.4x rise against 1.6x revenue, including a jump from 5,980 to 7,251 in FY2010; that is a one-time source that cannot repeat indefinitely. No sign of revenue-receivables divergence: 4."
+    },
+    "sbc": {
+      "score": 4,
+      "files_only_score": 4,
+      "unverified": false,
+      "evidence": "Stock options expensed from 1 July 2005 by the modified retrospective method, with prior years restated (FY2005 NI 7,257 to 6,923; FY2004 6,481 to 6,156) (stock_option_cost.method). Pretax SBC fell from 524 (FY2005, 7.6% of NI) to 346 (FY2013, 3.0%). FY2004 pro forma footnote line not reached (gaps). Whether Core EPS adds back SBC is not stated in the file. Expensed and declining, with buybacks partly absorbing option exercises (cash received $3.3bn FY2013): 4."
+    },
+    "related_parties": {
+      "score": 3,
+      "files_only_score": 3,
+      "unverified": true,
+      "evidence": "Not recorded: proxy and related-party notes not read (eq_facts.related_parties; gaps). Scored 3, unverified, per rubric."
+    },
+    "off_balance_sheet": {
+      "score": 3,
+      "files_only_score": 3,
+      "unverified": false,
+      "evidence": "Pension plans underfunded by 5,953 and retiree benefit plans by 1,736 at FY2013 (5,599 and 3,293 at FY2012) (eq_facts.pensions): together 7.7bn, about 30% of reported net debt of 25,596 and 11% of equity. ESOP convertible preferred 1,137 sits in equity and converts into 116.8m diluted shares. Leases and purchase obligations not recorded (gaps). The main hidden-leverage item is disclosed and sizeable; leases unverified: 3."
+    },
+    "acquisitions": {
+      "score": 3,
+      "files_only_score": 3,
+      "unverified": false,
+      "evidence": "Goodwill and intangibles rose from 24,163 (FY2005) to 89,027 (FY2006) on Gillette (about $53.4bn in stock) and stood at 86,760, 62% of total assets, at FY2013 (eq_facts.acquisitions_goodwill). Return including goodwill is about 10% against about 50% on organic capital (computed). FY2012-13 impairments of 1,884 hit acquired businesses (Appliances and Braun trade name from Gillette; Salon Professional, i.e. the FY2004 Wella deal of 7,476). On the other side, organic sales growth is disclosed every year and was positive throughout (8, 7, 5, 5, 2, n/a, n/a, 3, 3%), Gillette cost synergies reached the top of the $1.0-1.2bn target and it was accretive by FY2008 (moat_facts), and other acquisitions were small (134-1,145 a year after FY2006). Growth was mostly organic outside the single FY2006 step: 3."
+    }
+  },
+  "eq_total": 27,
+  "eq_total_files_only": 27,
+  "eq_unverified": [
+    "related_parties"
+  ],
+  "gate": "Gate: 0 classes ≤2, composite 27/40 → does not fire.",
+  "data_gaps": [
+    "Customer retention: no repeat-purchase or renewal data; Wal-Mart share only FY2011-13",
+    "Peer returns on capital: none in file",
+    "Market share after FY2009 only as segment point changes (FY2013); no category shares FY2010-13",
+    "Organic sales growth FY2010-FY2011",
+    "Restructuring cost by year (programme total >$3.5bn only)",
+    "Weighted shares FY2008-FY2010",
+    "Related parties (proxy not read): EQ class scored 3 unverified",
+    "Leases and purchase obligations",
+    "FY2004 SFAS 123 pro forma line; whether Core EPS adds back SBC",
+    "10-K notes FY2004-FY2009 (pensions, tax, SBC detail) not reached"
+  ],
+  "hindsight_caveat": "I recognise Procter & Gamble and know in broad terms how it fared after August 2013, including later portfolio pruning. Scores are taken from the evidence file and general knowledge dated on or before 2013-08-15; no later fact was used."
+}
