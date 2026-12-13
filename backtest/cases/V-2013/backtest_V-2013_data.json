@@ -1,0 +1,713 @@
+{
+ "case": "V-2013",
+ "as_of": "2013-11-25",
+ "documents": [
+  {
+   "id": "10K13",
+   "doc": "Visa Inc. Form 10-K FY2013 (year ended 30 Sep 2013), accession 0001403161-13-000011, accepted 2013-11-21 19:53:37, filing date 2013-11-22: XBRL R pages R1 (cover), R2 (balance sheet), R4 (operations), R7, R8 (cash flows), R10 (Visa Europe), R53 (investment income), R78, R79, R81 (as-converted shares), R82 (repurchases), R86 (share-based compensation), R104 (tax reconciliation); main document Item 1 and 1A (first 100k characters only)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316113000011/0001403161-13-000011-index.html",
+   "published": "2013-11-22"
+  },
+  {
+   "id": "10K11",
+   "doc": "Visa Inc. Form 10-K FY2011, accession 0001193125-11-315956, accepted 2011-11-17 19:39:34, filing date 2011-11-18: XBRL R2 (balance sheet), R4 (operations FY2009-11), R8 (cash flows FY2009-11); main document Item 1 (first 100k characters)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312511315956/d218694d10k.htm",
+   "published": "2011-11-18"
+  },
+  {
+   "id": "REL10",
+   "doc": "Visa Inc. Form 8-K exhibit 99.1, fiscal Q4 and full-year 2010 earnings release dated 27 Oct 2010 (accession 0001193125-10-237985): balance sheet 30 Sep 2010 and 2009, operations FY2010-09, cash flows FY2010-08, adjusted net income reconciliation",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312510237985/dex991.htm",
+   "published": "2010-10-27"
+  },
+  {
+   "id": "REL09",
+   "doc": "Visa Inc. Form 8-K exhibit 99.1, fiscal Q4 and full-year 2009 earnings release dated 27 Oct 2009 (accession 0001193125-09-214847): balance sheet 30 Sep 2009 and 2008, operations FY2009-08, adjusted net income reconciliation FY2009-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312509214847/dex991.htm",
+   "published": "2009-10-27"
+  },
+  {
+   "id": "10K10",
+   "doc": "Visa Inc. Form 10-K FY2010, accession 0001193125-10-265236, accepted 2010-11-19 16:10:39 (index only: no XBRL R pages served; main document text cut by the fetch tool inside Item 1A, before Item 6)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312510265236/0001193125-10-265236-index.html",
+   "published": "2010-11-19"
+  },
+  {
+   "id": "10K08",
+   "doc": "Visa Inc. Form 10-K FY2008, accession 0001193125-08-240384, accepted 2008-11-20 21:38:24, filing date 2008-11-21 (index only: main document cut by the fetch tool before Item 6; no XBRL)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312508240384/0001193125-08-240384-index.html",
+   "published": "2008-11-21"
+  },
+  {
+   "id": "10K07",
+   "doc": "Visa Inc. Form 10-K FY2007 (period 30 Sep 2007), accession 0001193125-07-270394, filed 2007-12-21: describes the October 2007 reorganization (Visa U.S.A., Visa International, Visa Canada and Inovant became subsidiaries; Visa Europe did not); text cut by the fetch tool before Item 6 and Item 8",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312507270394/0001193125-07-270394.txt",
+   "published": "2007-12-21"
+  },
+  {
+   "id": "H15",
+   "doc": "Federal Reserve statistical release H.15 Selected Interest Rates, release dated 25 Nov 2013 (10-year Treasury constant maturity)",
+   "url": "https://www.federalreserve.gov/releases/h15/20131125/",
+   "published": "2013-11-25"
+  }
+ ],
+ "notes": {
+  "op": "Operating profit = reported operating income. Inside: total operating revenues net of client (volume and support) incentives, which include the base Visa Europe licence fee of about 143 a year in other revenues (R10); operating expenses incl. share-based compensation (inside personnel), depreciation and amortization incl. amortization of acquired finite-lived intangibles, restructuring (FY2008 140, FY2009 67) and the litigation provision line (FY2008 1,470, FY2009 2, FY2010 -45, FY2011 7, FY2012 4,100, FY2013 3). Investment income, interest expense, equity in affiliates, Visa Europe put revaluations and 'other' sit below operating income in 'non-operating income' / 'other income (expense)', so non-operating items inside op_profit = 0. FY2009 line items were reclassified in later filings (personnel 1,143 -> 1,228, professional fees 353 -> 268); totals unchanged.",
+  "ic": "organic invested capital = property, equipment and technology, net + accounts receivable + settlement receivable + client incentive assets (current and non-current) + prepaid expenses and other current assets - (accounts payable + settlement payable + accrued compensation and benefits + client incentive liabilities + accrued liabilities). Excluded: cash, restricted cash (litigation escrow), trading and available-for-sale investment securities, customer collateral (equal asset and liability), income tax receivable, deferred tax assets and liabilities, other non-current assets and liabilities, goodwill, intangible assets (incl. the indefinite-lived customer relationships and reacquired rights from the 2007 reorganization), accrued litigation, debt and the FY2008 redeemable class C stock.",
+  "history": "REACHABLE HISTORY = six fiscal years FY2008-FY2013, all with a balance sheet and cash flow. Visa Inc. came into being as an operating group on 1 Oct 2007 (start of FY2008) when Visa U.S.A., Visa International, Visa Canada and Inovant became its subsidiaries (10K07); Visa Europe stayed outside. IPO March 2008 (FY2008 cash flow: proceeds 19,100 net of 550 costs; redemption of stock 13,446). FY2004-FY2007 are null: no Visa Inc. consolidated figures exist for those years. Where looked: the FY2007 10-K (10K07) text is cut by the fetch tool before Items 6 and 8; the FY2008 and FY2010 10-K main documents are cut inside Item 1A, before the five-year selected data; the FY2010 10-K serves no XBRL R pages; data.sec.gov (XBRL companyfacts) and EDGAR full-text search were refused by this environment's network. The pre-reorganization predecessor (Visa U.S.A. alone, per the reorganization accounting) would in any case not be the same business as the combined group. Expect E2 to fail as a data limit.",
+  "cyclical": "not a capital-spending-cycle business: revenue rose every year FY2008-FY2013 (6,263 -> 11,778), including FY2009; operating income swings come from litigation provisions (FY2008, FY2012), not from volume",
+  "litigation": "U.S. covered litigation is funded by the retrospective responsibility plan: an escrow account funded from IPO proceeds and later deposits (FY2008 3,000; FY2009 1,800; FY2010 500; FY2011 1,200; FY2012 1,715), with deposits after the IPO made by reducing the class B to class A conversion rate (0.4206 at 30 Sep 2013, R81). The interchange MDL class settlement of about $4.0bn was paid from the escrow on 10 Dec 2012 (10K13 Item 1). Escrow 49 left at 30 Sep 2013. Accrued litigation 5 at 30 Sep 2013. RRP note R11 did not return its figures.",
+  "visa_europe": "Visa Europe holds a perpetual put option requiring Visa to buy all of Visa Europe's stock at a price set by Visa's forward P/E applied to Visa Europe's adjusted sustainable income (R10); carried at fair value about 145 (40% exercise probability assumed); the filing says the actual price could be several billion dollars or more. FY2011 non-operating income includes a 122 fair-value decrease; FY2010 79 (REL10).",
+  "share_classes": "three common classes: class A (listed), class B (held by U.S. member banks, convertible to A at 0.4206 at 30 Sep 2013 after the covered litigation is resolved; the rate falls with each escrow deposit), class C (former non-U.S. members, 1:1). Diluted EPS uses as-converted class A shares.",
+  "segments": "Visa reports one reportable segment (single operating segment; R21/R78 carry only geographic and customer concentration items). segments_by_year therefore records the revenue categories of the operations statement, not segments.",
+  "minority": "no listed subsidiary; non-controlling interest 0 at 30 Sep 2013 (3 at 2010, 4 at 2009, joint venture)",
+  "option_cost": "no fiscal year in the reachable window began before 15 Jun 2005, so the SFAS 123 / 148 pro forma lines do not apply; share-based compensation expense recorded per year under annual.sbc (cash-flow statement add-back)"
+ },
+ "annual_USD_million": {
+  "FY2004": {
+   "period_end": "2004-09-30",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable: Visa Inc. did not exist before the October 2007 reorganization; see notes.history"
+  },
+  "FY2005": {
+   "period_end": "2005-09-30",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable; see notes.history"
+  },
+  "FY2006": {
+   "period_end": "2006-09-30",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable; see notes.history"
+  },
+  "FY2007": {
+   "period_end": "2007-09-30",
+   "revenue": null,
+   "op_profit": null,
+   "pretax": null,
+   "tax": null,
+   "ni": null,
+   "da": null,
+   "capex": null,
+   "ocf": null,
+   "src": null,
+   "note": "not reachable as Visa Inc.: the FY2007 10-K (10K07) predates the reorganization and its financial statements could not be read; see notes.history"
+  },
+  "FY2008": {
+   "period_end": "2008-09-30",
+   "revenue": 6263,
+   "op_profit": 1232,
+   "pretax": 1336,
+   "tax": 532,
+   "ni": 804,
+   "da": 237,
+   "capex": 415,
+   "ocf": 531,
+   "sbc": 74,
+   "litigation_provision": 1470,
+   "src": "REL09 (operations FY2008 column); REL10 (cash flows FY2008 column)",
+   "note": "first fiscal year of the combined Visa Inc. (reorganization 1 Oct 2007, IPO March 2008); op_profit after litigation provision 1,470 and restructuring 140 (REL09 non-GAAP table)",
+   "op_margin": 0.1967,
+   "eff_tax": 0.3982,
+   "ocf_to_ni": 0.66,
+   "capex_to_revenue": 0.0663,
+   "invested_capital_organic": 910
+  },
+  "FY2009": {
+   "period_end": "2009-09-30",
+   "revenue": 6911,
+   "op_profit": 3538,
+   "pretax": 4000,
+   "tax": 1648,
+   "ni": 2353,
+   "da": 226,
+   "capex": 306,
+   "ocf": 558,
+   "sbc": 115,
+   "litigation_provision": 2,
+   "src": "10K11 R4, R8 (FY2009 column); REL09",
+   "note": "OCF after accrued litigation payments 2,201 (offset by escrow releases 2,028 in financing); investment income 575 includes gain on sale of other investments 473 (REL10 cash flow)",
+   "op_margin": 0.5119,
+   "eff_tax": 0.412,
+   "ocf_to_ni": 0.24,
+   "capex_to_revenue": 0.0443,
+   "invested_capital_organic": 711
+  },
+  "FY2010": {
+   "period_end": "2010-09-30",
+   "revenue": 8065,
+   "op_profit": 4589,
+   "pretax": 4638,
+   "tax": 1674,
+   "ni": 2966,
+   "da": 265,
+   "capex": 241,
+   "ocf": 2691,
+   "sbc": 131,
+   "litigation_provision": -45,
+   "src": "10K11 R4, R8 (FY2010 column); REL10",
+   "op_margin": 0.569,
+   "eff_tax": 0.3609,
+   "ocf_to_ni": 0.91,
+   "capex_to_revenue": 0.0299,
+   "invested_capital_organic": 797
+  },
+  "FY2011": {
+   "period_end": "2011-09-30",
+   "revenue": 9188,
+   "op_profit": 5456,
+   "pretax": 5656,
+   "tax": 2010,
+   "ni": 3650,
+   "da": 288,
+   "capex": 353,
+   "ocf": 3872,
+   "sbc": 154,
+   "litigation_provision": 7,
+   "src": "10K13 R4, R8 (FY2011 column); 10K11 R4, R8",
+   "op_margin": 0.5938,
+   "eff_tax": 0.3554,
+   "ocf_to_ni": 1.06,
+   "capex_to_revenue": 0.0384,
+   "invested_capital_organic": 1046
+  },
+  "FY2012": {
+   "period_end": "2012-09-30",
+   "revenue": 10421,
+   "op_profit": 2139,
+   "pretax": 2207,
+   "tax": 65,
+   "ni": 2144,
+   "da": 333,
+   "capex": 376,
+   "ocf": 5009,
+   "sbc": 147,
+   "litigation_provision": 4100,
+   "src": "10K13 R4, R8 (FY2012 column)",
+   "note": "op_profit after the 4,100 covered-litigation provision; tax 65 after reversal of tax reserves 299 and California deferred-tax remeasurement 208 (R104)",
+   "op_margin": 0.2053,
+   "eff_tax": 0.0295,
+   "ocf_to_ni": 2.34,
+   "capex_to_revenue": 0.0361,
+   "invested_capital_organic": 455
+  },
+  "FY2013": {
+   "period_end": "2013-09-30",
+   "revenue": 11778,
+   "op_profit": 7239,
+   "pretax": 7257,
+   "tax": 2277,
+   "ni": 4980,
+   "da": 397,
+   "capex": 471,
+   "ocf": 3022,
+   "sbc": 179,
+   "litigation_provision": 3,
+   "src": "10K13 R4, R8",
+   "note": "OCF after accrued litigation payment 4,384 (the ~$4.0bn class settlement paid from the escrow on 10 Dec 2012; escrow release 4,383 sits in financing)",
+   "op_margin": 0.6146,
+   "eff_tax": 0.3138,
+   "ocf_to_ni": 0.61,
+   "capex_to_revenue": 0.04,
+   "invested_capital_organic": 386
+  }
+ },
+ "balance_sheet_USD_million": {
+  "FY2004": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable; see notes.history"
+  },
+  "FY2005": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable; see notes.history"
+  },
+  "FY2006": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable; see notes.history"
+  },
+  "FY2007": {
+   "ic_org": null,
+   "src": null,
+   "note": "not reachable; see notes.history"
+  },
+  "FY2008": {
+   "ppe": 1080,
+   "ar": 342,
+   "settlement_receivable": 1131,
+   "client_incentives_asset_current": 256,
+   "client_incentives_asset_noncurrent": 123,
+   "oca": 1190,
+   "ap": 159,
+   "settlement_payable": 1095,
+   "accrued_comp": 420,
+   "client_incentives_liability": 249,
+   "accrued_liabilities": 306,
+   "op_liab": 2229,
+   "ic_org": 910,
+   "cash": 4979,
+   "sti": 599,
+   "restricted_cash_litigation_escrow": 1928,
+   "debt": 106,
+   "eq": 21141,
+   "nci": 0,
+   "accrued_litigation": 3758,
+   "intangibles": 10883,
+   "goodwill": 10213,
+   "src": "REL09 (30 Sep 2008 column)",
+   "oca_excluded_from_ic": 983,
+   "note": "prepaid expenses and other current assets 1,190 include the Reserve Primary Fund money-market investment reclassified out of cash (983, REL10 cash flow 'reclassification of money market investment'); excluded from ic_org as an investment. Investments (sti) = AFS current 355 + non-current 244. Redeemable class C (series III) common stock 1,508 (current liability) and class C (series II) temporary equity 1,136 not included in op_liab or eq"
+  },
+  "FY2009": {
+   "ppe": 1204,
+   "ar": 444,
+   "settlement_receivable": 605,
+   "client_incentives_asset_current": 214,
+   "client_incentives_asset_noncurrent": 102,
+   "oca": 366,
+   "ap": 156,
+   "settlement_payable": 634,
+   "accrued_comp": 396,
+   "client_incentives_liability": 284,
+   "accrued_liabilities": 754,
+   "op_liab": 2224,
+   "ic_org": 711,
+   "cash": 4617,
+   "sti": 283,
+   "restricted_cash_litigation_escrow": 1715,
+   "debt": 56,
+   "eq": 23189,
+   "nci": 4,
+   "accrued_litigation": 1717,
+   "intangibles": 10883,
+   "goodwill": 10208,
+   "src": "REL10 / REL09 (30 Sep 2009 column)",
+   "note": "prepaid and other current assets 366 may still hold the residual Reserve Primary Fund balance (distributions of 89 followed in FY2010); not separated, left in ic_org"
+  },
+  "FY2010": {
+   "ppe": 1357,
+   "ar": 476,
+   "settlement_receivable": 402,
+   "client_incentives_asset_current": 175,
+   "client_incentives_asset_noncurrent": 101,
+   "oca": 242,
+   "ap": 137,
+   "settlement_payable": 406,
+   "accrued_comp": 370,
+   "client_incentives_liability": 418,
+   "accrued_liabilities": 625,
+   "op_liab": 1956,
+   "ic_org": 797,
+   "cash": 3867,
+   "sti": 208,
+   "restricted_cash_litigation_escrow": 1936,
+   "debt": 44,
+   "eq": 25011,
+   "nci": 3,
+   "accrued_litigation": 697,
+   "intangibles": 11478,
+   "goodwill": 11447,
+   "src": "10K11 R2; REL10 (30 Sep 2010 column)"
+  },
+  "FY2011": {
+   "ppe": 1541,
+   "ar": 560,
+   "settlement_receivable": 412,
+   "client_incentives_asset_current": 278,
+   "client_incentives_asset_noncurrent": 85,
+   "oca": 265,
+   "ap": 169,
+   "settlement_payable": 449,
+   "accrued_comp": 387,
+   "client_incentives_liability": 528,
+   "accrued_liabilities": 562,
+   "op_liab": 2095,
+   "ic_org": 1046,
+   "cash": 2127,
+   "sti": 1982,
+   "restricted_cash_litigation_escrow": 2857,
+   "debt": 0,
+   "eq": 26437,
+   "nci": 0,
+   "accrued_litigation": 425,
+   "intangibles": 11436,
+   "goodwill": 11668,
+   "src": "10K11 R2 (30 Sep 2011 column)"
+  },
+  "FY2012": {
+   "ppe": 1634,
+   "ar": 723,
+   "settlement_receivable": 454,
+   "client_incentives_asset_current": 209,
+   "client_incentives_asset_noncurrent": 58,
+   "oca": 122,
+   "ap": 152,
+   "settlement_payable": 719,
+   "accrued_comp": 460,
+   "client_incentives_liability": 830,
+   "accrued_liabilities": 584,
+   "op_liab": 2745,
+   "ic_org": 455,
+   "cash": 2074,
+   "sti": 4026,
+   "restricted_cash_litigation_escrow": 4432,
+   "debt": 0,
+   "eq": 27630,
+   "nci": 0,
+   "accrued_litigation": 4386,
+   "intangibles": 11420,
+   "goodwill": 11681,
+   "src": "10K13 R2 (30 Sep 2012 column)",
+   "note": "income tax receivable 179 excluded from ic_org (tax)"
+  },
+  "FY2013": {
+   "ppe": 1732,
+   "ar": 761,
+   "settlement_receivable": 799,
+   "client_incentives_asset_current": 282,
+   "client_incentives_asset_noncurrent": 89,
+   "oca": 187,
+   "ap": 184,
+   "settlement_payable": 1225,
+   "accrued_comp": 523,
+   "client_incentives_liability": 919,
+   "accrued_liabilities": 613,
+   "op_liab": 3464,
+   "ic_org": 386,
+   "cash": 2186,
+   "sti": 4829,
+   "restricted_cash_litigation_escrow": 49,
+   "debt": 0,
+   "eq": 26870,
+   "nci": 0,
+   "accrued_litigation": 5,
+   "intangibles": 11351,
+   "goodwill": 11681,
+   "src": "10K13 R2 (30 Sep 2013 column)",
+   "note": "income tax receivable 142 excluded from ic_org (tax); accrued liabilities 613 include the Visa Europe put option liability of about 145 (R10)"
+  }
+ },
+ "non_operating_items": {
+  "inside_op_profit": "none: investment income, interest and Visa Europe put revaluations are reported below operating income",
+  "below_op_profit": {
+   "FY2008": {
+    "interest_expense": -143,
+    "investment_income": 211,
+    "other": 35,
+    "equity_in_affiliates": 1,
+    "total": 104,
+    "src": "REL09"
+   },
+   "FY2009": {
+    "interest_expense": -115,
+    "investment_income": 575,
+    "other": 2,
+    "total": 462,
+    "note": "investment income includes gain on sale of other investments 473 (REL10 cash flow)",
+    "src": "10K11 R4"
+   },
+   "FY2010": {
+    "interest_expense": -72,
+    "investment_income": 49,
+    "other": 79,
+    "equity_in_affiliates": -7,
+    "total": 49,
+    "note": "other includes Visa Europe put revaluation 79 (untaxed; REL10 adjusted NI table)",
+    "src": "REL10; 10K11 R4"
+   },
+   "FY2011": {
+    "interest_expense": -32,
+    "investment_income": 108,
+    "other": 124,
+    "total": 200,
+    "note": "other includes Visa Europe put revaluation 122; investment income includes gain on other investments 92 (R53)",
+    "src": "10K11 R4; 10K13 R53"
+   },
+   "FY2012": {
+    "total": 68,
+    "investment_income": 36,
+    "src": "10K13 R4, R53"
+   },
+   "FY2013": {
+    "total": 18,
+    "investment_income": 22,
+    "src": "10K13 R4, R53"
+   }
+  },
+  "one_time_items_in_op_profit_per_company": {
+   "FY2008": {
+    "litigation_reserve": 1457,
+    "restructuring": 140,
+    "asset_step_up_amortization": 68
+   },
+   "FY2009": {
+    "restructuring": 67,
+    "asset_step_up_amortization": 68
+   },
+   "src": "REL09 non-GAAP reconciliation (company's own adjustments)"
+  }
+ },
+ "stock_option_cost": {
+  "pre_2005_years_in_window": "none reachable (FY2004-FY2005 null; Visa Inc. not yet formed)",
+  "sbc_expense": {
+   "FY2008": 74,
+   "FY2009": 115,
+   "FY2010": 131,
+   "FY2011": 154,
+   "FY2012": 147,
+   "FY2013": 179
+  },
+  "src": "REL10 cash flow (FY2008-10), 10K11 R8, 10K13 R8 / R86",
+  "detail_FY2013": "options vest over 3 years; unrecognized cost 15 (options), 117 (RSAs), 38 (RSUs), 15 (performance shares); intrinsic value of options exercised 176 (FY2013), 247 (FY2012), 77 (FY2011); 2007 Equity Incentive Plan authorizes up to 59m class A shares (R86)"
+ },
+ "segments_by_year": {
+  "source": "10K13 R4 (FY2011-13), 10K11 R4 (FY2009-11); revenue categories, single reportable segment",
+  "revenue": {
+   "Service revenues": {
+    "FY2010": 3497,
+    "FY2011": 4261,
+    "FY2012": 4872,
+    "FY2013": 5352
+   },
+   "Data processing revenues": {
+    "FY2010": 3125,
+    "FY2011": 3478,
+    "FY2012": 3975,
+    "FY2013": 4642
+   },
+   "International transaction revenues": {
+    "FY2010": 2290,
+    "FY2011": 2674,
+    "FY2012": 3025,
+    "FY2013": 3389
+   },
+   "Other revenues": {
+    "FY2010": 713,
+    "FY2011": 655,
+    "FY2012": 704,
+    "FY2013": 716
+   },
+   "Client incentives": {
+    "FY2010": -1560,
+    "FY2011": -1880,
+    "FY2012": -2155,
+    "FY2013": -2321
+   },
+   "Total operating revenues": {
+    "FY2010": 8065,
+    "FY2011": 9188,
+    "FY2012": 10421,
+    "FY2013": 11778
+   }
+  },
+  "geographic": "revenue concentration item 54% (FY2013), 55% (FY2012), 56% (FY2011) tagged as geographic concentration in R78 (region not named in the detail page); long-lived PP&E United States 1,621 / international 111 at 30 Sep 2013 (R79)"
+ },
+ "segments_R1": {
+  "window": "FY2010-FY2013 (3-year revenue CAGR)",
+  "source": "10K11 R4, 10K13 R4",
+  "segments": [
+   {
+    "name": "Visa Inc. (single reportable segment)",
+    "revenue_start": 8065,
+    "revenue_latest": 11778,
+    "profit_latest": 7239
+   }
+  ],
+  "basis": "profit_latest = FY2013 consolidated operating income"
+ },
+ "moat_facts": {
+  "network_scale": {
+   "CY2012": {
+    "payments_volume_usd_bn": 4018,
+    "total_volume_usd_bn": 6409,
+    "transactions_bn": 81.6,
+    "cards_m": 2128,
+    "src": "10K13 Item 1 competitor table"
+   },
+   "CY2010": {
+    "payments_volume_usd_bn": 3273,
+    "total_volume_usd_bn": 5191,
+    "transactions_bn": 70.8,
+    "cards_m": 1897,
+    "src": "10K11 Item 1 competitor table"
+   },
+   "statement": "'Based on payments volume, total volume and number of transactions, Visa is the largest retail electronic payments network in the world.' (10K13 Item 1)"
+  },
+  "business_model": "'We do not earn revenues from, or bear credit risk with respect to, interest or fees paid by account holders'; Visa is not a bank and does not issue cards (10K13 Item 1)",
+  "competition": "competes with paper, card, eCommerce and mobile payments: MasterCard, American Express, Discover, JCB, Diners Club; domestic debit networks STAR, NYCE, PULSE, EFTPOS, NETS, Interac; China UnionPay is the sole domestic processor in China; new entrants named PayPal, Google, Isis (10K13 Item 1)",
+  "regulation": "Federal Reserve debit rules effective 1 Oct 2011: interchange cap 21 cents + 5 bp + up to 1 cent fraud adjustment for large issuers; issuers must enable at least two unaffiliated networks on each debit card; a July 2013 court ruling invalidated the rules, stayed pending the Fed's appeal; the filing says the rules 'have adversely affected our U.S. debit business and associated revenues' (10K13 Item 1). The FY2011 10-K expected them to 'likely create negative pressure on our pricing'.",
+  "client_incentives": "client incentives (contra revenue) 1,161 (FY2008), 1,234, 1,560, 1,880, 2,155, 2,321 (FY2013): 15.6%, 15.2%, 16.2%, 17.0%, 17.1%, 16.5% of gross revenues before incentives (computed)",
+  "customers": "no customer accounted for 10% or more of total operating revenues in FY2011-13 (R78)",
+  "pricing_power_margin": "operating margin 19.7% FY2008 (after litigation 1,470), 51.2% FY2009, 56.9% FY2010, 59.4% FY2011, 20.5% FY2012 (after litigation 4,100), 61.5% FY2013; company's adjusted operating margin 46% FY2008, 53% FY2009 (REL09)",
+  "risk_factor_headings_FY2013": [
+   "additional interchange regulation",
+   "network exclusivity and routing rules",
+   "Dodd-Frank Act",
+   "regulation spreading across regions and products",
+   "government support for domestic networks",
+   "privacy and data security rules",
+   "global compliance burden",
+   "retrospective responsibility plan may not insulate Visa",
+   "other litigation",
+   "litigation limiting business practices",
+   "tax examinations and law changes",
+   "limited remedies under the Visa Europe agreement",
+   "pressure on client pricing and incentives",
+   "intense competition",
+   "disintermediation",
+   "bank consolidation",
+   "merchant focus on acceptance costs",
+   "exclusive issuer relationships with competitors",
+   "dependence on clients, merchants and third parties",
+   "brand perception",
+   "economic instability",
+   "cross-border activity declines",
+   "settlement losses",
+   "technological change",
+   "processing system disruption"
+  ],
+  "employees": "about 9,500 at 30 Sep 2013; about 7,500 at 30 Sep 2011"
+ },
+ "eq_facts": {
+  "stock_based_compensation": {
+   "expense_pretax": {
+    "FY2008": 74,
+    "FY2009": 115,
+    "FY2010": 131,
+    "FY2011": 154,
+    "FY2012": 147,
+    "FY2013": 179
+   },
+   "excess_tax_benefit": {
+    "FY2009": 7,
+    "FY2010": 14,
+    "FY2011": 18,
+    "FY2012": 71,
+    "FY2013": 74
+   },
+   "src": "REL10, 10K11 R8, 10K13 R8"
+  },
+  "share_count": {
+   "weighted_diluted_as_converted_class_A_m": {
+    "FY2008": 769,
+    "FY2009": 759,
+    "FY2010": 739,
+    "FY2011": 707,
+    "FY2012": 678,
+    "FY2013": 656
+   },
+   "weighted_basic_class_A_m": {
+    "FY2008": 239,
+    "FY2009": 451,
+    "FY2010": 482,
+    "FY2011": 509,
+    "FY2012": 524,
+    "FY2013": 520
+   },
+   "period_end_m": {
+    "FY2009": "A 470, B 245, C 131 (REL10)",
+    "FY2010": "A 493, B 245, C 97 (REL10)",
+    "FY2012": "A 535, B 245, C 31 (R81)",
+    "FY2013": "A 508, B 245 (x0.4206 = 103 as A), C 27; 638 as-converted A (R81)"
+   },
+   "repurchases": {
+    "FY2010": "1,000",
+    "FY2011": "2,024",
+    "FY2012": "6m shares, 710",
+    "FY2013": "33m shares, 5,365"
+   },
+   "redemptions": "stock redeemed in FY2008 13,446 and FY2009 2,646 (class C series II/III redemptions after the IPO)",
+   "src": "10K13 R4, R81, R82; 10K11 R4; REL09; REL10"
+  },
+  "dividends": "paid 93 (FY2008), 318, 368, 423, 595, 864 (FY2013); quarterly per as-converted share 0.15 (FY2011), 0.22 (FY2012), 0.33 (FY2013) (R7, R8)",
+  "non_recurring_items": {
+   "FY2008": "litigation provision 1,470 (company: reserve 1,457), restructuring 140, asset step-up amortization 68 (REL09)",
+   "FY2009": "restructuring 67; gain on sale of other investments 473 in investment income (REL09, REL10)",
+   "FY2010": "litigation provision -45 (release); Visa Europe put revaluation +79 non-operating, untaxed (REL10)",
+   "FY2011": "Visa Europe put revaluation +122 non-operating; gain on other investments 92 (R53, 10K11 R8)",
+   "FY2012": "covered litigation provision 4,100; tax benefits from reversal of reserves 299 and California remeasurement 208 (R104)",
+   "FY2013": "other-than-temporary impairment 15 (R53)"
+  },
+  "ocf_vs_ni": {
+   "FY2008": 0.66,
+   "FY2009": 0.24,
+   "FY2010": 0.91,
+   "FY2011": 1.06,
+   "FY2012": 2.34,
+   "FY2013": 0.61,
+   "note": "distorted by litigation: accrued litigation paid 1,525 (FY2008), 2,201, 1,002, 290, 140, 4,384 (FY2013) runs through OCF while escrow funding/releases run through financing; and by client incentive prepayments (change in client incentives -1,378 FY2008 to -2,336 FY2013)"
+  },
+  "tax": "effective tax rate 39.8% FY2008, 41.2% FY2009, 36.1% FY2010, 35.5% FY2011, 2.9% FY2012, 31.4% FY2013 (computed); FY2013 reconciliation: statutory 35%, state +1%, non-U.S. -5% (R104)",
+  "investments": "cash 2,186 + AFS and trading securities 4,829 at 30 Sep 2013; escrow 49; no debt outstanding at 30 Sep 2013 (debt repaid FY2011)",
+  "acquisitions_goodwill": "goodwill 10,213 (FY2008) -> 11,681 (FY2013) and intangibles ~11.4bn arise mainly from the October 2007 reorganization; CyberSource acquired FY2010 (acquisition 1,805 net of cash), PlaySpan and Fundamo FY2011 (268)",
+  "non_gaap": "company's adjusted net income FY2008 1,749, FY2009 2,448 (REL09), FY2010 2,887 (REL10)",
+  "related_parties": "not recorded (R98 not read)",
+  "pensions": "defined-benefit pension and postretirement plans; AOCI pension component -60 at 30 Sep 2013 (R2)"
+ },
+ "share_data": {
+  "cover_shares_2013-11-15": {
+   "class_A": 506590408,
+   "class_B": 245513385,
+   "class_C": 26695266
+  },
+  "class_B_conversion_rate_2013-09-30": 0.4206,
+  "as_converted_class_A_2013-09-30_m": 638,
+  "w_basic_class_A_m_FY2013": 520,
+  "w_diluted_as_converted_m_FY2013": 656,
+  "eps_basic_class_A_FY2013": 7.61,
+  "eps_diluted_class_A_FY2013": 7.59,
+  "public_float_2013-03-29_usd": 87800000000.0,
+  "src": "10K13 R1, R4, R81"
+ },
+ "market_cap": {
+  "published": [],
+  "note": "no published market cap with its strike price found in the documents read; the 10-K cover gives only the non-affiliate float of $87.8bn at 29 Mar 2013 without a price. Market cap at as-of = price (awaiting Mike) x as-converted class A shares."
+ },
+ "yields": {
+  "us10y_2013-11-22": 0.0275,
+  "us10y_week_ending_2013-11-22_avg": 0.0274,
+  "local10y": "USD case: local = US",
+  "source": "H15 (release 2013-11-25)"
+ },
+ "price": {
+  "date": "2013-11-22",
+  "close": null,
+  "currency": "USD",
+  "source": "awaiting Mike"
+ },
+ "gaps": [
+  "FY2004-FY2007: no Visa Inc. consolidated statements (company formed by the October 2007 reorganization); see notes.history for where looked",
+  "Ten-year window short by four years: reachable history FY2008-FY2013 only",
+  "FY2008-10 cash flow D&A is 'depreciation and amortization of property, equipment and technology' as labelled in REL10; matches the operations statement line",
+  "Market cap with strike price: none published in documents read",
+  "Retrospective responsibility plan note (R11) returned no figures; escrow deposits taken from cash-flow statements",
+  "Revenue by geography: only the unlabelled 54/55/56% concentration item (R78); the note text was not reached",
+  "Payments volume by year: only CY2010 and CY2012 read",
+  "Related parties, leases and commitments notes not read"
+ ]
+}
