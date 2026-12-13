@@ -1,0 +1,129 @@
+{
+ "case": "KHC-2017",
+ "evidence_cutoff": "2017-02-24",
+ "scorer": "blind scoring thread (second agent); opened only backtest/cases/KHC-2017/backtest_KHC-2017_data.json, references/moat-analysis.md 'Moat Scorecard' and references/earnings-quality-and-distortions.md 'Gate condition' and 'Report Section Requirements' (plus the briefs README and blind-scoring brief on main)",
+ "moat": {
+  "pricing_power": {
+   "score": 2,
+   "files_only_score": 2,
+   "basis": "files",
+   "evidence": "Between anchors 1 and 3. The file gives no gross margin and no price/volume split for Kraft Heinz, so price taken above inflation cannot be shown. Pro forma combined net sales fell from 29,122 (FY2014) to 27,447 (FY2015) and reported 26,487 in FY2016 (10K16 R53, R2). The rise in operating margin from 14.4% (FY2015) to 23.2% (FY2016) and in segment adjusted EBITDA from 6,707 to 7,942 came with falling sales and 1,012 of integration and restructuring spend, so it reads as cost cutting, not price. Item 1A names retailer and economy brands as competitors the brands must be 'leveraged' against. Kraft Foods Group's operating margin swung 14.6%, 25.2%, 10.4% in 2012-14, mostly pension mark-to-market (KRFT14), so it says nothing about price either way."
+  },
+  "customer_retention": {
+   "score": 3,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "Anchor 3 on top customers stable for 5+ years. The file shows Walmart as the largest customer at about 26% of Kraft Foods Group's 2014 revenue (KRFT14) and about 22% of Kraft Heinz's 2016 sales, with the five largest customers at 49% of US, 76% of Canada and 31% of Europe segment sales (10K16 Item 1); brands described as having 'long-standing consumer recognition'. In the file alone that is two to three years, so files-only is 2. General knowledge before the as-of date: Walmart had been Kraft's and Heinz's largest customer for many years and these are habitual, repeat-purchase grocery brands, which supports 3. Concentration in a few retailers is a bargaining-power risk, not a retention failure."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "The only share fact in the file is one point in time: Kraft Foods Group was number one in branded share in 11 of its top 17 categories in 2014 (KRFT14 Item 1). No share series exists for any year, so files-only is 2 (no trend evidence). Combined pro forma sales fell about 9% over FY2014-16, part of it Europe and Rest of World currency and Venezuela (segments_by_year), which is a weak negative. With general knowledge before as-of, Heinz ketchup, Philadelphia and Kraft cheese had held leading US positions for decades (Heinz ketchup a majority of US ketchup), which supports anchor 3 rather than 1. Thin: there is no measured share change for any category."
+  },
+  "returns_vs_peers": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "evidence": "Between anchors 3 and 5. On organic invested capital (PP&E plus operating working capital, excluding acquisition goodwill and brands), after-tax operating return was about 84% in FY2016 (6,142 x (1 - 27.5%) / 5,293), about 26% in FY2015 (Kraft in income for half a year, full balance sheet) and about 57% in FY2014 for Heinz alone (IC understated, per the file's note); computed from annual and balance_sheet. Predecessors also earned well on total assets including their own older goodwill: Heinz FY2012 operating income 1,451 on total assets 11,983 (HNZ12), Kraft 2013 operating profit 4,591 on 23,148 (KRFT14). Not 5: the 10-year series and any peer comparison are not in the file. On total capital including the 103.4bn of goodwill and intangibles from the 2013 buyout and 2015 merger, the return is about 4%, below any discount rate; that is the price paid, scored under acquisitions in EQ, not business quality."
+  },
+  "barriers_to_entry": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files+knowledge",
+   "evidence": "Anchor 3: scale, brands and grocery distribution deter most entrants. The file shows 'one of the largest food and beverage companies in the world', a long list of established brands, 41,000 employees and Walmart-scale customer relationships (10K16 Item 1); no new entrant is named as taking share. Not 4: Item 1A says the company competes 'with both branded and generic products, in addition to retailer brands', that retailers 'may develop and market their own retailer brands', and that it must 'respond to competitive innovation'. General knowledge before as-of: private label and small natural and specialty brands were gaining share in US centre-store packaged food in 2015-16, which keeps this at 3, not above."
+  },
+  "moat_trend": {
+   "score": 2,
+   "files_only_score": 2,
+   "basis": "files",
+   "evidence": "Between anchors 1 and 3. Sales on the combined basis fell two years running (29,122, 27,447, 26,487; R53, R2), and Kraft's 2014 volume/mix was -0.3pp 'reflecting changing consumer preferences' (KRFT14). Margins rose (operating margin 14.4% to 23.2%; segment adjusted EBITDA +18% over FY2014-16 on falling sales), but the cause in the file is restructuring and integration savings with 1.0-1.1bn a year of related costs, a one-time step rather than a competitive gain. Not 1, because margins are not falling; not 3, because the sales line is not stable. Risk-factor headings include 'drive revenue growth in key categories, increase share'."
+  }
+ },
+ "moat_total": 17,
+ "moat_total_files_only": 15,
+ "moat_class": "none",
+ "moat_class_files_only": "none",
+ "eq": {
+  "one_time_items": {
+   "score": 2,
+   "files_only_score": 2,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Material. 'One-time' costs recur every year: integration and restructuring 743 / 1,117 / 1,012 (FY2014-16, R124 pro forma basis), indefinite-lived intangible impairments 221 / 58 / 53, merger costs, a 347 inventory step-up, Venezuela devaluation (234 in FY2015) and a 236 debt-cost write-off. Management's own measure, segment adjusted EBITDA, excludes all of these and equity compensation. In the other direction, a non-cash 333 amortization of postretirement prior service credit sits inside FY2016 operating income (R7) and flatters it; it is easy to miss. Disclosure is good, so not 1, but normalized earnings depend on judging how much of the 1bn-a-year restructuring is truly temporary."
+  },
+  "dilution": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Since the merger the share count is flat: 1,213,978,752 at FY2015 end, 1,216,475,740 at FY2016 end, 1,217,136,057 on 18 Feb 2017 (R1, R4, R120); SBC is small. The jump from 377m to 1,214m shares is the issue of 42,502 of stock to Kraft holders in the merger (R9), which belongs to the acquisitions class. Redeeming Berkshire's 8,320 of 9% preferred in June 2016 removed 720-900 a year of dividends ahead of common, helping per-share results. A 10-year per-share series cannot be built (pre-merger amounts are retroactively restated; pro forma diluted EPS 1.05 and 0.70 for FY2014-15, reported 2.81 for FY2016), so 3, not higher."
+  },
+  "investment_income": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "No investment portfolio is visible: no listed stakes, non-controlling interest 216 at book (notes.minority), and 'other expense/(income), net' was only +15 in FY2016 (R2). Earnings are operating earnings. Not 5 because 'other non-current assets' are not itemised in the file and the tax reconciliation shows 'tax-exempt income' lowering the FY2016 rate by 3.3 points (R69) without saying what it is."
+  },
+  "working_capital": {
+   "score": 2,
+   "files_only_score": 2,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Material. FY2016 operating cash flow of 5,238 (1.44x net income) includes +943 from higher trade payables and +454 from a fall in sold receivables (R7), about 1,400 together, roughly a quarter of OCF, and neither repeats each year. Trade payables rose from 2,844 to 3,996 (+40%) while sales were flat to down, which looks like stretched supplier terms. The receivables sale programme (sold receivables 583 at FY2015 end, 129 at FY2016 end) moves cash flow between years. Customer concentration adds risk: Walmart about 22% of sales; five largest customers 76% of Canada segment sales. FY2016 common dividends of 3,584 exceeded net income to common (3,452) and took 90% of OCF less capex (3,991), so the dividend leans on this working-capital cash."
+  },
+  "sbc": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Equity compensation expense 46 in FY2016 (about 0.2% of sales and 1.3% of net income), 133 in FY2015 including merger replacement awards, 8 in FY2014 (R78); expensed under GAAP, added back in OCF. Small in magnitude. Not 5 because management's segment adjusted EBITDA excludes equity compensation (notes.op), an add-back the rubric treats as not honest, though immaterial here."
+  },
+  "related_parties": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files+knowledge",
+   "unverified": false,
+   "evidence": "The Sponsors (Berkshire Hathaway and 3G Capital) have 'substantial control' and 'may have conflicts of interest' (10K16 Item 1A). The largest related-party item, Berkshire's 8,320 of 9% cumulative compounding preferred from the 2013 buyout, was redeemed in full on 7 Jun 2016 (R7), so it no longer takes earnings ahead of common. The Sponsors funded the 10,000 equity investment behind the 16.50 special dividend (R7, R9). General knowledge before as-of: 3G partners held senior executive roles and both Sponsors had board seats. Disclosed and simple, but the proxy was not read, so current holdings, fees and any other transactions are a data gap; 3 rather than 4."
+  },
+  "off_balance_sheet": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "The main obligations are on the balance sheet: debt 32,404 (commercial paper 645, current long-term debt 2,046, long-term debt 29,713), accrued postemployment costs 2,195, deferred taxes 20,848 (R4). The receivables sale programme is partly off-balance-sheet financing, now small (sold receivables 129). Operating leases (pre-ASC 842, off balance sheet) and purchase commitments are not in the file, so their size cannot be checked."
+  },
+  "acquisitions": {
+   "score": 1,
+   "files_only_score": 1,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Severe. Goodwill 44,125 and intangibles 59,297 make up 103,422 of 120,480 total assets (86%) at 31 Dec 2016 (R4). Reported growth is all acquired: sales went from 10,922 (Heinz alone, FY2014) to 26,487 (FY2016) only through the Kraft merger, while pro forma combined sales fell from 29,122 to 26,487. Return on total capital including the purchased goodwill and brands is about 4% (computed), and indefinite-lived intangibles were impaired in each of the three years (221, 58, 53), with impairment a listed risk factor. The buyout and merger reset asset bases to fair value, so D&A and book returns cannot be compared with the predecessors' history (eq_facts accounting_note). Growth by acquisition is the strategy (risk factor on 'strategic acquisitions'; general knowledge: the approach to Unilever made public on 17 Feb 2017 and withdrawn on 19 Feb, before as-of)."
+  }
+ },
+ "eq_total": 22,
+ "eq_total_files_only": 22,
+ "eq_material_classes": [
+  "one_time_items",
+  "working_capital",
+  "acquisitions"
+ ],
+ "gate": "Gate: 3 classes ≤2 (one_time_items, working_capital, acquisitions), composite 22/40 → fires.",
+ "data_gaps": [
+  "History: Kraft Heinz exists only from 2 Jul 2015; one full combined year (FY2016). No 10-year series for margins, returns, share or per-share figures; predecessor figures are separate companies on different bases",
+  "No gross margin and no price/volume split for Kraft Heinz (pricing power)",
+  "No market-share series for any category; only Kraft's 2014 count of number-one positions (market share stability)",
+  "No peer returns (returns vs peers)",
+  "Customer retention beyond the Walmart share in 2014 and 2016 not in the file",
+  "Proxy statement not read: Sponsors' holdings, fees and other related-party transactions (related parties)",
+  "Operating leases and purchase commitments not in the file (off balance sheet)",
+  "Nature of 'tax-exempt income' (-3.3pp on the FY2016 rate) and of other non-current assets not stated (investment income)",
+  "Restructuring detail (cash vs non-cash, how long the 1bn-a-year programme runs) not read (one-time items)"
+ ],
+ "notes": [
+  "Moat total 17 sits one point under the narrow band (18); the score with general knowledge and the files-only score (15) both class as none. The returns dimension is scored on organic capital; on total capital including purchased goodwill the return is below the discount rate.",
+  "EQ classes have no per-point anchors in the rubric (only /5), so the scores are judged against the class descriptions: 1 severe, 2 material, 3 acceptable with normalization, 4 minor, 5 clean."
+ ],
+ "hindsight_caveat": "I recognise the company and know of events after 24 Feb 2017, including a large goodwill and brand impairment in early 2019, an SEC inquiry into procurement accounting with a restatement, a dividend cut and a large share price fall. I scored only from the evidence file and from general knowledge dated on or before the as-of date (the Unilever approach of 17-19 Feb 2017 is before as-of). The two scores most exposed to hindsight are working capital (2) and acquisitions (1); both rest on figures in the file (payables +943, sold receivables +454, goodwill and intangibles 86% of assets, all growth acquired). No outcome, results or valuation file for this case was opened."
+}
