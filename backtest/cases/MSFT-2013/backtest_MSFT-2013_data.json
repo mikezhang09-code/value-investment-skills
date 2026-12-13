@@ -2272,9 +2272,10 @@
  },
  "price": {
   "date": "2013-08-29",
-  "close": null,
+  "close": 33.55,
   "currency": "USD",
-  "source": "awaiting Mike"
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "No split since 2003-02; Yahoo and stockspricehistory both 33.55 (adj-close factor 0.8167 is dividends only)."
  },
  "organic_capital_history": {
   "year_ends_reachable": [
