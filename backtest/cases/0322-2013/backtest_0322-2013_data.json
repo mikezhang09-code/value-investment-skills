@@ -1486,9 +1486,10 @@
  },
  "price": {
   "date": "2013-04-18",
-  "close": null,
+  "close": 20.15,
   "currency": "HKD",
-  "source": "awaiting Mike"
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
  },
  "checks": [
   "FY2003: revenue-COGS=GP, op_profit-finance+associates=PBT, PBT-tax=profit, owners+NCI=profit: all tie",
