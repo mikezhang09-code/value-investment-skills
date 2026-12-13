@@ -1,25 +1,22 @@
 {
   "ticker": "PG",
   "stage": "final",
-  "status": "QUALIFIED",
+  "status": "VERIFIED",
   "summary": {
-    "PASS": 26,
+    "PASS": 27,
     "NOTE": 0,
     "FLAG": 2,
     "SKIP": 5,
-    "GAP": 1,
+    "GAP": 0,
     "CONFLICT": 0
   },
   "consequences": {
-    "verdict": "PROVISIONAL tag on the verdict",
-    "conviction_cap": 6,
-    "margin_of_safety_add_pts": 10,
-    "report": "data-status box at the top of every deliverable; gaps become the next refresh's fetch list"
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
   },
   "conflicts": [],
-  "gaps": [
-    "D3.mcap (share count): shares.published_market_caps is empty: record at least one published figure"
-  ],
+  "gaps": [],
   "derived": {
     "owner_earnings": 10841.0088,
     "owner_earnings_alternative": null,
@@ -76,12 +73,12 @@
         "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
         "E4 meta.cyclical = False (must be stated false)",
         "E5 incremental organic ROIC FY2004-FY2013 = 36.4% (need >= 15.0%)",
-        "E7 3-year free cash flow 30,209 vs NOPAT 33,009.2 (92%, need >= 50%); latest year 10,865"
+        "E7 3-year free cash flow 30,209 vs NOPAT 33,009.2 (92%, need >= 50%); latest year 10,865",
+        "E8 data status VERIFIED (must be VERIFIED)"
       ],
       "failed": [
         "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15",
-        "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
-        "E8 data status QUALIFIED (must be VERIFIED)"
+        "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
       ],
       "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
     }
@@ -137,9 +134,9 @@
     },
     {
       "id": "D3.mcap",
-      "status": "GAP",
+      "status": "PASS",
       "affects": "share count",
-      "detail": "shares.published_market_caps is empty: record at least one published figure"
+      "detail": "shares × 67.89 (price the cap was struck at, 2012-12-31) vs published market cap (companiesmarketcap.com end-of-year 2012 market cap $185.45bn): 186,175 vs 185,450 (gap 0.39%)"
     },
     {
       "id": "D4.P1",
@@ -289,9 +286,9 @@
       "id": "D12",
       "status": "FLAG",
       "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
-      "detail": "NOT ELIGIBLE — E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15; E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false); E8 data status QUALIFIED (must be VERIFIED)"
+      "detail": "NOT ELIGIBLE — E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15; E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
     }
   ],
   "inputs_file": "inputs_PG-2013.json",
-  "inputs_sha256": "b5a0ab7b85ab249974304555bbcb3af5e3feee24bcd15a42cac0bcba47427976"
+  "inputs_sha256": "ceed6bb6f085d5197a80773022d62b7722992d89306dcbe89c3fd08b6e2ea6ed"
 }

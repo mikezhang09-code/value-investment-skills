@@ -12,7 +12,8 @@
     "2026-12-10: five 'steady' winner cases added after the first two crisis-date winners (Tencent 2022, Apple 2016) showed the case list tested only panic lows. Dates follow a mechanical rule (one week after the annual report), not a judgement of price",
     "2026-12-11: ten cases added to test the S1 starter signal (addendum 2026-12-11), written down with the rule before any of them was read; six wide-moat traps and four admitted-winner candidates. Admission is decided by blind scoring; if fewer than four traps are admitted, reserves are added in the order listed in s1_reserves and reported, never swapped silently",
     "2026-12-11: role labels (winner/trap) describe why a case was chosen; scoring uses realized return against r, so a 'trap' that compounded above r + 3 to date scores as a miss (FN), not as a trap. The S1 sample count of traps uses realized < r to date",
-    "2026-12-13: Tranche B registered at 2026-12-13T03:23:23+00:00 with Mike's approval, before any of its data was read: five traps that could pass the eligibility gate (CL-2013, PG-2013, MMM-2018, MDT-2015, 0322-2013) and one reserve (0151-2013), to reach the adoption bar of three counted eligible traps (S1 addendum amendment 3). Tranche A (six cases registered 2026-12-10, never valued) runs first. Evidence packs, blind scores and outcomes may be prepared by a separate agent and committed per case under cases/<ID>/ on a tranche branch (briefs in backtest/briefs/)."
+    "2026-12-13: Tranche B registered at 2026-12-13T03:23:23+00:00 with Mike's approval, before any of its data was read: five traps that could pass the eligibility gate (CL-2013, PG-2013, MMM-2018, MDT-2015, 0322-2013) and one reserve (0151-2013), to reach the adoption bar of three counted eligible traps (S1 addendum amendment 3). Tranche A (six cases registered 2026-12-10, never valued) runs first. Evidence packs, blind scores and outcomes may be prepared by a separate agent and committed per case under cases/<ID>/ on a tranche branch (briefs in backtest/briefs/).",
+    "2026-12-13: PG-2013 and 0322-2013 re-frozen at 11:16Z with Mike's approval, before any Tranche B outcome existed: they had been frozen QUALIFIED without trying the published year-end market cap accepted for COST-2013, MCO-2014, ASML-2016 and CSCO-2003. PG now uses the companiesmarketcap.com end-2012 cap struck at the actual 31 Dec 2012 close (VERIFIED); 0322 uses its own 2012 annual report figure (US$15.5bn at 31 Dec 2012) and stays QUALIFIED on the FY2010 cash-flow gap. Valuations unchanged. MDT-2015 is not re-frozen: its only pre-as-of year-end (end-2014) predates the Covidien share issue, so a year-end cap cannot test the April 2015 share count. CL-2013 and MMM-2018 frozen in the same run with the same method."
   ],
   "cases": [
     {
@@ -495,7 +496,7 @@
       "anchor_filing": "10-K FY2012 (FYE 31 Dec 2012) filed 2013-02-21, accepted 15:51:04 (accession 0001445305-13-000275); price = 27 Feb 2013 NYSE close (awaiting Mike)",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "global oral-care share and very high organic ROIC; a decade below the hurdle by common account",
       "as_of": "2013-02-28"
     },
@@ -521,7 +522,7 @@
       "anchor_filing": "10-K FY2017 (FYE 31 Dec 2017) filed 2018-02-08, accepted 17:14:52 (accession 0001558370-18-000535); price = 14 Feb 2018 NYSE close (awaiting Mike)",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "innovation and scale moat with high organic ROIC, filed before the PFAS settlements",
       "as_of": "2018-02-15"
     },

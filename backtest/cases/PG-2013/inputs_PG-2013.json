@@ -149,6 +149,16 @@
    "period": "H15_0812",
    "published": "2013-08-12",
    "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CMC",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "companiesmarketcap.com, Procter & Gamble end-of-year market cap table",
+   "url": "https://companiesmarketcap.com/procter-and-gamble/marketcap/",
+   "period": "2012-12-31",
+   "published": "2012-12-31",
+   "retrieved": "2026-12-13"
   }
  ],
  "shares": {
@@ -178,7 +188,16 @@
   "dps": 2.29,
   "dividends_declared": 6275,
   "per_share_currency": "USD",
-  "published_market_caps": []
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com end-of-year 2012 market cap $185.45bn",
+    "value": 185450,
+    "currency": "USD",
+    "struck_at_price": 67.89,
+    "struck_on": "2012-12-31",
+    "basis_note": "provider figure at 31 Dec 2012 on the count then outstanding; implied 2,731.6m shares vs 2,742.3m at 30 Jun 2013"
+   }
+  ]
  },
  "price": {
   "value": 81.25,
@@ -493,7 +512,7 @@
   "history": "Ten fiscal years FY2004-13: FY2004-09 from year-end earnings releases and 10K10 XBRL (10-K notes past the reader limit), FY2010-13 from 10-K XBRL. Gillette consolidated from 1 Oct 2005; Folgers split off FY2009; Pringles sold FY2012.",
   "basis": "operating profit as most recently restated in the sources read: FY2008-09 from 10K10 (ex coffee and pharmaceuticals, snacks still in), FY2010 from 10K12 and FY2011-13 from 10K13 (ex snacks). FY2008 ex-snacks was not printed in the documents read; the R0 5-year CAGR is negative on either basis, so g1 is 0 either way.",
   "cyclical": "meta.cyclical false: household and personal products; no operating-profit fall >15% in FY2004-13 (FY2012 -14.2%).",
-  "D3.mcap": "no published total market capitalisation with its price found before as-of (the 10-K cover gives only the non-affiliate float, $185bn at 31 Dec 2012, without the price). Left as a gap.",
+  "D3.mcap": "published cap: companiesmarketcap.com end-of-2012 market cap $185.45bn, struck at the actual close 67.89 on 2012-12-31 (actual unadjusted close supplied by Mike 2026-12-13, checked against at least two sources), so D3.mcap tests the share count only (COST-2013, MCO-2014 precedent)",
   "D3.weighted": "FY2013 weighted basic 2,742.9m vs 2,742.3m at 30 Jun 2013",
   "D3.dps": "dividends declared = common dividends 6,275 (10K13 R7); preferred dividends net of tax 244 excluded; cash-flow dividends 6,519 include both",
   "D5.dates": "treasury and share count both at 30 Jun 2013",

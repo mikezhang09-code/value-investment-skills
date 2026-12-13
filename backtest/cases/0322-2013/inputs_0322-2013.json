@@ -177,7 +177,16 @@
   "dps": 0.0375,
   "dividends_declared": 209.707,
   "per_share_currency": "USD",
-  "published_market_caps": []
+  "published_market_caps": [
+   {
+    "source": "AR12 p.3: 'market capitalisation of US$15.5 billion as at 31 December 2012' (Tingyi Annual Report 2012, published 12 Apr 2013)",
+    "value": 15500,
+    "currency": "USD",
+    "struck_at_price": 21.55,
+    "struck_on": "2012-12-31",
+    "basis_note": "issuer's own figure, rounded to US$0.1bn; struck at the actual HKEX close HK$21.55 on 31 Dec 2012 (via Mike); converted to HKD at the fx table's CFETS cross (the peg holds 7.75-7.85); implied count about 5,590m vs 5,592.9m"
+   }
+  ]
  },
  "price": {
   "value": 20.15,
@@ -495,7 +504,7 @@
   "currency": "Statements in USD (presentation currency); cash flows earned in RMB, so the rate base is the RMB formula at as-of yields (intrinsic-value.md Step 3, 'currency means where the cash is earned'); price HK$ converted to USD at the CFETS cross of 2013-04-10.",
   "history": "FY2003-12 (FY2002 partial year excluded). 2004: 49.99% of beverages sold to Asahi/Itochu (gain 272.955 inside op). 2012: PepsiCo China bottling contributed from 31 Mar 2012 for 5% of TAB (bargain-purchase gain 189.859).",
   "cyclical": "meta.cyclical false: instant noodles and beverages",
-  "D3.mcap": "AR12 p.3 states market capitalisation US$15.5 billion at 31 Dec 2012 without the price it was struck at; no published cap at as-of found. Not entered: comparing it with the as-of price would test the price move, not the share count.",
+  "D3.mcap": "published cap: Tingyi's 2012 annual report (p.3, published 12 Apr 2013, before as-of) states US$15.5bn at 31 Dec 2012; struck at the actual HKEX close HK$21.55 that day (actual unadjusted close supplied by Mike 2026-12-13, checked against at least two sources)",
   "D3.dps": "dividends declared = 2011 final dividend paid in 2012, 3.75 US cents x shares = 209.707 (AR12 note 13)",
   "D3.weighted": "FY2012 weighted basic 5,591.9m vs 5,592.9m at 31 Dec 2012 (2.784m options exercised in 2012)",
   "D5.dates": "treasury and share count both at 31 Dec 2012",

@@ -2,10 +2,10 @@
   "id": "PG-2013",
   "role": "trap",
   "as_of": "2013-08-15",
-  "frozen_at": "2026-12-13T09:04:50+00:00",
-  "inputs_sha256": "b5a0ab7b85ab249974304555bbcb3af5e3feee24bcd15a42cac0bcba47427976",
+  "frozen_at": "2026-12-13T11:16:20+00:00",
+  "inputs_sha256": "ceed6bb6f085d5197a80773022d62b7722992d89306dcbe89c3fd08b6e2ea6ed",
   "dcf_sha256": "c3639baf5f77a693dedc000cda10f75715c38f9fe13efafee43c0a15ae55c3e2",
-  "data_status": "QUALIFIED",
+  "data_status": "VERIFIED",
   "eligibility": {
     "eligible": false,
     "cap_years": null,
@@ -28,17 +28,17 @@
       "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
       "E4 meta.cyclical = False (must be stated false)",
       "E5 incremental organic ROIC FY2004-FY2013 = 36.4% (need >= 15.0%)",
-      "E7 3-year free cash flow 30,209 vs NOPAT 33,009.2 (92%, need >= 50%); latest year 10,865"
+      "E7 3-year free cash flow 30,209 vs NOPAT 33,009.2 (92%, need >= 50%); latest year 10,865",
+      "E8 data status VERIFIED (must be VERIFIED)"
     ],
     "failed": [
       "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15",
-      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
-      "E8 data status QUALIFIED (must be VERIFIED)"
+      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
     ],
     "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
   },
   "r1": {
-    "valued_at": "2026-12-13T09:04:50+00:00",
+    "valued_at": "2026-12-13T11:16:20+00:00",
     "growth": {
       "g_driver": 0.025702333573916887,
       "weights_basis": "segment profit",
@@ -104,8 +104,7 @@
     "signal": false,
     "gated_by": [
       "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2013-08-15, on or before analysis date 2013-08-15",
-      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
-      "E8 data status QUALIFIED (must be VERIFIED)"
+      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
     ]
   }
 }

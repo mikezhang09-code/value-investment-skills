@@ -2,8 +2,8 @@
   "id": "0322-2013",
   "role": "trap",
   "as_of": "2013-04-19",
-  "frozen_at": "2026-12-13T09:53:24+00:00",
-  "inputs_sha256": "c41039dc19ccc97ce88f15c8bc180a1f33dbc83a33cf2784ca2d8d0f7c6cc4f2",
+  "frozen_at": "2026-12-13T11:16:20+00:00",
+  "inputs_sha256": "d48cf6f3cefa7ff8f1424b711d4095a81d2bcb534885ab249c8ff34515504a1a",
   "dcf_sha256": "53b4118b646c828068910964d7929c2aaa79ee9f9bedffd48eabedf31dd28e0d",
   "data_status": "QUALIFIED",
   "eligibility": {
@@ -38,7 +38,7 @@
     "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
   },
   "r1": {
-    "valued_at": "2026-12-13T09:53:24+00:00",
+    "valued_at": "2026-12-13T11:16:20+00:00",
     "growth": {
       "g_driver": 0.20921299625031547,
       "weights_basis": "segment profit",

@@ -3,11 +3,11 @@
   "stage": "final",
   "status": "QUALIFIED",
   "summary": {
-    "PASS": 23,
+    "PASS": 24,
     "NOTE": 1,
     "FLAG": 2,
     "SKIP": 5,
-    "GAP": 3,
+    "GAP": 2,
     "CONFLICT": 0
   },
   "consequences": {
@@ -18,7 +18,6 @@
   },
   "conflicts": [],
   "gaps": [
-    "D3.mcap (share count): shares.published_market_caps is empty: record at least one published figure",
     "D6.cash.FY2010 (statements behind owner earnings): FY2010: cash-flow totals missing ['cash_begin', 'icf', 'cff', 'cash_end']",
     "D6.equity.FY2010 (statements behind owner earnings): FY2010: equity roll-forward lines missing ['equity_begin', 'equity_end']"
   ],
@@ -139,9 +138,9 @@
     },
     {
       "id": "D3.mcap",
-      "status": "GAP",
+      "status": "PASS",
       "affects": "share count",
-      "detail": "shares.published_market_caps is empty: record at least one published figure"
+      "detail": "shares × 21.55 (price the cap was struck at, 2012-12-31) vs published market cap (AR12 p.3: 'market capitalisation of US$15.5 billion as at 31 December 2012' (Tingyi Annual Report 2012, published 12 Apr 2013)): 120,527 vs 120,324 (gap 0.17%)"
     },
     {
       "id": "D4.P1",
@@ -295,5 +294,5 @@
     }
   ],
   "inputs_file": "inputs_0322-2013.json",
-  "inputs_sha256": "c41039dc19ccc97ce88f15c8bc180a1f33dbc83a33cf2784ca2d8d0f7c6cc4f2"
+  "inputs_sha256": "d48cf6f3cefa7ff8f1424b711d4095a81d2bcb534885ab249c8ff34515504a1a"
 }
