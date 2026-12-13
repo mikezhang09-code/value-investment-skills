@@ -19,7 +19,10 @@
   double-count checks. (2) `backtest/`: method note marked ADOPTED; S1 addendum amendments registered 02:55:44 UTC —
   option cost and a listed subsidiary's minority interest at market for cases registered from now on, and an adoption
   bar for S1 and S1 + G (at least three counted eligible winners and three eligible traps; `run_backtest.py`
-  `adoption_bar`). No frozen result changed. 104 script tests and 68 backtest tests pass.
+  `adoption_bar`). No frozen result changed. 104 script tests and 68 backtest tests pass. (3) Cases to reach the bar
+  registered (S1 addendum amendment 4): Tranche A = the six unvalued 2026-12-10 cases, run first; Tranche B = CL-2013,
+  PG-2013, MMM-2018, MDT-2015, 0322-2013; reserve 0151-2013 (`cases.json` `s1g_tranche_b`). `backtest/briefs/` holds
+  the evidence, blind-scoring and outcome briefs for a second agent, with the per-case handoff path.
 
 - **2026-12-13** — **Repository and Claude Project brought back in step. No analytical rule changed.**
   (1) `scripts/validate_inputs.py` replaced by the `backtest/` copy, which the Project has run since

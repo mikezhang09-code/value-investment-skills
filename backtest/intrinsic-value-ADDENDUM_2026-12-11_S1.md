@@ -101,6 +101,22 @@ every case registered from now on; frozen cases, results files and tally rows ar
    (`BAR_REGISTERED`, `adoption_bar`) prints the bar with each decision. On the cases counted so far (COST-2013,
    MCO-2014; no eligible trap) the bar is not met: winners 2/3, traps 0/3.
 
+4. **Cases to reach the bar (registered 2026-12-13T03:23:23+00:00, before any of their data was read).**
+   - *Tranche A, run first:* the six cases registered on 2026-12-10 and never valued — MSFT-2013, GOOGL-2013,
+     600519-2014 (winners), IBM-2011 (trap), V-2013 (winner) and KHC-2017 (trap), at their registered as-of dates.
+     Frozen after G and the bar, they count for S1, S1 + G and the bar. V-2013 and KHC-2017 are expected to fail E2 on
+     history length (a data limit, reported and not counted).
+   - *Tranche B, new traps:* CL-2013 (10-K FY2012), PG-2013 (10-K FY2013), MMM-2018 (10-K FY2017), MDT-2015 (10-K
+     FY2015) and 0322-2013 (Tingyi, Annual Report FY2012); as-of = filing + 7 days, the filing date confirmed before any
+     figure is read. Reserve: 0151-2013 (Want Want China, Annual Report FY2012), added and reported only if fewer than
+     three eligible traps are counted after both tranches.
+   - Chosen with knowledge of roughly how each stock did (as before); admission is decided blind.
+   - *Division of work:* a separate agent may prepare the evidence pack, the blind scores and the outcome for a case, and
+     commit them under `backtest/cases/<ID>/` on a tranche branch, following `backtest/briefs/`. Inputs files,
+     validation, valuation, freezing and the tally stay with the valuing agent. A blind scorer opens only that case's
+     evidence file and the two rubrics; an outcome is entered only after `results_<ID>.json` with its `frozen_at` is on
+     the branch.
+
 Not adopted (stay method notes): measuring the realized return in the hurdle's currency (ULVR 3), like-for-like R1
 growth (ULVR 4), incremental ROIC before one-off charges (MCD). Not decided: the Step 3b max-not-sum wording (CSCO 2)
 and the evidence-erratum protocol (CSCO 4).
@@ -343,3 +359,7 @@ are vacuous: no trap reached the price test. Two traps (WMT, DGE) missed wide by
   adoption bar for S1 and S1 + G (at least three counted eligible winners and three eligible traps). `validate_inputs.py`
   D13, `compounder_track.py` NOPAT basis, `run_backtest.py` `adoption_bar`; 104 script and 68 backtest tests pass. No
   frozen result changed. Current reading: S1 PROVISIONAL at k = 4, bar not met (winners 2/3, traps 0/3).
+- **2026-12-13T03:23:23+00:00** — **Tranche A order and Tranche B registered** with Mike's approval (name list agreed; Want Want China
+  replaces China Mobile as the reserve, on the second agent's suggestion): Tranche A = the six unvalued 2026-12-10 cases;
+  Tranche B = CL-2013, PG-2013, MMM-2018, MDT-2015, 0322-2013; reserve 0151-2013. Added to `backtest_cases.json`
+  (`s1g_tranche_b`). Briefs for the evidence, blind-scoring and outcome agents in `backtest/briefs/`.
