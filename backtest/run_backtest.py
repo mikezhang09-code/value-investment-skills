@@ -122,6 +122,12 @@ def value_case(case, cases_dir):
             r1["signal"] = (r1["mos_pct"] or -999) >= MOS_REQUIRED + add
         res["r1"] = r1
     res["discount_rate"] = cur["discount_rate"]
+    # Growth-premium cap G (addendum 2026-12-11 S1, registered 2026-12-12): price / zero-growth value, recorded at the
+    # freeze. Zero-growth value = (owner earnings / full r - net debt + bridge) / shares, scenario_dcf's
+    # zero_growth_oe_value; None when that value is not positive.
+    zgv, pps = cur.get("zero_growth_oe_value"), cur.get("price_per_share")
+    res["zero_growth"] = {"value": zgv, "price_per_share": pps,
+                          "multiple": round(pps / zgv, 4) if zgv and zgv > 0 and pps else None}
     res["current"] = {"fair_value": cur["fair_value"], "mos_pct": cur["fair_value_mos_pct"],
                       "implied_return_pct": cur["implied_return_pct"],
                       "signal": (cur["fair_value_mos_pct"] or -999) >= MOS_REQUIRED + add}
@@ -194,7 +200,8 @@ def score(cases, cases_dir, outcomes):
                      "current": classify(res["current"]["signal"], cagr, h),
                      "track": classify(res["track"]["signal"], cagr, h),
                      "cur_mos": res["current"]["mos_pct"], "trk_mos": res["track"].get("mos_pct"),
-                     "trk_ir": res["track"].get("implied_return_pct"), "cap": res["track"].get("cap_years")})
+                     "trk_ir": res["track"].get("implied_return_pct"), "cap": res["track"].get("cap_years"),
+                     "frozen_at": res["frozen_at"], "zg_mult": (res.get("zero_growth") or {}).get("multiple")})
     return rows, notes
 
 
@@ -266,6 +273,56 @@ def decide_s1(rows, cases_dir):
     verdict = (f"S1 PROVISIONAL at k = {best} (needs >= 2 further unvalued cases to confirm)" if best is not None
                else "S1 NOT SHOWN — no k meets both conditions")
     return verdict, out
+
+
+G_REGISTERED = "2026-12-12T17:28:49+00:00"   # growth-premium cap G written down (addendum S1 §G) before any counted case
+G_MS = (2.0, 2.5, 3.0)
+
+
+def s1g_signal(r, k, m):
+    """S1 with the growth-premium cap: eligible, track implied return >= r - k, and price <= m x zero-growth value."""
+    return (bool(r["eligible"]) and r["trk_ir"] is not None and r["trk_ir"] >= r["hurdle_pct"] - k
+            and r.get("zg_mult") is not None and r["zg_mult"] <= m)
+
+
+def decide_s1g(rows):
+    """S1 + G on cases frozen after G_REGISTERED with the multiple recorded at the freeze. Selection rule fixed at
+    registration: a pair (k, m) passes with zero false positives among counted cases and >= half of the counted
+    eligible winners signalling; choose the largest k that passes with some m, then the largest m at that k.
+    S1 alone (no cap) is printed on the same cases so the cap's effect can be seen."""
+    cnt = [r for r in rows if r["eligible"] and r.get("frozen_at")
+           and dt.datetime.fromisoformat(r["frozen_at"]) > dt.datetime.fromisoformat(G_REGISTERED)]
+    ref = [(r["id"], r.get("zg_mult")) for r in rows if r["eligible"] and r not in cnt]
+    missing = [r["id"] for r in cnt if r.get("zg_mult") is None]
+
+    def cls(r, sig):
+        if sig:
+            return "TP" if r["cagr_pct"] >= r["hurdle_pct"] else "FP"
+        return "FN" if r["cagr_pct"] >= r["hurdle_pct"] + FN_MARGIN * 100 else "TN"
+
+    def check(sig_fn):
+        res = [(r["id"], r["role"], cls(r, sig_fn(r))) for r in cnt]
+        fp = [i for i, _, c in res if c == "FP"]
+        winners = [x for x in res if x[1] == "winner"]
+        caught = [i for i, _, c in winners if c == "TP"]
+        return not fp and bool(winners) and len(caught) >= 0.5 * len(winners), res, fp, caught, winners
+
+    out, best = [], None
+    for k in S1_KS:
+        ok0, res0, fp0, _, _ = check(lambda r: s1g_signal(r, k, float("inf")))
+        out.append((f"S1 alone k={k}", ok0, f"{res0}; false positives {fp0 or 'none'}"))
+        for m in G_MS:
+            ok, res, fp, caught, winners = check(lambda r: s1g_signal(r, k, m))
+            out.append((f"S1+G k={k} m={m}", ok, f"{res}; false positives {fp or 'none'}; winners caught "
+                                                  f"{len(caught)}/{len(winners)}"))
+            if ok and (best is None or (k, m) > best):
+                best = (k, m)
+    note = (f"counted {len(cnt)} eligible cases frozen after {G_REGISTERED}"
+            + (f"; multiple not recorded at freeze for {missing} (no signal)" if missing else "")
+            + f"; reference only, not counted (frozen before G; multiples in the addendum's G table): {ref}")
+    verdict = (f"S1+G PROVISIONAL at k = {best[0]}, m = {best[1]} (needs >= 2 further unvalued cases to confirm)"
+               if best else "S1+G NOT SHOWN — no (k, m) meets both conditions")
+    return verdict, out, note
 
 
 def table(rows):
@@ -370,6 +427,12 @@ def main():
     for k, ok, text in c2:
         print(f"{'PASS' if ok else 'FAIL'}  S1 k={k}: {text}")
     print(f"\nDECISION (S1 starter signal): {v2}")
+    v3, c3, n3 = decide_s1g(rows)
+    print()
+    for name, ok, text in c3:
+        print(f"{'PASS' if ok else 'FAIL'}  {name}: {text}")
+    print(f"- {n3}")
+    print(f"\nDECISION (S1 + growth-premium cap G): {v3}")
 
 
 if __name__ == "__main__":

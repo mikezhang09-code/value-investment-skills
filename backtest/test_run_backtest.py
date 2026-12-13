@@ -60,6 +60,12 @@ class Harness(unittest.TestCase):
         self.assertEqual(r["track"]["signal"], r["current"]["signal"])
         self.assertTrue(r["frozen_at"])
 
+    def test_value_records_zero_growth_multiple(self):
+        self.run_stage("value")
+        z = self.results()["zero_growth"]
+        self.assertGreater(z["value"], 0)
+        self.assertAlmostEqual(z["multiple"], round(z["price_per_share"] / z["value"], 4), places=4)
+
     def test_freeze_is_never_overwritten(self):
         self.run_stage("value")
         first = self.results()["frozen_at"]
@@ -190,6 +196,26 @@ class Logic(unittest.TestCase):
         self.assertFalse(dict((c[0], c[1]) for c in checks)["A3 no new false positive"])
         rows[6]["track"] = "TN"
         self.assertIn("ADOPT (recommend", rb.decide(rows)[0])
+
+    def test_decide_s1g_selection_and_counting(self):
+        after, before = "2026-12-13T00:00:00+00:00", "2026-12-12T15:00:30+00:00"
+        base = {"role": "winner", "eligible": True, "hurdle_pct": 10.0}
+        rows = [dict(base, id="W1", trk_ir=7.5, cagr_pct=16.0, zg_mult=2.2, frozen_at=after),
+                dict(base, id="W2", trk_ir=6.2, cagr_pct=15.0, zg_mult=2.8, frozen_at=after),
+                dict(base, id="T1", role="trap", trk_ir=7.0, cagr_pct=5.0, zg_mult=3.5, frozen_at=after),
+                dict(base, id="REF", trk_ir=9.9, cagr_pct=1.0, zg_mult=1.5, frozen_at=before)]
+        verdict, checks, note = rb.decide_s1g(rows)
+        ok = {name: passed for name, passed, _ in checks}
+        self.assertFalse(ok["S1 alone k=3"])        # T1 signals without the cap: false positive
+        self.assertTrue(ok["S1+G k=3 m=3.0"])       # the cap blocks T1 (3.5x)
+        self.assertTrue(ok["S1+G k=4 m=3.0"])
+        self.assertFalse(ok["S1+G k=2 m=3.0"])      # no winner reaches r - 2
+        self.assertIn("k = 4, m = 3.0", verdict)     # largest k first, then the largest m at that k
+        self.assertIn("REF", note)                   # frozen before registration: reference only
+        rows[2]["zg_mult"] = 2.9                     # trap now inside every cap at m = 3.0
+        self.assertIn("k = 4, m = 2.5", rb.decide_s1g(rows)[0])
+        rows[0]["zg_mult"] = None                    # multiple not recorded at freeze: no signal
+        self.assertIn("not recorded", rb.decide_s1g(rows)[2])
 
 
 if __name__ == "__main__":
