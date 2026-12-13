@@ -1,0 +1,153 @@
+{
+ "ticker": "MSFT",
+ "validation": "validation_MSFT-2013.json",
+ "owner_earnings": 21708.1205,
+ "treasury": {
+  "cash": 3804,
+  "short_term_investments": 73218,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   2999,
+   12601
+  ]
+ },
+ "diluted_shares": 8423,
+ "price": 33.55,
+ "price_date": "2013-08-29",
+ "currency": "USD",
+ "discount_rate": 0.11,
+ "discount_rate_reason": "USD base 10% (fixed); Step 3b: variability +0.5 (1 operating-profit fall >15% in FY2004-13: FY2012), leverage 0 (net cash), cyclical 0; moat add-on: blind score 23/30 narrow -> +0.5; r 11.0%",
+ "terminal_growth_cap": 0.0275,
+ "terminal_growth_cap_reason": "min(r - 7 points = 4.00%, US 10-year 2.75% on 29 Aug 2013)",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": -2.013,
+  "cyclical": false,
+  "window": "FY2004-FY2013"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.13,
+  "basis": "organic invested capital is near zero or negative in every year (unearned revenue exceeds operating assets): average organic ROIC not meaningful; incremental FY2008-13 158% on a 2,252 change; house cap 60%; terminal by blind moat class narrow"
+ },
+ "bridge": [
+  {
+   "label": "Equity and other investments (carrying value)",
+   "amount": 10844,
+   "reason": "addendum §5: investments at carrying value (10K13 R5)"
+  }
+ ],
+ "bridge_note": "no noncontrolling interest; securities lending payable not deducted (see notes.treasury)",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0175,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0187,
+   "g2": 0.0112,
+   "tg": 0.0275,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0487,
+   "g2": 0.0292,
+   "tg": 0.0275,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0004,
+   "g2": 0.0002,
+   "tg": 0.0175,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0504,
+   "g2": 0.0302,
+   "tg": 0.0275,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0804,
+   "g2": 0.0482,
+   "tg": 0.0275,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.050397376326929866,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Windows Division",
+    "weight": 0.2617,
+    "cagr": -0.0036,
+    "cagr_used": -0.0036
+   },
+   {
+    "name": "Server and Tools",
+    "weight": 0.2386,
+    "cagr": 0.1067,
+    "cagr_used": 0.1067
+   },
+   {
+    "name": "Online Services Division",
+    "weight": 0.0,
+    "cagr": 0.107,
+    "cagr_used": 0.107
+   },
+   {
+    "name": "Microsoft Business Division",
+    "weight": 0.4738,
+    "cagr": 0.0507,
+    "cagr_used": 0.0507
+   },
+   {
+    "name": "Entertainment and Devices Division",
+    "weight": 0.026,
+    "cagr": 0.0715,
+    "cagr_used": 0.0715
+   }
+  ],
+  "years": 2,
+  "op_cagr5": 0.0374,
+  "g1": 0.0504,
+  "window": "FY2011-FY2013 (2-year revenue CAGR) on one consistent basis (10K13 Note 21)",
+  "sources": "10K13 R113-R116",
+  "excluded": "corporate and reconciling items (-6,110 operating income); Online Services Division weight 0 (loss)",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY2008-13 3.74% -> g1 = half = 1.87%; R1: segment driver 5.04% (2-year CAGRs FY2011-13 on the 10K13 basis, weighted by FY2013 segment operating income) -> g1 5.04% (cap 8.74%). Owner earnings margins FY2011 31.9%, FY2012 24.5%, FY2013 27.2%",
+ "price_note": "NASDAQ close 2013-08-29 USD 33.55, actual unadjusted (via Mike)"
+}

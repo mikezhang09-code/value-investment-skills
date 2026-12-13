@@ -38,7 +38,7 @@
       "as_of": "2013-08-30",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "post-Ballmer-exit trough; cloud transition doubted",
       "fetch": [
         "FY2013 10-K",

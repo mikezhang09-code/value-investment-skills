@@ -1,0 +1,779 @@
+{
+ "meta": {
+  "ticker": "MSFT",
+  "listing": "NASDAQ",
+  "analysis_date": "2013-08-30",
+  "fiscal_year_end": "06-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "US GAAP",
+  "moat_evidence_cutoff": "2013-08-30",
+  "blind_scoring": true,
+  "moat_score": 23,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 29,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2013 (year ended 30 Jun 2013), accession 0001193125-13-310206, accepted 2013-07-30 16:14:49. Main document (cover, Items 1-6, MD&A to about p.30) and the filing's own XBRL viewer pages R1-R121 (statements R2-R8, other income R55, depreciation R71, amortization R79, tax rate R87, unearned revenue R92/R94, contingencies R98, repurchases and dividends R99-R102, SBC R106/R107, segments R113-R118, quarterly R120/R121)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513310206/d527745d10k.htm",
+   "period": "10K13",
+   "published": "2013-07-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2011, accession 0001193125-11-200680, accepted 2011-07-28 14:59:09. Main document (Items 1-6 incl. Item 6 p.22, MD&A pp.25-27) and XBRL viewer pages R2-R116 (statements, other income, SBC R107, contingencies R97, segments R115/R116)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312511200680/d10k.htm",
+   "period": "10K11",
+   "published": "2011-07-28",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2009, accession 0001193125-09-158735, accepted 2009-07-30 06:05:07 (no XBRL). Main document on sec.gov read for cover, Items 1-6 and MD&A pp.19-27 (incl. Exhibit 12)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312509158735/d10k.htm",
+   "period": "10K09",
+   "published": "2009-07-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Same FY2009 10-K, Item 7 and Item 8 (statements, notes 1, 3, 17-22, MD&A) as published by Microsoft in its 2009 annual report financial review: pages 10k_fr_inc, 10k_fr_bal, 10k_fr_cas, 10k_fr_dis, 10k_fr_not, 10k_fr_not_02/16/17/19/21. Used because the fetch tool stops at 120,000 characters of the sec.gov document; all 23 Item 6 figures matched the sec.gov copy. No printed page numbers",
+   "url": "https://www.microsoft.com/investor/reports/ar09/",
+   "period": "AR09",
+   "published": "2009-07-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2007, accession 0001193125-07-170817, accepted 2007-08-03 17:13:48. Main document on sec.gov read for cover, Items 1-6 and MD&A pp.19-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312507170817/d10k.htm",
+   "period": "10K07",
+   "published": "2007-08-03",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Same FY2007 10-K, Item 8 (statements and notes incl. Note 4 other income, Note 14 SBC, Note 17 contingencies, Note 18 segments) as published by Microsoft in its 2007 annual report (staticversion/10k_fr_*.html); figures tie to the sec.gov Item 6 and MD&A. No printed page numbers",
+   "url": "https://www.microsoft.com/investor/reports/ar07/staticversion/",
+   "period": "AR07",
+   "published": "2007-08-03",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K05",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2005, accession 0001193125-05-174825, filed 2005-08-26 (accepted 2005-08-25 19:59:54). Main document on sec.gov read for cover, Items 1-6 (Item 6 FY2001-05 with footnotes) and MD&A to about p.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312505174825/d10k.htm",
+   "period": "10K05",
+   "published": "2005-08-26",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR05",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Same FY2005 10-K, Item 8 (statements; Note 4 other income, Note 10 taxes, Note 12 stockholders' equity, Note 14 employee stock and savings plans, Note 18 segments) and MD&A as published by Microsoft in its 2005 annual report (staticversion/10k_fr_*.html; pages named 10k_fr_not_NN hold Note NN+1); figures match the sec.gov Item 6 exactly. No printed page numbers",
+   "url": "https://www.microsoft.com/investor/reports/ar05/staticversion/",
+   "period": "AR05",
+   "published": "2005-08-26",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "8K0823",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Microsoft Form 8-K, Items 5.02/7.01/9.01, accession 0001193125-13-345446 (CEO plans to retire within 12 months; Ex. 99.1 press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513345446/d588836d8k.htm",
+   "period": "8K0823",
+   "published": "2013-08-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "8K0830",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Microsoft Form 8-K, Items 8.01/9.01, accession 0001193125-13-354149 (Cooperation Agreement with ValueAct Group, dated 2013-08-28)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513354149/d592198d8k.htm",
+   "period": "8K0830",
+   "published": "2013-08-30",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "8K0718",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Microsoft Form 8-K, Items 2.02/9.01, accession 0001193125-13-294305, Ex. 99.1 Q4 FY2013 earnings release",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513294305/d570922dex991.htm",
+   "period": "8K0718",
+   "published": "2013-07-18",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "8K0711",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Microsoft Form 8-K, Item 5.02, accession 0001193125-13-288230 (Office Division president resigned)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513288230/d567252d8k.htm",
+   "period": "8K0711",
+   "published": "2013-07-11",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR0711",
+   "tier": "issuer_release",
+   "annual": false,
+   "doc": "Microsoft press release 'One Microsoft: Company realigns to enable innovation at greater speed, efficiency' (no 8-K was filed for the realignment)",
+   "url": "https://news.microsoft.com/2013/07/11/one-microsoft-company-realigns-to-enable-innovation-at-greater-speed-efficiency-2/",
+   "period": "PR0711",
+   "published": "2013-07-11",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "PR0612",
+   "tier": "issuer_release",
+   "annual": false,
+   "doc": "Microsoft press release 'Microsoft declares quarterly dividend' ($0.23, record 2013-08-15, payable 2013-09-12)",
+   "url": "https://news.microsoft.com/2013/06/12/microsoft-declares-quarterly-dividend-3/",
+   "period": "PR0612",
+   "published": "2013-06-12",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "H15_0826",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Federal Reserve H.15 Selected Interest Rates, weekly release (daily values 19-23 Aug 2013)",
+   "url": "https://www.federalreserve.gov/releases/h15/20130826/",
+   "period": "H15_0826",
+   "published": "2013-08-26",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AP0824",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Associated Press, 'Microsoft's stock slumped under Ballmer' (via phys.org)",
+   "url": "https://phys.org/news/2013-08-microsoft-stock-slumped-ballmer.pdf",
+   "period": "AP0824",
+   "published": "2013-08-24",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "FORT0823",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Fortune, 'Steve Ballmer's market cap problem' (context only)",
+   "url": "https://fortune.com/2013/08/23/steve-ballmers-market-cap-problem/",
+   "period": "FORT0823",
+   "published": "2013-08-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "BB0829",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "The Bond Buyer, 'Bond Buyer Yield Indexes Edge Higher' (week ending 29 Aug 2013): US 10-year note 2.75%",
+   "url": "https://www.bondbuyer.com/news/bond-buyer-yield-indexes-edge-higher",
+   "period": "BB0829",
+   "published": "2013-08-29",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 8328,
+    "source": "10K13 R6: common stock outstanding 8,328 (30 Jun 2013)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 8328,
+  "period_end_date": "2013-06-30",
+  "dilutive": 95,
+  "valuation_count": 8423,
+  "weighted_avg_basic": 8375,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 21863,
+  "eps_basic": 2.61,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 78944,
+  "dps": 0.92,
+  "dividends_declared": 7705.0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "Associated Press, 24 Aug 2013 (AP0824): \"Now, Microsoft's market value is $269 billion\"",
+    "value": 269000,
+    "currency": "USD",
+    "struck_at_price": 32.39,
+    "struck_on": "2013-08-22",
+    "basis_note": "the article does not name the price; $269bn matches the 22 Aug close of $32.39 (before the retirement news; Fortune 23 Aug gives $270bn 'before the news broke'), not the 23 Aug close of $34.75. Tests the share count only."
+   }
+  ]
+ },
+ "price": {
+  "value": 33.55,
+  "currency": "USD",
+  "date": "2013-08-29",
+  "basis": "ordinary",
+  "p1_timestamp": "2013-08-29 NASDAQ close, the last close before the 2013-08-30 as-of; actual unadjusted close supplied by Mike 2026-12-13 (no split since 2003)",
+  "sources": [
+   {
+    "name": "NASDAQ close 2013-08-29, unadjusted (via Mike)",
+    "value": 33.55,
+    "date": "2013-08-29"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "2013-08-23 close (AP0824)",
+    "value": 34.75,
+    "date": "2013-08-23"
+   }
+  ],
+  "move_event": "CEO retirement announced 2013-08-23 (8K0823): +7% that day"
+ },
+ "treasury": {
+  "as_of": "2013-06-30",
+  "cash": 3804,
+  "short_term_investments": 73218,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   2999,
+   12601
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": 77022,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2004",
+    "period_end": "2004-06-30",
+    "basis": "filed",
+    "source": "10K05/AR05 income statement; 10K05/AR05 cash flow statement",
+    "revenue": 36835,
+    "op_profit": 9034,
+    "non_operating": 0,
+    "pretax": 12196,
+    "tax": 4028,
+    "ni": 8168,
+    "da": 1186,
+    "capex": 1109,
+    "ocf": 14626,
+    "invested_capital_organic": -4332,
+    "bs_source": "10K05/AR05 balance sheet (30 Jun 2004 comparative)",
+    "net_cash_end": 60592,
+    "shares_end": 10862,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0"
+   },
+   {
+    "fy": "FY2005",
+    "period_end": "2005-06-30",
+    "basis": "filed",
+    "source": "10K07/AR07 income statement; 10K07/AR07 cash flow statement",
+    "revenue": 39788,
+    "op_profit": 14561,
+    "non_operating": 0,
+    "pretax": 16628,
+    "tax": 4374,
+    "ni": 12254,
+    "da": 855,
+    "capex": 812,
+    "ocf": 16605,
+    "invested_capital_organic": -5210,
+    "bs_source": "10K05/AR05 balance sheet",
+    "net_cash_end": 37751,
+    "shares_end": 10710,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0"
+   },
+   {
+    "fy": "FY2006",
+    "period_end": "2006-06-30",
+    "basis": "filed",
+    "source": "10K07/AR07 income statement; 10K07/AR07 cash flow statement",
+    "revenue": 44282,
+    "op_profit": 16472,
+    "non_operating": 0,
+    "pretax": 18262,
+    "tax": 5663,
+    "ni": 12599,
+    "da": 903,
+    "capex": 1578,
+    "ocf": 14404,
+    "invested_capital_organic": -3196,
+    "bs_source": "10K07/AR07 balance sheet (comparative)",
+    "net_cash_end": 34161,
+    "shares_end": 10062,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0"
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-06-30",
+    "basis": "filed",
+    "source": "10K09/AR09 income statement; 10K09/AR09 cash flow statement",
+    "revenue": 51122,
+    "op_profit": 18438,
+    "non_operating": 0,
+    "pretax": 20101,
+    "tax": 6036,
+    "ni": 14065,
+    "da": 1440,
+    "capex": 2264,
+    "ocf": 17796,
+    "invested_capital_organic": -1773,
+    "bs_source": "10K07/AR07 balance sheet",
+    "net_cash_end": 23411,
+    "shares_end": 9380,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-06-30",
+    "basis": "filed",
+    "source": "10K09/AR09 income statement; 10K09/AR09 cash flow statement",
+    "revenue": 60420,
+    "op_profit": 22271,
+    "non_operating": 0,
+    "pretax": 23814,
+    "tax": 6133,
+    "ni": 17681,
+    "da": 2056,
+    "capex": 3182,
+    "ocf": 21612,
+    "invested_capital_organic": -3350,
+    "bs_source": "10K09/AR09 balance sheet (comparative)",
+    "net_cash_end": 23662,
+    "shares_end": 9151,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-06-30",
+    "basis": "filed",
+    "source": "10K11 income statement; 10K11 R6 cash flow statement",
+    "revenue": 58437,
+    "op_profit": 20363,
+    "non_operating": 0,
+    "pretax": 19821,
+    "tax": 5252,
+    "ni": 14569,
+    "da": 2562,
+    "capex": 3119,
+    "ocf": 19037,
+    "invested_capital_organic": 737,
+    "bs_source": "10K09/AR09 balance sheet",
+    "net_cash_end": 25701,
+    "shares_end": 8908,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0",
+    "cash_begin": 10339,
+    "icf": -15770,
+    "cff": -7463,
+    "fx_effect": -67,
+    "cash_end": 6076,
+    "dividends": 4468,
+    "buybacks": 9353,
+    "issuance": 579,
+    "acquisitions": 868,
+    "other_cash_uses": -231
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-06-30",
+    "basis": "filed",
+    "source": "10K11 income statement; 10K11 R6 cash flow statement",
+    "revenue": 62484,
+    "op_profit": 24098,
+    "non_operating": 0,
+    "pretax": 25013,
+    "tax": 6253,
+    "ni": 18760,
+    "da": 2673,
+    "capex": 1977,
+    "ocf": 24073,
+    "invested_capital_organic": 375,
+    "bs_source": "10K11 R2 balance sheet (comparative)",
+    "net_cash_end": 30849,
+    "shares_end": 8668,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0",
+    "cash_begin": 6076,
+    "icf": -11314,
+    "cff": -13291,
+    "fx_effect": -39,
+    "cash_end": 5505,
+    "dividends": 4578,
+    "buybacks": 11269,
+    "issuance": 2311,
+    "acquisitions": 245,
+    "other_cash_uses": 3167
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-06-30",
+    "basis": "filed",
+    "source": "10K13 income statement; 10K13 R6 cash flow statement",
+    "revenue": 69943,
+    "op_profit": 27161,
+    "non_operating": 0,
+    "pretax": 28071,
+    "tax": 4921,
+    "ni": 23150,
+    "da": 2766,
+    "capex": 2355,
+    "ocf": 26994,
+    "invested_capital_organic": 1344,
+    "bs_source": "10K11 R2 balance sheet",
+    "net_cash_end": 40851,
+    "shares_end": 8376,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0",
+    "cash_begin": 5505,
+    "icf": -14616,
+    "cff": -8376,
+    "fx_effect": 103,
+    "cash_end": 9610,
+    "dividends": 5180,
+    "buybacks": 11555,
+    "issuance": 2422,
+    "acquisitions": 71,
+    "other_cash_uses": 253,
+    "equity_begin": 46175,
+    "equity_end": 57083,
+    "oci_and_other": 2071,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital (2166), dividends declared vs paid, repurchases recorded vs paid, and OCI on investments, derivatives and translation"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-06-30",
+    "basis": "filed",
+    "source": "10K13 income statement; 10K13 R6 cash flow statement",
+    "revenue": 73723,
+    "op_profit": 21763,
+    "non_operating": 0,
+    "pretax": 22267,
+    "tax": 5289,
+    "ni": 16978,
+    "da": 2967,
+    "capex": 2305,
+    "ocf": 31626,
+    "invested_capital_organic": -1736,
+    "bs_source": "10K13 R2 balance sheet (comparative)",
+    "net_cash_end": 51096,
+    "shares_end": 8381,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0",
+    "cash_begin": 9610,
+    "icf": -24786,
+    "cff": -9408,
+    "fx_effect": -104,
+    "cash_end": 6938,
+    "dividends": 6385,
+    "buybacks": 5029,
+    "issuance": 1913,
+    "acquisitions": 10112,
+    "other_cash_uses": -537,
+    "equity_begin": 57083,
+    "equity_end": 66363,
+    "oci_and_other": 1803,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital (2244), dividends declared vs paid, repurchases recorded vs paid, and OCI on investments, derivatives and translation",
+    "basis_note": "operating income after the 6,193 goodwill impairment (aQuantive), kept inside op_profit (addendum §5)"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-06-30",
+    "basis": "filed",
+    "source": "10K13 income statement; 10K13 R6 cash flow statement",
+    "revenue": 77849,
+    "op_profit": 26764,
+    "non_operating": 0,
+    "pretax": 27052,
+    "tax": 5189,
+    "ni": 21863,
+    "da": 3755,
+    "capex": 4257,
+    "ocf": 28833,
+    "invested_capital_organic": -1098,
+    "bs_source": "10K13 R2 balance sheet",
+    "net_cash_end": 61422,
+    "shares_end": 8328,
+    "op_profit_basis": "reported operating income; investment income, interest, derivatives, FX and equity-method results are below it (Other income (expense)), so non_operating = 0",
+    "cash_begin": 6938,
+    "icf": -23811,
+    "cff": -8148,
+    "fx_effect": -8,
+    "cash_end": 3804,
+    "dividends": 7455,
+    "buybacks": 5360,
+    "issuance": 931,
+    "acquisitions": 1584,
+    "other_cash_uses": 782,
+    "equity_begin": 66363,
+    "equity_end": 78944,
+    "oci_and_other": 2602,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital (2406), dividends declared vs paid, repurchases recorded vs paid, and OCI on investments, derivatives and translation"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2011": {
+    "op_profit": 27161,
+    "non_operating": 0,
+    "da": 2766,
+    "wc_adjustment": 0,
+    "tax_rate": 0.206,
+    "maintenance_capex": 2000
+   },
+   "FY2012": {
+    "op_profit": 21763,
+    "non_operating": 0,
+    "da": 2967,
+    "wc_adjustment": 0,
+    "tax_rate": 0.206,
+    "maintenance_capex": 2200
+   },
+   "FY2013": {
+    "op_profit": 26764,
+    "non_operating": 0,
+    "da": 3755,
+    "wc_adjustment": 0,
+    "tax_rate": 0.206,
+    "maintenance_capex": 3794.2
+   }
+  },
+  "adjustments": [],
+  "value": 21708.1205,
+  "maintenance_capex_basis": "Greenwald (additions to PP&E less prior-year PP&E, net / prior-year revenue x revenue change), floored at PP&E depreciation as printed in billions (10K13 R71: $2.0bn, $2.2bn, $2.6bn); detail {'FY2011': {'capex': 2355, 'growth_capex': 910.8, 'depreciation_ppe': 2000, 'maintenance': 2000}, 'FY2012': {'capex': 2305, 'growth_capex': 441.1, 'depreciation_ppe': 2200, 'maintenance': 2200}, 'FY2013': {'capex': 4257, 'growth_capex': 462.8, 'depreciation_ppe': 2600, 'maintenance': 3794.2}}",
+  "tax_rate_basis": "3-year average of provision / operating income = 20.60% (addendum §5)"
+ },
+ "notes": {
+  "op": "Operating profit = reported operating income. Inside: cost of revenue, R&D, sales and marketing, G&A (which carries legal charges and fines), stock-based compensation, and separate lines when presented (FY2009 employee severance 330; FY2012 goodwill impairment 6,193). Investment income, interest expense, derivative and FX results and equity-method results are all in 'Other income (expense)' / 'Investment income and other' below operating income, so non_operating = 0 in every year (see non_operating_in_op_profit). One-time items are kept inside op_profit and listed in eq_facts.unusual_items with amounts.",
+  "ic": "ic_org = property and equipment, net + accounts receivable, net + inventories + current deferred income tax asset + other current assets - (accounts payable + accrued compensation + income taxes payable + short-term unearned revenue + other current liabilities + long-term unearned revenue). Excluded: cash, short-term investments, equity and other investments, goodwill, intangible assets, non-current deferred tax assets and liabilities, other long-term assets and liabilities, securities lending payable (collateral tied to the investment portfolio) and all debt. Unearned revenue (customer prepayments under volume licensing) is treated as an operating liability, which makes ic_org about zero or negative in every year; ic_org_excl_unearned_revenue is given beside it so the valuer can see the effect. Both are arithmetic on the printed balance sheets, not valuation.",
+  "da": "'da' is the cash-flow line 'Depreciation, amortization, and other noncash items' (label 'Depreciation, amortization, and other' from FY2010); it includes other noncash items. 10K13 splits FY2011-13: depreciation about $2.0bn/$2.2bn/$2.6bn (R71, stated in billions), intangible amortization 537/558/739, capitalized software amortization 114/117/210 (R79).",
+  "history": "Ten fiscal years FY2004-13 from 10-Ks published 2005-2013 (year_source_rule in the evidence pack); every balance sheet balances. FY2007 operating income is 18,438 in 10K09 (used) and 18,524 in 10K07: the FY2009 10-K moved foreign-currency gains and losses out of sales and marketing into other income (text says $221m and $86m for FY2008/FY2007, table shows 226 and 56; both as printed). FY2009 G&A is 4,030 in 10K11 (used, severance folded in) vs 3,700 + 330 severance in 10K09; operating income unchanged. FY2005 cost lines differ between 10K07 (used) and 10K05 (reclassification); revenue, operating income and NI unchanged. FY2011 segment figures differ between 10K11 and 10K13 (recast).",
+  "cyclical": "meta.cyclical false: software and services; one operating-profit fall >15% (FY2012, goodwill impairment); FY2009 -8.6% in the recession. Not a Step 3b industry.",
+  "D3.mcap": "AP 24 Aug 2013: $269bn, struck at the 22 Aug close of $32.39 (inferred, see basis_note): 8,305m shares vs 8,328m filed",
+  "D5.dates": "treasury and share count both at 30 Jun 2013",
+  "D6.cumulative": "other_cash_uses = investing other than capex and acquisitions, net of the change in short-term investments (so unrealised gains on the portfolio and securities-lending flows land here), FX, and financing other than dividends, buybacks and stock issued, net of the change in debt",
+  "D7.tax": "provision / operating income: FY2011 18.1%, FY2012 24.3% (goodwill impairment not deductible), FY2013 19.4%",
+  "D7.da": "the component D&A is the cash-flow line 'Depreciation, amortization, and other' (D7 ties it to the statement); it includes intangible and capitalised-software amortisation and other non-cash items, as in the MSFT-2017 case",
+  "D13": "all component years (FY2011-13) began after 15 Jun 2005; stock compensation is expensed inside operating income and not added back. FY2004-05 also already carried fair-value expense (SFAS 123 retroactive restatement from 1 Jul 2003, evidence stock_option_cost)",
+  "treasury": "debt = current portion 2,999 + long-term 12,601; securities lending payable 645 not deducted (collateral against securities loaned from the short-term portfolio, 579)",
+  "shares": "valuation count = 8,328 outstanding at 30 Jun 2013 + dilution of 95 (weighted diluted 8,470 - basic 8,375)",
+  "ronic": "organic invested capital is near zero or negative in every year (unearned revenue exceeds operating assets): average organic ROIC not meaningful; incremental FY2008-13 158% on a 2,252 change; house cap 60%",
+  "yields": "US 10-year 2.75% on 29 Aug 2013 (Bond Buyer weekly index, week ending 29 Aug). The evidence pack's H.15 document dated 3 Sep 2013 (after as-of) is not used.",
+  "moat_sensitivity": "blind scorer: moat 23/30 narrow on file plus pre-cutoff knowledge; files only 18/30. Narrow on both readings, so D12 E1 fails either way."
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R6 Balance Sheets (Parenthetical), Jun. 30, 2013",
+   "quote": "Common stock, shares outstanding 8,328",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8328,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Income Statements, 2013",
+   "quote": "Net income $ 21,863",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 21863,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Income Statements, 2013",
+   "quote": "Earnings per share, Basic $ 2.61",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2.61,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Balance Sheets, Jun. 30, 2013",
+   "quote": "Total stockholders' equity 78,944",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 78944,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Balance Sheets, Jun. 30, 2013",
+   "quote": "Cash and cash equivalents $ 3,804",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3804,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Balance Sheets, Jun. 30, 2013",
+   "quote": "Short-term investments (including securities loaned of $579 and $785) 73,218",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 73218,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Balance Sheets, Jun. 30, 2013",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Balance Sheets, Jun. 30, 2013",
+   "quote": "Current portion of long-term debt 2,999",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2999,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R5 Balance Sheets, Jun. 30, 2013",
+   "quote": "Long-term debt 12,601",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12601,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].revenue": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Income Statements, 2013",
+   "quote": "Revenue $ 77,849",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 77849,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].op_profit": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Income Statements, 2013",
+   "quote": "Operating income 26,764",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 26764,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].ni": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Income Statements, 2013",
+   "quote": "Net income $ 21,863",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 21863,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].da": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R7 Cash Flows Statements, 2013",
+   "quote": "Depreciation, amortization, and other 3,755",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3755,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].capex": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R7 Cash Flows Statements, 2013",
+   "quote": "Additions to property and equipment (4,257)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4257,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].ocf": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R7 Cash Flows Statements, 2013",
+   "quote": "Net cash from operations 28,833",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 28833,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}
