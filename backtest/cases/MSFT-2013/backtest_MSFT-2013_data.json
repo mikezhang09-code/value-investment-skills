@@ -2275,7 +2275,7 @@
   "close": 33.55,
   "currency": "USD",
   "source": "Mike, supplied 2026-12-13 (unadjusted close)",
-  "verification": "No split since 2003-02; Yahoo and stockspricehistory both 33.55 (adj-close factor 0.8167 is dividends only)."
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
  },
  "organic_capital_history": {
   "year_ends_reachable": [
