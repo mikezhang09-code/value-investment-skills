@@ -1475,7 +1475,7 @@
   "close": 187.38,
   "currency": "USD",
   "source": "Mike, supplied 2026-12-13 (unadjusted close)",
-  "verification": "Bloomberg 2011-11-14 cites the Nov. 11 close of $187.38; matches stockspricehistory. Yahoo 'close' 179.14 is depressed by the 2021-11-03 Kyndryl spin-off (1-for-5, factor ~1.046): not used."
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
  },
  "gaps": [
   {
