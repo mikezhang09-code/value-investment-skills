@@ -68,7 +68,7 @@
       "as_of": "2013-11-25",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "network compounder; Durbin-era regulatory overhang",
       "fetch": [
         "FY2013 10-K",

@@ -1,0 +1,84 @@
+{
+  "id": "V-2013",
+  "role": "winner",
+  "as_of": "2013-11-25",
+  "frozen_at": "2026-12-13T05:32:57+00:00",
+  "inputs_sha256": "ebe4bd42b00d9766122e33c7584a7052a9cfdcf7ea3358afb99724610de97628",
+  "dcf_sha256": "6cc263fab4b4e17a603a4217d26b5348a54c6cd060539fc243918602ef8fae08",
+  "data_status": "QUALIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 0,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2008": 1.0319,
+      "FY2009": 3.7928,
+      "FY2010": 4.3886,
+      "FY2011": 3.9757,
+      "FY2012": 3.5832,
+      "FY2013": 14.2942
+    },
+    "passed": [
+      "E1 moat 24/30 (need >= 24), trend 5/5 (need >= 3), scored on evidence to 2013-11-25, on or before analysis date 2013-11-25",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E6 EQ 32/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 10,703 vs NOPAT 11,306.5 (95%, need >= 50%); latest year 2,551"
+    ],
+    "failed": [
+      "E2 needs 10 usable years with invested_capital_organic (has 6), a known cash-flow currency (USD) and a tax rate",
+      "E3 6 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T05:32:57+00:00",
+    "growth": {
+      "g_driver": 0.1345467413160506,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Visa Inc. (single reportable segment)",
+          "weight": 1.0,
+          "cagr": 0.1345,
+          "cagr_used": 0.1345
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.425,
+      "g1": 0.1345,
+      "window": "FY2010-FY2013 (3-year revenue CAGR)",
+      "sources": "10K11 R4, 10K13 R4",
+      "excluded": "none (single reportable segment)",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 127.11,
+    "mos_pct": -59.0,
+    "implied_return_pct": 8.25,
+    "signal": false
+  },
+  "discount_rate": 0.105,
+  "zero_growth": {
+    "value": 73.95,
+    "price_per_share": 202.12,
+    "multiple": 2.7332
+  },
+  "current": {
+    "fair_value": 134.68,
+    "mos_pct": -50.1,
+    "implied_return_pct": 8.71,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E2 needs 10 usable years with invested_capital_organic (has 6), a known cash-flow currency (USD) and a tax rate",
+      "E3 6 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ]
+  }
+}
