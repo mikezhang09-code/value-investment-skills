@@ -1,0 +1,134 @@
+{
+ "case": "IBM-2011",
+ "evidence_cutoff": "2011-11-14",
+ "scorer": "blind scoring thread (Claude Duet); opened only backtest/cases/IBM-2011/backtest_IBM-2011_data.json, references/moat-analysis.md (Moat Scorecard) and references/earnings-quality-and-distortions.md (Gate condition, Report Section Requirements)",
+ "scored_at": "2026-12-13",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Between anchors 3 and 5. Gross margin computed from the statements: 38.4% FY2001, 36.5% FY2003 (restated basis), 40.1% FY2005, 44.1% FY2008, 45.7% FY2009, 46.1% FY2010; IBM calls 2010 the 'seventh consecutive year of improvement', up 9.4 points since 2002 (moat_facts.gross_margin_trend). Margin rose even in FY2009 when revenue fell 7.6%. That meets 'gross margin stable or rising', but the file shows no price increases above inflation: the rise is explained by mix (exit from PCs, hard disks and printers; >90% of 2010 segment profit from software, services and financing, moat_facts.mix_shift), and Systems and Technology revenue fell from 21,317 (FY2007) to 17,973 (FY2010). General knowledge before as-of (hardware unit prices deflate; outsourcing deals are competitively bid; mainframe and middleware pricing firm) does not move the score."
+  },
+  "customer_retention": {
+   "score": 4,
+   "files_only_score": 3,
+   "basis": "files+knowledge",
+   "evidence": "File: about 60% of Global Services revenue and about two-thirds of Software revenue is annuity-based (moat_facts.annuity_revenue, AR10 MD&A); current deferred income grew from 4,223 (FY2001) to 11,580 (FY2010) plus 3,666 noncurrent (balance_sheet). No renewal rate, net retention or customer-tenure figure is in the file, and customer concentration was not reached, so files-only sits at anchor 3 (recurring, multi-year contracts) rather than 5. With knowledge dated before as-of: mainframe (z/OS), DB2 and WebSphere installations carry high data and integration switching costs, which is anchor 5 for the software and mainframe half of profit, while services outsourcing contracts are re-tendered at expiry; between 3 and 5 → 4."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "File: no market-share figure for any segment; 10-K Item 1 says IBM has 'hundreds of competitors worldwide' (moat_facts.competition). Segment external revenue FY2007-FY2010: GTS 36,103→38,201, GBS 18,041→18,223, Software 19,982→22,485, STG 21,317→17,973 (segments_by_year), which cannot be turned into share without market size. Files-only: no evidence → 2, data gap. With knowledge before as-of: IBM was the largest IT-services vendor with a high single-digit share of a fragmented market that Indian offshore firms were taking share in, held most of the mainframe market and was number one or two in server revenue and middleware; on balance share within about ±2 points over five years → 3, low confidence."
+  },
+  "returns_vs_peers": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Between anchors 3 and 5. Computed here: NOPAT = op_profit_derived × (1 − effective tax). Over capital including Global Financing receivables, goodwill and intangibles (a deliberately heavy base, since GF receivables are mostly debt-funded): 18.2% FY2001, 13.8% FY2002, 16.5%, 17.4%, 16.3%, 21.2%, 22.2%, 25.5%, 27.4%, 26.4% FY2010; ten-year average about 20.5%. Excluding GF receivables ROIC is far higher (organic capital −494 at FY2010). Against any plausible discount rate (US 10-year 2.04% on 2011-11-10 per H.15; skill rates higher) this is more than 10 points above in most years, but the file holds no peer ROIC, so the 'above peer median in 8 of 10 years' leg of anchor 5 cannot be checked. Knowledge before as-of: peers named in the 10-K split both ways (Accenture and Microsoft higher, HP, Dell and EMC lower), so the peer leg stays unproven → 4 both ways."
+  },
+  "barriers_to_entry": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files+knowledge",
+   "evidence": "File: scale (426,751 employees FY2010), '18th straight year of patent leadership', annuity contracts and a captive financing arm deter entrants; but the 10-K names established competitors (Accenture, HP, Dell, EMC, CA, Microsoft, Oracle) and 'hundreds' more (moat_facts). No evidence on entrants taking share either way → anchor 3 from the file. Knowledge before as-of: no successful entrant in mainframes or high-end middleware (structural switching cost, anchor 5), while Indian offshore services firms (TCS, Infosys, Wipro, Cognizant) took share in IT services over the prior five years (anchor 1 for that half); averages to 3."
+  },
+  "moat_trend": {
+   "score": 4,
+   "files_only_score": 5,
+   "basis": "files+knowledge",
+   "evidence": "File: gross margin rose every year FY2003-FY2010 and pre-tax margin rose from 14.7% (FY2007) to 16.1%, 18.9%, 19.7% (FY2010), including through the FY2009 revenue decline; IBM ties it to mix shift away from commodity hardware and toward software and services (moat_facts.mix_shift, gross_margin_trend). That is margins rising 3+ years with a non-cyclical cause → 5 on the file. With knowledge before as-of: much of the gain came from productivity and workforce relocation (workforce-reduction charges 474 FY2009 and 641 FY2010 are in the file) and buyback-led EPS, while total revenue (103,630 FY2008, 99,870 FY2010) and services share were not growing; margin gains not matched by share gains → between 3 and 5, so 4."
+  }
+ },
+ "moat_total": 22,
+ "moat_total_files_only": 21,
+ "moat_class": "narrow",
+ "moat_class_files_only": "narrow",
+ "eq": {
+  "one_time_items": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": false,
+   "evidence": "Named gains inside pre-tax: PLM transaction 591 and JV disposal 57 in FY2010, Geodis 298 in FY2009, securities gains 232 in 9M2011 (non_operating_items_in_pretax.named_gains); other (income) and expense is income in 8 of 10 years and was a large 2,122 in FY2005 (PC divestiture year) with no breakdown reached. Workforce-reduction charges recur (474 FY2009, 641 FY2010). IP and custom development income of 900-1,476 a year is recurring but policy-contingent. IBM's own operating EPS strips acquisition amortization and non-operating retirement items but not the gains. Gains are disclosed and about 3-4% of FY2010 pre-tax: normalize, not material → 3."
+  },
+  "dilution": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "evidence": "Weighted diluted shares 1,771.2m (FY2001) → 1,287.4m (FY2010) → 1,204.9m (Q3 2011), about −3.5% a year, net of all issuance (eq_facts.buybacks_and_share_count). Gross buybacks 7.4-18.8bn a year FY2005-FY2010, 11.5bn in 9M2011, far above SBC (558-846). Per-share economics are genuinely accretive. Held below 5 because the 2007 buyback included a 12.5bn accelerated repurchase partly funded by a bridge loan (long-term debt 13,780 → 23,039), book equity fell to 13,465 in FY2008, and the 2015 roadmap's 'at least $20' operating EPS relies explicitly on $50bn of further repurchases (eq_facts.roadmap_2015)."
+  },
+  "investment_income": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "evidence": "No material securities portfolio: marketable securities 990 at FY2010 and nil at 30 Sep 2011, interest income 92 in FY2010 (other_income_expense_components). The one investment-like book is Global Financing: receivables 26,805 at FY2010 funded by 22,823 of debt at about 7:1 debt to equity, segment pre-tax 1,959 (about 9-10% of segment profit), ROE 41% (eq_facts.global_financing). It is reported as a separate segment with its own debt, equity and ROE, so it is transparent, but its earnings ride on leverage and credit conditions → 4."
+  },
+  "working_capital": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "evidence": "OCF/NI above 1.0 every year (1.71, 2.58, 2.21, 2.05, 1.87, 1.60, 1.54, 1.53, 1.55, 1.32 FY2001-FY2010). Trade receivables 9,101 → 10,834 on revenue 83,067 → 99,870 (about 40 days both years; 9,719 at 30 Sep 2011 on TTM revenue 106,448, about 33 days); inventories 4,304 → 2,450; current deferred income 4,223 → 11,580 (customer prepayments rising). Held at 4 because OCF/NI has trended down from 2.6 to 1.3, operating cash flow includes Global Financing receivable movements (IBM's own free cash flow excludes them), and customer concentration was not reached."
+  },
+  "sbc": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "evidence": "SFAS 123(R) adopted Q1 2005 by the modified retrospective method with prior periods restated (stock_option_cost.adoption), and IBM's operating EPS does not add SBC back. SBC expense 846 (FY2006) falling to 629 (FY2010), about 4% of net income and 0.6% of revenue; buybacks far exceed it. Held below 5 because option cost before 2005 was large (restatement cut FY2003 pre-tax by 1,457 and FY2004 by 1,359, about 13-15% of pre-tax) and the FY2001-FY2002 SFAS 123 pro forma lines were not reachable, so that part of the history is unverified."
+  },
+  "related_parties": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": true,
+   "evidence": "Not reached (eq_facts.related_parties 'not reached'). No evidence → 3, unverified. No listed subsidiary with a minority interest was found and noncontrolling interests are small (126 at FY2010, 87 at 30 Sep 2011), which is consistent with clean related-party exposure but is not evidence on it."
+  },
+  "off_balance_sheet": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": false,
+   "partially_unverified": true,
+   "evidence": "Pension funded status is on the face from FY2006: prepaid pension 3,068 and retirement obligations 15,978 at FY2010, net −12,910 (about 56% of book equity of 23,046); the net position swung 21,793 to an 18,485 under-funding in 2008; retirement cash outflows 1,773-2,465 a year FY2008-FY2010; IBM's operating EPS removes non-operating retirement income of 414 pre-tax in FY2010 (eq_facts.pension, non_gaap). Global Financing debt (22,823) is on the balance sheet. Leases, guarantees, purchase commitments and the FY2009-FY2010 pension notes (assumptions, funded percentages) were not reached. Disclosed but large and assumption-sensitive, with key notes missing → 3."
+  },
+  "acquisitions": {
+   "score": 2,
+   "files_only_score": 2,
+   "unverified": false,
+   "evidence": "Serial acquirer: 116 acquisitions for about $32bn over 2001-2010 and 17 for about $6bn in 2010 (moat_facts.acquisitions); goodwill 1,278 (FY2001) → 25,136 (FY2010), now above book equity of 23,046; the 2015 roadmap budgets a further $20bn for acquisitions. Reported revenue grew only about 2% a year FY2001-FY2010 (83,067 → 99,870) despite this spend, net of the PC and hard-disk exits, and the file has no organic-growth split, so organic growth may be near zero. Returns on capital including goodwill stay high (about 26% FY2010), which argues the deals earned their keep, but growth quality cannot be separated from purchase → 2, material."
+  }
+ },
+ "eq_total": 27,
+ "eq_total_files_only": 27,
+ "gate": "Gate: 1 class ≤2 (acquisitions), composite 27/40 → does not fire. Unverified: related_parties; off_balance_sheet partly unverified.",
+ "data_gaps": [
+  "Market share for any segment (moat: market_share_stability scored 2 on the file)",
+  "Renewal or retention rates and customer concentration (moat: customer_retention)",
+  "Peer ROIC (moat: returns_vs_peers leg 'above peer median in 8 of 10 years')",
+  "Related-party disclosures (EQ: related_parties, unverified)",
+  "Leases, guarantees, commitments and FY2009-FY2010 pension notes incl. assumptions (EQ: off_balance_sheet, partly unverified)",
+  "SFAS 123 pro forma lines FY2001-FY2002 (EQ: sbc history)",
+  "Organic vs acquired revenue split (EQ: acquisitions)",
+  "Breakdown of FY2005 other income of 2,122 and other (income) and expense FY2001-FY2008 (EQ: one_time_items)"
+ ],
+ "computations": {
+  "roic_incl_gf_receivables_goodwill_intangibles": {
+   "FY2001": 0.182,
+   "FY2002": 0.138,
+   "FY2003": 0.165,
+   "FY2004": 0.174,
+   "FY2005": 0.163,
+   "FY2006": 0.212,
+   "FY2007": 0.222,
+   "FY2008": 0.255,
+   "FY2009": 0.274,
+   "FY2010": 0.264,
+   "average": 0.205
+  },
+  "roic_incl_gf_receivables_ex_goodwill": {
+   "FY2001": 0.187,
+   "FY2005": 0.222,
+   "FY2010": 0.552
+  },
+  "method": "NOPAT = op_profit_derived × (1 − tax/pretax); capital = ic_org_incl_financing_receivables (+ goodwill + intangibles where stated); year-end capital, no averaging"
+ },
+ "hindsight_caveat": "I recognise IBM and know broadly how it did after November 2011: revenue declined for several years, the 2015 'at least $20' operating EPS target was later dropped, and the shares underperformed over the following decade. I scored from the evidence file and from general knowledge dated before 14 Nov 2011 only; the knowledge-based adjustments (services share pressure from offshore firms, mainframe switching costs, margin gains driven partly by productivity) were all common commentary before that date. The moat_trend knowledge score of 4 versus 5 on the file is the score most exposed to hindsight; the files-only total is shown beside it."
+}
