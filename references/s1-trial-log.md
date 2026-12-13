@@ -31,7 +31,7 @@ On the first wrong call, Mike reviews k, the size and the moat reading before S1
 
 | Date | Ticker | Fired? (size) | Price | r | Implied return | r − 4 | Moat full / files-only, trend | EQ | Data status | Verdict word | Report | Return since entry (date) | Wrong call? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| | | | | | | | | | | | | | |
+| 2026-12-13 | 600519.SH Kweichow Moutai | **Yes (1%)** — first live firing; files-only moat 21 < 24 | ¥1,542.00 (11-Dec close) | 8.0% | 6.34% | 4.0% | 25 / 21, trend 3 | 35/40 | VERIFIED | PASS (FV ¥1,155.17, MoS −33.5%) | report_600519_2026-12-13.md | — | — |
 
 ## Corrections
 
