@@ -7811,5 +7811,1647 @@
   "notes": "End price USD 24.57 = KHC close Fri 2026-12-11, unadjusted. Two sources agree exactly (Yahoo, MarketScreener); both show previous close 25.00. Cross-check: Tradingeconomics (stored copy 2026-12-08) gives Dec 7 close 25.68, matching MarketScreener's Dec 7 row. Listing note: the brief says Nasdaq; Yahoo, MarketScreener and StockAnalysis all label KHC as NYSE in their current pages. Same common stock either way. Dividends: 40 regular quarterly cash dividends with ex-dates 2017-03-01 through 2026-12-04 (4 per year 2017-2026): $0.60 x2 (2017 Q1-Q2), $0.625 x6 (2017 Q3 to 2018 Q4), $0.40 x32 (2019 Q1 onward). Sum $17.75 per share. No specials. Sources: Fullratio list (all 40 rows) and the Kraft Heinz IR dividend-history table (all 40 rows, same amounts, same declared quarters); StockAnalysis confirms the 20 rows Nov 2021-Sep 2026. Ex-date discrepancy: for dividends after the May 2024 move to T+1 settlement the IR table prints ex-date = record date minus one business day (e.g. 11/27/2025, which was Thanksgiving with markets closed; and an obvious typo 04/28/2025 for the May 2025 dividend with record 05/30/2025). Fullratio and StockAnalysis give ex-date = record date (2024-06-06 onward: e.g. 2025-11-28, 2025-05-30, 2026-12-04), which is correct under T+1; I used those. The IR 2026 Q4 row (declared 11/04/2026, record 12/04/2026, payable 12/23/2026) confirms the Dec 2026 dividend went ex before the end date under either reading. No dividend count or amount is affected by these one-day differences. Corporate actions: no stock split, reverse split, special dividend or spin-off in the window. The planned separation into two companies (announced Sept 2025) was paused on 2026-02-11 by CEO Steve Cahillane (Yahoo Finance / AP reports), and the Q3 2026 release of 2026-11-04 still refers to 'the current pause on work related to the separation'. Nothing was distributed to holders by 2026-12-11. split_factor 1.0; spin_offs empty. Start price 92.94 is Mike's unadjusted close for 2017-02-23 as given; the 2017-03-01 dividend (ex after start) is included.",
   "entered_at": "2026-12-13T07:27:23+00:00",
   "entered_by": "outcome agent, separate from the valuation"
+ },
+ "CL-2013": {
+  "start_date": "2013-02-27",
+  "end_date": "2026-12-11",
+  "price_start": 114.46,
+  "price_end": 96.65,
+  "currency": "USD",
+  "dividends_per_share": 23.91,
+  "dividends_per_start_share": 47.82,
+  "dividend_count": 55,
+  "specials": [],
+  "split_factor": 2.0,
+  "splits": [
+   {
+    "date": "2013-05-16",
+    "ratio": "2-for-1 (effected as a stock dividend; record 2013-04-23, distributed 2013-05-15; first split-adjusted trading day 2013-05-16)",
+    "source": "https://investor.colgatepalmolive.com/stock-performance/stock-split-history ('5/16/2013 2-for-1', date is the ex-split date) ; Colgate 8-K exhibit 99.1, March 2013 (SEC accession 0001157523-13-001289): record date April 23, 2013, distribution May 15, 2013"
+   }
+  ],
+  "spin_offs": [],
+  "price_end_equivalent": null,
+  "price_end_sources": [
+   "https://markets.financialcontent.com/wedbush/quote?Symbol=ny%3Acl (Official Closing Price 4:10 PM EST, Dec 11, 2026: 96.65, -1.53 / -1.56%; prev close 98.18)",
+   "https://finance.yahoo.com/quote/cl (At close: December 11 at 4:00:02 PM EST: 96.65; previous close 98.18)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2013-04-19",
+     "amount": 0.68,
+     "type": "regular quarterly cash, PRE-SPLIT share (= $0.34 per post-split share); record 2013-04-23, paid 2013-05-15",
+     "source": "Colgate 8-K exhibit 99.1 of March 2013 (SEC accession 0001157523-13-001289, a50586341ex99.htm): 'quarterly dividend of $0.68 per share on a pre-split basis, up from $0.62, ... paid May 15, 2013', record April 23, 2013 ; Colgate IR dividend-history shows it split-adjusted as $0.34"
+    },
+    {
+     "ex_date": "2013-07-19",
+     "amount": 0.34,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2013-10-18",
+     "amount": 0.34,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2014-01-22",
+     "amount": 0.34,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2014-04-17",
+     "amount": 0.36,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2014-07-16",
+     "amount": 0.36,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2014-10-15",
+     "amount": 0.36,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2015-01-21",
+     "amount": 0.36,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2015-04-21",
+     "amount": 0.38,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2015-07-21",
+     "amount": 0.38,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2015-10-21",
+     "amount": 0.38,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2016-01-21",
+     "amount": 0.38,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2016-04-20",
+     "amount": 0.39,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2016-07-20",
+     "amount": 0.39,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2016-10-20",
+     "amount": 0.39,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2017-01-19",
+     "amount": 0.39,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2017-04-19",
+     "amount": 0.4,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2017-07-14",
+     "amount": 0.4,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2017-10-20",
+     "amount": 0.4,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2018-01-22",
+     "amount": 0.4,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2018-04-19",
+     "amount": 0.42,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2018-07-17",
+     "amount": 0.42,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2018-10-18",
+     "amount": 0.42,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2019-01-22",
+     "amount": 0.42,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2019-04-17",
+     "amount": 0.43,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2019-07-17",
+     "amount": 0.43,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2019-10-22",
+     "amount": 0.43,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2020-01-22",
+     "amount": 0.43,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2020-04-17",
+     "amount": 0.44,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2020-07-17",
+     "amount": 0.44,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2020-10-22",
+     "amount": 0.44,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2021-01-22",
+     "amount": 0.44,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2021-04-20",
+     "amount": 0.45,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2021-07-20",
+     "amount": 0.45,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2021-10-20",
+     "amount": 0.45,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2022-01-21",
+     "amount": 0.45,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2022-04-20",
+     "amount": 0.47,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2022-07-20",
+     "amount": 0.47,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2022-10-20",
+     "amount": 0.47,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2023-01-20",
+     "amount": 0.47,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2023-04-20",
+     "amount": 0.48,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2023-07-20",
+     "amount": 0.48,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2023-10-20",
+     "amount": 0.48,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2024-01-19",
+     "amount": 0.48,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2024-04-19",
+     "amount": 0.5,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2024-07-19",
+     "amount": 0.5,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2024-10-18",
+     "amount": 0.5,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2025-01-21",
+     "amount": 0.5,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2025-04-17",
+     "amount": 0.52,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2025-07-18",
+     "amount": 0.52,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2025-10-17",
+     "amount": 0.52,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2026-01-21",
+     "amount": 0.52,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2026-04-20",
+     "amount": 0.53,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2026-07-20",
+     "amount": 0.53,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    },
+    {
+     "ex_date": "2026-10-20",
+     "amount": 0.53,
+     "type": "regular quarterly cash (post-split share)",
+     "source": "https://colgatepalmolivecompany.gcs-web.com/dividend-history (Colgate IR, split-adjusted table; this row is post-split so actual = shown) ; cross-checked https://digrin.com/stocks/detail/CL/ and us.trendlyne.com CL dividend page (all ex-dates and amounts match)"
+    }
+   ],
+   "price_end_total": 193.3,
+   "dividends_total": 47.82,
+   "end_value_per_start_share": 241.12,
+   "realized_annual_return": 0.055536,
+   "years": 13.785079
+  },
+  "notes": "Start: one pre-split Colgate share bought at the 2013-02-27 close, 114.46 (Mike's unadjusted close; Yahoo/stockshistory show 57.23 because the series is split-restated). Only corporate action: 2-for-1 split, ex 2013-05-16 (split_factor 2). No spin-off, split-off or special dividend found (Colgate IR dividend table has no specials; IR split page and Trendlyne corporate actions show the 2013 split only). COLPAL (Colgate-Palmolive India) is a separate listed subsidiary and is not part of this holding. End close 2026-12-11 (NYSE, unadjusted) 96.65 from FinancialContent and Yahoo, which agree; Dec 10 close 98.18 on both. Stale copies rejected: a cached Yahoo page (Oct 29) and Benzinga (Oct 26). Dividends: 55 regular quarterly cash dividends, none special. One before the split (ex 2013-04-19, $0.68 actually paid per pre-split share, from the 8-K; Colgate IR and the other sources show it split-adjusted as $0.34) and 54 after (ex 2013-07-19 to 2026-10-20, $23.57 per post-split share; Colgate IR table cross-checked with Digrin and Trendlyne, no disagreements). Excluded: ex 2013-01-22 ($0.62 pre-split, before the start) and ex 2027-01-21 ($0.53, declared 2026-12-09, after the end). As in Tranche A (V-2013), dividends_per_share is per END share: 0.68/2 + 23.57 = 23.91, so (price_end + dividends_per_share) x split_factor = (96.65 + 23.91) x 2 = 241.12 = end value per start share; dividends_per_start_share = 0.68 + 2 x 23.57 = 47.82. No reinvestment.",
+  "entered_at": "2026-12-13T11:29:15+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "PG-2013": {
+  "start_date": "2013-08-14",
+  "end_date": "2026-12-11",
+  "price_start": 81.25,
+  "price_end": 173.06,
+  "currency": "USD",
+  "dividends_per_share": 43.2945,
+  "dividends_per_start_share": 43.2945,
+  "dividend_count": 53,
+  "specials": [],
+  "split_factor": 1.0,
+  "splits": [],
+  "spin_offs": [],
+  "price_end_equivalent": null,
+  "exchange_offers_not_counted": [
+   {
+    "event": "Coty / Galleria split-off exchange offer (Beauty brands), expired 2016-09-29",
+    "terms": "voluntary: tender PG shares for 3.9033 Galleria (Coty) shares each; oversubscribed, proration 15.0123%",
+    "effect_on_non_tendering_holder": "none: no pro-rata or clean-up distribution of Galleria/Coty shares to P&G holders",
+    "source": "P&G Form 425 filings (SEC accession 0001193125-16-726783, d160465d425.htm; 0001193125-16-731510, d252660d425.htm): 'no shares of Galleria Company common stock are expected to be distributed to P&G shareholders as a pro rata dividend'"
+   },
+   {
+    "event": "Duracell exchange with Berkshire Hathaway, completed 2016-02-29",
+    "terms": "P&G exchanged Duracell (recapitalised with ~$1.8bn cash) for Berkshire's ~52 million P&G shares",
+    "effect_on_non_tendering_holder": "none: Berkshire was the only counterparty",
+    "source": "P&G press release Feb 2016 (Benzinga copy, benzinga.com/pressreleases/16/02/b6754413) ; P&G 8-K (SEC accession 0000080424-16-000171)"
+   }
+  ],
+  "price_end_sources": [
+   "https://markets.financialcontent.com/wedbush/quote?Symbol=ny%3Apg (Official Closing Price 4:10 PM EST, Dec 11, 2026: 173.06, -0.67 / -0.39%; prev close 173.73)",
+   "https://finance.yahoo.com/quote/pg (At close: December 11 at 4:02:08 PM EST: 173.06; previous close 173.73) ; also https://www.benzinga.com/quote/PG (At close: Dec 11, 4:00 PM EST: 173.06)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2013-10-16",
+     "amount": 0.6015,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2014-01-22",
+     "amount": 0.6015,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2014-04-23",
+     "amount": 0.6436,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2014-07-16",
+     "amount": 0.6436,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2014-10-22",
+     "amount": 0.6436,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2015-01-21",
+     "amount": 0.6436,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2015-04-23",
+     "amount": 0.6629,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2015-07-22",
+     "amount": 0.6629,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2015-10-21",
+     "amount": 0.6629,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2016-01-20",
+     "amount": 0.6629,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2016-04-14",
+     "amount": 0.6695,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/ ; P&G 8-K April 2016 (dividendpressrelease.htm, SEC accession 0000080424-16-000174): 'increased quarterly dividend of $0.6695 per share', record April 18, payable May 16, 2016"
+    },
+    {
+     "ex_date": "2016-07-20",
+     "amount": 0.6695,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2016-10-19",
+     "amount": 0.6695,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2017-01-18",
+     "amount": 0.6695,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2017-04-19",
+     "amount": 0.6896,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2017-07-19",
+     "amount": 0.6896,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2017-10-19",
+     "amount": 0.6896,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2018-01-18",
+     "amount": 0.6896,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2018-04-19",
+     "amount": 0.7172,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2018-07-19",
+     "amount": 0.7172,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2018-10-18",
+     "amount": 0.7172,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2019-01-17",
+     "amount": 0.7172,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2019-04-17",
+     "amount": 0.7459,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2019-07-18",
+     "amount": 0.7459,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2019-10-17",
+     "amount": 0.7459,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2020-01-23",
+     "amount": 0.7459,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2020-04-23",
+     "amount": 0.7907,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2020-07-23",
+     "amount": 0.7907,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2020-10-22",
+     "amount": 0.7907,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2021-01-21",
+     "amount": 0.7907,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2021-04-22",
+     "amount": 0.8698,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2021-07-22",
+     "amount": 0.8698,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2021-10-21",
+     "amount": 0.8698,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2022-01-20",
+     "amount": 0.8698,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2022-04-21",
+     "amount": 0.9133,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2022-07-21",
+     "amount": 0.9133,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2022-10-20",
+     "amount": 0.9133,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2023-01-19",
+     "amount": 0.9133,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2023-04-20",
+     "amount": 0.9407,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2023-07-20",
+     "amount": 0.9407,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2023-10-19",
+     "amount": 0.9407,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2024-01-18",
+     "amount": 0.9407,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2024-04-18",
+     "amount": 1.0065,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2024-07-19",
+     "amount": 1.0065,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2024-10-18",
+     "amount": 1.0065,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2025-01-24",
+     "amount": 1.0065,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2025-04-21",
+     "amount": 1.0568,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2025-07-18",
+     "amount": 1.0568,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2025-10-24",
+     "amount": 1.0568,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2026-01-23",
+     "amount": 1.0568,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2026-04-24",
+     "amount": 1.0885,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2026-07-24",
+     "amount": 1.0885,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    },
+    {
+     "ex_date": "2026-10-23",
+     "amount": 1.0885,
+     "type": "regular quarterly cash",
+     "source": "https://digrin.com/stocks/detail/PG/ (4-decimal amounts, data as of Dec 11, 2026) ; cross-checked https://dividendhistory.net/pg-dividend-yield and us.trendlyne.com PG dividend page (same ex-dates, 3-decimal amounts agree after rounding); 2022-2026 also https://stockanalysis.com/stocks/pg/dividend/"
+    }
+   ],
+   "price_end_total": 173.06,
+   "dividends_total": 43.2945,
+   "end_value_per_start_share": 216.3545,
+   "realized_annual_return": 0.076268,
+   "years": 13.32512
+  },
+  "notes": "Start: one P&G share at the 2013-08-14 close, 81.25 (Mike's unadjusted close). No split in the period (last split 2:1, 2004-06-21), no spin-off, no special dividend. Two exchange transactions add nothing to a holder who did nothing: the 2016 Coty/Galleria split-off was a voluntary exchange offer with no pro-rata or clean-up distribution, and the 2016 Duracell exchange was with Berkshire Hathaway alone (both listed under exchange_offers_not_counted, not spin_offs). End close 2026-12-11 (NYSE, unadjusted) 173.06 from FinancialContent, Yahoo and Benzinga, which agree; Dec 10 close 173.73. Stale StockAnalysis history copy (newest row Dec 4) rejected. Dividends: 53 regular quarterly cash dividends, ex 2013-10-16 to 2026-10-23, total $43.2945. Excluded: ex 2013-07-17 ($0.6015, before the start). P&G's own IR dividend-history page could not be fetched; 4-decimal amounts rest on Digrin, with 3-decimal amounts from DividendHistory.net and Trendlyne agreeing after rounding, StockAnalysis matching to 4 decimals for 2022-2026, and the April 2016 amount ($0.6695) confirmed by P&G's 8-K. Amounts for other years were not checked against P&G releases one by one; any rounding error would be under $0.01 per row. No reinvestment.",
+  "entered_at": "2026-12-13T11:29:42+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "MMM-2018": {
+  "start_date": "2018-02-14",
+  "end_date": "2026-12-11",
+  "price_start": 232.0,
+  "price_end": 186.55,
+  "currency": "USD",
+  "dividends_per_share": 44.61,
+  "dividends_per_start_share": 44.61,
+  "dividend_count": 36,
+  "specials": [],
+  "split_factor": 1.0,
+  "splits": [],
+  "spin_offs": [
+   {
+    "security": "Solventum Corporation (NYSE: SOLV)",
+    "ratio": "1 SOLV share per 4 MMM shares (0.25 SOLV per MMM share)",
+    "record_date": "2024-03-18",
+    "distribution_date": "2024-04-01 (before the open; ex-date 2024-04-01)",
+    "ratio_sources": [
+     "https://www.sec.gov/Archives/edgar/data/66740/000006674024000023/pressrelease3-8x24.htm (3M 8-K press release 2024-03-08: 'one share of Solventum common stock for every four shares of 3M common stock', record date close of business March 18, 2024, distribution prior to the opening of trading April 1, 2024; fractional shares aggregated, sold and cash paid pro rata)",
+     "https://news.3m.com/2024-04-01-3M-Completes-Spin-off-of-Solventum (completion, same ratio)"
+    ],
+    "ratio_note": "Mike's 1196:1000 is not the distribution ratio. It is the vendor price-adjustment factor (Yahoo restates pre-spin MMM history by 1/1.196 = 0.8361; companiesmarketcap lists it as a '1196:1000 split'). 3M did not split its stock; holders received 0.25 SOLV per MMM share. investing.com books the spin as an 'Other' distribution of 17.3875 per MMM share (= 0.25 x 69.55 SOLV when-issued price).",
+    "solv_close_end_date": 83.65,
+    "solv_close_sources": [
+     "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3ASOLV (FinancialContent; Official Closing Price 4:10 PM EST, Dec 11, 2026: 83.65; prev close 84.18)",
+     "https://www.benzinga.com/quote/SOLV/charts (At close: Dec 11, 4:00 PM EST: 83.65)"
+    ],
+    "solv_cash_dividends_to_end_date": [],
+    "solv_dividend_sources": [
+     "Solventum 10-K filed 2026-02-27: 'does not currently intend to pay any dividends on its common stock'",
+     "https://www.wallstreetzen.com/stocks/us/nyse/solv/dividends (no dividends)"
+    ],
+    "value_per_start_share": 20.9125,
+    "value_per_end_share": 20.9125,
+    "formula": "price_end_equivalent = price_end + 0.25 x SOLV close = 186.55 + 0.25 x 83.65",
+    "fractional_shares": "cash in lieu of fractional SOLV shares ignored (treated as if 0.25 SOLV per MMM share were held)"
+   }
+  ],
+  "exchange_offers_not_counted": [
+   {
+    "event": "Food safety business split-off to Neogen (Reverse Morris Trust), offer expired 2022-08-31",
+    "terms": "voluntary exchange offer, 6.7713 SpinCo shares per MMM share; oversubscribed (proration 7.346065%), so all SpinCo shares went through the exchange",
+    "effect_on_non_tendering_holder": "none: no pro-rata or clean-up distribution",
+    "source": "3M 8-K 2022-09-01 (SEC exhibit ny20004937x34_ex99-2.htm): oversubscribed, no pro-rata distribution ; final results 2022-09-06 (ny20004937x36_ex99-1.htm)"
+   }
+  ],
+  "price_end_equivalent": 207.4625,
+  "price_end_sources": [
+   "https://markets.chroniclejournal.com/thepilotnews/quote?Symbol=NY%3AMMM (FinancialContent; Official Closing Price 4:10 PM EST, Dec 11, 2026: 186.55; prev close 184.46)",
+   "https://www.benzinga.com/quote/MMM/charts (At close: Dec 11, 4:00 PM EST: 186.55, +2.09 / +1.13%) ; corroborating https://www.aktiencheck.de/artikel/3m-aktie-dow-jones-gewinner-des-tages-2026-12-11 (closed at 186.55 on Friday 11 Dec 2026, previous 184.46)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2018-02-15",
+     "amount": 1.36,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2018-05-17",
+     "amount": 1.36,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2018-08-23",
+     "amount": 1.36,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2018-11-21",
+     "amount": 1.36,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2019-02-14",
+     "amount": 1.44,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2019-05-23",
+     "amount": 1.44,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2019-08-15",
+     "amount": 1.44,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2019-11-21",
+     "amount": 1.44,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2020-02-13",
+     "amount": 1.47,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2020-05-21",
+     "amount": 1.47,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2020-08-21",
+     "amount": 1.47,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2020-11-19",
+     "amount": 1.47,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2021-02-11",
+     "amount": 1.48,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2021-05-20",
+     "amount": 1.48,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2021-08-20",
+     "amount": 1.48,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2021-11-18",
+     "amount": 1.48,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2022-02-17",
+     "amount": 1.49,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2022-05-19",
+     "amount": 1.49,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2022-08-19",
+     "amount": 1.49,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2022-11-17",
+     "amount": 1.49,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2023-02-16",
+     "amount": 1.5,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2023-05-18",
+     "amount": 1.5,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2023-08-18",
+     "amount": 1.5,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2023-11-16",
+     "amount": 1.5,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted)",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2024-02-15",
+     "amount": 1.51,
+     "type": "regular quarterly cash (actual amount paid, not spin-adjusted) - last before the Solventum spin",
+     "source": "actual amounts: https://trendlyne.com/us/equity/Dividend/MMM/1404166/3m-co-dividend and https://topforeignstocks.com (complete dividend history of 3M); dates: https://www.tipranks.com/stocks/mmm/dividends (TipRanks amounts are spin-adjusted x0.8361 and were not used); 2022-2024 also https://stockanalysis.com/stocks/mmm/dividend/"
+    },
+    {
+     "ex_date": "2024-05-23",
+     "amount": 0.7,
+     "type": "regular quarterly cash (post-spin reset level)",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+    },
+    {
+     "ex_date": "2024-08-26",
+     "amount": 0.7,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+    },
+    {
+     "ex_date": "2024-11-15",
+     "amount": 0.7,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+    },
+    {
+     "ex_date": "2025-02-14",
+     "amount": 0.73,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+    },
+    {
+     "ex_date": "2025-05-23",
+     "amount": 0.73,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+    },
+    {
+     "ex_date": "2025-08-25",
+     "amount": 0.73,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+    },
+    {
+     "ex_date": "2025-11-14",
+     "amount": 0.73,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends"
+    },
+    {
+     "ex_date": "2026-02-13",
+     "amount": 0.78,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends ; 3M IR dividend releases of 2026-05-12, 2026-08-14, 2026-11-03 ($0.78; Nov: record 2026-11-13, payable 2026-12-11)"
+    },
+    {
+     "ex_date": "2026-05-22",
+     "amount": 0.78,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends ; 3M IR dividend releases of 2026-05-12, 2026-08-14, 2026-11-03 ($0.78; Nov: record 2026-11-13, payable 2026-12-11)"
+    },
+    {
+     "ex_date": "2026-08-24",
+     "amount": 0.78,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends ; 3M IR dividend releases of 2026-05-12, 2026-08-14, 2026-11-03 ($0.78; Nov: record 2026-11-13, payable 2026-12-11)"
+    },
+    {
+     "ex_date": "2026-11-13",
+     "amount": 0.78,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/mmm/dividend/ and https://uk.investing.com/equities/3m-co-dividends (actual amounts) ; dates https://www.tipranks.com/stocks/mmm/dividends ; 3M IR dividend releases of 2026-05-12, 2026-08-14, 2026-11-03 ($0.78; Nov: record 2026-11-13, payable 2026-12-11)"
+    }
+   ],
+   "price_end_total": 207.4625,
+   "dividends_total": 44.61,
+   "end_value_per_start_share": 252.0725,
+   "realized_annual_return": 0.009451,
+   "years": 8.821355
+  },
+  "notes": "Start: one 3M share at the 2018-02-14 close, 232.00 (Mike's unadjusted close; Yahoo shows 193.98 because it restates history for the Solventum spin). The 2018-02-15 ex-dividend ($1.36) falls after the start-price date and is included. Corporate actions: Solventum spin-off 2024-04-01 at 0.25 SOLV per MMM share (record 2024-03-18), recorded under spin_offs and valued at the 2026-12-11 SOLV close 83.65 (FinancialContent and Benzinga agree): 0.25 x 83.65 = 20.9125, so price_end_equivalent = 186.55 + 20.9125 = 207.4625. SOLV paid no cash dividend through the end date. The Neogen food-safety split-off (2022) was a voluntary, oversubscribed exchange offer with no pro-rata distribution, so it adds nothing. No splits, no specials. End close 2026-12-11 (NYSE, unadjusted) 186.55 from FinancialContent and Benzinga (aktiencheck.de agrees); Dec 10 close 184.46. Stale copies rejected: StockAnalysis (Nov 13), Yahoo history (Nov 25), investing.com (Oct 19). Dividends: 36 regular quarterly cash dividends, actual amounts paid ($1.36 to $1.51 before the spin, $0.70 to $0.78 after the 2024 reset), total $44.61, all on the one MMM share held throughout; SOLV value is not also counted in dividends_per_share. TipRanks shows pre-2024 amounts spin-adjusted (x0.8361); those were not used. topforeignstocks has the May 2018 ex-date as 5/27/18 (a Sunday); 2018-05-17 used per TipRanks and Trendlyne. Record and pay dates for 2018-2021 rest on TipRanks only; 3M IR's dividend table did not load. No reinvestment. Variant without the spin (scorer on price_end alone) would understate the return; only price_end_equivalent should be scored.",
+  "entered_at": "2026-12-13T11:30:10+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "MDT-2015": {
+  "start_date": "2015-06-29",
+  "end_date": "2026-12-11",
+  "price_start": 73.3,
+  "price_end": 91.3,
+  "currency": "USD",
+  "dividends_per_share": 26.26,
+  "dividends_per_start_share": 26.26,
+  "dividend_count": 45,
+  "specials": [],
+  "split_factor": 1.0,
+  "splits": [],
+  "spin_offs": [],
+  "price_end_equivalent": null,
+  "exchange_offers_not_counted": [
+   {
+    "event": "MiniMed (Diabetes) split-off exchange offer, expired 2026-10-09, completed 2026-10-15",
+    "terms": "after the MiniMed IPO (2026-03-05, Nasdaq: MMED, Medtronic kept ~90%), a voluntary exchange offer at 4.5939 MiniMed shares per MDT share; oversubscribed (297.5m MDT tendered, 55.0m accepted, proration 18.289133%), so Medtronic's whole MiniMed stake went through the exchange",
+    "effect_on_non_tendering_holder": "none: no pro-rata or clean-up distribution; a holder who did nothing still holds one MDT share",
+    "source": "Medtronic Form 425 filings: launch 2026-09-14 ('The exchange offer is voluntary for Medtronic shareholders'), final ratio 2026-10-07, final results 2026-10-14 ; Medtronic 8-K exhibit 99.1, 2026-10-15 (separation complete, no MiniMed shares retained) ; Medtronic release 2026-03-05 (IPO pricing)"
+   }
+  ],
+  "price_end_sources": [
+   "https://ca.marketscreener.com/quote/stock/MEDTRONIC-PLC-20661655/ (Market Closed - NYSE 16:00:02 2026-12-11 EST: 91.30, +1.60%; previous close 89.86 on 2026-12-10)",
+   "https://www.fool.com/quote/nyse/medtronic-plc/mdt/ (last close 2026-12-11: $91.30, +1.44 / +1.60%; the page's 'previous close' field also reads 91.30, which contradicts its own +1.44 change and is ignored)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2015-09-23",
+     "amount": 0.38,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2015-12-22",
+     "amount": 0.38,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2016-03-22",
+     "amount": 0.38,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2016-07-06",
+     "amount": 0.43,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2016-09-27",
+     "amount": 0.43,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2016-12-21",
+     "amount": 0.43,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2017-03-22",
+     "amount": 0.43,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2017-07-05",
+     "amount": 0.46,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2017-09-28",
+     "amount": 0.46,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2017-12-28",
+     "amount": 0.46,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2018-03-22",
+     "amount": 0.46,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2018-07-05",
+     "amount": 0.5,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2018-09-27",
+     "amount": 0.5,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/ ; Medtronic release 2018-08-24: $0.50, record 2018-09-28, payable 2018-10-19"
+    },
+    {
+     "ex_date": "2018-12-27",
+     "amount": 0.5,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2019-03-21",
+     "amount": 0.5,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2019-07-05",
+     "amount": 0.54,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2019-09-26",
+     "amount": 0.54,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2019-12-26",
+     "amount": 0.54,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2020-03-26",
+     "amount": 0.54,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2020-06-25",
+     "amount": 0.58,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2020-09-24",
+     "amount": 0.58,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2020-12-21",
+     "amount": 0.58,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2021-03-25",
+     "amount": 0.58,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2021-06-24",
+     "amount": 0.63,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2021-09-23",
+     "amount": 0.63,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2021-12-21",
+     "amount": 0.63,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2022-03-24",
+     "amount": 0.63,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2022-06-23",
+     "amount": 0.68,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2022-09-22",
+     "amount": 0.68,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2022-12-20",
+     "amount": 0.68,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2023-03-23",
+     "amount": 0.68,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2023-06-22",
+     "amount": 0.69,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2023-09-21",
+     "amount": 0.69,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2023-12-19",
+     "amount": 0.69,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2024-03-21",
+     "amount": 0.69,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2024-06-28",
+     "amount": 0.7,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2024-09-27",
+     "amount": 0.7,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2024-12-27",
+     "amount": 0.7,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2025-03-28",
+     "amount": 0.7,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2025-06-27",
+     "amount": 0.71,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2025-09-26",
+     "amount": 0.71,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2025-12-26",
+     "amount": 0.71,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2026-03-27",
+     "amount": 0.71,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2026-06-26",
+     "amount": 0.72,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    },
+    {
+     "ex_date": "2026-09-25",
+     "amount": 0.72,
+     "type": "regular quarterly cash",
+     "source": "https://fullratio.com/stocks/nyse-mdt/dividend (full ex-date/amount list) ; cross-checked https://companiesmarketcap.com/medtronic/dividends/ (matches every row except that it omits 2018-09-27) ; record/pay dates https://www.gurufocus.com/dividend/MDT (2017-03 on) and Medtronic dividend releases (2015-2017); 2021-12 on also https://stockanalysis.com/stocks/mdt/dividend/"
+    }
+   ],
+   "price_end_total": 91.3,
+   "dividends_total": 26.26,
+   "end_value_per_start_share": 117.56,
+   "realized_annual_return": 0.04211,
+   "years": 11.45243
+  },
+  "notes": "Start: one Medtronic plc share at the 2015-06-29 close, 73.30 (Mike's unadjusted close). The share is Medtronic plc throughout: the one-for-one exchange of Medtronic Inc shares into Medtronic plc happened at the Covidien combination in January 2015, before the start, so it needs no adjustment. No split (last 1999), no spin-off, no special dividend in the period. The MiniMed separation (2026) was an IPO followed by a voluntary, oversubscribed split-off exchange offer with no pro-rata or clean-up distribution, so it adds nothing to a holder who did nothing (listed under exchange_offers_not_counted). The planned Patient Monitoring / Respiratory Interventions separation was dropped in Feb 2024; nothing was distributed. End close 2026-12-11 (NYSE, unadjusted) 91.30 from MarketScreener and Motley Fool; Dec 10 close 89.86. Stale copies rejected: Yahoo (Oct 29), StockAnalysis history (Nov 27). Dividends: 45 regular quarterly cash dividends, ex 2015-09-23 to 2026-09-25, total $26.26. Excluded: ex 2015-06-25 ($0.38, ex-date before the start-price date, so a buyer at the 2015-06-29 close did not receive it) and ex 2026-12-23 ($0.72, declared 2026-12-03, after the end). Medtronic has no single IR dividend-history page that loaded; rows come from FullRatio and CompaniesMarketCap (which omits 2018-09-27; Medtronic's own release confirms it), with record/pay dates from GuruFocus and Medtronic releases. No reinvestment.",
+  "entered_at": "2026-12-13T11:30:36+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "0322-2013": {
+  "start_date": "2013-04-18",
+  "end_date": "2026-12-11",
+  "price_start": 20.15,
+  "price_end": 13.5,
+  "currency": "HKD",
+  "dividends_per_share": 7.9688,
+  "dividends_per_start_share": 7.9688,
+  "dividend_count": 24,
+  "specials": [
+   {
+    "ex_date": "2019-06-05",
+    "name": "FY2018 special",
+    "amount_hkd": 0.25089
+   },
+   {
+    "ex_date": "2020-06-10",
+    "name": "FY2019 special",
+    "amount_hkd": 0.3286
+   },
+   {
+    "ex_date": "2021-06-09",
+    "name": "FY2020 special",
+    "amount_hkd": 0.42972
+   },
+   {
+    "ex_date": "2021-11-05",
+    "name": "FY2021 special interim",
+    "amount_hkd": 0.53585
+   },
+   {
+    "ex_date": "2022-06-15",
+    "name": "FY2021 special final",
+    "amount_hkd": 0.41603
+   },
+   {
+    "ex_date": "2022-11-04",
+    "name": "FY2022 special interim",
+    "amount_hkd": 0.5202
+   },
+   {
+    "ex_date": "2023-06-07",
+    "name": "FY2022 special final",
+    "amount_hkd": 0.25743
+   },
+   {
+    "ex_date": "2024-06-12",
+    "name": "FY2023 special final",
+    "amount_hkd": 0.29765
+   },
+   {
+    "ex_date": "2025-06-11",
+    "name": "FY2024 special final",
+    "amount_hkd": 0.36212
+   },
+   {
+    "ex_date": "2026-06-10",
+    "name": "FY2025 special final",
+    "amount_hkd": 0.46088
+   }
+  ],
+  "split_factor": 1.0,
+  "splits": [],
+  "spin_offs": [],
+  "price_end_equivalent": null,
+  "price_end_sources": [
+   "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_ci_bs.php?code=322 (Real time quote last updated: 11/12/2026 17:59 - 13.500, -0.160 / -1.171%)",
+   "https://www.marketscreener.com/quote/stock/TINGYI-CAYMAN-ISLANDS-HOL-6165811/quotes/ (Market Closed - Hong Kong S.E., 2026-12-11: close 13.50, O 13.56 H 13.76 L 13.46, vol 11,922,074; 2026-12-10 close 13.66) ; corroborating ng.investing.com Tingyi historical data (Dec 11, 2026 close 13.50; Dec 10 13.66)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2013-06-13",
+     "name": "FY2012 final",
+     "declared": "US 3.22c",
+     "amount": 0.2499,
+     "currency": "HKD",
+     "fx_used_by_company": "US$1=HK$7.762",
+     "type": "regular",
+     "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2013/0607/ltn20130607215_c.pdf (HK$0.2499 at 7.762); declared in FY2012 results hkexnews.hk listedco/listconews/sehk/2013/0318/ltn20130318310.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2014-05-22",
+     "name": "FY2013 final",
+     "declared": "US 3.65c",
+     "amount": 0.2829,
+     "currency": "HKD",
+     "fx_used_by_company": "US$1=HK$7.7515",
+     "type": "regular",
+     "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2014/0514/ltn20140514323_c.pdf (HK$0.2829 at 7.7515); FY2013 results hkexnews.hk listedco/listconews/sehk/2014/0324/ltn20140324271.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2015-06-01",
+     "name": "FY2014 final",
+     "declared": "US 3.57c",
+     "amount": 0.2768,
+     "currency": "HKD",
+     "fx_used_by_company": "not seen (implied 7.754)",
+     "type": "regular",
+     "source": "declared in FY2014 results hkexnews.hk listedco/listconews/sehk/2015/0323/ltn20150323124.pdf (US 3.57c) ; HKD amount: https://valueinvesting.io/322.HK/dividend shows HK$0.2768, etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 shows HK$0.2786 - UNCONFIRMED, company payment notice not found; 0.2768 used (implied US$1=HK$7.754, in line with the 2015 market rate; 0.2786 would imply 7.804)"
+    },
+    {
+     "ex_date": "2016-06-07",
+     "name": "FY2015 final",
+     "declared": "US 2.29c",
+     "amount": 0.1779,
+     "currency": "HKD",
+     "fx_used_by_company": "not seen",
+     "type": "regular",
+     "source": "declared in FY2015 results hkexnews.hk listedco/listconews/sehk/2016/0322/ltn20160322136.pdf ; HKD: etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 and https://valueinvesting.io/322.HK/dividend (company payment notice not found)"
+    },
+    {
+     "ex_date": "2017-07-03",
+     "name": "FY2016 final",
+     "declared": "US 1.58c",
+     "amount": 0.12325,
+     "currency": "HKD",
+     "fx_used_by_company": "US$1=HK$7.8005",
+     "type": "regular",
+     "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2017/0628/ltn20170628702_c.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2018-06-07",
+     "name": "FY2017 final",
+     "declared": "US 2.49c",
+     "amount": 0.19536,
+     "currency": "HKD",
+     "fx_used_by_company": "US$1=HK$7.8456",
+     "type": "regular",
+     "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2018/0604/ltn20180604654_c.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2019-06-05",
+     "name": "FY2018 final",
+     "declared": "US 3.20c",
+     "amount": 0.25089,
+     "currency": "HKD",
+     "fx_used_by_company": "not seen",
+     "type": "regular",
+     "source": "declared in FY2018 results hkexnews.hk listedco/listconews/sehk/2019/0325/ltn20190325456_c.pdf (3.20c final + 3.20c special) ; HKD: etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 (mislabelled RMB) and https://valueinvesting.io/322.HK/dividend"
+    },
+    {
+     "ex_date": "2019-06-05",
+     "name": "FY2018 special",
+     "declared": "US 3.20c",
+     "amount": 0.25089,
+     "currency": "HKD",
+     "fx_used_by_company": "not seen",
+     "type": "special",
+     "source": "as FY2018 final row"
+    },
+    {
+     "ex_date": "2020-06-10",
+     "name": "FY2019 final",
+     "declared": "US 4.24c",
+     "amount": 0.3286,
+     "currency": "HKD",
+     "fx_used_by_company": "not seen",
+     "type": "regular",
+     "source": "declared in FY2019 results hkexnews.hk listedco/listconews/sehk/2020/0323/2020032300390.pdf (4.24c + 4.24c special) ; HKD: etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 and https://valueinvesting.io/322.HK/dividend"
+    },
+    {
+     "ex_date": "2020-06-10",
+     "name": "FY2019 special",
+     "declared": "US 4.24c",
+     "amount": 0.3286,
+     "currency": "HKD",
+     "fx_used_by_company": "not seen",
+     "type": "special",
+     "source": "as FY2019 final row"
+    },
+    {
+     "ex_date": "2021-06-09",
+     "name": "FY2020 final",
+     "declared": "US 5.54c",
+     "amount": 0.42972,
+     "currency": "HKD",
+     "fx_used_by_company": "US$1=HK$7.7567",
+     "type": "regular",
+     "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2021/0607/2021060700367_c.pdf (HK$0.42972 x2) ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2021-06-09",
+     "name": "FY2020 special",
+     "declared": "US 5.54c",
+     "amount": 0.42972,
+     "currency": "HKD",
+     "fx_used_by_company": "US$1=HK$7.7567",
+     "type": "special",
+     "source": "as FY2020 final row"
+    },
+    {
+     "ex_date": "2021-11-05",
+     "name": "FY2021 special interim",
+     "declared": "US 6.88c",
+     "amount": 0.53585,
+     "currency": "HKD",
+     "fx_used_by_company": "US$1=HK$7.7885",
+     "type": "special",
+     "source": "2021 interim results hkexnews.hk listedco/listconews/sehk/2021/0823/2021082300339.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2022-06-15",
+     "name": "FY2021 final",
+     "declared": "US 5.30c",
+     "amount": 0.41603,
+     "currency": "HKD",
+     "fx_used_by_company": "not given",
+     "type": "regular",
+     "source": "declared in FY2021 results hkexnews.hk listedco/listconews/sehk/2022/0328/2022032800432.pdf (5.30c + 5.30c special) ; HKD: marketscreener summary of 2022-06-13 AGM approval (HK$0.41603), etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2022-06-15",
+     "name": "FY2021 special final",
+     "declared": "US 5.30c",
+     "amount": 0.41603,
+     "currency": "HKD",
+     "fx_used_by_company": "not given",
+     "type": "special",
+     "source": "as FY2021 final; HKD from etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322 and stockanalysis (0.83206 combined)"
+    },
+    {
+     "ex_date": "2022-11-04",
+     "name": "FY2022 special interim",
+     "declared": "US 6.63c",
+     "amount": 0.5202,
+     "currency": "HKD",
+     "fx_used_by_company": "US$1=HK$7.8461",
+     "type": "special",
+     "source": "2022 interim results hkexnews.hk listedco/listconews/sehk/2022/0822/2022082200317.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2023-06-07",
+     "name": "FY2022 final",
+     "declared": "RMB 0.2336",
+     "amount": 0.25743,
+     "currency": "HKD",
+     "fx_used_by_company": "RMB1=HK$1.1020",
+     "type": "regular",
+     "source": "Tingyi cash-dividend form hkexnews.hk listedco/listconews/sehk/2023/0328/2023032800336.pdf and payment announcements hkexnews.hk listedco/listconews/sehk/2023/0605/2023060501861.pdf ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2023-06-07",
+     "name": "FY2022 special final",
+     "declared": "RMB 0.2336",
+     "amount": 0.25743,
+     "currency": "HKD",
+     "fx_used_by_company": "RMB1=HK$1.1020",
+     "type": "special",
+     "source": "as FY2022 final row"
+    },
+    {
+     "ex_date": "2024-06-12",
+     "name": "FY2023 final",
+     "declared": "RMB 0.2766",
+     "amount": 0.29765,
+     "currency": "HKD",
+     "fx_used_by_company": "RMB1=HK$1.0761",
+     "type": "regular",
+     "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2024/0607/2024060700344_c.pdf (HK$0.29765 x2) ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2024-06-12",
+     "name": "FY2023 special final",
+     "declared": "RMB 0.2766",
+     "amount": 0.29765,
+     "currency": "HKD",
+     "fx_used_by_company": "RMB1=HK$1.0761",
+     "type": "special",
+     "source": "as FY2023 final row"
+    },
+    {
+     "ex_date": "2025-06-11",
+     "name": "FY2024 final",
+     "declared": "RMB 0.3314",
+     "amount": 0.36212,
+     "currency": "HKD",
+     "fx_used_by_company": "RMB1=HK$1.0927",
+     "type": "regular",
+     "source": "Tingyi announcement hkexnews.hk listedco/listconews/sehk/2025/0605/2025060500612_c.pdf (HK$0.36212 x2) ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2025-06-11",
+     "name": "FY2024 special final",
+     "declared": "RMB 0.3314",
+     "amount": 0.36212,
+     "currency": "HKD",
+     "fx_used_by_company": "RMB1=HK$1.0927",
+     "type": "special",
+     "source": "as FY2024 final row"
+    },
+    {
+     "ex_date": "2026-06-10",
+     "name": "FY2025 final",
+     "declared": "RMB 0.3992",
+     "amount": 0.46088,
+     "currency": "HKD",
+     "fx_used_by_company": "RMB1=HK$1.1545",
+     "type": "regular",
+     "source": "Tingyi cash-dividend form hkexnews.hk listedco/listconews/sehk/2026/0323/2026032300556.pdf (RMB 0.3992 + special, ex 2026-06-10) ; HKD amount from the company's payment announcement (mirror pdf.dfcfw.com/pdf/H2_AN202606081823358834_1.pdf, HK$0.46088 x2 at 1.1545) ; etnet dividend records https://www.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=322"
+    },
+    {
+     "ex_date": "2026-06-10",
+     "name": "FY2025 special final",
+     "declared": "RMB 0.3992",
+     "amount": 0.46088,
+     "currency": "HKD",
+     "fx_used_by_company": "RMB1=HK$1.1545",
+     "type": "special",
+     "source": "as FY2025 final row"
+    }
+   ],
+   "price_end_total": 13.5,
+   "dividends_total": 7.9688,
+   "end_value_per_start_share": 21.4688,
+   "realized_annual_return": 0.004656,
+   "years": 13.648186
+  },
+  "notes": "Start: one Tingyi share (HKEX 0322) at the 2013-04-18 close, HK$20.15 (Mike's unadjusted close). All prices and dividends in HKD: Tingyi declared dividends in US cents up to FY2021 and in RMB from FY2022, and paid them in HKD at the rate it fixed; the HKD amount actually paid is used, so no FX conversion is applied here. If the case's rate r is set in another currency, the HKD/USD peg (7.75-7.85 band) applies; central-bank rates were not recorded. No split, consolidation, bonus or rights issue, spin-off or privatisation offer found (StockAnalysis statistics: no split record; etnet dividend records and company announcements show none; share count ~5.60bn in 2015 vs ~5.64bn now). split_factor 1. End close 2026-12-11 (HKEX, unadjusted) HK$13.50 from etnet, MarketScreener and investing.com, which agree; Dec 10 close 13.66. Stale copies rejected: StockAnalysis (Sep 28 / Dec 7), Google Finance (Sep 17). Dividends: 24 cash payments, ex 2013-06-13 to 2026-06-10, total HK$7.96880, of which 11 special (FY2018-FY2025 special finals equal to the regular final, plus special interims in Nov 2021 and Nov 2022). The FY2012 final (announced 2013-03-18) went ex on 2013-06-13, after the start, and is included. No ordinary interim dividends in the period (quarterly boards 2012-2018 declared none; 2025 and 2026 interims nil). Unconfirmed: FY2014 final HKD amount - etnet HK$0.2786 vs valueinvesting.io HK$0.2768; company payment notice not found; 0.2768 used (consistent with US 3.57c at the 2015 market rate); the other figure would add HK$0.0018 and does not change the CAGR at 4 decimals. FY2015 and FY2018-FY2019 HKD amounts rest on etnet and valueinvesting.io, not on a company payment notice. No reinvestment.",
+  "entered_at": "2026-12-13T11:31:17+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
  }
 }
