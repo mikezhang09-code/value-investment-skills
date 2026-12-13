@@ -1,0 +1,736 @@
+{
+ "meta": {
+  "ticker": "600519",
+  "listing": "SSE",
+  "analysis_date": "2014-03-31",
+  "fiscal_year_end": "12-31",
+  "currency": "RMB",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "PRC CAS (2006); FY2004-05 old PRC GAAP",
+  "moat_evidence_cutoff": "2014-03-31",
+  "blind_scoring": true,
+  "moat_score": 26,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 32,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "FS13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "贵州茅台 2013年度审计报告及财务报表 (立信 信会师报字[2014]第110967号, signed 2014-03-21)",
+   "url": "http://static.cninfo.com.cn/finalpage/2014-03-25/63720186.PDF",
+   "period": "FS13",
+   "published": "2014-03-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "贵州茅台 2013年年度报告 (full text)",
+   "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2014/2014-3/2014-03-25/1327704.PDF",
+   "period": "AR13",
+   "published": "2014-03-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CSJ13",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "中国证券报 2014-03-25 B024, 贵州茅台 2013年年度报告摘要",
+   "url": "https://epaper.cs.com.cn/zgzqb/images/2014-03/25/B024/ZQBXP0240325C.pdf",
+   "period": "CSJ13",
+   "published": "2014-03-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "贵州茅台 2011年年度报告 (audit 立信 信会师报字[2012]第111668号, 2012-04-09)",
+   "url": "http://static.cninfo.com.cn/finalpage/2012-04-11/60811608.PDF",
+   "period": "AR11",
+   "published": "2012-04-11",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "贵州茅台 2010年年度报告 (audit 天健正信审（2011）GF字第080116号, 2011-03-17); archive copy",
+   "url": "http://pdf.dfcfw.com/pdf/H2_AN201203020004791631_1.pdf",
+   "period": "AR10",
+   "published": "2011-03-21",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AS08",
+   "tier": "filing",
+   "annual": true,
+   "doc": "贵州茅台 2008年年度报告摘要 (audit 中和正信审字(2009)第4—022号, 2009-03-23)",
+   "url": "http://pdf.dfcfw.com/pdf/H2_AN201202280004394031_01.pdf",
+   "period": "AS08",
+   "published": "2009-03-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AS07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "贵州茅台 2007年年度报告摘要, as republished by Sina",
+   "url": "https://finance.sina.cn/sa/2008-03-13/detail-ikkntiam2490136.d.html?from=wap",
+   "period": "AS07",
+   "published": "2008-03-13",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AS05",
+   "tier": "filing",
+   "annual": true,
+   "doc": "贵州茅台 2005年年度报告摘要 (old PRC GAAP; auditor 中和正信)",
+   "url": "http://pdf.dfcfw.com/pdf/H2_AN201202260003986833_01.pdf",
+   "period": "AS05",
+   "published": "2006-04-05",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR04",
+   "tier": "filing",
+   "annual": true,
+   "doc": "贵州茅台 2004年年度报告 (audit 中和正信审字(2005)第4-185-1号, 2005-04-20)",
+   "url": "http://static.cninfo.com.cn/finalpage/2005-04-23/15276446.PDF",
+   "period": "AR04",
+   "published": "2005-04-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "CE140326",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "京华时报 via 中国经济网, 茅台股价 report, close 2014-03-25",
+   "url": "http://finance.ce.cn/rolling/201403/26/t20140326_2550118.shtml",
+   "period": "CE140326",
+   "published": "2014-03-26",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "MR140331",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "FRED DGS10 10-year Treasury constant maturity, 2014-03-31 (via macroradar as-of page)",
+   "url": "https://www.macroradar.io/as-of/2014-03-31",
+   "period": "MR140331",
+   "published": "2014-03-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "BOC140331",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Bank of China 债市参考 2014-03-31: '上周五 ... 10年130018成交在4.48%，降1bp'",
+   "url": "https://www.bankofchina.com/fimarkets/boud/201403/t20140331_3115808.html",
+   "period": "BOC140331",
+   "published": "2014-03-31",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "MND140328",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Mortgage News Daily, 2014-03-28 market close: US 10-year 2.7208% (pricing table stamped 3/28/14 4:53PM)",
+   "url": "https://www.mortgagenewsdaily.com/markets/57acd0e1f719ce832c9cecd9",
+   "period": "MND140328",
+   "published": "2014-03-28",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 1038.18,
+    "source": "FS13 / AR13: 期末总股本 1,038,180,000 shares"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 1038.18,
+  "period_end_date": "2013-12-31",
+  "dilutive": 0.0,
+  "valuation_count": 1038.18,
+  "weighted_avg_basic": 1038.18,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 15136.6,
+  "eps_basic": 14.58,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 42622.2,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "RMB",
+  "published_market_caps": [
+   {
+    "source": "UBS Securities, 贵州茅台 research note 2014-03-20 (cover: '市值 Rmb181 十亿'; valuation table 181,027 Rmb百万; '已发行股本 1,038 百万')",
+    "value": 181027,
+    "currency": "RMB",
+    "struck_at_price": 174.37,
+    "struck_on": "2014-03-19",
+    "basis_note": "struck at the 2014-03-19 close of 174.37 (the note says the figure is based on that price), so it tests the share count, not the later price move"
+   }
+  ]
+ },
+ "price": {
+  "value": 152.64,
+  "currency": "RMB",
+  "date": "2014-03-28",
+  "basis": "ordinary",
+  "p1_timestamp": "2014-03-28 SSE close, the last close before the 2014-03-31 as-of; actual unadjusted close supplied by Mike 2026-12-13 (checked against three sources: quote table, CNA after-market report, tick data)",
+  "sources": [
+   {
+    "name": "SSE close 2014-03-28, unadjusted (via Mike)",
+    "value": 152.64,
+    "date": "2014-03-28"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "2014-03-25 close, unadjusted (CE140326 in the evidence pack)",
+    "value": 166.81,
+    "date": "2014-03-25"
+   }
+  ],
+  "move_event": "FY2013 results published 2014-03-25; shares fell from 166.81 (25 Mar) to 152.64 (28 Mar)"
+ },
+ "treasury": {
+  "as_of": "2013-12-31",
+  "cash": 25185.0,
+  "short_term_investments": 140.5,
+  "term_deposits": 0,
+  "restricted_cash": 3193.3,
+  "debt": [
+   2773.2
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2004",
+    "period_end": "2004-12-31",
+    "basis": "filed",
+    "source": "AS05 p12 IS (上年); AR04 p34-35 CF and 补充资料, p54 利息收入 (old PRC GAAP)",
+    "revenue": 3009.8,
+    "op_profit": 1487.8,
+    "non_operating": 26.0,
+    "pretax": 1490.7,
+    "tax": 636.5,
+    "ni": 820.6,
+    "capex": 355.2,
+    "ocf": 975.8,
+    "invested_capital_organic": 1333.8,
+    "bs_source": "AS05 p10-11 (期初, old PRC GAAP); AR04 p30-32 agrees on cash, inventory, PP&E, CIP, intangibles, total assets, 预收账款, liabilities, minority, equity",
+    "net_cash_end": 2898.3,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "da": 66.6,
+    "shares_end": 393.25,
+    "basis_note": "old PRC GAAP (企业会计制度); 营业利润 excludes 投资收益",
+    "non_operating_note": "net finance income 26.0 (interest on cash, -财务费用)"
+   },
+   {
+    "fy": "FY2005",
+    "period_end": "2005-12-31",
+    "basis": "filed",
+    "source": "AS05 p12 IS, p13-14 CF incl. 补充资料 (old PRC GAAP)",
+    "revenue": 3930.5,
+    "op_profit": 1918.9,
+    "non_operating": 32.3,
+    "pretax": 1920.2,
+    "tax": 751.1,
+    "ni": 1118.5,
+    "capex": 540.8,
+    "ocf": 1693.7,
+    "invested_capital_organic": 1298.6,
+    "bs_source": "AS05 p10-11 (期末, old PRC GAAP)",
+    "net_cash_end": 3892.0,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "da": 78.4,
+    "shares_end": 471.9,
+    "basis_note": "old PRC GAAP (企业会计制度); 营业利润 excludes 投资收益",
+    "non_operating_note": "net finance income 32.3 (interest on cash, -财务费用)"
+   },
+   {
+    "fy": "FY2006",
+    "period_end": "2006-12-31",
+    "basis": "filed",
+    "source": "AS07 IS and CF (上年 column, restated to new CAS)",
+    "revenue": 4903.4,
+    "op_profit": 2487.1,
+    "non_operating": 27.1,
+    "pretax": 2488.1,
+    "tax": 871.7,
+    "ni": 1544.8,
+    "capex": 737.5,
+    "ocf": 2112.9,
+    "invested_capital_organic": 1476.8,
+    "bs_source": "AS07 (年初 column, new-CAS restated)",
+    "net_cash_end": 4517.0,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "data_limit": "D&A not reachable (annual report summary only; no cash-flow supplement)",
+    "non_operating_note": "net finance income 25.3 (interest on cash, -财务费用) + 投资收益 1.8 (bond coupons)"
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-12-31",
+    "basis": "filed",
+    "source": "AS08 p20 IS (上年), p22 CF; AS07 agrees except 归母 (see notes.restatement)",
+    "revenue": 7237.4,
+    "op_profit": 4525.3,
+    "non_operating": 46.5,
+    "pretax": 4522.0,
+    "tax": 1556.0,
+    "ni": 2830.8,
+    "capex": 772.5,
+    "ocf": 1743.3,
+    "invested_capital_organic": 3569.5,
+    "bs_source": "AS08 p16-18 (年初, after 2008 reclass of 预付工程款 from 在建工程 to 预付款项)",
+    "net_cash_end": 4780.7,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "data_limit": "D&A not reachable (annual report summary only; no cash-flow supplement)",
+    "non_operating_note": "net finance income 44.7 (interest on cash, -财务费用) + 投资收益 1.8 (bond coupons)",
+    "break_note": "old PRC GAAP to 2006 CAS; YE2007 balance sheet from AS08 年初 column after the prepaid-construction reclass"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "AS08 p20 IS, p22 CF",
+    "revenue": 8241.7,
+    "op_profit": 5390.4,
+    "non_operating": 103.8,
+    "pretax": 5385.3,
+    "tax": 1384.5,
+    "ni": 3799.5,
+    "capex": 1010.7,
+    "ocf": 5247.5,
+    "invested_capital_organic": 3184.2,
+    "bs_source": "AS08 p16-18 (期末)",
+    "net_cash_end": 8135.7,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "data_limit": "D&A not reachable (annual report summary only; no cash-flow supplement)",
+    "shares_end": 943.8,
+    "non_operating_note": "net finance income 102.5 (interest on cash, -财务费用) + 投资收益 1.3 (bond coupons)"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "AR10 p42-43 IS (上年), p46 CF, p87 补充资料",
+    "revenue": 9670.0,
+    "op_profit": 6075.5,
+    "non_operating": 134.8,
+    "pretax": 6080.5,
+    "tax": 1527.7,
+    "ni": 4312.4,
+    "capex": 1356.6,
+    "ocf": 4223.9,
+    "invested_capital_organic": 4797.3,
+    "bs_source": "AR10 p36-38 (年初)",
+    "net_cash_end": 9753.2,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "da": 207.6,
+    "dividends": 1091.0,
+    "non_operating_note": "net finance income 133.6 (interest on cash, -财务费用) + 投资收益 1.2 (bond coupons)"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "AR10 p42-43 IS, p46 CF, p87 补充资料; AR11 comparatives agree",
+    "revenue": 11633.3,
+    "op_profit": 7160.9,
+    "non_operating": 177.1,
+    "pretax": 7162.4,
+    "tax": 1822.7,
+    "ni": 5051.2,
+    "capex": 1731.9,
+    "ocf": 6201.5,
+    "invested_capital_organic": 5604.4,
+    "bs_source": "AR11 p38-40 (年初); AR10 p36-38 agrees",
+    "net_cash_end": 12948.4,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "da": 285.6,
+    "shares_end": 943.8,
+    "cash_begin": 9743.2,
+    "icf": -1763.4,
+    "cff": -1292.8,
+    "cash_end": 12888.4,
+    "fx_effect": 0,
+    "equity_begin": 14466.0,
+    "equity_end": 18398.8,
+    "dividends": 1118.4,
+    "oci_and_other": 0,
+    "equity_note": "dividends = cash distribution to parent shareholders (对所有者的分配, 未分配利润 column); FY2011 excludes the 94.38 bonus-share transfer to 股本 (inside equity); no OCI",
+    "other_cash_uses": 155.9,
+    "non_operating_note": "net finance income 176.6 (interest on cash, -财务费用) + 投资收益 0.5 (bond coupons)"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "AR11 p43-44 IS, p46-47 CF, p88 补充资料, p84 财务费用 note",
+    "revenue": 18402.4,
+    "op_profit": 12336.2,
+    "non_operating": 354.2,
+    "pretax": 12334.7,
+    "tax": 3084.3,
+    "ni": 8763.1,
+    "capex": 2184.5,
+    "ocf": 10148.6,
+    "invested_capital_organic": 6373.6,
+    "bs_source": "AR11 p38-40 (期末)",
+    "net_cash_end": 18314.7,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "da": 348.1,
+    "shares_end": 1038.18,
+    "cash_begin": 12888.4,
+    "icf": -2120.4,
+    "cff": -2661.9,
+    "cash_end": 18254.7,
+    "fx_effect": 0,
+    "equity_begin": 18398.8,
+    "equity_end": 24991.2,
+    "dividends": 2170.7,
+    "oci_and_other": 0,
+    "equity_note": "dividends = cash distribution to parent shareholders (对所有者的分配, 未分配利润 column); FY2011 excludes the 94.38 bonus-share transfer to 股本 (inside equity); no OCI",
+    "other_cash_uses": 427.1,
+    "non_operating_note": "net finance income 350.8 (interest on cash, -财务费用) + 投资收益 3.4 (bond coupons)",
+    "break_note": "revenue +58%: organic (茅台酒 price increases and volume); no acquisition or change in consolidation scope"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "FS13 p8-9 IS (上期), p11-12 CF, p48 补充资料",
+    "revenue": 26455.3,
+    "op_profit": 18830.7,
+    "non_operating": 424.1,
+    "pretax": 18700.5,
+    "tax": 4692.0,
+    "ni": 13308.1,
+    "capex": 4211.9,
+    "ocf": 11921.3,
+    "invested_capital_organic": 12447.5,
+    "bs_source": "FS13 p3-5 (期初)",
+    "net_cash_end": 22112.0,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "da": 434.8,
+    "shares_end": 1038.18,
+    "cash_begin": 18254.7,
+    "icf": -4199.5,
+    "cff": -3914.5,
+    "cash_end": 22062.0,
+    "fx_effect": 0,
+    "equity_begin": 24991.2,
+    "equity_end": 34149.7,
+    "dividends": 4149.6,
+    "oci_and_other": 0,
+    "equity_note": "dividends = cash distribution to parent shareholders (对所有者的分配, 未分配利润 column); FY2011 excludes the 94.38 bonus-share transfer to 股本 (inside equity); no OCI",
+    "other_cash_uses": -237.5,
+    "non_operating_note": "net finance income 421.0 (interest on cash, -财务费用) + 投资收益 3.1 (bond coupons)"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "FS13 p8-9 IS, p11-12 CF, p48 补充资料 (D&A), p45-46 notes",
+    "revenue": 30921.8,
+    "op_profit": 21791.5,
+    "non_operating": 545.3,
+    "pretax": 21432.4,
+    "tax": 5467.5,
+    "ni": 15136.6,
+    "capex": 5405.7,
+    "ocf": 12655.0,
+    "invested_capital_organic": 20603.9,
+    "bs_source": "FS13 p3-5 (期末)",
+    "net_cash_end": 22552.3,
+    "op_profit_basis": "营业利润 as printed; non_operating = net finance income (-财务费用) + 投资收益 (FY2006+) + finance-company net interest (FY2013)",
+    "da": 556.3,
+    "shares_end": 1038.18,
+    "cash_begin": 22062.0,
+    "icf": -5339.3,
+    "cff": -7386.0,
+    "cash_end": 21991.7,
+    "fx_effect": 0,
+    "equity_begin": 34149.7,
+    "equity_end": 42622.2,
+    "dividends": 6664.1,
+    "oci_and_other": 0,
+    "equity_note": "dividends = cash distribution to parent shareholders (对所有者的分配, 未分配利润 column); FY2011 excludes the 94.38 bonus-share transfer to 股本 (inside equity); no OCI",
+    "other_cash_uses": 144.9,
+    "non_operating_note": "net finance income 429.1 (interest on cash, -财务费用) + 投资收益 3.0 (bond coupons) + finance-company net interest 113.2"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2011": {
+    "op_profit": 12336.2,
+    "non_operating": 354.2,
+    "da": 348.1,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2566,
+    "maintenance_capex": 331.4
+   },
+   "FY2012": {
+    "op_profit": 18830.7,
+    "non_operating": 424.1,
+    "da": 434.8,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2566,
+    "maintenance_capex": 1371.5
+   },
+   "FY2013": {
+    "op_profit": 21791.5,
+    "non_operating": 545.3,
+    "da": 556.3,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2566,
+    "maintenance_capex": 4044.0
+   }
+  },
+  "adjustments": [],
+  "value": 14066.9566,
+  "non_operating_note": "non_operating = net finance income (-财务费用: interest on the cash pile; FY2011 350.8, FY2012 421.0, FY2013 429.1) + 投资收益 (held-to-maturity bond coupons: 3.4, 3.1, 3.0) + FY2013 finance-company net interest income (148.7 - 35.5 = 113.2). The cash that earns it is valued in the bridge.",
+  "maintenance_capex_basis": "Greenwald (capex less prior-year net fixed assets [固定资产+在建工程+工程物资+无形资产 (land-use rights)] / prior-year revenue x revenue change), floored at depreciation of fixed assets (固定资产折旧); detail {'FY2011': {'capex': 2184.5, 'growth_capex': 2866.4, 'depreciation': 331.4, 'maintenance': 331.4}, 'FY2012': {'capex': 4211.9, 'growth_capex': 2840.4, 'depreciation': 415.0, 'maintenance': 1371.5}, 'FY2013': {'capex': 5405.7, 'growth_capex': 1361.7, 'depreciation': 520.5, 'maintenance': 4044.0}}",
+  "tax_rate_basis": "3-year average of income tax / operating profit after non-operating items = 25.66% (addendum §5)"
+ },
+ "notes": {
+  "op": "op = 营业利润 as printed. non_operating removes net finance income (-财务费用: interest on the cash pile), 投资收益 (held-to-maturity coupons; FY2006+, old GAAP shows it below 营业利润) and, for FY2013, the finance company's net interest (148.7 - 35.5). 资产减值损失 stays inside. Fines and donations sit below 营业利润 (营业外支出).",
+  "ic": "ic_org = ppe (固定资产+在建工程+工程物资) + 无形资产 (purchased land-use rights and software; no acquisitions, no goodwill) + 长期待摊费用 + ar (应收票据+应收账款) + inv + oca (预付款项+其他应收款) - op_liab (应付账款+预收款项+应付职工薪酬+应交税费+其他应付款; FY2004-05 old-GAAP equivalents 应付工资+应付福利费+应交税金+其他应交款). Excluded: cash, 应收利息, 持有至到期投资, 长期股权投资, 递延所得税资产, 应付股利, 应付利息, 专项应付款 (government project grants), finance-company 发放贷款 and 吸收存款. Prepayments (预付款项) are mostly advances to construction contractors and a 200m land deposit (FS13 p33-34), i.e. capex paid in advance, kept in oca as filed; a user may move them to ppe. 预收款项 (customer advances: 7,026.6m YE2011, 5,091.4m YE2012, 3,045.1m YE2013) is the biggest swing item.",
+  "history": "Organic-capital history reachable: balance sheets YE2004-YE2013 (10 year-ends) and income statements, OCF and capex FY2004-FY2013 (10 years), all from filings published before 2014-03-31. D&A reachable for 7 of 10 years (missing FY2006-FY2008). Partial FY2003 IS context only (AR04 p32: 主营收入 2,401.0m, 营业利润 975.4m, 净利润 586.7m). Breaks: old PRC GAAP to new CAS at FY2006/07 (2006 restated in AS07); YE2007 balance sheet taken from AS08 年初 column after the reclass of prepaid construction from 在建工程 to 预付款项 (AS07 pre-reclass: 预付 6.8m, 在建 994.5m); YE2006 still carries prepaid construction inside 在建工程.",
+  "cyclical": "meta.cyclical false: no loss year and no operating-profit fall in FY2004-13; FY2013 brought falling high-end baijiu prices under the official-spending curbs (AR13 p18). Not a Step 3b industry.",
+  "D7.tax": "tax / operating profit after non-operating items: FY2011 25.74%, FY2012 25.49%, FY2013 25.73%",
+  "D7.maintenance": "FY2013 maintenance capex by the Greenwald rule is large because capex (5,405.7, incl. about 2,716 of land) jumped while revenue growth slowed to 16.9%; the rule is mechanical (addendum §5) and is kept. Sensitivity recorded in the dcf mechanical_note.",
+  "D3.mcap": "UBS note of 2014-03-20: RMB 181,027m at 174.37 (19 Mar 2014) = 1,038.18m shares, equal to the filed count",
+  "D7.vs_fcf": "owner earnings exceed FY2011-13 average free cash flow because (1) capex ran far above maintenance: capacity expansion and about 2,716 of land in FY2013, with management guiding about 6,990 of capex for 2014 (AR13 p19); (2) customer advances (预收款项) fell from 7,026.6 to 3,045.1 over FY2012-13: revenue booked from cash collected earlier, a working-capital drain on operating cash flow (it reverses the FY2011 build); (3) FY2013 operating cash flow carries the finance company's deposit inflow (+2,773.2) and placement outflow (-3,193.3). Owner earnings use Greenwald maintenance capex, already high in FY2013 (4,044.0)",
+  "D6.FY2009": "FY2009 dividend 1,091.0 = equity roll-forward (11,244.6 + 4,312.4 - 14,466.0; no OCI), the 2008 final of RMB 11.56 per 10 shares on 943.8m shares; FY2009 investing and financing totals not read (AR10 not re-opened), so FY2009 other_cash_uses (minority dividends, other investing) is not entered",
+  "D5.dates": "treasury and share count both at 31 Dec 2013; the FY2013 10-for-1 bonus and cash dividend (4,541.0) have a record date after as-of, so the 2014-03-28 price carries them and no adjustment is made",
+  "D6.restricted": "restricted cash 3,193.3 = 货币资金 25,185.0 less cash equivalents 21,991.7 (FS13): the finance company's central-bank and interbank placements, which the issuer excludes from cash equivalents. Its deposits from group entities (2,773.2) are also counted as debt, as in the 600519-2017 case; together this is conservative by up to about RMB 3.1 a share",
+  "D13": "no stock-option or share-based pay (AR13 p21 股权激励 '不适用'; AR13 p92; AR11 p91 '股份支付：无'); all component years post-date 2006 in any case",
+  "deposits": "贵州茅台集团财务有限公司 (51%, opened May 2013) is consolidated from 2013: deposits taken from group companies 2,773.2m (吸收存款及同业存放), loans to group members 90.5m, 应付利息 27.4m, interest income 148.7m, interest expense 35.5m; 货币资金 includes about 3,193m of central-bank and interbank placements (CF line 存放中央银行和同业款项净增加额 3,193.3m). These are kept out of ic_org and listed separately. 2013 OCF includes the 2,773.2m deposit inflow and the 3,193.3m placement outflow (FS13 p11-12).",
+  "minority": "Minorities are in unlisted subsidiaries only: 销售公司 95%, 进出口 70%, 北京神舟 55%, 名将 55%, 财务公司 51%, 定制营销 70% (FS13 p49-50). No listed subsidiary, so the listed-minority rule does not apply. Minorities 1,506.9 deducted at book.",
+  "bridge": "long-term equity investment 4.0 added at carrying value; interest receivable 188.6 not added (as in the other cases)",
+  "yields": "10-year yields on the price date 2014-03-28: China 130018 4.48% (Bank of China 债市参考 31 Mar 2014, reporting Friday's trade), US 2.72% (Mortgage News Daily close 2.7208%). The evidence pack's 31 Mar yield came from a paper published 1 Apr (after as-of) and is not used.",
+  "moat_sensitivity": "blind scorer: moat 26/30 wide on the file plus pre-cutoff knowledge; files only 20/30 (narrow). Frozen on the knowledge reading, as for COST, MCO, ASML and RMS; the files-only reading is reported as a sensitivity."
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并资产负债表 (p5)",
+   "quote": "股本（实收资本或股本） 1,038,180,000.00",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 1038.18,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并利润表 (p8-10)",
+   "quote": "归属于母公司所有者的净利润 15,136,639,784.35",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 15136.6,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并利润表 (p8-10)",
+   "quote": "基本每股收益 14.58",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 14.58,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并资产负债表 (p5)",
+   "quote": "归属于母公司所有者权益合计 42,622,216,487.81",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 42622.2,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并资产负债表 (p3)",
+   "quote": "货币资金 25,185,009,331.68",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 25185.0,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并资产负债表 (p3)",
+   "quote": "持有至到期投资 50,000,000.00; 发放贷款及垫款 90,527,500.00",
+   "quote_scale": 1e-06,
+   "quoted_values": [
+    50000000.0,
+    90527500.0
+   ],
+   "verified": {
+    "value_read": 140.5,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并资产负债表 (p3)",
+   "quote": "no separate term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并资产负债表 (p4)",
+   "quote": "吸收存款及同业存放 2,773,189,099.54",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 2773.2,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].revenue": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并利润表 (p8-10)",
+   "quote": "营业收入 30,921,801,316.60",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 30921.8,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].op_profit": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并利润表 (p8-10)",
+   "quote": "营业利润 21,791,544,952.00",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 21791.5,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].ni": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并利润表 (p8-10)",
+   "quote": "归属于母公司所有者的净利润 15,136,639,784.35",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 15136.6,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].da": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 附注四十四 现金流量表补充资料 (p49)",
+   "quote": "固定资产折旧 520,481,867.72; 无形资产摊销 31,617,810.78; 长期待摊费用摊销 4,197,830.59",
+   "quote_scale": 1e-06,
+   "quoted_values": [
+    520481867.72,
+    31617810.78,
+    4197830.59
+   ],
+   "verified": {
+    "value_read": 556.3,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.restricted_cash": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并资产负债表 (p3); 合并现金流量表 (p11-16)",
+   "quote": "货币资金 25,185,009,331.68; 期末现金及现金等价物余额 21,991,742,237.67",
+   "quote_scale": 1e-06,
+   "quoted_values": [
+    25185009331.68,
+    -21991742237.67
+   ],
+   "verified": {
+    "value_read": 3193.3,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].capex": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并现金流量表 (p11-16)",
+   "quote": "购建固定资产、无形资产和其他长期资产支付的现金 5,405,740,026.23",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 5405.7,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].ocf": {
+   "basis": "filed",
+   "source": "FS13",
+   "page": "FS13 合并现金流量表 (p11-16)",
+   "quote": "经营活动产生的现金流量净额 12,655,024,861.92",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 12655.0,
+    "asked_as": "label only: FS13 re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}
