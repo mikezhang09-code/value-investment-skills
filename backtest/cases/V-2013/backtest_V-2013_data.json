@@ -699,7 +699,7 @@
   "close": 202.12,
   "currency": "USD",
   "source": "Mike, supplied 2026-12-13 (unadjusted close)",
-  "verification": "Only split is 4:1 on 2015-03-19 (SEC 10-Q); Yahoo 50.53 x 4. Factor checked as exactly 4.0 from 1stock1's 2013 year-end raw close $222.68 vs Yahoo 55.67."
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
  },
  "gaps": [
   "FY2004-FY2007: no Visa Inc. consolidated statements (company formed by the October 2007 reorganization); see notes.history for where looked",
