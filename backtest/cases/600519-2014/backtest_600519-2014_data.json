@@ -1161,6 +1161,6 @@
   "close": 152.64,
   "currency": "RMB",
   "source": "Mike, supplied 2026-12-13 (unadjusted close)",
-  "verification": "Three independent sources (daily quote table, CNA after-market report 'down 3.18% to RMB 152.64', tick data). O 157.82 / H 158.99 / L 151.01. Yahoo 126.15 is dividend/bonus-adjusted: not used. Pairs with 1,038.18m shares (FY2013 10-for-1 bonus pays after as-of)."
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
  }
 }
