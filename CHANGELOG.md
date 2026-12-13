@@ -9,6 +9,19 @@
 
 ## Cross-file
 
+- **2026-12-13** — **Repository and Claude Project brought back in step. No analytical rule changed.**
+  (1) `scripts/validate_inputs.py` replaced by the `backtest/` copy, which the Project has run since
+  2026-12-10: it adds D12 (compounder-track eligibility; informational, SKIP or FLAG only, never changes
+  the outcome) and lets a published market cap carry `struck_at_price` / `struck_on`, so a cap from
+  another day tests the share count rather than the price move (used by the 2026-12-12 META and CRM
+  refreshes). `data-inputs.md` and `checks-index.md` note both. All 96 script tests and 64 backtest
+  tests pass. (2) Added from the Project: `backtest/intrinsic-value-ADDENDUM_2026-12-10.md` (compounder
+  track, backtested, not adopted), `backtest/option-cost-method-note_2026-12-12.md` (pre-2006 option
+  cost and the proposed D13, not binding) and `history/process-lessons-ADDENDUM_2026-12-11.md` (the
+  merged earnings-quality gate addendum, kept for its reasoning and the command-center audit).
+  (3) `docs/claude-project-instructions.md`: the Stock Deep Analysis project instructions as of
+  2026-12-13, the project-specific layer on top of `working-conventions.md`.
+
 - **2026-12-11 (d)** — **Context-load restructure. No analytical rule changed; one procedural change:
   what is read at Stage 0.** (1) Change logs moved here from `SKILL.md`, `process-lessons.md`,
   `intrinsic-value.md`, `industry-playbooks.md`, `earnings-quality-and-distortions.md`,

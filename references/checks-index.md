@@ -26,7 +26,7 @@
 D1 provenance and quote match · D2 units and currency · D3 share count (Anchors 1–4, senior-instrument
 gate, resolution) · D4 price P1–P5 · D5 net cash (Check 21 R1/R2/R6) · D6 statement articulation ·
 D7 owner-earnings tie (+ D7.cyclical, D7.structural) · D8 history basis · D9 matched windows
-(Check 23 W1–W3) · D10 FX dated fixing · D11 stake containment (Check 22 S5).
+(Check 23 W1–W3) · D10 FX dated fixing · D11 stake containment (Check 22 S5). D12 (compounder-track eligibility) is informational only and never changes the outcome.
 
 ## 3. Reconciliation anchors — `data-sources.md` "The Four Reconciliation Anchors"
 

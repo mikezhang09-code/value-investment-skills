@@ -18,7 +18,8 @@ Usage:
 
 Checks: D1 provenance · D2 units/currency · D3 share count · D4 price · D5 net cash ·
 D6 statement articulation · D7 owner-earnings tie · D8 history · D9 matched windows ·
-D10 FX · D11 stake containment.
+D10 FX · D11 stake containment · D12 compounder-track eligibility (informational: SKIP or FLAG only,
+never changes the status; intrinsic-value ADDENDUM 2026-12-10).
 
 Result per check: PASS · NOTE (passed with a written reconciling note) · FLAG (allowed, must be
 shown) · SKIP (not applicable) · GAP (something not read, not recorded or not explained) ·
@@ -47,7 +48,8 @@ LATEST_FACTS = ("revenue", "op_profit", "ni", "da", "capex", "ocf")
 AFFECTS = {"D1": "sourcing of verdict-moving numbers", "D2": "units and currency", "D3": "share count",
            "D4": "price", "D5": "net cash", "D6": "statements behind owner earnings", "D7": "owner earnings",
            "D8": "history (growth, normalisation, discount-rate count)", "D9": "trend statements",
-           "D10": "currency conversion", "D11": "stake value"}
+           "D10": "currency conversion", "D11": "stake value",
+           "D12": "compounder-track eligibility (shadow; never a gap or conflict)"}
 # What a report must do for each outcome (references/data-inputs.md §1).
 CONSEQUENCES = {
     "VERIFIED": {"verdict": "normal", "conviction_cap": None, "margin_of_safety_add_pts": 0},
@@ -401,6 +403,14 @@ def check_shares(data, rep):
             ref_cap = c["value"] * rate
             cid = "D3.mcap" if i == 0 else f"D3.mcap{i + 1}"
             before = len(rep.rows)
+            struck = c.get("struck_at_price")
+            if num(struck) and struck > 0:
+                # A cap published on another day (backtests, stale pages): compare on the price it was struck at,
+                # so the check still tests the share count and not the price move between the two dates.
+                rep.ladder(cid, f"shares × {struck} (price the cap was struck at, {c.get('struck_on', 'date not given')}) "
+                                f"vs published market cap ({c.get('source')})", count * to_ordinary(struck, px.get("basis"), ratio, True),
+                           ref_cap)
+                continue
             rep.ladder(cid, f"shares × price vs published market cap ({c.get('source')})", ours, ref_cap)
             if rep.rows[before]["status"] == "CONFLICT":
                 implied_px = ref_cap / count
@@ -919,6 +929,22 @@ def check_stakes(data, rep):
                                         f"count is wrong, or the dates differ (explain in notes['{cid}'])")
 
 
+# ---------------------------------------------------------------- D12 compounder track (shadow)
+
+def check_compounder(data, rep, usable, status):
+    """Eligibility for the compounder track (intrinsic-value ADDENDUM 2026-12-10). Runs only when
+    meta.compounder_candidate is true. Informational: SKIP or FLAG, so it can never change the status."""
+    if not data.get("meta", {}).get("compounder_candidate"):
+        rep.add("D12", "SKIP", "meta.compounder_candidate not set")
+        return None
+    from compounder_track import eligibility   # local import: the module lives in the same directory
+    e = eligibility(data, usable or [], status)
+    rep.add("D12", "FLAG", (f"ELIGIBLE — advantage period {e['cap_years']} years (organic ROIC streak "
+                            f"{e['roic_streak_years']}); " if e["eligible"] else "NOT ELIGIBLE — ")
+            + "; ".join(e["failed"] or e["passed"]))
+    return e
+
+
 # ---------------------------------------------------------------- driver
 
 def validate(data, stage="final"):
@@ -939,6 +965,7 @@ def validate(data, stage="final"):
     status = rep.status()
     if status == "VERIFIED" and stage != "final":
         status = "PENDING_SECOND_PASS"
+    compounder = check_compounder(data, rep, usable, status)     # after the status: it cannot change it
     rate = fx_rate(data, px.get("currency"), meta.get("currency")) if px.get("currency") else None
     return {
         "ticker": meta.get("ticker"), "stage": stage, "status": status,
@@ -954,6 +981,7 @@ def validate(data, stage="final"):
             "ordinary_share_count": count, "usable_history": usable, "windows": windows,
             "roic": measured_roic(data, usable or []),
             "cyclical": meta.get("cyclical") if isinstance(meta.get("cyclical"), bool) else None,
+            "compounder": compounder,
         },
         "checks": rep.rows,
     }
