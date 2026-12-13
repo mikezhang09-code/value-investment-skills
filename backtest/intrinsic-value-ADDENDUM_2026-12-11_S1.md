@@ -80,6 +80,31 @@ m = 2.0 all four), never prevent a false positive. No trap has reached the price
 Code: `run_backtest.py` `decide_s1g` (G_REGISTERED, G_MS, `s1g_signal`); `value_case` records `zero_growth`; `score`
 prints S1 alone and S1 + G for each pair and the decision.
 
+## Amendments 2026-12-13 (registered 02:55:44 UTC, before any further case)
+
+Mike decided these after reviewing the option-cost method note (`option-cost-method-note_2026-12-12.md`). They apply to
+every case registered from now on; frozen cases, results files and tally rows are unchanged.
+
+1. **Option cost (OC-1 to OC-6, check D13).** For a fiscal year that began before stock options were expensed (US:
+   15 Jun 2005; IFRS: 1 Jan 2005), owner earnings deduct the after-tax option cost from the SFAS 123 / 148 footnote
+   (`option_cost_after_tax`, basis "footnote"), an OC-3 fill at the footnote years' average ratio (▲▲), or record
+   "no_plan" with a note. The compounder gate's NOPAT (E2, E3, E5, E7) is struck after the same cost. The R0 and R1 growth
+   inputs for such years use operating profit after the pre-tax option cost.
+2. **A listed subsidiary's minority interest at market.** In the bridge to equity, the non-controlling interest in a
+   listed subsidiary is deducted at **minority share × that subsidiary's market capitalisation at the as-of date**
+   (dated quote; dated FX fixing where the currencies differ), mirroring D11's market-value treatment of listed stakes
+   held. Book value stays the fallback for unlisted minorities, stated as such. Derivation: ULVR-2019 deducted
+   Hindustan Unilever's minority at book (€720m), far below its market value.
+3. **Adoption bar for S1 and S1 + G.** The selection rules above are unchanged. A k (or k, m) they choose stays
+   PROVISIONAL until the counted eligible cases include **at least three winners and at least three traps**, so one
+   case cannot decide k; the requirement of two further unvalued cases still applies. `run_backtest.py`
+   (`BAR_REGISTERED`, `adoption_bar`) prints the bar with each decision. On the cases counted so far (COST-2013,
+   MCO-2014; no eligible trap) the bar is not met: winners 2/3, traps 0/3.
+
+Not adopted (stay method notes): measuring the realized return in the hurdle's currency (ULVR 3), like-for-like R1
+growth (ULVR 4), incremental ROIC before one-off charges (MCD). Not decided: the Step 3b max-not-sum wording (CSCO 2)
+and the evidence-erratum protocol (CSCO 4).
+
 ## Horizon (settled 2026-12-11, before any trap was admitted)
 
 Outcomes are measured **to date**: the latest completed session when the outcome agent enters it, with the holding
@@ -313,3 +338,8 @@ are vacuous: no trap reached the price test. Two traps (WMT, DGE) missed wide by
   the largest passing m; only cases frozen after this time count. `decide_s1g` added to `run_backtest.py`, and
   `value_case` now records the multiple at the freeze (no frozen result changed; 67 tests pass). Reference multiples,
   not counted: COST 2.75×, MCO 2.20×, Visa 3.71×, Moutai 2.45×.
+- **2026-12-13 02:55:44 UTC** — **Amendments registered** with Mike's decisions on the option-cost method note: option cost
+  (OC-1 to OC-6, D13) and a listed subsidiary's minority interest at market apply to cases registered from now on;
+  adoption bar for S1 and S1 + G (at least three counted eligible winners and three eligible traps). `validate_inputs.py`
+  D13, `compounder_track.py` NOPAT basis, `run_backtest.py` `adoption_bar`; 104 script and 68 backtest tests pass. No
+  frozen result changed. Current reading: S1 PROVISIONAL at k = 4, bar not met (winners 2/3, traps 0/3).

@@ -1,7 +1,13 @@
 # Method note 2026-12-12 — Stock-option cost in owner earnings / 期权成本计入所有者收益
 
-> **Status: PROPOSED · NOT BINDING.** Draft for Mike's review. It changes no frozen case, no results file and no
-> tally row. The figures in §3 come from scratch copies of the frozen inputs (`/home/claude/optcost/`), re-run through
+> **Status: ADOPTED 2026-12-13 by Mike** (OC-1 to OC-6 and check D13) for backtest cases registered from now on; on
+> live coverage D13 applies through (b) and (c). Implemented in `validate_inputs.py` (D13; `oe_year` deducts the
+> after-tax option cost) and `compounder_track.py` (NOPAT basis); 104 script and 68 backtest tests pass. Of the §4
+> recommendations Mike adopted one, a listed subsidiary's minority interest at market (ULVR 2); the others stay notes.
+> Frozen cases, results files and tally rows are unchanged.
+>
+> *Original status line (2026-12-12): PROPOSED · NOT BINDING; draft for Mike's review. It changes no frozen case, no
+> results file and no tally row.* The figures in §3 come from scratch copies of the frozen inputs (`/home/claude/optcost/`), re-run through
 > `validate_inputs.py` and `scenario_dcf.py` with one change: the option cost. The unchanged runs reproduce the frozen
 > values exactly (CSCO $6.57 / $5.45; MSFT $18.65 / $22.66), so the differences shown are the option cost alone.
 
@@ -23,16 +29,19 @@ The 12 Dec refreshes of NOW, META and CRM were exactly that second case.
 | # | Rule |
 |---|---|
 | **OC-1 Post-2006 filings** | Owner earnings start from operating profit as reported, which already carries SBC. **SBC is never added back.** Any base built from FCF, OCF, EBITDA or non-GAAP operating income subtracts the SBC line of the cash-flow statement in full, after tax at the normal rate. |
-| **OC-2 Pre-2006 filings** | For every component year, enter the option cost from the issuer's SFAS 123 / 148 footnote: **after-tax cost = reported net income − pro forma net income** (equivalently the "deduct fair-value expense, net of tax" line less any "add back expense included in reported income, net of tax"). Enter it **pre-tax** as `option_cost` (until the field exists: `non_operating`, with `non_operating_note`) = after-tax cost ÷ (1 − that year's tax rate), so owner earnings fall by exactly the after-tax cost. The footnote line is a verdict-moving number: source, page, quote and second read as for any other. |
-| **OC-3 Years without a footnote** | Years in the margin window that no available 10-K covers (before FY1996, or filings the fetch tool cannot reach) take the **average cost/revenue ratio of the disclosed years in the same window**, flagged ▲▲ and listed under Data gaps. Fewer than two disclosed years in the window → data status **QUALIFIED** (gap). A company with no option plan states so in a note; silence is a gap, not zero. |
+| **OC-2 Pre-2006 filings** | For every component year whose fiscal year began before options were expensed (US: 15 Jun 2005; IFRS: 1 Jan 2005, with `meta.accounting_standard` "IFRS"), enter the option cost from the issuer's SFAS 123 / 148 footnote: **after-tax cost = reported net income − pro forma net income** (equivalently the "deduct fair-value expense, net of tax" line less any "add back expense included in reported income, net of tax"). It goes in the owner-earnings component as `option_cost_after_tax` with `option_cost_basis: "footnote"`; `oe_year` deducts it after tax, so owner earnings fall by exactly that amount. *(Implementation 2026-12-13: the draft entered a pre-tax figure through `non_operating`; the after-tax field is the figure the footnote prints, so the quote can be matched.)* The footnote line is a verdict-moving number: source, page, quote and second read as for any other. A difference of two printed lines lists them in `quoted_values` with the subtrahend negative, e.g. `[7346, -5084]`. For the compounder gate, `statements.years[].option_cost_after_tax` may carry the cost for older years in its 10-year window. |
+| **OC-3 Years without a footnote** | Years in the margin window that no available 10-K covers (before FY1996, or filings the fetch tool cannot reach) take the **average after-tax cost/revenue ratio of the footnote years in the same window** × that year's revenue (`option_cost_basis: "fill"`; D13 checks the figure within 2%), flagged ▲▲ and listed under Data gaps. Fewer than two footnote years in the window → GAP, so the data status is **QUALIFIED**. A company with no option plan uses `option_cost_basis: "no_plan"` with `notes["D13"]` citing the filing; silence is a gap, not zero. |
 | **OC-4 Cross-check (print only)** | Print the cash cost of dilution beside the footnote figure: shares issued under employee plans × average price, less option proceeds (or buybacks needed to hold the count flat). If the footnote cost is below half of it, say so in one line. The footnote figure stays the one used. |
 | **OC-5 Share count** | The diluted count (treasury method) stays. The small overlap with unvested in-the-money grants whose cost is still being amortised is accepted (conservative direction). |
 | **OC-6 Earnings quality** | EQ class 5 keeps scoring the size and trend of option cost. With OC-2 the cost is in the valuation, so class 5 no longer has to carry it alone; no change to the rubric. |
 
-**Validator (proposed check D13, "SBC basis").** (a) Any component year whose fiscal year began before 15 Jun 2005
-(US) or 1 Jan 2005 (IFRS) must carry `option_cost` or a no-plan note, else GAP. (b) If `owner_earnings.method` is an
-FCF / OCF / EBITDA / non-GAAP base, each component year must carry the SBC line and show it subtracted, else GAP.
-(c) Any `adjustments` item that adds SBC back is a CONFLICT.
+**Validator check D13, "stock-option cost" (implemented 2026-12-13).** (a) Any component year whose fiscal year began
+before 15 Jun 2005 (US) or 1 Jan 2005 (IFRS) must carry `option_cost_after_tax` with basis "footnote" or "fill", or basis
+"no_plan" with `notes["D13"]`, else GAP; a fill with fewer than two footnote years is a GAP and a fill off the average
+ratio is a CONFLICT; valid fills are a FLAG (▲▲). An option cost entered for a year after expensing began is a CONFLICT
+(counted twice). (b) Satisfied by construction: D7 accepts only operating-profit bases (`average`, `margin`,
+`latest_margin`), and operating profit carries SBC after expensing. (c) Any `adjustments` item that adds stock
+compensation back is a CONFLICT. D13 is SKIP when every component year postdates expensing and nothing is added back.
 
 **Scope.** Backtest cases registered after adoption; live coverage only through D13(b)/(c). Frozen cases keep their
 results; a tally can print an "option-cost reading" beside them as a note, never as a replacement.
@@ -98,7 +107,7 @@ OC-4 dilution cross-check not run; PFE, KO, WMT, MCD, JNJ footnotes not fetched.
 | **CSCO 3** — option cost | **Yes.** | §2 above. |
 | **CSCO 4** — evidence file corrected after blind scoring | **Protocol line, no valuation change.** | Evidence files are frozen before scoring; a later correction goes in an erratum with how the scorer treated the item, and rescoring happens only if the correction would change a scored class. |
 | **ULVR 1** — EUR rate ignores 58% emerging-market turnover | **Not yet: print, don't change.** | Print a revenue-weighted rate as a cross-check when more than half of revenue is in markets with a higher base. Adopt as a rule only if it moves a decision in a second case; the rate table is calibrated on reporting currency. |
-| **ULVR 2** — listed minority (HUL) deducted at book | **Yes.** | A listed subsidiary's non-controlling interest is deducted at market (minority % × the subsidiary's market cap at as-of), mirroring D11's market-value treatment of listed stakes held. Book stays the fallback for unlisted NCI. |
+| **ULVR 2** — listed minority (HUL) deducted at book | **Yes — adopted 2026-12-13.** | A listed subsidiary's non-controlling interest is deducted at market (minority % × the subsidiary's market cap at as-of), mirroring D11's market-value treatment of listed stakes held. Book stays the fallback for unlisted NCI. |
 | **ULVR 3** — GBP outcome scored against a EUR hurdle | **Yes.** | Realized return is measured in the currency of r: convert start and end values at the central-bank rate on each date. Record the FX source in the outcome file. |
 | **ULVR 4** — R1 counts a disposal as lost growth | **Yes.** | R1 growth is like-for-like in both directions: strip disposals and acquisitions from both endpoints (restated segment figures where printed). COST-2013 is the mirror case: R1 g1 11.95% included the Mexico consolidation, like-for-like 9.18% was recorded but not used. |
 | **MCD (Known limits)** — a special-charge year sets incremental ROIC and so RONIC | **Yes.** | Compute incremental ROIC on operating profit before disclosed one-off charges at both endpoints (the same items E3 would look through), keeping the lower-of rule. Without it, one charge year can make all growth value-destroying (MCD RONIC 3.7% vs 14.1% average). |
@@ -114,6 +123,13 @@ FY2002 pro forma table (sec.gov/Archives/edgar/data/0000789019/00010322100200135
 
 ## Change log
 
+- **2026-12-13** — **Adopted by Mike** (OC-1 to OC-6, D13) for backtest cases registered from now on; D13 (b)/(c) on
+  live coverage. Implemented: `validate_inputs.py` D13 and `oe_year` (after-tax field `option_cost_after_tax`,
+  `option_cost_basis` footnote / fill / no_plan; OC-2 and OC-3 reworded to match), D1 provenance for footnote figures
+  (`quoted_values` may list a subtrahend as negative), `compounder_track.py` NOPAT less the pre-tax option cost.
+  §4: ULVR 2 adopted (listed minority at market; S1 addendum protocol); ULVR 3, ULVR 4 and the MCD note not adopted,
+  CSCO 2 and CSCO 4 not decided — all stay notes. Mike also set an adoption bar for S1 / S1 + G: at least three
+  counted eligible winners and three eligible traps (S1 addendum, 2026-12-13).
 - **2026-12-12 (Mike's review)** — Two corrections, nothing else changed. (1) §3 MSFT-2003: S1 signals on the track
   implied return (`decide_s1`: trk_ir ≥ hurdle − k), not on R1; the last sentence now gives the track reading first
   (7.49% → 6.24%: no signal at k = 2 before or after, signal lost at k = 3, kept at k = 4) and R1 second (9.13% → 7.53%,

@@ -45,6 +45,10 @@ Rules — each is enforced by `scripts/validate_inputs.py` (D7):
 2. **Stock compensation is an expense and stays one.** It is never added back, whatever the company's
    "adjusted" figure does. Where buybacks only offset dilution, the cost is already in operating
    profit; do not also credit the buyback (`earnings-quality-and-distortions.md` Class 5).
+   **Before options were expensed** (fiscal years beginning before 15 Jun 2005 under US GAAP, 1 Jan 2005 under IFRS —
+   in practice backtests), operating profit carries none of the option cost: deduct the after-tax cost from the
+   SFAS 123 / 148 footnote (reported less pro forma net income) in each such year, enforced by check D13
+   (`data-inputs.md`; option-cost method note 2026-12-12, adopted 2026-12-13).
 3. **Take financial items out of operating profit** where the accounting standard puts them there
    (PRC GAAP: investment income, fair-value changes, finance income; any standard: share of
    associates). They are valued in the bridge (Step 4), not capitalised as operations.
