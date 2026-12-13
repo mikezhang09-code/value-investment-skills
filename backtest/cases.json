@@ -38,7 +38,7 @@
       "as_of": "2013-08-30",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "post-Ballmer-exit trough; cloud transition doubted",
       "fetch": [
         "FY2013 10-K",
@@ -53,7 +53,7 @@
       "as_of": "2013-02-15",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "Buffett's self-described miss; mobile-search fears",
       "fetch": [
         "FY2012 10-K",
@@ -68,7 +68,7 @@
       "as_of": "2013-11-25",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "network compounder; Durbin-era regulatory overhang",
       "fetch": [
         "FY2013 10-K",
@@ -83,7 +83,7 @@
       "as_of": "2014-03-31",
       "currency": "RMB",
       "non_us": true,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "anti-graft demand shock; P/E near decade low",
       "fetch": [
         "FY2013 annual report",
@@ -114,7 +114,7 @@
       "as_of": "2011-11-14",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "Berkshire disclosure; buyback-funded EPS 'roadmap'",
       "fetch": [
         "FY2010 10-K",
@@ -130,7 +130,7 @@
       "as_of": "2017-02-24",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "brand-moat thesis at the post-merger peak; Berkshire's own write-down",
       "fetch": [
         "FY2016 10-K",

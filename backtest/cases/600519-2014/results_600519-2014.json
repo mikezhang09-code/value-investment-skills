@@ -1,0 +1,108 @@
+{
+  "id": "600519-2014",
+  "role": "winner",
+  "as_of": "2014-03-31",
+  "frozen_at": "2026-12-13T05:22:22+00:00",
+  "inputs_sha256": "c51c1b8de828d0362336a90c388f59334c34f8241f83529a93d96748769d5c5b",
+  "dcf_sha256": "7c7cb58fe8f3d7cb64146122758b07ac7b25c104787aeded2cbfb5dee1c1aebb",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": true,
+    "cap_years": 10,
+    "roic_streak_years": 10,
+    "hurdle": 0.13,
+    "roic_by_year": {
+      "FY2004": 0.8147,
+      "FY2005": 1.08,
+      "FY2006": 1.2383,
+      "FY2007": 0.9328,
+      "FY2008": 1.2342,
+      "FY2009": 0.9206,
+      "FY2010": 0.9264,
+      "FY2011": 1.3975,
+      "FY2012": 1.0993,
+      "FY2013": 0.7666
+    },
+    "passed": [
+      "E1 moat 26/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2014-03-31, on or before analysis date 2014-03-31",
+      "E2 organic ROIC >= 13.0% (RMB base 8.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2004-FY2013 = 76.3% (need >= 13.0%)",
+      "E6 EQ 32/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+      "E7 3-year free cash flow 22,922.8 vs NOPAT 38,385.3 (60%, need >= 50%); latest year 7,249.3",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T05:22:22+00:00",
+    "growth": {
+      "g_driver": 0.25,
+      "weights_basis": "segment gross profit (segment operating profit not filed)",
+      "segments": [
+        {
+          "name": "茅台酒",
+          "weight": 0.9566,
+          "cagr": 0.3887,
+          "cagr_used": 0.25
+        },
+        {
+          "name": "系列酒 (FY2010 label 其他系列酒)",
+          "weight": 0.0434,
+          "cagr": 0.3355,
+          "cagr_used": 0.25
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.3208,
+      "g1": 0.15,
+      "window": "FY2010-FY2013",
+      "sources": "AR11 p83; FS13 p43",
+      "excluded": "none (two product segments; region split not used)",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 239.44,
+    "mos_pct": 36.3,
+    "implied_return_pct": 17.95,
+    "signal": true
+  },
+  "discount_rate": 0.12,
+  "zero_growth": {
+    "value": 133.19,
+    "price_per_share": 152.64,
+    "multiple": 1.146
+  },
+  "current": {
+    "fair_value": 239.44,
+    "mos_pct": 36.3,
+    "implied_return_pct": 17.95,
+    "signal": true
+  },
+  "track": {
+    "eligible": true,
+    "cap_years": 10,
+    "fair_value": 239.44,
+    "mos_pct": 36.3,
+    "implied_return_pct": 17.95,
+    "signal": true,
+    "signal_kind": "BUY",
+    "step_table": [
+      {
+        "step": "current method (10 years, lower-of)",
+        "fair_value": 239.44
+      },
+      {
+        "step": "+ C1 advantage period 10 years (lower-of kept)",
+        "fair_value": 239.44,
+        "change": 0.0
+      },
+      {
+        "step": "+ C2 probability-weighted fair value",
+        "fair_value": 239.44,
+        "change": 0.0
+      }
+    ]
+  }
+}

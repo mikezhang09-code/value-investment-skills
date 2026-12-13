@@ -1,0 +1,1166 @@
+{
+ "case": "600519-2014",
+ "company": "Kweichow Moutai Co., Ltd. 贵州茅台酒股份有限公司",
+ "ticker": "600519.SH",
+ "as_of": "2014-03-31",
+ "currency": "RMB",
+ "documents": [
+  {
+   "id": "FS13",
+   "doc": "贵州茅台 2013年度审计报告及财务报表 (立信 信会师报字[2014]第110967号, signed 2014-03-21)",
+   "url": "http://static.cninfo.com.cn/finalpage/2014-03-25/63720186.PDF",
+   "published": "2014-03-25",
+   "note": "page refs are printed page numbers (pdf page - 1)"
+  },
+  {
+   "id": "AR13",
+   "doc": "贵州茅台 2013年年度报告 (full text)",
+   "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2014/2014-3/2014-03-25/1327704.PDF",
+   "published": "2014-03-25"
+  },
+  {
+   "id": "CSJ13",
+   "doc": "中国证券报 2014-03-25 B024, 贵州茅台 2013年年度报告摘要",
+   "url": "https://epaper.cs.com.cn/zgzqb/images/2014-03/25/B024/ZQBXP0240325C.pdf",
+   "published": "2014-03-25"
+  },
+  {
+   "id": "AR11",
+   "doc": "贵州茅台 2011年年度报告 (audit 立信 信会师报字[2012]第111668号, 2012-04-09)",
+   "url": "http://static.cninfo.com.cn/finalpage/2012-04-11/60811608.PDF",
+   "published": "2012-04-11"
+  },
+  {
+   "id": "AR10",
+   "doc": "贵州茅台 2010年年度报告 (audit 天健正信审（2011）GF字第080116号, 2011-03-17); archive copy",
+   "url": "http://pdf.dfcfw.com/pdf/H2_AN201203020004791631_1.pdf",
+   "published": "2011-03-21",
+   "note": "original filing http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2011/2011-3/2011-03-21/677529.PDF; revised version filed 2011-04-09"
+  },
+  {
+   "id": "AS08",
+   "doc": "贵州茅台 2008年年度报告摘要 (audit 中和正信审字(2009)第4—022号, 2009-03-23)",
+   "url": "http://pdf.dfcfw.com/pdf/H2_AN201202280004394031_01.pdf",
+   "published": "2009-03-25"
+  },
+  {
+   "id": "AS07",
+   "doc": "贵州茅台 2007年年度报告摘要, as republished by Sina",
+   "url": "https://finance.sina.cn/sa/2008-03-13/detail-ikkntiam2490136.d.html?from=wap",
+   "published": "2008-03-13",
+   "note": "chair signed 2008-03-11; revised version filed 2008-03-18"
+  },
+  {
+   "id": "AS05",
+   "doc": "贵州茅台 2005年年度报告摘要 (old PRC GAAP; auditor 中和正信)",
+   "url": "http://pdf.dfcfw.com/pdf/H2_AN201202260003986833_01.pdf",
+   "published": "2006-04-05"
+  },
+  {
+   "id": "AR04",
+   "doc": "贵州茅台 2004年年度报告 (audit 中和正信审字(2005)第4-185-1号, 2005-04-20)",
+   "url": "http://static.cninfo.com.cn/finalpage/2005-04-23/15276446.PDF",
+   "published": "2005-04-23"
+  },
+  {
+   "id": "CE140326",
+   "doc": "京华时报 via 中国经济网, 茅台股价 report, close 2014-03-25",
+   "url": "http://finance.ce.cn/rolling/201403/26/t20140326_2550118.shtml",
+   "published": "2014-03-26"
+  },
+  {
+   "id": "CSJ140401",
+   "doc": "中国证券报 2014-04-01 A14 bond market report (10年国债 on 3月31日)",
+   "url": "https://epaper.cs.com.cn/zgzqb/images/2014-04/01/A14/ZQBC0050401C.pdf",
+   "published": "2014-04-01",
+   "note": "published one day after as-of; used only for the 2014-03-31 yield it reports"
+  },
+  {
+   "id": "MR140331",
+   "doc": "FRED DGS10 10-year Treasury constant maturity, 2014-03-31 (via macroradar as-of page)",
+   "url": "https://www.macroradar.io/as-of/2014-03-31",
+   "published": "2014-03-31"
+  }
+ ],
+ "notes": {
+  "currency": "RMB million unless stated; source figures are in yuan and rounded to 0.1m.",
+  "op": "op_profit is 营业利润 as printed. From FY2006 (new CAS) it includes 财务费用 (net interest income on cash, e.g. -429.1m in 2013), 投资收益 (held-to-maturity bond coupons, 3.0m in 2013) and 资产减值损失; FY2013 also includes the finance company's net interest income (148.7m income - 35.5m expense) inside 营业总收入/营业总成本. FY2004-2005 (old PRC GAAP) 营业利润 excludes 投资收益 but includes 财务费用. Each year's items are listed under non_operating_in_op. Large non-recurring items sit below 营业利润 (营业外支出), e.g. FY2013 antitrust fine 247m.",
+  "revenue": "revenue = 营业收入 (FY2006+) / 主营业务收入 (FY2004-05). FY2013 also shows 营业总收入 31,070.6m, which adds the finance company's interest and fee income.",
+  "ni": "ni = 归属于母公司所有者的净利润 (FY2004-05: 净利润 after 少数股东损益, which old GAAP deducts). ni_total = consolidated net profit including minorities.",
+  "da": "da = 固定资产折旧 + 无形资产摊销 + 长期待摊费用摊销 from the cash-flow 补充资料. capex = 购建固定资产、无形资产和其他长期资产支付的现金 (includes land-use-right purchases: 2,716m of land added in 2013, FS13 p37-38).",
+  "ic": "ic_org = ppe (固定资产+在建工程+工程物资) + 无形资产 (purchased land-use rights and software; no acquisitions, no goodwill) + 长期待摊费用 + ar (应收票据+应收账款) + inv + oca (预付款项+其他应收款) - op_liab (应付账款+预收款项+应付职工薪酬+应交税费+其他应付款; FY2004-05 old-GAAP equivalents 应付工资+应付福利费+应交税金+其他应交款). Excluded: cash, 应收利息, 持有至到期投资, 长期股权投资, 递延所得税资产, 应付股利, 应付利息, 专项应付款 (government project grants), finance-company 发放贷款 and 吸收存款. Prepayments (预付款项) are mostly advances to construction contractors and a 200m land deposit (FS13 p33-34), i.e. capex paid in advance, kept in oca as filed; a user may move them to ppe. 预收款项 (customer advances: 7,026.6m YE2011, 5,091.4m YE2012, 3,045.1m YE2013) is the biggest swing item.",
+  "history": "Organic-capital history reachable: balance sheets YE2004-YE2013 (10 year-ends) and income statements, OCF and capex FY2004-FY2013 (10 years), all from filings published before 2014-03-31. D&A reachable for 7 of 10 years (missing FY2006-FY2008). Partial FY2003 IS context only (AR04 p32: 主营收入 2,401.0m, 营业利润 975.4m, 净利润 586.7m). Breaks: old PRC GAAP to new CAS at FY2006/07 (2006 restated in AS07); YE2007 balance sheet taken from AS08 年初 column after the reclass of prepaid construction from 在建工程 to 预付款项 (AS07 pre-reclass: 预付 6.8m, 在建 994.5m); YE2006 still carries prepaid construction inside 在建工程.",
+  "gaap": "FY2004-2005 old PRC GAAP (企业会计制度); FY2006 restated and FY2007+ under 2006 CAS.",
+  "finance_company": "贵州茅台集团财务有限公司 (51%, opened May 2013) is consolidated from 2013: deposits taken from group companies 2,773.2m (吸收存款及同业存放), loans to group members 90.5m, 应付利息 27.4m, interest income 148.7m, interest expense 35.5m; 货币资金 includes about 3,193m of central-bank and interbank placements (CF line 存放中央银行和同业款项净增加额 3,193.3m). These are kept out of ic_org and listed separately. 2013 OCF includes the 2,773.2m deposit inflow and the 3,193.3m placement outflow (FS13 p11-12).",
+  "nci": "Minorities are in unlisted subsidiaries only: 销售公司 95%, 进出口 70%, 北京神舟 55%, 名将 55%, 财务公司 51%, 定制营销 70% (FS13 p49-50). No listed subsidiary, so the listed-minority rule does not apply.",
+  "listed_subs": "None (FS13 p49-50).",
+  "options": "No stock-option or share-based pay. AR13 p21 股权激励 '不适用'; AR13 p92 no 股份支付; AR11 p91 '(九) 股份支付： 无'; AR13 p25 and AR11 p35 the share-reform commitment on an incentive plan says it is '正根据有关部门的要求进行相关准备' (still being prepared).",
+  "segments": "Product split 茅台酒 / 系列酒 and region split 国内 / 国外 (主营业务, FS13 p43; AR11 p83). FY2010-11 茅台酒 = 高度茅台酒 + 低度茅台酒 as filed. Only revenue and cost of sales are filed per segment; no segment operating profit.",
+  "cyclical": "No loss year FY2004-2013. FY2013: 成品酒 sales volume -2.09%, 预收款项 down 40%, 高端白酒 prices falling under the official-spending curbs (AR13 p18), 2014 plan revenue +3% (AR13 p19).",
+  "restatement": "FY2007 归母 is 2,833.1m in AS07 and 2,830.8m as the comparative in AS08; the AS08 comparative is used.",
+  "balance_checks": "Listed asset lines tie to 资产总计 every year except YE2009, where they are 17.0m short (unitemised_assets): a small line not captured from AR10. Listed liabilities tie except YE2004 (7.5m) and YE2005 (1.0m) unitemised, old-GAAP small lines not captured from AS05.",
+  "nulls": "da FY2006-FY2008 null: only the annual report summaries (AS07, AS08) were reachable, which have no cash-flow 补充资料; full FY2006-FY2009 reports not found on cninfo/sse/sina search (sina pages for ids 532106, 299008, 138413 show truncated text only). of_which_interest_income null for FY2005-FY2008 for the same reason. price.close null: awaiting Mike. market_cap published null: no published figure found; a computed value is given and flagged. share counts for YE2006, YE2007, YE2009, YE2012 not listed separately where not read (see share_data).",
+  "yields_date": "cn10y is the 2014-03-31 trading level of 10-year CGB 130018 as reported in CSJ140401, published 2014-04-01 (one day after as-of); used only to fix that day's yield. us10y from FRED DGS10 for 2014-03-31.",
+  "market_cap": "No published market cap at as-of was found. CE140326 gives the 2014-03-25 close of 166.81 (down from 210 on 2013-01-09 and 128 at 2013-12-31) and says market value fell by more than 80bn in 2013, but no cap figure. Computed: 166.81 x 1,038.18m shares = 173.2bn RMB (flagged computed).",
+  "dividend": "FY2013 proposal 10送1派43.74 (cash 4,541.0m; the 4,644.8m total on AR13 p1 adds the par value of the bonus shares). Record date after as-of, so 1,038.18m shares apply at the 2014-03-28 price."
+ },
+ "annual_RMB_million": {
+  "FY2013": {
+   "period_end": "2013-12-31",
+   "revenue": 30921.8,
+   "op_profit": 21791.5,
+   "pretax": 21432.4,
+   "tax": 5467.5,
+   "ni": 15136.6,
+   "ni_total": 15964.9,
+   "nci_ni": 828.3,
+   "da": 556.3,
+   "da_detail": {
+    "depreciation": 520.5,
+    "intangible_amortisation": 31.6,
+    "lt_prepaid_amortisation": 4.2
+   },
+   "capex": 5405.7,
+   "ocf": 12655.0,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -429.1,
+    "of_which_interest_income_as_printed": -429.5,
+    "investment_income_投资收益": 3.0
+   },
+   "src": "FS13 p8-9 IS, p11-12 CF, p48 补充资料 (D&A), p45-46 notes",
+   "total_operating_revenue_营业总收入": 31070.6,
+   "finance_company_in_op": {
+    "interest_income_利息收入": 148.7,
+    "fee_income": 0.1,
+    "interest_expense_利息支出": 35.5,
+    "fee_expense": 0.1,
+    "src": "FS13 p8, p43 note (三十二): all from 贵州茅台集团财务有限公司"
+   },
+   "non_operating_below_op": {
+    "营业外收入": 32.8,
+    "营业外支出": 391.9,
+    "of_which_fine_罚款支出": 247.0,
+    "of_which_donations_对外捐赠": 135.6,
+    "src": "FS13 p45-46"
+   },
+   "ni_excl_nonrecurring_扣非归母": 15451.5,
+   "nonrecurring_非经常性损益": -314.9,
+   "eps_basic": 14.58,
+   "eps_diluted": 14.58
+  },
+  "FY2012": {
+   "period_end": "2012-12-31",
+   "revenue": 26455.3,
+   "op_profit": 18830.7,
+   "pretax": 18700.5,
+   "tax": 4692.0,
+   "ni": 13308.1,
+   "ni_total": 14008.5,
+   "nci_ni": 700.4,
+   "da": 434.8,
+   "da_detail": {
+    "depreciation": 415.0,
+    "intangible_amortisation": 16.0,
+    "lt_prepaid_amortisation": 3.9
+   },
+   "capex": 4211.9,
+   "ocf": 11921.3,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -421.0,
+    "of_which_interest_income_as_printed": -421.7,
+    "investment_income_投资收益": 3.1
+   },
+   "src": "FS13 p8-9 IS (上期), p11-12 CF, p48 补充资料",
+   "non_operating_below_op": {
+    "营业外收入": 6.8,
+    "营业外支出": 137.0,
+    "of_which_donations_对外捐赠": 135.1,
+    "src": "FS13 p45-46"
+   },
+   "ni_excl_nonrecurring_扣非归母": 13401.4,
+   "eps_basic": 12.82
+  },
+  "FY2011": {
+   "period_end": "2011-12-31",
+   "revenue": 18402.4,
+   "op_profit": 12336.2,
+   "pretax": 12334.7,
+   "tax": 3084.3,
+   "ni": 8763.1,
+   "ni_total": 9250.3,
+   "nci_ni": 487.2,
+   "da": 348.1,
+   "da_detail": {
+    "depreciation": 331.4,
+    "intangible_amortisation": 11.9,
+    "lt_prepaid_amortisation": 4.9
+   },
+   "capex": 2184.5,
+   "ocf": 10148.6,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -350.8,
+    "of_which_interest_income_as_printed": -352.2,
+    "investment_income_投资收益": 3.4
+   },
+   "src": "AR11 p43-44 IS, p46-47 CF, p88 补充资料, p84 财务费用 note"
+  },
+  "FY2010": {
+   "period_end": "2010-12-31",
+   "revenue": 11633.3,
+   "op_profit": 7160.9,
+   "pretax": 7162.4,
+   "tax": 1822.7,
+   "ni": 5051.2,
+   "ni_total": 5339.8,
+   "nci_ni": 288.6,
+   "da": 285.6,
+   "da_detail": {
+    "depreciation": 267.8,
+    "intangible_amortisation": 14.7,
+    "lt_prepaid_amortisation": 3.0
+   },
+   "capex": 1731.9,
+   "ocf": 6201.5,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -176.6,
+    "of_which_interest_income_as_printed": -176.9,
+    "investment_income_投资收益": 0.5
+   },
+   "src": "AR10 p42-43 IS, p46 CF, p87 补充资料; AR11 comparatives agree"
+  },
+  "FY2009": {
+   "period_end": "2009-12-31",
+   "revenue": 9670.0,
+   "op_profit": 6075.5,
+   "pretax": 6080.5,
+   "tax": 1527.7,
+   "ni": 4312.4,
+   "ni_total": 4552.9,
+   "nci_ni": 240.4,
+   "da": 207.6,
+   "da_detail": {
+    "depreciation": 187.4,
+    "intangible_amortisation": 11.6,
+    "lt_prepaid_amortisation": 8.6
+   },
+   "capex": 1356.6,
+   "ocf": 4223.9,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -133.6,
+    "of_which_interest_income_as_printed": -134.4,
+    "investment_income_投资收益": 1.2
+   },
+   "src": "AR10 p42-43 IS (上年), p46 CF, p87 补充资料"
+  },
+  "FY2008": {
+   "period_end": "2008-12-31",
+   "revenue": 8241.7,
+   "op_profit": 5390.4,
+   "pretax": 5385.3,
+   "tax": 1384.5,
+   "ni": 3799.5,
+   "ni_total": 4000.8,
+   "nci_ni": 201.3,
+   "da": null,
+   "da_detail": null,
+   "capex": 1010.7,
+   "ocf": 5247.5,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -102.5,
+    "of_which_interest_income_as_printed": null,
+    "investment_income_投资收益": 1.3
+   },
+   "src": "AS08 p20 IS, p22 CF"
+  },
+  "FY2007": {
+   "period_end": "2007-12-31",
+   "revenue": 7237.4,
+   "op_profit": 4525.3,
+   "pretax": 4522.0,
+   "tax": 1556.0,
+   "ni": 2830.8,
+   "ni_total": 2966.1,
+   "nci_ni": 135.2,
+   "da": null,
+   "da_detail": null,
+   "capex": 772.5,
+   "ocf": 1743.3,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -44.7,
+    "of_which_interest_income_as_printed": null,
+    "investment_income_投资收益": 1.8
+   },
+   "src": "AS08 p20 IS (上年), p22 CF; AS07 agrees except 归母 (see notes.restatement)",
+   "notes_op": "New CAS: 营业利润 includes 投资收益, 资产减值损失 and 财务费用."
+  },
+  "FY2006": {
+   "period_end": "2006-12-31",
+   "revenue": 4903.4,
+   "op_profit": 2487.1,
+   "pretax": 2488.1,
+   "tax": 871.7,
+   "ni": 1544.8,
+   "ni_total": 1616.4,
+   "nci_ni": 71.6,
+   "da": null,
+   "da_detail": null,
+   "capex": 737.5,
+   "ocf": 2112.9,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -25.3,
+    "of_which_interest_income_as_printed": null,
+    "investment_income_投资收益": 1.8
+   },
+   "src": "AS07 IS and CF (上年 column, restated to new CAS)",
+   "notes_op": "New CAS: 营业利润 includes 投资收益, 资产减值损失 and 财务费用."
+  },
+  "FY2005": {
+   "period_end": "2005-12-31",
+   "revenue": 3930.5,
+   "op_profit": 1918.9,
+   "pretax": 1920.2,
+   "tax": 751.1,
+   "ni": 1118.5,
+   "ni_total": 1169.1,
+   "nci_ni": 50.6,
+   "da": 78.4,
+   "da_detail": {
+    "depreciation": 64.7,
+    "intangible_amortisation": 1.7,
+    "lt_prepaid_amortisation": 12.1
+   },
+   "capex": 540.8,
+   "ocf": 1693.7,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -32.3,
+    "of_which_interest_income_as_printed": null,
+    "investment_income_投资收益": 0.4
+   },
+   "src": "AS05 p12 IS, p13-14 CF incl. 补充资料 (old PRC GAAP)",
+   "other_business_profit_其他业务利润": 0.0,
+   "notes_op": "Old PRC GAAP: 营业利润 excludes 投资收益 (shown below 营业利润); revenue is 主营业务收入; 其他业务利润 shown separately and included in 营业利润."
+  },
+  "FY2004": {
+   "period_end": "2004-12-31",
+   "revenue": 3009.8,
+   "op_profit": 1487.8,
+   "pretax": 1490.7,
+   "tax": 636.5,
+   "ni": 820.6,
+   "ni_total": 854.2,
+   "nci_ni": 33.6,
+   "da": 66.6,
+   "da_detail": {
+    "depreciation": 55.1,
+    "intangible_amortisation": 0.2,
+    "lt_prepaid_amortisation": 11.4
+   },
+   "capex": 355.2,
+   "ocf": 975.8,
+   "non_operating_in_op": {
+    "finance_expense_net_财务费用": -26.0,
+    "of_which_interest_income_as_printed": -26.2,
+    "investment_income_投资收益": 0.3
+   },
+   "src": "AS05 p12 IS (上年); AR04 p34-35 CF and 补充资料, p54 利息收入 (old PRC GAAP)",
+   "other_business_profit_其他业务利润": 0.0,
+   "notes_op": "Old PRC GAAP: 营业利润 excludes 投资收益 (shown below 营业利润); revenue is 主营业务收入; 其他业务利润 shown separately and included in 营业利润."
+  }
+ },
+ "balance_sheet_RMB_million": {
+  "FY2004": {
+   "period_end": "2004-12-31",
+   "ppe": 1502.6,
+   "ppe_detail": {
+    "fixed_assets": 715.5,
+    "cip": 776.0,
+    "construction_materials": 11.0
+   },
+   "intangibles_land_use_rights_and_software": 37.7,
+   "long_term_prepaid": 50.9,
+   "ar": 146.7,
+   "ar_detail": {
+    "notes_receivable": 115.4,
+    "accounts_receivable": 31.3
+   },
+   "inv": 1693.7,
+   "oca": 33.9,
+   "oca_detail": {
+    "prepayments": 4.7,
+    "other_receivables": 29.2
+   },
+   "op_liab": 2131.8,
+   "op_liab_detail": {
+    "accounts_payable": 35.8,
+    "advances_from_customers_预收款项": 1036.9,
+    "payroll_payable": 62.9,
+    "taxes_payable": 600.1,
+    "other_payables": 396.0
+   },
+   "ic_org": 1333.8,
+   "cash": 2898.3,
+   "sti": 0.0,
+   "interest_receivable": 0.0,
+   "lt_equity_investment": 9.8,
+   "deferred_tax_assets": 0.0,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 17.4,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 0.3,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 6373.7,
+   "total_liabilities": 2156.9,
+   "eq": 4169.1,
+   "nci": 47.6,
+   "unitemised_assets": 0.0,
+   "unitemised_liabilities": 7.5,
+   "src": "AS05 p10-11 (期初, old PRC GAAP); AR04 p30-32 agrees on cash, inventory, PP&E, CIP, intangibles, total assets, 预收账款, liabilities, minority, equity"
+  },
+  "FY2005": {
+   "period_end": "2005-12-31",
+   "ppe": 1910.4,
+   "ppe_detail": {
+    "fixed_assets": 981.4,
+    "cip": 909.9,
+    "construction_materials": 19.1
+   },
+   "intangibles_land_use_rights_and_software": 57.1,
+   "long_term_prepaid": 60.4,
+   "ar": 203.4,
+   "ar_detail": {
+    "notes_receivable": 159.7,
+    "accounts_receivable": 43.7
+   },
+   "inv": 1860.5,
+   "oca": 63.6,
+   "oca_detail": {
+    "prepayments": 12.4,
+    "other_receivables": 51.2
+   },
+   "op_liab": 2856.7,
+   "op_liab_detail": {
+    "accounts_payable": 30.3,
+    "advances_from_customers_预收款项": 1543.2,
+    "payroll_payable": 94.5,
+    "taxes_payable": 919.3,
+    "other_payables": 269.3
+   },
+   "ic_org": 1298.6,
+   "cash": 3892.0,
+   "sti": 0.0,
+   "interest_receivable": 0.0,
+   "lt_equity_investment": 10.2,
+   "deferred_tax_assets": 0.0,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 37.2,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 0.3,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 8057.6,
+   "total_liabilities": 2895.5,
+   "eq": 5091.9,
+   "nci": 70.5,
+   "unitemised_assets": 0.0,
+   "unitemised_liabilities": 1.3,
+   "src": "AS05 p10-11 (期末, old PRC GAAP)"
+  },
+  "FY2006": {
+   "period_end": "2006-12-31",
+   "ppe": 2259.4,
+   "ppe_detail": {
+    "fixed_assets": 1222.9,
+    "cip": 989.0,
+    "construction_materials": 47.4
+   },
+   "intangibles_land_use_rights_and_software": 256.9,
+   "long_term_prepaid": 68.7,
+   "ar": 254.0,
+   "ar_detail": {
+    "notes_receivable": 185.7,
+    "accounts_receivable": 68.3
+   },
+   "inv": 1980.9,
+   "oca": 59.8,
+   "oca_detail": {
+    "prepayments": 3.1,
+    "other_receivables": 56.7
+   },
+   "op_liab": 3402.9,
+   "op_liab_detail": {
+    "accounts_payable": 41.2,
+    "advances_from_customers_预收款项": 2141.5,
+    "payroll_payable": 109.2,
+    "taxes_payable": 811.0,
+    "other_payables": 300.0
+   },
+   "ic_org": 1476.8,
+   "cash": 4474.2,
+   "sti": 42.8,
+   "interest_receivable": 0.0,
+   "lt_equity_investment": 4.0,
+   "deferred_tax_assets": 170.1,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 0.0,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 0.0,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 9570.8,
+   "total_liabilities": 3402.9,
+   "eq": 6063.4,
+   "nci": 104.4,
+   "unitemised_assets": 0.0,
+   "unitemised_liabilities": 0.0,
+   "src": "AS07 (年初 column, new-CAS restated)"
+  },
+  "FY2007": {
+   "period_end": "2007-12-31",
+   "ppe": 2200.4,
+   "ppe_detail": {
+    "fixed_assets": 1827.0,
+    "cip": 361.5,
+    "construction_materials": 11.9
+   },
+   "intangibles_land_use_rights_and_software": 249.3,
+   "long_term_prepaid": 12.5,
+   "ar": 147.5,
+   "ar_detail": {
+    "notes_receivable": 101.0,
+    "accounts_receivable": 46.4
+   },
+   "inv": 2304.8,
+   "oca": 725.9,
+   "oca_detail": {
+    "prepayments": 639.8,
+    "other_receivables": 86.1
+   },
+   "op_liab": 2070.8,
+   "op_liab_detail": {
+    "accounts_payable": 59.7,
+    "advances_from_customers_预收款项": 1125.3,
+    "payroll_payable": 54.6,
+    "taxes_payable": 407.7,
+    "other_payables": 423.5
+   },
+   "ic_org": 3569.5,
+   "cash": 4722.7,
+   "sti": 58.0,
+   "interest_receivable": 3.6,
+   "lt_equity_investment": 4.0,
+   "deferred_tax_assets": 52.8,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 41.8,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 0.0,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 10481.5,
+   "total_liabilities": 2112.6,
+   "eq": 8234.1,
+   "nci": 134.8,
+   "unitemised_assets": 0.0,
+   "unitemised_liabilities": 0.0,
+   "src": "AS08 p16-18 (年初, after 2008 reclass of 预付工程款 from 在建工程 to 预付款项)"
+  },
+  "FY2008": {
+   "period_end": "2008-12-31",
+   "ppe": 2835.4,
+   "ppe_detail": {
+    "fixed_assets": 2190.2,
+    "cip": 582.9,
+    "construction_materials": 62.4
+   },
+   "intangibles_land_use_rights_and_software": 445.2,
+   "long_term_prepaid": 10.1,
+   "ar": 205.4,
+   "ar_detail": {
+    "notes_receivable": 170.6,
+    "accounts_receivable": 34.8
+   },
+   "inv": 3114.6,
+   "oca": 824.2,
+   "oca_detail": {
+    "prepayments": 741.6,
+    "other_receivables": 82.6
+   },
+   "op_liab": 4250.8,
+   "op_liab_detail": {
+    "accounts_payable": 121.3,
+    "advances_from_customers_预收款项": 2936.3,
+    "payroll_payable": 361.0,
+    "taxes_payable": 256.3,
+    "other_payables": 575.9
+   },
+   "ic_org": 3184.2,
+   "cash": 8093.7,
+   "sti": 42.0,
+   "interest_receivable": 2.8,
+   "lt_equity_investment": 4.0,
+   "deferred_tax_assets": 176.7,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 0.0,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 0.0,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 15754.2,
+   "total_liabilities": 4250.8,
+   "eq": 11244.6,
+   "nci": 258.8,
+   "unitemised_assets": 0.0,
+   "unitemised_liabilities": 0.0,
+   "src": "AS08 p16-18 (期末)"
+  },
+  "FY2009": {
+   "period_end": "2009-12-31",
+   "ppe": 3387.6,
+   "ppe_detail": {
+    "fixed_assets": 3168.7,
+    "cip": 194.0,
+    "construction_materials": 24.9
+   },
+   "intangibles_land_use_rights_and_software": 465.6,
+   "long_term_prepaid": 21.5,
+   "ar": 402.1,
+   "ar_detail": {
+    "notes_receivable": 380.8,
+    "accounts_receivable": 21.4
+   },
+   "inv": 4192.2,
+   "oca": 1299.1,
+   "oca_detail": {
+    "prepayments": 1203.1,
+    "other_receivables": 96.0
+   },
+   "op_liab": 4970.9,
+   "op_liab_detail": {
+    "accounts_payable": 139.1,
+    "advances_from_customers_预收款项": 3516.4,
+    "payroll_payable": 463.9,
+    "taxes_payable": 140.5,
+    "other_payables": 710.8
+   },
+   "ic_org": 4797.3,
+   "cash": 9743.2,
+   "sti": 10.0,
+   "interest_receivable": 1.9,
+   "lt_equity_investment": 4.0,
+   "deferred_tax_assets": 225.4,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 137.2,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 10.0,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 19769.6,
+   "total_liabilities": 5118.1,
+   "eq": 14466.0,
+   "nci": 185.6,
+   "unitemised_assets": 17.0,
+   "unitemised_liabilities": 0.0,
+   "src": "AR10 p36-38 (年初)"
+  },
+  "FY2010": {
+   "period_end": "2010-12-31",
+   "ppe": 4473.8,
+   "ppe_detail": {
+    "fixed_assets": 4191.9,
+    "cip": 263.5,
+    "construction_materials": 18.5
+   },
+   "intangibles_land_use_rights_and_software": 452.3,
+   "long_term_prepaid": 18.7,
+   "ar": 206.1,
+   "ar_detail": {
+    "notes_receivable": 204.8,
+    "accounts_receivable": 1.3
+   },
+   "inv": 5574.1,
+   "oca": 1589.0,
+   "oca_detail": {
+    "prepayments": 1529.9,
+    "other_receivables": 59.1
+   },
+   "op_liab": 6709.6,
+   "op_liab_detail": {
+    "accounts_payable": 232.0,
+    "advances_from_customers_预收款项": 4738.6,
+    "payroll_payable": 500.3,
+    "taxes_payable": 419.9,
+    "other_payables": 818.9
+   },
+   "ic_org": 5604.4,
+   "cash": 12888.4,
+   "sti": 60.0,
+   "interest_receivable": 42.7,
+   "lt_equity_investment": 4.0,
+   "deferred_tax_assets": 278.4,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 318.6,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 10.0,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 25587.6,
+   "total_liabilities": 7038.2,
+   "eq": 18398.8,
+   "nci": 150.6,
+   "unitemised_assets": -0.0,
+   "unitemised_liabilities": 0.0,
+   "src": "AR11 p38-40 (年初); AR10 p36-38 agrees"
+  },
+  "FY2011": {
+   "period_end": "2011-12-31",
+   "ppe": 5682.4,
+   "ppe_detail": {
+    "fixed_assets": 5426.0,
+    "cip": 251.4,
+    "construction_materials": 4.9
+   },
+   "intangibles_land_use_rights_and_software": 808.4,
+   "long_term_prepaid": 13.8,
+   "ar": 254.3,
+   "ar_detail": {
+    "notes_receivable": 252.1,
+    "accounts_receivable": 2.2
+   },
+   "inv": 7187.1,
+   "oca": 1908.3,
+   "oca_detail": {
+    "prepayments": 1861.0,
+    "other_receivables": 47.3
+   },
+   "op_liab": 9480.7,
+   "op_liab_detail": {
+    "accounts_payable": 172.3,
+    "advances_from_customers_预收款项": 7026.6,
+    "payroll_payable": 577.5,
+    "taxes_payable": 788.1,
+    "other_payables": 916.1
+   },
+   "ic_org": 6373.6,
+   "cash": 18254.7,
+   "sti": 60.0,
+   "interest_receivable": 225.2,
+   "lt_equity_investment": 4.0,
+   "deferred_tax_assets": 502.6,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 0.0,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 16.8,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 34900.9,
+   "total_liabilities": 9497.5,
+   "eq": 24991.2,
+   "nci": 412.2,
+   "unitemised_assets": 0.0,
+   "unitemised_liabilities": 0.0,
+   "src": "AR11 p38-40 (期末)"
+  },
+  "FY2012": {
+   "period_end": "2012-12-31",
+   "ppe": 7202.7,
+   "ppe_detail": {
+    "fixed_assets": 6807.3,
+    "cip": 392.7,
+    "construction_materials": 2.7
+   },
+   "intangibles_land_use_rights_and_software": 862.6,
+   "long_term_prepaid": 10.2,
+   "ar": 221.9,
+   "ar_detail": {
+    "notes_receivable": 204.1,
+    "accounts_receivable": 17.8
+   },
+   "inv": 9665.7,
+   "oca": 4010.8,
+   "oca_detail": {
+    "prepayments": 3872.9,
+    "other_receivables": 138.0
+   },
+   "op_liab": 9526.4,
+   "op_liab_detail": {
+    "accounts_payable": 345.3,
+    "advances_from_customers_预收款项": 5091.4,
+    "payroll_payable": 269.7,
+    "taxes_payable": 2430.1,
+    "other_payables": 1390.0
+   },
+   "ic_org": 12447.5,
+   "cash": 22062.0,
+   "sti": 50.0,
+   "interest_receivable": 264.6,
+   "lt_equity_investment": 4.0,
+   "deferred_tax_assets": 643.7,
+   "finco_loans_to_group_members": 0.0,
+   "finco_deposits_from_group_members": 0.0,
+   "dividends_payable": 0.0,
+   "interest_payable": 0.0,
+   "special_payables_govt_grants": 17.8,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 44998.2,
+   "total_liabilities": 9544.2,
+   "eq": 34149.7,
+   "nci": 1304.4,
+   "unitemised_assets": 0.0,
+   "unitemised_liabilities": -0.0,
+   "src": "FS13 p3-5 (期初)"
+  },
+  "FY2013": {
+   "period_end": "2013-12-31",
+   "ppe": 8981.3,
+   "ppe_detail": {
+    "fixed_assets": 8523.3,
+    "cip": 456.3,
+    "construction_materials": 1.7
+   },
+   "intangibles_land_use_rights_and_software": 3563.3,
+   "long_term_prepaid": 8.0,
+   "ar": 297.0,
+   "ar_detail": {
+    "notes_receivable": 296.1,
+    "accounts_receivable": 0.9
+   },
+   "inv": 11836.8,
+   "oca": 4424.2,
+   "oca_detail": {
+    "prepayments": 4304.6,
+    "other_receivables": 119.6
+   },
+   "op_liab": 8506.7,
+   "op_liab_detail": {
+    "accounts_payable": 284.7,
+    "advances_from_customers_预收款项": 3045.1,
+    "payroll_payable": 260.3,
+    "taxes_payable": 3311.9,
+    "other_payables": 1604.7
+   },
+   "ic_org": 20603.9,
+   "cash": 25185.0,
+   "sti": 50.0,
+   "interest_receivable": 188.6,
+   "lt_equity_investment": 4.0,
+   "deferred_tax_assets": 825.4,
+   "finco_loans_to_group_members": 90.5,
+   "finco_deposits_from_group_members": 2773.2,
+   "dividends_payable": 0.0,
+   "interest_payable": 27.4,
+   "special_payables_govt_grants": 17.8,
+   "debt": 0.0,
+   "stb": 0.0,
+   "ltd": 0.0,
+   "total_assets": 55454.2,
+   "total_liabilities": 11325.1,
+   "eq": 42622.2,
+   "nci": 1506.9,
+   "unitemised_assets": 0.0,
+   "unitemised_liabilities": 0.0,
+   "src": "FS13 p3-5 (期末)"
+  }
+ },
+ "segments_by_year": {
+  "FY2013": {
+   "src": "FS13 p43",
+   "products": {
+    "茅台酒": {
+     "revenue": 29055.4,
+     "cost": 1574.2
+    },
+    "系列酒": {
+     "revenue": 1866.0,
+     "cost": 619.7
+    }
+   },
+   "regions": {
+    "国内": {
+     "revenue": 29820.9,
+     "cost": 2093.2
+    },
+    "国外": {
+     "revenue": 1100.5,
+     "cost": 100.8
+    }
+   }
+  },
+  "FY2012": {
+   "src": "FS13 p43 (上期)",
+   "products": {
+    "茅台酒": {
+     "revenue": 24032.6,
+     "cost": 1400.4
+    },
+    "系列酒": {
+     "revenue": 2422.6,
+     "cost": 643.8
+    }
+   },
+   "regions": {
+    "国内": {
+     "revenue": 25440.1,
+     "cost": 1963.5
+    },
+    "国外": {
+     "revenue": 1015.1,
+     "cost": 80.7
+    }
+   }
+  },
+  "FY2011": {
+   "src": "AR11 p83",
+   "products": {
+    "茅台酒 (高度茅台酒 + 低度茅台酒)": {
+     "revenue": 16951.2,
+     "cost": 1095.0,
+     "detail": {
+      "高度茅台酒": 15727.7,
+      "低度茅台酒": 1223.5
+     }
+    },
+    "其他系列酒": {
+     "revenue": 1450.8,
+     "cost": 456.1
+    }
+   },
+   "regions": {
+    "国内": {
+     "revenue": 17761.5,
+     "cost": 1485.5
+    },
+    "国外": {
+     "revenue": 640.6,
+     "cost": 65.6
+    }
+   }
+  },
+  "FY2010": {
+   "src": "AR11 p83 (上年)",
+   "products": {
+    "茅台酒 (高度茅台酒 + 低度茅台酒)": {
+     "revenue": 10849.0,
+     "cost": 772.9,
+     "detail": {
+      "高度茅台酒": 9838.1,
+      "低度茅台酒": 1010.9
+     }
+    },
+    "其他系列酒": {
+     "revenue": 783.4,
+     "cost": 279.9
+    }
+   },
+   "regions": {
+    "国内": {
+     "revenue": 11223.6,
+     "cost": 1005.5
+    },
+    "国外": {
+     "revenue": 408.8,
+     "cost": 47.2
+    }
+   }
+  }
+ },
+ "segments_older_revenue_RMB_million": {
+  "FY2009": {
+   "src": "AR10 p82",
+   "高度茅台酒": 7902.8,
+   "低度茅台酒": 1013.4,
+   "其他系列酒": 753.5,
+   "国内": 9377.1,
+   "国外": 292.6
+  },
+  "FY2008": {
+   "src": "AS08 p9-10",
+   "高度茅台酒": 6693.1,
+   "低度茅台酒": 1074.3,
+   "其他系列酒": 474.3,
+   "国内": 7948.8,
+   "国外": 292.8
+  },
+  "FY2005": {
+   "src": "AS05",
+   "高度茅台酒": 3345.7,
+   "低度茅台酒": 445.9,
+   "国内": 3853.8,
+   "国外": 76.7
+  },
+  "FY2004": {
+   "src": "AR04 p15 (万元 converted)",
+   "高度茅台酒(含陈年)": 2452.6,
+   "低度茅台酒": 426.1,
+   "其他系列酒": 131.1
+  }
+ },
+ "segments_R1": {
+  "window": "FY2010-FY2013",
+  "basis": "revenue as filed; 'profit' is segment gross profit (revenue - cost of sales); segment operating profit is not filed",
+  "segments": [
+   {
+    "name": "茅台酒",
+    "rev_start": 10849.0,
+    "rev_latest": 29055.4,
+    "gp_start": 10076.1,
+    "gp_latest": 27481.2
+   },
+   {
+    "name": "系列酒 (FY2010 label 其他系列酒)",
+    "rev_start": 783.4,
+    "rev_latest": 1866.0,
+    "gp_start": 503.5,
+    "gp_latest": 1246.3
+   }
+  ],
+  "src": "AR11 p83; FS13 p43"
+ },
+ "moat_facts": [
+  {
+   "fact": "茅台酒 gross margin 94.58%, 系列酒 66.79% in FY2013",
+   "src": "AR13 (主营业务分产品); FS13 p43 revenue and cost"
+  },
+  {
+   "fact": "ROE 39.43% (2013), 45.00% (2012), 40.39% (2011)",
+   "src": "AR13 主要会计数据"
+  },
+  {
+   "fact": "茅台酒 is 94% of FY2013 revenue (29,055.4m of 30,921.8m)",
+   "src": "FS13 p43"
+  },
+  {
+   "fact": "Base-liquor (自制半成品) inventory 8,576.6m at YE2013 vs 6,392.6m YE2012: multi-year ageing stock is the main inventory",
+   "src": "FS13 p33-34"
+  },
+  {
+   "fact": "Base liquor output 52,487.12吨 in 2013 (+22.56%); 39,532.62吨 2011 (+21.22%); 32,611.75吨 2010 (+11.42%); production 25,077.96吨 2008, 15,953.55吨 2005, 15,010.49吨 2004",
+   "src": "AR13; AR11 p19; AR10 p18; AS08 p7; AS05; AR04 p14"
+  },
+  {
+   "fact": "Plan to 2015: 茅台酒基酒 45,000吨 and 系列酒 60,000吨+",
+   "src": "AR11 p21"
+  },
+  {
+   "fact": "Top five customers 5.20% of FY2013 revenue (largest 1.45%)",
+   "src": "FS13 p43"
+  },
+  {
+   "fact": "Trademarks '茅台'/'贵州茅台' are owned by the parent and licensed permanently; royalty 351.6m in 2013, 267.7m in 2012 (协议价, no rate given); 37.0m in 2004 under a May 2001 agreement and July 2003 supplement",
+   "src": "FS13 p51; AR04 p13, p28"
+  },
+  {
+   "fact": "Antitrust fine 247m (贵州省物价局, decision 2013-02-22) on 销售公司 for fixing minimum resale prices to distributors",
+   "src": "AR13; FS13 p46"
+  },
+  {
+   "fact": "Export (国外) revenue 1,100.5m FY2013 vs 76.7m FY2005",
+   "src": "FS13 p43; AS05"
+  },
+  {
+   "fact": "Controlling holder 中国贵州茅台酒厂(集团) 61.99%, ultimate controller 贵州省国资委",
+   "src": "FS13 p49"
+  },
+  {
+   "fact": "No borrowings at any year-end FY2004-FY2013",
+   "src": "balance sheets in all listed filings"
+  }
+ ],
+ "eq_facts": [
+  {
+   "fact": "OCF / ni_total: FY2013 0.79, FY2012 0.85, FY2011 1.10, FY2010 1.16; FY2013 OCF includes +2,773.2m finance-company deposits and -3,193.3m placements",
+   "src": "FS13 p11-12; AR11 p46"
+  },
+  {
+   "fact": "Customer advances (预收款项) fell from 7,026.6m (YE2011) to 3,045.1m (YE2013), so part of FY2012-13 revenue came from drawing down advances",
+   "src": "AR11 p39; FS13 p4, p40"
+  },
+  {
+   "fact": "FY2013 non-recurring items -314.9m (扣非归母 15,451.5m vs 归母 15,136.6m): 247m fine and 135.6m donations; donations also 135.1m in 2012",
+   "src": "FS13 p46-47"
+  },
+  {
+   "fact": "Deferred tax asset 825.4m, of which 597.7m on unrealised intra-group sales profit of 2,390.7m (goods sold to the 95%-owned sales company still in its stock)",
+   "src": "FS13 p38"
+  },
+  {
+   "fact": "Consumption tax and surcharges 2,790.7m in FY2013 (消费税 1,930.6m), deducted above 营业利润",
+   "src": "FS13 p43"
+  },
+  {
+   "fact": "Related-party costs to parent 395.5m in 管理费用 (royalty + 综合服务费); land and building leases from parent 4.5m and 21.1m",
+   "src": "FS13 p44, p51-52"
+  },
+  {
+   "fact": "Prepayments 4,304.6m at YE2013 are mostly construction and land advances (中铁二十二局 1,965.1m; land deposit 200m)",
+   "src": "FS13 p33-34"
+  },
+  {
+   "fact": "Management guides FY2014 revenue +3%; capex plan about 6,990m for 2014; '高端白酒价格持续下滑'",
+   "src": "AR13 p18-19"
+  },
+  {
+   "fact": "Unqualified audit opinions all years read (立信 2013, 2011; 天健正信 2010; 中和正信 2004-2008)",
+   "src": "audit reports listed in documents"
+  }
+ ],
+ "share_data": {
+  "shares_period_end_m": {
+   "FY2013": 1038.18,
+   "FY2012": 1038.18,
+   "FY2011": 1038.18,
+   "FY2010": 943.8,
+   "FY2008": 943.8,
+   "FY2005": 471.9,
+   "FY2004": 393.25
+  },
+  "shares_cover_m": 1038.18,
+  "weighted_avg_FY2013_m": 1038.18,
+  "eps_basic_FY2013": 14.58,
+  "eps_diluted_FY2013": 14.58,
+  "note": "Share count rose only through bonus/capitalisation issues (送股/转增), no cash issuance; 10送1 in 2011 (943.8m to 1,038.18m). Proposed FY2013 10送1 pays after as-of. YE2006/07/09 counts not read separately (YE2007 = 943.8m per AS08 年初 equity table not transcribed).",
+  "src": "FS13 p5, p46-47; AR11 p40; AS08 p18; AS05 p11"
+ },
+ "market_cap": {
+  "published": null,
+  "computed": [
+   {
+    "date": "2014-03-25",
+    "rmb_bn": 173.2,
+    "price": 166.81,
+    "shares_m": 1038.18,
+    "source": "CE140326 close x FS13 shares",
+    "note": "computed, not published"
+   }
+  ]
+ },
+ "yields": {
+  "cn10y_2014-03-31": 0.0448,
+  "us10y_2014-03-31": 0.0273,
+  "source": "cn10y: CSJ140401 (130018 traded 4.485%, then 4.47-4.49%); us10y: MR140331 (FRED DGS10 2.73%)"
+ },
+ "price": {
+  "date": "2014-03-28",
+  "close": 152.64,
+  "currency": "RMB",
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
+ }
+}

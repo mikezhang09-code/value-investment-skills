@@ -149,10 +149,23 @@ def value_case(case, cases_dir):
     return res
 
 
+def end_price(case_outcome):
+    """price_end_equivalent when present and numeric, else price_end.
+
+    price_end_equivalent = the end-date close plus, per current share, the end-date value of any
+    shares distributed to holders (spin-offs, class distributions). It is on the same per-share basis
+    as price_end, so split_factor still applies. Spin-off value must not also sit in dividends_per_share.
+    """
+    pee = case_outcome.get("price_end_equivalent")
+    if isinstance(pee, (int, float)) and not isinstance(pee, bool) and pee == pee and pee not in (float("inf"), float("-inf")):
+        return pee
+    return case_outcome["price_end"]
+
+
 def realized_cagr(case_outcome, price_as_of):
     o = case_outcome
     years = (dt.date.fromisoformat(o["end_date"]) - dt.date.fromisoformat(o["start_date"])).days / 365.25
-    end_value = (o["price_end"] + o.get("dividends_per_share", 0.0)) * o.get("split_factor", 1.0)
+    end_value = (end_price(o) + o.get("dividends_per_share", 0.0)) * o.get("split_factor", 1.0)
     return (end_value / price_as_of) ** (1 / years) - 1, years
 
 

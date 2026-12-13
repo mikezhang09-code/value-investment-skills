@@ -1,0 +1,125 @@
+{
+ "case": "600519-2014",
+ "evidence_cutoff": "2014-03-31",
+ "scored_from": [
+  "backtest/cases/600519-2014/backtest_600519-2014_data.json",
+  "references/moat-analysis.md (Moat Scorecard)",
+  "references/earnings-quality-and-distortions.md (Gate condition; Report Section Requirements)"
+ ],
+ "scorer_note": "Blind score per backtest/briefs/blind-scoring.md. Only the three files above were opened. Derived figures (gross margin from segment revenue and cost, ROIC on ic_org, cumulative OCF / net profit) are computed from the evidence file's own numbers.",
+ "moat": {
+  "pricing_power": {
+   "score": 5,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Group gross margin (segment revenue less segment cost of sales, FS13 p43, AR11 p83) rose every year FY2010-FY2013: 90.9%, 91.6%, 92.3%, 92.9%; 茅台酒 itself 92.9% to 94.6%. Operating margin rose from 49.4% (FY2004) to 70.5% (FY2013) with no borrowings and no acquisitions. Revenue grew 10.3x (29.5%/yr) FY2004-FY2013 while base-liquor output grew 3.5x (15,010 to 52,487 tonnes, moat_facts), so revenue per tonne of output roughly tripled (0.20m to 0.59m), which points to price rises well above inflation alongside rising volume. The file prints no selling price, so files-only this sits between the anchors at 4 (gross margin stable/rising, price above inflation inferred, not printed; FY2013 sales volume -2.09% and management says high-end prices are falling, AR13 p18). With knowledge dated before as-of (repeated ex-factory price rises for Feitian Moutai through 2011-2012) the 5 anchor is met: above-inflation price rises in most of the last 10 years with rising volume and stable or rising gross margin. The 2013 retail price fall is a caution recorded under moat_trend."
+  },
+  "customer_retention": {
+   "score": 3,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "The file has no repeat-purchase or renewal figure. Customers are dispersed (top five 5.20% of FY2013 revenue, largest 1.45%, FS13 p43). Indirect evidence of distributor commitment is the size of customer advances (预收款项): 1,036.9m at YE2004 rising to 7,026.6m at YE2011, roughly a third of a year's revenue paid ahead; but advances fell to 3,045.1m by YE2013 (eq_facts). Files-only: no retention data, so 2 and listed as a data gap. With knowledge from before as-of (a quota-allocated distributor network with long-standing distributors and repeat gift/banquet demand), the evidence sits at the 3 anchor (top customers / channel stable for 5+ years), not higher, because 2013 showed the channel could shrink its prepayments sharply."
+  },
+  "market_share_stability": {
+   "score": 4,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "The file contains no market-share figure for high-end baijiu or for baijiu as a whole, so files-only this is a data gap scored 2. Export revenue rose from 76.7m (FY2005) to 1,100.5m (FY2013) and domestic 茅台酒 revenue grew ~29%/yr, but without industry totals share cannot be read. With knowledge dated before as-of, Moutai gained share within the high-end baijiu segment over FY2008-FY2013 (its revenue passed its nearest high-end rival's around FY2012-13), but I cannot cite a defined-market share above 40%, so 4: between within ±2 points (3) and gained share in most years (5), leaning to gaining."
+  },
+  "returns_vs_peers": {
+   "score": 5,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "ROIC on organic invested capital (ic_org, notes.ic) using operating profit less net interest income, investment income and finance-company net interest, taxed at the effective rate: average-capital ROIC 87% (FY2005), 115%, 116%, 116%, 111%, 100%, 150%, 147%, 96% (FY2013); 63% on year-end capital in FY2004. Reported ROE 39.4%-45.0% FY2011-FY2013 on an equity base that carries 25bn of cash (moat_facts). Every year is more than 10 points above any plausible discount rate (cn10y 4.48% at as-of). The file carries no peer data, so the peer-median leg of the 5 anchor is unverified files-only: 4. With knowledge dated before as-of (listed baijiu peers' ROE in roughly the 20s-30s, well below Moutai's ROIC on operating capital), the 5 anchor is met."
+  },
+  "barriers_to_entry": {
+   "score": 5,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Returns of roughly 100% on operating capital have persisted for ten years with no borrowing (above), which an open market would have competed away if entry were easy. The product needs multi-year ageing: base-liquor (自制半成品) stock 8,576.6m at YE2013 vs 6,392.6m at YE2012 (FS13 p33-34), and capacity grows slowly (base-liquor output +11% to +23% a year; 2015 plan 45,000 tonnes, AR11 p21), so time and site are barriers, not just capital. The 2013 antitrust fine for fixing distributors' minimum resale prices (247m, FS13 p46) shows the company held enough market power to set resale prices. The file does not report entrants, so files-only 4. With knowledge dated before as-of (the Maotai-town / Chishui river geographic-origin protection and production process tied to the site, and no rival 酱香 brand reaching comparable price or scale in ten years), the barrier is structural (regulation and origin): 5."
+  },
+  "moat_trend": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "evidence": "Operating margin 61.6% (FY2010), 67.0%, 71.2%, 70.5% (FY2013); gross margin up every year FY2010-FY2013 (90.9% to 92.9%), so margins rose for three years on price and mix, not on a cycle. FY2013 is the first stall: operating margin down 0.7 points, finished-liquor sales volume -2.09%, customer advances down 40%, high-end prices falling under official-spending curbs, 2014 revenue guided +3% (AR13 p18-19, notes.cyclical). Management cites policy-driven demand, not competition. Between stable (3) and rising for 3+ years (5): 4."
+  }
+ },
+ "moat_total": 26,
+ "moat_total_files_only": 20,
+ "moat_class": "wide",
+ "moat_class_files_only": "narrow",
+ "eq": {
+  "one_time_items": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Non-recurring items are disclosed and small: FY2013 扣非归母 15,451.5m vs 归母 15,136.6m (non-recurring -314.9m, -2.1%), made up of the 247m antitrust fine and 135.6m donations, both charges below 营业利润 (FS13 p45-47); FY2012 扣非 13,401.4m vs 13,308.1m. Nothing flattering is classed as one-off. Donations recur (135.1m in FY2012, 135.6m in FY2013) and should be treated as a recurring cost, and 营业利润 includes 429.1m of interest income on cash (notes.op), so a normaliser strips both. The 扣非 split is in the file only for FY2012-FY2013, which holds this at 4 rather than 5."
+  },
+  "dilution": {
+   "score": 5,
+   "files_only_score": 5,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Share count rose only by bonus/capitalisation issues (送股/转增), with no cash issuance: 393.25m (YE2004) to 1,038.18m (YE2013), last change the 10送1 in 2011 (share_data). FY2013 basic and diluted EPS both 14.58 on 1,038.18m weighted shares. No options or share-based pay (notes.options). Per-share economics equal total economics."
+  },
+  "investment_income": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Investment income is negligible (held-to-maturity coupons 3.0m in FY2013; long-term equity investment 4.0m) and there are no listed holdings or trading assets. Interest income on 25.2bn of cash (429.5m in FY2013) sits inside 财务费用 and therefore inside 营业利润, ~2% of it, and is separately printed each year it was read. From FY2013 a 51%-owned finance company is consolidated: 2,773.2m of deposits from group companies, 90.5m of loans to group members, 148.7m interest income and 35.5m expense inside 营业总收入/营业总成本, and ~3,193m of cash is central-bank and interbank placements tied to it (notes.finance_company). Transparent, but the new finance company adds a banking layer to strip, so 4."
+  },
+  "working_capital": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Cumulative OCF / consolidated net profit FY2004-FY2013 is 0.95 (56.9bn / 59.7bn), but the last two years are 0.85 (FY2012) and 0.79 (FY2013; ~0.82 after removing the finance company's deposit inflow and placement outflow, FS13 p11-12). The gap comes from customer advances falling from 7,026.6m (YE2011) to 3,045.1m (YE2013): part of FY2012-FY2013 revenue was delivered against cash received earlier (eq_facts), which is a demand signal rather than an accrual build. Receivables are negligible (accounts receivable 0.9m, notes receivable 296.1m at YE2013). Inventory growth (9,665.7m to 11,836.8m) is mostly ageing base liquor in line with output. A further 2,390.7m of unrealised intra-group profit sits in the 95%-owned sales company's stock (DTA 597.7m, FS13 p38), which is eliminated on consolidation. Cash conversion is acceptable over the decade but deteriorating with the advance run-off: 3, normalise rather than distrust."
+  },
+  "sbc": {
+   "score": 5,
+   "files_only_score": 5,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "No stock options or share-based pay: AR13 p21 股权激励 '不适用', AR13 p92 no 股份支付, AR11 p91 '股份支付：无'. The share-reform incentive plan was still 'being prepared' at AR13 p25. Nothing to add back or deduct."
+  },
+  "related_parties": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "The parent (中国贵州茅台酒厂(集团), 61.99%, ultimately 贵州省国资委) owns the '茅台' and '贵州茅台' trademarks and licenses them permanently for a royalty set at an agreed price with no rate disclosed: 351.6m in FY2013, 267.7m in FY2012 (FS13 p51). Total related-party costs to the parent in 管理费用 were 395.5m (royalty plus 综合服务费) plus 25.6m of land and building leases (FS13 p44, p51-52), about 1.8% of operating profit. The consolidated finance company takes 2,773.2m of deposits from group companies and lent 90.5m to group members (notes.finance_company). All disclosed and small relative to profit, but the core brand sits outside the listed company and the pricing basis is not stated, so not above 3."
+  },
+  "off_balance_sheet": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": true,
+   "basis": "files",
+   "evidence": "No borrowings at any year-end FY2004-FY2013 (moat_facts) and leases from the parent are small (4.5m land, 21.1m buildings). The file carries no note on guarantees, contingent liabilities or capital commitments; the 2014 capex plan of ~6,990m (AR13 p19) and 4,304.6m of contractor and land prepayments (FS13 p33-34) indicate large commitments whose contractual amounts are not in the file. Some evidence, but the class is not verified: 3, marked unverified."
+  },
+  "acquisitions": {
+   "score": 5,
+   "files_only_score": 5,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "No acquisitions and no goodwill in any year (notes.ic). Growth is organic: base-liquor output 15,010 tonnes (FY2004) to 52,487 tonnes (FY2013) from own construction (capex 355.2m to 5,405.7m, including 2,716m of land-use rights in FY2013, FS13 p37-38). Revenue growth and organic growth are the same thing here."
+  }
+ },
+ "eq_total": 32,
+ "eq_total_files_only": 32,
+ "gate": "Gate: 0 classes ≤2, composite 32/40 → does not fire. Unverified: off_balance_sheet.",
+ "data_gaps": [
+  "customer_retention: no repeat-purchase, renewal or distributor-tenure figure in the file (files-only 2)",
+  "market_share_stability: no market-share figure for high-end or total baijiu in the file (files-only 2)",
+  "returns_vs_peers: no peer ROIC in the file; peer leg rests on knowledge",
+  "pricing_power: no selling or ex-factory price printed; price rises inferred from revenue per tonne and gross margin",
+  "barriers_to_entry: no entrant history in the file",
+  "off_balance_sheet: no guarantees, contingencies or capital-commitment note in the file (class unverified)",
+  "one_time_items: 扣非归母 split only for FY2012-FY2013",
+  "related_parties: royalty set at agreed price with no rate disclosed",
+  "D&A null FY2006-FY2008 (not needed for these scores)"
+ ],
+ "hindsight_caveat": "I recognise Kweichow Moutai and know in general terms how the business and the share price did after March 2014. Scores were built from the evidence file, and the 'score' column adds only general knowledge I believe was public on or before 2014-03-31 (ex-factory price rises through 2011-2012, the quota distributor system, high-end baijiu share, the geographic-origin protection). Those knowledge-based uplifts are on pricing_power, customer_retention, market_share_stability, returns_vs_peers and barriers_to_entry; files_only_score shows each without them (moat 20/30, narrow). The FY2013 slowdown evidence in the file was scored as it stood, without using what came later."
+}

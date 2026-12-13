@@ -1,0 +1,153 @@
+{
+ "ticker": "IBM",
+ "validation": "validation_IBM-2011.json",
+ "owner_earnings": 14539.2448,
+ "treasury": {
+  "cash": 11303,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   6071,
+   24089
+  ]
+ },
+ "diluted_shares": 1197.184,
+ "price": 187.38,
+ "price_date": "2011-11-11",
+ "currency": "USD",
+ "discount_rate": 0.11,
+ "discount_rate_reason": "USD base 10% (fixed); Step 3b: variability +0.5 (1 operating-profit fall >15% in FY2001-10: FY2002), leverage 0 (net debt / EBITDA 0.78x), cyclical 0; moat add-on: blind score 22/30 narrow -> +0.5; r 11.0%",
+ "terminal_growth_cap": 0.0204,
+ "terminal_growth_cap_reason": "min(r - 7 points = 4.00%, US 10-year 2.04% on 10 Nov 2011)",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 0.781,
+  "cyclical": false,
+  "window": "FY2001-FY2010"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.13,
+  "basis": "organic invested capital is near zero (FY2010 -494; financing receivables and goodwill excluded): ROIC not meaningful; house cap 60%; terminal by blind moat class narrow"
+ },
+ "bridge": [
+  {
+   "label": "Noncontrolling interests (book)",
+   "amount": -87,
+   "reason": "addendum §5: NCI at book (Q311 p5)"
+  }
+ ],
+ "bridge_note": "not added: investments and sundry assets (5,422; not split into investments and other items in the pages read); not deducted: net retirement obligations (see notes.pension)",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0167,
+   "g2": 0.01,
+   "tg": 0.0104,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0667,
+   "g2": 0.04,
+   "tg": 0.0204,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0967,
+   "g2": 0.058,
+   "tg": 0.0204,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0104,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0154,
+   "g2": 0.0092,
+   "tg": 0.0204,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0454,
+   "g2": 0.0272,
+   "tg": 0.0204,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.015413121629442802,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Global Technology Services",
+    "weight": 0.268,
+    "cagr": 0.019,
+    "cagr_used": 0.019
+   },
+   {
+    "name": "Global Business Services",
+    "weight": 0.1236,
+    "cagr": 0.0034,
+    "cagr_used": 0.0034
+   },
+   {
+    "name": "Software",
+    "weight": 0.4378,
+    "cagr": 0.0401,
+    "cagr_used": 0.0401
+   },
+   {
+    "name": "Systems and Technology",
+    "weight": 0.0763,
+    "cagr": -0.0553,
+    "cagr_used": -0.0553
+   },
+   {
+    "name": "Global Financing",
+    "weight": 0.0943,
+    "cagr": -0.0365,
+    "cagr_used": -0.0365
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.1334,
+  "g1": 0.0154,
+  "window": "FY2007-FY2010 (3-year revenue CAGR)",
+  "sources": "ER4Q08, ER4Q10",
+  "excluded": "none (five segments; weights by FY2010 segment pre-tax income)",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: derived operating profit 5-yr CAGR FY2005-10 13.34% -> g1 = half = 6.67%; R1: segment driver 1.54% (3-year revenue CAGRs FY2007-10) -> g1 1.54% (cap 15.00%). Owner earnings margins FY2008 13.5%, FY2009 15.1%, FY2010 15.1%",
+ "price_note": "NYSE close 2011-11-11 USD 187.38, actual unadjusted (via Mike)"
+}

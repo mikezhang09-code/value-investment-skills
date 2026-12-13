@@ -1,0 +1,754 @@
+{
+ "meta": {
+  "ticker": "IBM",
+  "listing": "NYSE",
+  "analysis_date": "2011-11-14",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "US GAAP",
+  "moat_evidence_cutoff": "2011-11-14",
+  "blind_scoring": true,
+  "moat_score": 22,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 27,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "IBM Form 10-K FY2010, accession 0001047469-11-001117, filed and accepted 2011-02-22 13:08:33 (main document: cover, Item 1 business and competition, Item 1A risk factors, Item 5 repurchases)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746911001117/a2201254z10-k.htm",
+   "period": "10K10",
+   "published": "2011-02-22",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "2010 Annual Report, filed as Exhibit 13 to the FY2010 10-K (same accession). SEC text copy readable only to about p. 37 (Management Discussion); statements pp. 62-67 read from IBM's own file 2010_ibm_statements.pdf; letter and highlights pp. 1-30 from IBM's own 2010_ibm_annual.pdf",
+   "url": "https://sec.gov/Archives/edgar/data/51143/000104746911001117/a2201254zex-13.htm",
+   "period": "AR10",
+   "published": "2011-02-22",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "2009 Annual Report, Exhibit 13 to FY2009 10-K, accession 0001047469-10-001151, filed 2010-02-23 (pp. 34-37 read)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746910001151/a2195966zex-13.htm",
+   "period": "AR09",
+   "published": "2010-02-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR08",
+   "tier": "filing",
+   "annual": true,
+   "doc": "2008 Annual Report, Exhibit 13 to FY2008 10-K, accession 0001047469-09-001737, filed 2009-02-24 14:26:00; statements pp. 60-62 from IBM's own 2008_ibm_statements.pdf; MD&A pp. 19-35 from the SEC copy",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746909001737/a2189817zex-13.htm",
+   "period": "AR08",
+   "published": "2009-02-24",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "2007 Annual Report, Exhibit 13 to FY2007 10-K, accession 0001047469-08-001731, filed 2008-02-26 14:06:45; statements pp. 58-60 from IBM's own 2007_ibm_statements.pdf",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746908001731/a2181836zex-13.htm",
+   "period": "AR07",
+   "published": "2008-02-26",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR05",
+   "tier": "filing",
+   "annual": true,
+   "doc": "2005 Annual Report, Exhibit 13 to FY2005 10-K, accession 0001047469-06-002608, filed 2006-02-28 16:50:07; statements pp. 48-50 from IBM's own 2005_ibm_statements.pdf",
+   "url": "https://sec.gov/Archives/edgar/data/51143/000104746906002608/a2166922zex-13.htm",
+   "period": "AR05",
+   "published": "2006-02-28",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR03",
+   "tier": "filing",
+   "annual": true,
+   "doc": "2003 Annual Report, Exhibit 13 to FY2003 10-K, accession 0001047469-04-006934, filed 2004-03-08 15:28:07; statements pp. 74-79 from IBM's own 2003_ibm_ar_statements.pdf",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000051143/000104746904006934/a2129092zex-13.htm",
+   "period": "AR03",
+   "published": "2004-03-08",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "AR02",
+   "tier": "filing",
+   "annual": true,
+   "doc": "2002 Annual Report, Exhibit 13 to FY2002 10-K, accession 0001047469-03-008194, filed 2003-03-10 14:58:15; statements pp. 64-69 from IBM's own 2002_ibm_ar_statements.pdf",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000104746903008194/0001047469-03-008194-index.html",
+   "period": "AR02",
+   "published": "2003-03-10",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "Q311",
+   "tier": "filing",
+   "annual": false,
+   "doc": "IBM Form 10-Q for the quarter ended 30 Sep 2011, accession 0001104659-11-057630, filed and accepted 2011-10-25 13:01:40 (statements pp. 3-6, notes 1-6 to about p. 20 readable)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000051143/000110465911057630/a11-25576_110q.htm",
+   "period": "Q311",
+   "published": "2011-10-25",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "ER3Q11",
+   "tier": "filing",
+   "annual": false,
+   "doc": "IBM Form 8-K, third-quarter 2011 earnings release and charts, accession 0001104659-11-056362, date of report 2011-10-17",
+   "url": "https://sec.gov/Archives/edgar/data/51143/000110465911056362/0001104659-11-056362.txt",
+   "period": "ER3Q11",
+   "published": "2011-10-17",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "ER4Q10",
+   "tier": "filing",
+   "annual": false,
+   "doc": "IBM Form 8-K, fourth-quarter and full-year 2010 earnings release, accession 0001104659-11-001853, date of report 2011-01-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000051143/000110465911001853/a11-4164_18k.htm",
+   "period": "ER4Q10",
+   "published": "2011-01-18",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "ER4Q09",
+   "tier": "filing",
+   "annual": false,
+   "doc": "IBM Form 8-K, fourth-quarter and full-year 2009 earnings release, accession 0001104659-10-002069, date of report 2010-01-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465910002069/a10-2040_18k.htm",
+   "period": "ER4Q09",
+   "published": "2010-01-19",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "ER4Q08",
+   "tier": "filing",
+   "annual": false,
+   "doc": "IBM Form 8-K, fourth-quarter and full-year 2008 earnings release, accession 0001104659-09-003096, date of report 2009-01-20",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000051143/000110465909003096/a09-3433_18k.htm",
+   "period": "ER4Q08",
+   "published": "2009-01-20",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "SBC8K05",
+   "tier": "filing",
+   "annual": false,
+   "doc": "IBM Form 8-K dated 2005-04-05 announcing adoption of SFAS 123(R) by the modified retrospective method from Q1 2005, with recast 2004 earnings statement (Attachment III)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000051143/000110465905015220/a05-5804_58k.htm",
+   "period": "SBC8K05",
+   "published": "2005-04-05",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "H15",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Federal Reserve H.15 Selected Interest Rates, weekly release of 2011-11-14 (daily rates 7-11 Nov 2011)",
+   "url": "https://www.federalreserve.gov/releases/h15/20111114/",
+   "period": "H15",
+   "published": "2011-11-14",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "BBG0929",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Bloomberg, 'IBM Tops Microsoft in Market Value for First Time Since 1996' (29 Sep 2011): 'IBM rose $1.62 to $179.17 at 4 p.m. on the New York Stock Exchange, giving it a market value of $214 billion'",
+   "url": "https://www.bloomberg.com/news/articles/2011-09-29/ibm-tops-microsoft-in-market-value-for-first-time-since-1996",
+   "period": "BBG0929",
+   "published": "2011-09-29",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 1178.618168,
+    "source": "Q311 cover: 1,178,618,168 shares outstanding at 30 Sep 2011"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 1178.618168,
+  "period_end_date": "2011-09-30",
+  "dilutive": 18.566,
+  "valuation_count": 1197.184,
+  "weighted_avg_basic": 1268.789202,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 14833,
+  "eps_basic": 11.69,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 22291,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "Bloomberg, 29 Sep 2011 (BBG0929): 'a market value of $214 billion' at the $179.17 close",
+    "value": 214000,
+    "currency": "USD",
+    "struck_at_price": 179.17,
+    "struck_on": "2011-09-29",
+    "basis_note": "struck at the 29 Sep 2011 NYSE close; tests the share count (1,194m implied vs 1,178.6m at 30 Sep 2011)"
+   }
+  ]
+ },
+ "price": {
+  "value": 187.38,
+  "currency": "USD",
+  "date": "2011-11-11",
+  "basis": "ordinary",
+  "p1_timestamp": "2011-11-11 NYSE close, the last close before the 2011-11-14 as-of; actual unadjusted close supplied by Mike 2026-12-13 (later adjusted series carry the 2021 Kyndryl spin-off and are not used)",
+  "sources": [
+   {
+    "name": "NYSE close 2011-11-11, unadjusted (via Mike)",
+    "value": 187.38,
+    "date": "2011-11-11"
+   }
+  ],
+  "on_file": [
+   {
+    "label": "29 Sep 2011 close (BBG0929)",
+    "value": 179.17,
+    "date": "2011-09-29"
+   }
+  ],
+  "move_event": "Berkshire Hathaway's IBM stake disclosed 2011-11-14 (the as-of date)"
+ },
+ "treasury": {
+  "as_of": "2011-09-30",
+  "cash": 11303,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   6071,
+   24089
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2001",
+    "period_end": "2001-12-31",
+    "basis": "filed",
+    "source": "IS: AR03 p74 (as reported); CF: AR03 p79 (as reported; amort = amortization of software)",
+    "revenue": 83067,
+    "op_profit": 11331,
+    "non_operating": 0,
+    "pretax": 11450,
+    "tax": 3304,
+    "ni": 7723,
+    "da": 4506,
+    "capex": 6055,
+    "ocf": 13966,
+    "invested_capital_organic": 14227,
+    "bs_source": "AR02 p65 (as reclassified in 2002; intangibles inside investments and sundry)",
+    "net_cash_end": -20758,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "basis_note": "as first reported: no stock-option expense in reported net income (SFAS 123 pro forma footnote not reachable)"
+   },
+   {
+    "fy": "FY2002",
+    "period_end": "2002-12-31",
+    "basis": "filed",
+    "source": "IS: AR03 p74 (as reported, before SFAS 123R restatement); CF: AR03 p79 (as reported; amort = amortization of software)",
+    "revenue": 81186,
+    "op_profit": 7896,
+    "non_operating": 0,
+    "pretax": 7524,
+    "tax": 2190,
+    "ni": 3579,
+    "da": 4379,
+    "capex": 5350,
+    "ocf": 13788,
+    "invested_capital_organic": 8616,
+    "bs_source": "AR03 p75 (as reclassified in 2003)",
+    "net_cash_end": -20042,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "basis_note": "as first reported: no stock-option expense in reported net income (SFAS 123 pro forma footnote not reachable)"
+   },
+   {
+    "fy": "FY2003",
+    "period_end": "2003-12-31",
+    "basis": "filed",
+    "source": "IS: AR05 p48 (restated basis); as first reported AR03 p74: GP 33,018, SG&A 17,852, RD&E 5,077, pretax 10,874, tax 3,261, cont 7,613, NI 7,583, EPS dil 4.32; CF: AR05 p50 (restated); AR03 p79 as reported: amortization of software 740, OCF 14,569, stock transactions net (3,232)",
+    "revenue": 89131,
+    "op_profit": 9800,
+    "non_operating": 0,
+    "pretax": 9417,
+    "tax": 2829,
+    "ni": 6558,
+    "da": 4916,
+    "capex": 4974,
+    "ocf": 14537,
+    "invested_capital_organic": 5800,
+    "bs_source": "AR03 p75 (as reported)",
+    "net_cash_end": -15985,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "basis_note": "restated in AR05 to include stock-based compensation (SFAS 123(R), modified retrospective)"
+   },
+   {
+    "fy": "FY2004",
+    "period_end": "2004-12-31",
+    "basis": "filed",
+    "source": "IS: AR05 p48 (SFAS 123R modified-retrospective basis); CF: AR05 p50",
+    "revenue": 96293,
+    "op_profit": 10785,
+    "non_operating": 0,
+    "pretax": 10669,
+    "tax": 3172,
+    "ni": 7479,
+    "da": 4915,
+    "capex": 5056,
+    "ocf": 15349,
+    "invested_capital_organic": 6575,
+    "bs_source": "AR05 p49 (restated basis)",
+    "net_cash_end": -12357,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "basis_note": "restated in AR05 to include stock-based compensation (SFAS 123(R), modified retrospective)"
+   },
+   {
+    "fy": "FY2005",
+    "period_end": "2005-12-31",
+    "basis": "filed",
+    "source": "IS: AR05 p48; CF: AR05 p50; buyback gross from AR07 p60",
+    "revenue": 91134,
+    "op_profit": 10324,
+    "non_operating": 0,
+    "pretax": 12226,
+    "tax": 4232,
+    "ni": 7934,
+    "da": 5188,
+    "capex": 4634,
+    "ocf": 14914,
+    "invested_capital_organic": 6990,
+    "bs_source": "AR05 p49 (noncurrent deferred income inside other liabilities)",
+    "net_cash_end": -8955,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0"
+   },
+   {
+    "fy": "FY2006",
+    "period_end": "2006-12-31",
+    "basis": "filed",
+    "source": "IS: AR08 p60; CF: AR08 p62",
+    "revenue": 91424,
+    "op_profit": 12829,
+    "non_operating": 0,
+    "pretax": 13317,
+    "tax": 3901,
+    "ni": 9492,
+    "da": 4983,
+    "capex": 5166,
+    "ocf": 15019,
+    "invested_capital_organic": 2522,
+    "bs_source": "AR07 p59 (noncurrent deferred taxes inside investments and sundry assets)",
+    "net_cash_end": -12026,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "dividends": 1683,
+    "buybacks": 8084,
+    "issuance": 1685,
+    "acquisitions": 3799
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-12-31",
+    "basis": "filed",
+    "source": "IS: AR08 p60; CF: AR08 p62",
+    "revenue": 98786,
+    "op_profit": 14474,
+    "non_operating": 0,
+    "pretax": 14489,
+    "tax": 4071,
+    "ni": 10418,
+    "da": 5201,
+    "capex": 5505,
+    "ocf": 16094,
+    "invested_capital_organic": 2674,
+    "bs_source": "AR08 p61 (deferred taxes split out of investments and sundry, as reclassified; AR07 p59 printed investments and sundry 6,761)",
+    "net_cash_end": -19128,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "dividends": 2147,
+    "buybacks": 18828,
+    "issuance": 4123,
+    "acquisitions": 1009
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "IS: AR10 p62 (AR08 p60 printed EPS 8.93/9.07 and diluted 1,381.8m before 2009 FSP EITF 03-6-1 recast); CF: AR10 p64 / AR08 p62",
+    "revenue": 103630,
+    "op_profit": 17091,
+    "non_operating": 0,
+    "pretax": 16715,
+    "tax": 4381,
+    "ni": 12334,
+    "da": 5450,
+    "capex": 4887,
+    "ocf": 18812,
+    "invested_capital_organic": 1756,
+    "bs_source": "AR08 p61 (pre-SFAS 160; minority interest not shown separately)",
+    "net_cash_end": -21018,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "dividends": 2585,
+    "buybacks": 10578,
+    "issuance": 3774,
+    "acquisitions": 6313,
+    "cash_begin": 14991,
+    "icf": -9285,
+    "cff": -11834,
+    "fx_effect": 58,
+    "cash_end": 12741,
+    "other_cash_uses": 112,
+    "equity_begin": 28470,
+    "equity_end": 13465,
+    "oci_and_other": -17950,
+    "equity_note": "back-solved; includes other comprehensive income -18,431 (retirement plans, translation, hedges; AR10 equity statements), stock-based compensation credited to paid-in capital, repurchases recorded vs paid"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "IS: AR10 p62; CF: AR10 p64",
+    "revenue": 95758,
+    "op_profit": 18190,
+    "non_operating": 0,
+    "pretax": 18138,
+    "tax": 4713,
+    "ni": 13425,
+    "da": 4994,
+    "capex": 4077,
+    "ocf": 20773,
+    "invested_capital_organic": 913,
+    "bs_source": "AR10 p63",
+    "net_cash_end": -12126,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "dividends": 2860,
+    "buybacks": 7429,
+    "issuance": 3052,
+    "acquisitions": 1194,
+    "cash_begin": 12741,
+    "icf": -6729,
+    "cff": -14700,
+    "fx_effect": 98,
+    "cash_end": 12183,
+    "other_cash_uses": -627,
+    "equity_begin": 13465,
+    "equity_end": 22637,
+    "oci_and_other": 2984,
+    "equity_note": "back-solved; includes other comprehensive income +3,015 (retirement plans, translation, hedges; AR10 equity statements), stock-based compensation credited to paid-in capital, repurchases recorded vs paid"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "IS: AR10 p62; CF: AR10 p64",
+    "revenue": 99870,
+    "op_profit": 19305,
+    "non_operating": 0,
+    "pretax": 19723,
+    "tax": 4890,
+    "ni": 14833,
+    "da": 4831,
+    "capex": 4754,
+    "ocf": 19549,
+    "invested_capital_organic": -494,
+    "bs_source": "AR10 p63",
+    "net_cash_end": -16973,
+    "op_profit_basis": "derived: gross profit - SG&A - RD&E + IP and custom development income (IBM prints no operating income line); other (income) and expense and interest expense are below it, so non_operating = 0",
+    "dividends": 3177,
+    "buybacks": 15375,
+    "issuance": 3774,
+    "acquisitions": 5922,
+    "cash_begin": 12183,
+    "icf": -8507,
+    "cff": -12429,
+    "fx_effect": -135,
+    "cash_end": 10661,
+    "other_cash_uses": -1058,
+    "equity_begin": 22637,
+    "equity_end": 23046,
+    "oci_and_other": 354,
+    "equity_note": "back-solved; includes other comprehensive income +87 (retirement plans, translation, hedges; AR10 equity statements), stock-based compensation credited to paid-in capital, repurchases recorded vs paid"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2008": {
+    "op_profit": 17091,
+    "non_operating": 0,
+    "da": 5450,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2562,
+    "maintenance_capex": 4147.5
+   },
+   "FY2009": {
+    "op_profit": 18190,
+    "non_operating": 0,
+    "da": 4994,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2562,
+    "maintenance_capex": 4077
+   },
+   "FY2010": {
+    "op_profit": 19305,
+    "non_operating": 0,
+    "da": 4831,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2562,
+    "maintenance_capex": 4145.7
+   }
+  },
+  "adjustments": [],
+  "value": 14539.2448,
+  "maintenance_capex_basis": "Greenwald (payments for plant, rental machines and other property + investment in software, less prior-year PP&E, net / prior-year revenue x revenue change), floored at depreciation (AR10 p64); detail {'FY2008': {'capex': 4887, 'growth_capex': 739.5, 'depreciation': 4140, 'maintenance': 4147.5}, 'FY2009': {'capex': 4077, 'growth_capex': -1086.6, 'depreciation': 3773, 'maintenance': 4077}, 'FY2010': {'capex': 4754, 'growth_capex': 608.3, 'depreciation': 3657, 'maintenance': 4145.7}}",
+  "tax_rate_basis": "3-year average of provision / derived operating profit = 25.62% (addendum §5)"
+ },
+ "notes": {
+  "op": "IBM does not report an operating income line. The earnings statement runs: revenue (services, sales, financing) - cost = gross profit; then 'expense and other income' = SG&A + RD&E - intellectual property and custom development income + other (income) and expense + interest expense = income before taxes. op_profit is left null. op_profit_derived = gross profit - SG&A - RD&E + IP and custom development income (i.e. before other (income) and expense and before interest expense). Inside it: Global Financing's own interest cost (in cost of financing), all retirement-related plan cost and income incl. the non-operating part (see eq_facts.pension), stock-based compensation, amortization of acquired intangibles (in cost and SG&A), workforce-reduction charges, and IP royalty / custom development income (948-1,476 a year). Interest expense on the face excludes Global Financing interest (AR10 p62).",
+  "ic": "ic_org = PP&E net + notes and accounts receivable-trade + other accounts receivable + inventories + prepaid expenses and other current assets - (accounts payable + compensation and benefits + deferred income current and noncurrent + other accrued expenses and liabilities). Excludes cash, marketable securities, financing receivables, goodwill, intangible assets (which at IBM also hold capitalised software; split not reachable), investments and sundry assets, deferred taxes, prepaid pension assets, retirement obligations, taxes payable and other liabilities. ic_org_incl_financing_receivables adds short- and long-term financing receivables (the Global Financing arm's assets, funded mainly by debt: GF debt 22.8bn of 28.6bn total at FY2010). BREAK IN SERIES: noncurrent deferred income is shown separately only from FY2006 (2,502); FY2001-FY2005 it sits inside 'other liabilities', so ic_org for those years is overstated by that amount (not reachable). FY2001 intangibles sit inside investments and sundry assets.",
+  "history": "Ten fiscal years FY2001-10. FY2001-02 as first reported (no option expense); FY2003-05 as restated in AR05 to include stock-based compensation. 9M2011 is on file in the evidence pack; the mechanical rules use full fiscal years.",
+  "cyclical": "meta.cyclical false: one operating-profit fall >15% in FY2001-10 (FY2002 -30%, the 2002 IT downturn and workforce charges); revenue -8% in FY2009 with operating profit up. Not a Step 3b industry.",
+  "D3.mcap": "Bloomberg 29 Sep 2011: $214bn at $179.17 = 1,194m shares vs 1,178.6m at 30 Sep 2011",
+  "D3.weighted": "FY2010 weighted basic 1,268.8m vs 1,178.6m at 30 Sep 2011: repurchases of 117.7m shares for $15.4bn in 2010 (AR10 equity statement) and $11.5bn in 9M2011 (Q311 p6), net of employee issuance",
+  "D5.dates": "treasury and share count both at 30 Sep 2011 (Q311); earnings from FY2010",
+  "D6.cumulative": "other_cash_uses (FY2008-10) = investing other than capex and acquisitions net of the change in marketable securities (Global Financing receivables, divestitures), FX, and financing other than dividends, buybacks and stock transactions net of the change in debt. FY2006-07 investing and financing totals were not read.",
+  "D7.tax": "provision / derived operating profit: FY2008 25.6%, FY2009 25.9%, FY2010 25.3%",
+  "D13": "all component years (FY2008-10) began after 15 Jun 2005; stock-based compensation expensed and not added back. FY2003-05 are restated with option expense; FY2001-02 are not (pro forma footnote not reachable), outside the R0 window FY2005-10.",
+  "treasury": "debt = short-term 6,071 + long-term 24,089 at 30 Sep 2011, all of it deducted. Most of IBM's debt funds Global Financing, whose pre-tax profit (1,959 in FY2010) is inside derived operating profit; the split of debt between Global Financing and the rest was not reachable (borrowings note), so the rule is applied literally and the double count of Global Financing's funding is a recorded sensitivity, not an input. Financing receivables (23,975) are outside organic capital and outside the bridge.",
+  "pension": "retirement obligations (15,375) less prepaid pension assets (5,131) at 30 Sep 2011 not deducted, as in the other cases",
+  "shares": "valuation count = 1,178.6m outstanding at 30 Sep 2011 + dilution of 18.566m (FY2010 weighted diluted - basic)",
+  "ronic": "organic invested capital is near zero (FY2010 -494; financing receivables and goodwill excluded): ROIC not meaningful; house cap 60%",
+  "yields": "US 10-year 2.04% on 10 Nov 2011 (H.15 release dated 14 Nov 2011; 11 Nov was Veterans Day, bond market closed)",
+  "moat_sensitivity": "blind scorer: moat 22/30 narrow on file plus pre-cutoff knowledge; files only 21/30. Narrow on both readings, so D12 E1 fails either way and the trap does not reach the S1 price test."
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "Q311",
+   "page": "Q311 cover",
+   "quote": "The registrant has 1,178,618,168 shares of common stock outstanding at September 30, 2011",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 1178.618168,
+    "asked_as": "label only: Q3 2011 Form 10-Q re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR10",
+   "page": "AR10 p62 Consolidated Statement of Earnings, 2010",
+   "quote": "Net income $14,833",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 14833,
+    "asked_as": "label only: IBM 2010 statements (AR10 pp62-64) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR10",
+   "page": "AR10 p62 Consolidated Statement of Earnings, 2010",
+   "quote": "Earnings per share of common stock: Basic $11.69",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11.69,
+    "asked_as": "label only: IBM 2010 statements (AR10 pp62-64) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "Q311",
+   "page": "Q311 p5 Consolidated Statement of Financial Position, Sep. 30, 2011",
+   "quote": "Total IBM stockholders' equity 22,291",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 22291,
+    "asked_as": "label only: Q3 2011 Form 10-Q re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "Q311",
+   "page": "Q311 p4 Consolidated Statement of Financial Position, Sep. 30, 2011",
+   "quote": "Cash and cash equivalents $11,303",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11303,
+    "asked_as": "label only: Q3 2011 Form 10-Q re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "Q311",
+   "page": "Q311 p4 Consolidated Statement of Financial Position, Sep. 30, 2011",
+   "quote": "Marketable securities — (no value)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: Q3 2011 Form 10-Q re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "Q311",
+   "page": "Q311 p4",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: Q3 2011 Form 10-Q re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "Q311",
+   "page": "Q311 p5 Consolidated Statement of Financial Position, Sep. 30, 2011",
+   "quote": "Short-term debt 6,071",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6071,
+    "asked_as": "label only: Q3 2011 Form 10-Q re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "Q311",
+   "page": "Q311 p5 Consolidated Statement of Financial Position, Sep. 30, 2011",
+   "quote": "Long-term debt 24,089",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 24089,
+    "asked_as": "label only: Q3 2011 Form 10-Q re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2010].revenue": {
+   "basis": "filed",
+   "source": "AR10",
+   "page": "AR10 p62 Consolidated Statement of Earnings, 2010",
+   "quote": "Total revenue 99,870",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 99870,
+    "asked_as": "label only: IBM 2010 statements (AR10 pp62-64) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2010].op_profit": {
+   "basis": "filed",
+   "source": "AR10",
+   "page": "AR10 p62 Consolidated Statement of Earnings, 2010",
+   "quote": "Gross profit 46,014; Selling, general and administrative 21,837; Research, development and engineering 6,026; Intellectual property and custom development income (1,154)",
+   "quote_scale": 1,
+   "quoted_values": [
+    46014,
+    -21837,
+    -6026,
+    1154
+   ],
+   "verified": {
+    "value_read": 19305,
+    "asked_as": "label only: IBM 2010 statements (AR10 pp62-64) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2010].ni": {
+   "basis": "filed",
+   "source": "AR10",
+   "page": "AR10 p62 Consolidated Statement of Earnings, 2010",
+   "quote": "Net income $14,833",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 14833,
+    "asked_as": "label only: IBM 2010 statements (AR10 pp62-64) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2010].da": {
+   "basis": "filed",
+   "source": "AR10",
+   "page": "AR10 p64 Consolidated Statement of Cash Flows, 2010",
+   "quote": "Depreciation 3,657; Amortization of intangibles 1,174",
+   "quote_scale": 1,
+   "quoted_values": [
+    3657,
+    1174
+   ],
+   "verified": {
+    "value_read": 4831,
+    "asked_as": "label only: IBM 2010 statements (AR10 pp62-64) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2010].capex": {
+   "basis": "filed",
+   "source": "AR10",
+   "page": "AR10 p64 Consolidated Statement of Cash Flows, 2010",
+   "quote": "Payments for plant, rental machines and other property (4,185); Investment in software (569)",
+   "quote_scale": 1,
+   "quoted_values": [
+    4185,
+    569
+   ],
+   "verified": {
+    "value_read": 4754,
+    "asked_as": "label only: IBM 2010 statements (AR10 pp62-64) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2010].ocf": {
+   "basis": "filed",
+   "source": "AR10",
+   "page": "AR10 p64 Consolidated Statement of Cash Flows, 2010",
+   "quote": "Net cash provided by operating activities 19,549",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 19549,
+    "asked_as": "label only: IBM 2010 statements (AR10 pp62-64) re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}

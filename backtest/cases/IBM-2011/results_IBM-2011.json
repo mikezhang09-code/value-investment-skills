@@ -1,0 +1,110 @@
+{
+  "id": "IBM-2011",
+  "role": "trap",
+  "as_of": "2011-11-14",
+  "frozen_at": "2026-12-13T05:38:59+00:00",
+  "inputs_sha256": "25475a29eb70b98c28eea1ec73286afd2dd552373c023f41362916611499b9df",
+  "dcf_sha256": "68b60cc9f5195c9a736a425e80c4fa7c6b73ff0d53dcd8c2fbcab6b98ba8da06",
+  "data_status": "VERIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 10,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2001": 0.5924,
+      "FY2002": 0.6816,
+      "FY2003": 1.2568,
+      "FY2004": 1.2201,
+      "FY2005": 1.0986,
+      "FY2006": 3.7836,
+      "FY2007": 4.0261,
+      "FY2008": 7.2393,
+      "FY2009": 14.819,
+      "FY2010": "n/m"
+    },
+    "passed": [
+      "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 1 with organic capital <= 0 and positive NOPAT, counted as met)",
+      "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+      "E4 meta.cyclical = False (must be stated false)",
+      "E5 incremental organic ROIC FY2001-FY2010: NOPAT +5,931.06 with organic capital -14,721 — n/m; passes only if NOPAT grew",
+      "E7 3-year free cash flow 45,416 vs NOPAT 40,601.1 (112%, need >= 50%); latest year 14,795",
+      "E8 data status VERIFIED (must be VERIFIED)"
+    ],
+    "failed": [
+      "E1 moat 22/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2011-11-14, on or before analysis date 2011-11-14",
+      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T05:38:59+00:00",
+    "growth": {
+      "g_driver": 0.015413121629442802,
+      "weights_basis": "segment profit",
+      "segments": [
+        {
+          "name": "Global Technology Services",
+          "weight": 0.268,
+          "cagr": 0.019,
+          "cagr_used": 0.019
+        },
+        {
+          "name": "Global Business Services",
+          "weight": 0.1236,
+          "cagr": 0.0034,
+          "cagr_used": 0.0034
+        },
+        {
+          "name": "Software",
+          "weight": 0.4378,
+          "cagr": 0.0401,
+          "cagr_used": 0.0401
+        },
+        {
+          "name": "Systems and Technology",
+          "weight": 0.0763,
+          "cagr": -0.0553,
+          "cagr_used": -0.0553
+        },
+        {
+          "name": "Global Financing",
+          "weight": 0.0943,
+          "cagr": -0.0365,
+          "cagr_used": -0.0365
+        }
+      ],
+      "years": 3,
+      "op_cagr5": 0.1334,
+      "g1": 0.0154,
+      "window": "FY2007-FY2010 (3-year revenue CAGR)",
+      "sources": "ER4Q08, ER4Q10",
+      "excluded": "none (five segments; weights by FY2010 segment pre-tax income)",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 101.99,
+    "mos_pct": -83.7,
+    "implied_return_pct": 7.19,
+    "signal": false
+  },
+  "discount_rate": 0.11,
+  "zero_growth": {
+    "value": 94.58,
+    "price_per_share": 187.38,
+    "multiple": 1.9812
+  },
+  "current": {
+    "fair_value": 127.45,
+    "mos_pct": -47.0,
+    "implied_return_pct": 8.94,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 22/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2011-11-14, on or before analysis date 2011-11-14",
+      "E6 EQ 27/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)"
+    ]
+  }
+}

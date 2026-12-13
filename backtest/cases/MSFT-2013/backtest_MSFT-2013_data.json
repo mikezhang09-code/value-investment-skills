@@ -1,0 +1,2377 @@
+{
+ "case": "MSFT-2013",
+ "as_of": "2013-08-30",
+ "currency": "USD",
+ "company": "Microsoft Corporation (CIK 789019), fiscal year ends 30 June",
+ "documents": [
+  {
+   "id": "10K13",
+   "doc": "Microsoft Form 10-K FY2013 (year ended 30 Jun 2013), accession 0001193125-13-310206, accepted 2013-07-30 16:14:49. Main document (cover, Items 1-6, MD&A to about p.30) and the filing's own XBRL viewer pages R1-R121 (statements R2-R8, other income R55, depreciation R71, amortization R79, tax rate R87, unearned revenue R92/R94, contingencies R98, repurchases and dividends R99-R102, SBC R106/R107, segments R113-R118, quarterly R120/R121)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513310206/d527745d10k.htm",
+   "published": "2013-07-30"
+  },
+  {
+   "id": "10K11",
+   "doc": "Microsoft Form 10-K FY2011, accession 0001193125-11-200680, accepted 2011-07-28 14:59:09. Main document (Items 1-6 incl. Item 6 p.22, MD&A pp.25-27) and XBRL viewer pages R2-R116 (statements, other income, SBC R107, contingencies R97, segments R115/R116)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312511200680/d10k.htm",
+   "published": "2011-07-28"
+  },
+  {
+   "id": "10K09",
+   "doc": "Microsoft Form 10-K FY2009, accession 0001193125-09-158735, accepted 2009-07-30 06:05:07 (no XBRL). Main document on sec.gov read for cover, Items 1-6 and MD&A pp.19-27 (incl. Exhibit 12)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312509158735/d10k.htm",
+   "published": "2009-07-30"
+  },
+  {
+   "id": "AR09",
+   "doc": "Same FY2009 10-K, Item 7 and Item 8 (statements, notes 1, 3, 17-22, MD&A) as published by Microsoft in its 2009 annual report financial review: pages 10k_fr_inc, 10k_fr_bal, 10k_fr_cas, 10k_fr_dis, 10k_fr_not, 10k_fr_not_02/16/17/19/21. Used because the fetch tool stops at 120,000 characters of the sec.gov document; all 23 Item 6 figures matched the sec.gov copy. No printed page numbers",
+   "url": "https://www.microsoft.com/investor/reports/ar09/",
+   "published": "2009-07-30"
+  },
+  {
+   "id": "10K07",
+   "doc": "Microsoft Form 10-K FY2007, accession 0001193125-07-170817, accepted 2007-08-03 17:13:48. Main document on sec.gov read for cover, Items 1-6 and MD&A pp.19-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312507170817/d10k.htm",
+   "published": "2007-08-03"
+  },
+  {
+   "id": "AR07",
+   "doc": "Same FY2007 10-K, Item 8 (statements and notes incl. Note 4 other income, Note 14 SBC, Note 17 contingencies, Note 18 segments) as published by Microsoft in its 2007 annual report (staticversion/10k_fr_*.html); figures tie to the sec.gov Item 6 and MD&A. No printed page numbers",
+   "url": "https://www.microsoft.com/investor/reports/ar07/staticversion/",
+   "published": "2007-08-03"
+  },
+  {
+   "id": "10K05",
+   "doc": "Microsoft Form 10-K FY2005, accession 0001193125-05-174825, filed 2005-08-26 (accepted 2005-08-25 19:59:54). Main document on sec.gov read for cover, Items 1-6 (Item 6 FY2001-05 with footnotes) and MD&A to about p.25",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312505174825/d10k.htm",
+   "published": "2005-08-26"
+  },
+  {
+   "id": "AR05",
+   "doc": "Same FY2005 10-K, Item 8 (statements; Note 4 other income, Note 10 taxes, Note 12 stockholders' equity, Note 14 employee stock and savings plans, Note 18 segments) and MD&A as published by Microsoft in its 2005 annual report (staticversion/10k_fr_*.html; pages named 10k_fr_not_NN hold Note NN+1); figures match the sec.gov Item 6 exactly. No printed page numbers",
+   "url": "https://www.microsoft.com/investor/reports/ar05/staticversion/",
+   "published": "2005-08-26"
+  },
+  {
+   "id": "8K0823",
+   "doc": "Microsoft Form 8-K, Items 5.02/7.01/9.01, accession 0001193125-13-345446 (CEO plans to retire within 12 months; Ex. 99.1 press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513345446/d588836d8k.htm",
+   "published": "2013-08-23"
+  },
+  {
+   "id": "8K0830",
+   "doc": "Microsoft Form 8-K, Items 8.01/9.01, accession 0001193125-13-354149 (Cooperation Agreement with ValueAct Group, dated 2013-08-28)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513354149/d592198d8k.htm",
+   "published": "2013-08-30"
+  },
+  {
+   "id": "8K0718",
+   "doc": "Microsoft Form 8-K, Items 2.02/9.01, accession 0001193125-13-294305, Ex. 99.1 Q4 FY2013 earnings release",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513294305/d570922dex991.htm",
+   "published": "2013-07-18"
+  },
+  {
+   "id": "8K0711",
+   "doc": "Microsoft Form 8-K, Item 5.02, accession 0001193125-13-288230 (Office Division president resigned)",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513288230/d567252d8k.htm",
+   "published": "2013-07-11"
+  },
+  {
+   "id": "PR0711",
+   "doc": "Microsoft press release 'One Microsoft: Company realigns to enable innovation at greater speed, efficiency' (no 8-K was filed for the realignment)",
+   "url": "https://news.microsoft.com/2013/07/11/one-microsoft-company-realigns-to-enable-innovation-at-greater-speed-efficiency-2/",
+   "published": "2013-07-11"
+  },
+  {
+   "id": "PR0612",
+   "doc": "Microsoft press release 'Microsoft declares quarterly dividend' ($0.23, record 2013-08-15, payable 2013-09-12)",
+   "url": "https://news.microsoft.com/2013/06/12/microsoft-declares-quarterly-dividend-3/",
+   "published": "2013-06-12"
+  },
+  {
+   "id": "H15_0826",
+   "doc": "Federal Reserve H.15 Selected Interest Rates, weekly release (daily values 19-23 Aug 2013)",
+   "url": "https://www.federalreserve.gov/releases/h15/20130826/",
+   "published": "2013-08-26"
+  },
+  {
+   "id": "H15_0903",
+   "doc": "Federal Reserve H.15 weekly release dated 2013-09-03 (daily values 26-30 Aug 2013). Published after as-of; used only to read the 2013-08-29 observation, which H.15's daily update released on 2013-08-30",
+   "url": "https://www.federalreserve.gov/releases/h15/20130903/",
+   "published": "2013-09-03"
+  },
+  {
+   "id": "AP0824",
+   "doc": "Associated Press, 'Microsoft's stock slumped under Ballmer' (via phys.org)",
+   "url": "https://phys.org/news/2013-08-microsoft-stock-slumped-ballmer.pdf",
+   "published": "2013-08-24"
+  },
+  {
+   "id": "FORT0823",
+   "doc": "Fortune, 'Steve Ballmer's market cap problem' (context only)",
+   "url": "https://fortune.com/2013/08/23/steve-ballmers-market-cap-problem/",
+   "published": "2013-08-23"
+  }
+ ],
+ "notes": {
+  "op": "Operating profit = reported operating income. Inside: cost of revenue, R&D, sales and marketing, G&A (which carries legal charges and fines), stock-based compensation, and separate lines when presented (FY2009 employee severance 330; FY2012 goodwill impairment 6,193). Investment income, interest expense, derivative and FX results and equity-method results are all in 'Other income (expense)' / 'Investment income and other' below operating income, so non_operating = 0 in every year (see non_operating_in_op_profit). One-time items are kept inside op_profit and listed in eq_facts.unusual_items with amounts.",
+  "year_source_rule": "Each year's income and cash-flow figures come from the latest 10-K published on or before as-of that presents that year: FY2011-13 from 10K13, FY2009-10 from 10K11, FY2007-08 from 10K09/AR09, FY2005-06 from 10K07/AR07, FY2004 from 10K05/AR05 (the FY2006 10-K, which also presents FY2004, was not read). Balance sheets: each year-end from the 10-K for that year or the next year's comparative, as given in bs src.",
+  "restatements_between_filings": "FY2007 operating income is 18,438 in 10K09 (used) and 18,524 in 10K07: the FY2009 10-K moved foreign-currency gains and losses out of sales and marketing into other income (text says $221m and $86m for FY2008/FY2007, table shows 226 and 56; both as printed). FY2009 G&A is 4,030 in 10K11 (used, severance folded in) vs 3,700 + 330 severance in 10K09; operating income unchanged. FY2005 cost lines differ between 10K07 (used) and 10K05 (reclassification); revenue, operating income and NI unchanged. FY2011 segment figures differ between 10K11 and 10K13 (recast).",
+  "da": "'da' is the cash-flow line 'Depreciation, amortization, and other noncash items' (label 'Depreciation, amortization, and other' from FY2010); it includes other noncash items. 10K13 splits FY2011-13: depreciation about $2.0bn/$2.2bn/$2.6bn (R71, stated in billions), intangible amortization 537/558/739, capitalized software amortization 114/117/210 (R79).",
+  "capex": "capex = 'Additions to property and equipment'. Acquisitions are separate (acquisitions_cash; FY2012-13 line is 'Acquisition of companies, net of cash acquired, and purchases of intangible and other assets').",
+  "ic": "ic_org = property and equipment, net + accounts receivable, net + inventories + current deferred income tax asset + other current assets - (accounts payable + accrued compensation + income taxes payable + short-term unearned revenue + other current liabilities + long-term unearned revenue). Excluded: cash, short-term investments, equity and other investments, goodwill, intangible assets, non-current deferred tax assets and liabilities, other long-term assets and liabilities, securities lending payable (collateral tied to the investment portfolio) and all debt. Unearned revenue (customer prepayments under volume licensing) is treated as an operating liability, which makes ic_org about zero or negative in every year; ic_org_excl_unearned_revenue is given beside it so the valuer can see the effect. Both are arithmetic on the printed balance sheets, not valuation.",
+  "debt": "No debt before FY2009. FY2009: commercial paper 2,000 (short_term_debt) and 3,746 long-term notes; FY2010 short-term debt 1,000. FY2012-13: current portion of long-term debt 1,231 / 2,999 (cltd).",
+  "sbc": "SBC is expensed in every year in the window (fair-value method since 1 Jul 2003 with retroactive restatement; SFAS 123(R) from 1 Jul 2005). See stock_option_cost.",
+  "segments": "Segment figures in the 10-K notes are on the internal management basis; the MD&A tables are on a different basis (reconciling items such as SBC allocated) and differ by segment. Only note figures are used here, because they sum to the consolidated totals. Segments were recast between filings, so FY2011-13 come from 10K13 and FY2009-11 from 10K11, kept apart.",
+  "page_numbers": "The fetch tool returns only the first 120,000 characters of each sec.gov 10-K, which reaches about MD&A page 25-30. Cover, Items 1-6 and early MD&A carry printed page numbers. Item 8 statements and notes were read from XBRL viewer pages (FY2011, FY2013; src gives the R page) or from Microsoft's own copy of the same 10-K (FY2005, FY2007, FY2009; no page numbers, src gives the page name). Each Microsoft copy was checked against the sec.gov Item 6 figures before use and matched.",
+  "units": "USD millions except per-share amounts and where stated."
+ },
+ "annual_USD_million": {
+  "FY2004": {
+   "period_end": "2004-06-30",
+   "revenue": 36835,
+   "op_profit": 9034,
+   "pretax": 12196,
+   "tax": 4028,
+   "ni": 8168,
+   "da": 1186,
+   "capex": 1109,
+   "ocf": 14626,
+   "src": "10K05/AR05 income statement; 10K05/AR05 cash flow statement",
+   "cost_of_revenue": 6716,
+   "gross_margin": 0.8177,
+   "op_margin": 0.2453,
+   "eff_tax": 0.3303,
+   "other_income_below_op": 3162,
+   "rd": 7779,
+   "sm": 8309,
+   "ga": 4997,
+   "separate_op_lines": {},
+   "sbc_expense": 5734,
+   "eps_basic": 0.76,
+   "eps_diluted": 0.75,
+   "w_basic_m": 10803,
+   "w_diluted_m": 10894,
+   "dps_declared": 0.16,
+   "buybacks_cash": 3383,
+   "dividends_cash": 1729,
+   "acquisitions_cash": 4,
+   "ocf_to_ni": 1.79
+  },
+  "FY2005": {
+   "period_end": "2005-06-30",
+   "revenue": 39788,
+   "op_profit": 14561,
+   "pretax": 16628,
+   "tax": 4374,
+   "ni": 12254,
+   "da": 855,
+   "capex": 812,
+   "ocf": 16605,
+   "src": "10K07/AR07 income statement; 10K07/AR07 cash flow statement",
+   "cost_of_revenue": 6031,
+   "gross_margin": 0.8484,
+   "op_margin": 0.366,
+   "eff_tax": 0.2631,
+   "other_income_below_op": 2067,
+   "rd": 6097,
+   "sm": 8563,
+   "ga": 4536,
+   "separate_op_lines": {},
+   "sbc_expense": 2448,
+   "eps_basic": 1.13,
+   "eps_diluted": 1.12,
+   "w_basic_m": 10839,
+   "w_diluted_m": 10906,
+   "dps_declared": 3.4,
+   "buybacks_cash": 8057,
+   "dividends_cash": 36112,
+   "acquisitions_cash": 207,
+   "ocf_to_ni": 1.36
+  },
+  "FY2006": {
+   "period_end": "2006-06-30",
+   "revenue": 44282,
+   "op_profit": 16472,
+   "pretax": 18262,
+   "tax": 5663,
+   "ni": 12599,
+   "da": 903,
+   "capex": 1578,
+   "ocf": 14404,
+   "src": "10K07/AR07 income statement; 10K07/AR07 cash flow statement",
+   "cost_of_revenue": 7650,
+   "gross_margin": 0.8272,
+   "op_margin": 0.372,
+   "eff_tax": 0.3101,
+   "other_income_below_op": 1790,
+   "rd": 6584,
+   "sm": 9818,
+   "ga": 3758,
+   "separate_op_lines": {},
+   "sbc_expense": 1715,
+   "eps_basic": 1.21,
+   "eps_diluted": 1.2,
+   "w_basic_m": 10438,
+   "w_diluted_m": 10531,
+   "dps_declared": 0.35,
+   "buybacks_cash": 19207,
+   "dividends_cash": 3545,
+   "acquisitions_cash": 649,
+   "ocf_to_ni": 1.14
+  },
+  "FY2007": {
+   "period_end": "2007-06-30",
+   "revenue": 51122,
+   "op_profit": 18438,
+   "pretax": 20101,
+   "tax": 6036,
+   "ni": 14065,
+   "da": 1440,
+   "capex": 2264,
+   "ocf": 17796,
+   "src": "10K09/AR09 income statement; 10K09/AR09 cash flow statement",
+   "cost_of_revenue": 10693,
+   "gross_margin": 0.7908,
+   "op_margin": 0.3607,
+   "eff_tax": 0.3003,
+   "other_income_below_op": 1663,
+   "rd": 7121,
+   "sm": 11541,
+   "ga": 3329,
+   "separate_op_lines": {},
+   "sbc_expense": 1550,
+   "eps_basic": 1.44,
+   "eps_diluted": 1.42,
+   "w_basic_m": 9742,
+   "w_diluted_m": 9886,
+   "dps_declared": 0.4,
+   "buybacks_cash": 27575,
+   "dividends_cash": 3805,
+   "acquisitions_cash": 1150,
+   "ocf_to_ni": 1.27
+  },
+  "FY2008": {
+   "period_end": "2008-06-30",
+   "revenue": 60420,
+   "op_profit": 22271,
+   "pretax": 23814,
+   "tax": 6133,
+   "ni": 17681,
+   "da": 2056,
+   "capex": 3182,
+   "ocf": 21612,
+   "src": "10K09/AR09 income statement; 10K09/AR09 cash flow statement",
+   "cost_of_revenue": 11598,
+   "gross_margin": 0.808,
+   "op_margin": 0.3686,
+   "eff_tax": 0.2575,
+   "other_income_below_op": 1543,
+   "rd": 8164,
+   "sm": 13260,
+   "ga": 5127,
+   "separate_op_lines": {},
+   "sbc_expense": 1479,
+   "eps_basic": 1.9,
+   "eps_diluted": 1.87,
+   "w_basic_m": 9328,
+   "w_diluted_m": 9470,
+   "dps_declared": 0.44,
+   "buybacks_cash": 12533,
+   "dividends_cash": 4015,
+   "acquisitions_cash": 8053,
+   "ocf_to_ni": 1.22
+  },
+  "FY2009": {
+   "period_end": "2009-06-30",
+   "revenue": 58437,
+   "op_profit": 20363,
+   "pretax": 19821,
+   "tax": 5252,
+   "ni": 14569,
+   "da": 2562,
+   "capex": 3119,
+   "ocf": 19037,
+   "src": "10K11 income statement; 10K11 R6 cash flow statement",
+   "cost_of_revenue": 12155,
+   "gross_margin": 0.792,
+   "op_margin": 0.3485,
+   "eff_tax": 0.265,
+   "other_income_below_op": -542,
+   "rd": 9010,
+   "sm": 12879,
+   "ga": 4030,
+   "separate_op_lines": {},
+   "sbc_expense": 1708,
+   "eps_basic": 1.63,
+   "eps_diluted": 1.62,
+   "w_basic_m": 8945,
+   "w_diluted_m": 8996,
+   "dps_declared": 0.52,
+   "buybacks_cash": 9353,
+   "dividends_cash": 4468,
+   "acquisitions_cash": 868,
+   "ocf_to_ni": 1.31
+  },
+  "FY2010": {
+   "period_end": "2010-06-30",
+   "revenue": 62484,
+   "op_profit": 24098,
+   "pretax": 25013,
+   "tax": 6253,
+   "ni": 18760,
+   "da": 2673,
+   "capex": 1977,
+   "ocf": 24073,
+   "src": "10K11 income statement; 10K11 R6 cash flow statement",
+   "cost_of_revenue": 12395,
+   "gross_margin": 0.8016,
+   "op_margin": 0.3857,
+   "eff_tax": 0.25,
+   "other_income_below_op": 915,
+   "rd": 8714,
+   "sm": 13214,
+   "ga": 4063,
+   "separate_op_lines": {},
+   "sbc_expense": 1891,
+   "eps_basic": 2.13,
+   "eps_diluted": 2.1,
+   "w_basic_m": 8813,
+   "w_diluted_m": 8927,
+   "dps_declared": 0.52,
+   "buybacks_cash": 11269,
+   "dividends_cash": 4578,
+   "acquisitions_cash": 245,
+   "ocf_to_ni": 1.28
+  },
+  "FY2011": {
+   "period_end": "2011-06-30",
+   "revenue": 69943,
+   "op_profit": 27161,
+   "pretax": 28071,
+   "tax": 4921,
+   "ni": 23150,
+   "da": 2766,
+   "capex": 2355,
+   "ocf": 26994,
+   "src": "10K13 income statement; 10K13 R6 cash flow statement",
+   "cost_of_revenue": 15577,
+   "gross_margin": 0.7773,
+   "op_margin": 0.3883,
+   "eff_tax": 0.1753,
+   "other_income_below_op": 910,
+   "rd": 9043,
+   "sm": 13940,
+   "ga": 4222,
+   "separate_op_lines": {},
+   "sbc_expense": 2166,
+   "eps_basic": 2.73,
+   "eps_diluted": 2.69,
+   "w_basic_m": 8490,
+   "w_diluted_m": 8593,
+   "dps_declared": 0.64,
+   "buybacks_cash": 11555,
+   "dividends_cash": 5180,
+   "acquisitions_cash": 71,
+   "ocf_to_ni": 1.17
+  },
+  "FY2012": {
+   "period_end": "2012-06-30",
+   "revenue": 73723,
+   "op_profit": 21763,
+   "pretax": 22267,
+   "tax": 5289,
+   "ni": 16978,
+   "da": 2967,
+   "capex": 2305,
+   "ocf": 31626,
+   "src": "10K13 income statement; 10K13 R6 cash flow statement",
+   "cost_of_revenue": 17530,
+   "gross_margin": 0.7622,
+   "op_margin": 0.2952,
+   "eff_tax": 0.2375,
+   "other_income_below_op": 504,
+   "rd": 9811,
+   "sm": 13857,
+   "ga": 4569,
+   "separate_op_lines": {
+    "goodwill_impairment": 6193
+   },
+   "sbc_expense": 2244,
+   "eps_basic": 2.02,
+   "eps_diluted": 2.0,
+   "w_basic_m": 8396,
+   "w_diluted_m": 8506,
+   "dps_declared": 0.8,
+   "buybacks_cash": 5029,
+   "dividends_cash": 6385,
+   "acquisitions_cash": 10112,
+   "ocf_to_ni": 1.86
+  },
+  "FY2013": {
+   "period_end": "2013-06-30",
+   "revenue": 77849,
+   "op_profit": 26764,
+   "pretax": 27052,
+   "tax": 5189,
+   "ni": 21863,
+   "da": 3755,
+   "capex": 4257,
+   "ocf": 28833,
+   "src": "10K13 income statement; 10K13 R6 cash flow statement",
+   "cost_of_revenue": 20249,
+   "gross_margin": 0.7399,
+   "op_margin": 0.3438,
+   "eff_tax": 0.1918,
+   "other_income_below_op": 288,
+   "rd": 10411,
+   "sm": 15276,
+   "ga": 5149,
+   "separate_op_lines": {},
+   "sbc_expense": 2406,
+   "eps_basic": 2.61,
+   "eps_diluted": 2.58,
+   "w_basic_m": 8375,
+   "w_diluted_m": 8470,
+   "dps_declared": 0.92,
+   "buybacks_cash": 5360,
+   "dividends_cash": 7455,
+   "acquisitions_cash": 1584,
+   "ocf_to_ni": 1.32
+  }
+ },
+ "balance_sheet_USD_million": {
+  "FY2004": {
+   "ppe": 2326,
+   "ar": 5890,
+   "inv": 421,
+   "oca": 3663,
+   "op_liab": 16632,
+   "ic_org": -4332,
+   "ic_org_excl_unearned_revenue": 3845,
+   "cash": 14304,
+   "sti": 46288,
+   "stb": 0,
+   "cltd": 0,
+   "ltd": 0,
+   "net_cash": 60592,
+   "eq": 74825,
+   "nci": 0,
+   "src": "10K05/AR05 balance sheet (30 Jun 2004 comparative)",
+   "detail": {
+    "deferred_income_taxes_current_asset": 2097,
+    "other_current_assets": 1566,
+    "accounts_payable": 1717,
+    "accrued_compensation": 1339,
+    "income_taxes_payable": 3478,
+    "short_term_unearned_revenue": 6514,
+    "other_current_liabilities": 1921,
+    "long_term_unearned_revenue": 1663,
+    "securities_lending_payable": null,
+    "equity_and_other_investments": 12210,
+    "goodwill": 3115,
+    "intangible_assets_net": 569,
+    "deferred_income_taxes_long_term_asset": 3808,
+    "other_long_term_assets": 1774,
+    "deferred_income_taxes_liability": null,
+    "other_long_term_liabilities": 2911,
+    "total_liabilities": 19543,
+    "total_assets": 94368,
+    "shares_outstanding_m": 10862
+   }
+  },
+  "FY2005": {
+   "ppe": 2346,
+   "ar": 7180,
+   "inv": 491,
+   "oca": 3315,
+   "op_liab": 18542,
+   "ic_org": -5210,
+   "ic_org_excl_unearned_revenue": 3957,
+   "cash": 4851,
+   "sti": 32900,
+   "stb": 0,
+   "cltd": 0,
+   "ltd": 0,
+   "net_cash": 37751,
+   "eq": 48115,
+   "nci": 0,
+   "src": "10K05/AR05 balance sheet",
+   "detail": {
+    "deferred_income_taxes_current_asset": 1701,
+    "other_current_assets": 1614,
+    "accounts_payable": 2086,
+    "accrued_compensation": 1662,
+    "income_taxes_payable": 2020,
+    "short_term_unearned_revenue": 7502,
+    "other_current_liabilities": 3607,
+    "long_term_unearned_revenue": 1665,
+    "securities_lending_payable": null,
+    "equity_and_other_investments": 11004,
+    "goodwill": 3309,
+    "intangible_assets_net": 499,
+    "deferred_income_taxes_long_term_asset": 3621,
+    "other_long_term_assets": 1299,
+    "deferred_income_taxes_liability": null,
+    "other_long_term_liabilities": 4158,
+    "total_liabilities": 22700,
+    "total_assets": 70815,
+    "shares_outstanding_m": 10710
+   }
+  },
+  "FY2006": {
+   "ppe": 3044,
+   "ar": 9316,
+   "inv": 1478,
+   "oca": 4055,
+   "op_liab": 21089,
+   "ic_org": -3196,
+   "ic_org_excl_unearned_revenue": 7706,
+   "cash": 6714,
+   "sti": 27447,
+   "stb": 0,
+   "cltd": 0,
+   "ltd": 0,
+   "net_cash": 34161,
+   "eq": 40104,
+   "nci": 0,
+   "src": "10K07/AR07 balance sheet (comparative)",
+   "detail": {
+    "deferred_income_taxes_current_asset": 1940,
+    "other_current_assets": 2115,
+    "accounts_payable": 2909,
+    "accrued_compensation": 1938,
+    "income_taxes_payable": 1557,
+    "short_term_unearned_revenue": 9138,
+    "other_current_liabilities": 3783,
+    "long_term_unearned_revenue": 1764,
+    "securities_lending_payable": 3117,
+    "equity_and_other_investments": 9232,
+    "goodwill": 3866,
+    "intangible_assets_net": 539,
+    "deferred_income_taxes_long_term_asset": 2611,
+    "other_long_term_assets": 1295,
+    "deferred_income_taxes_liability": null,
+    "other_long_term_liabilities": 5287,
+    "total_liabilities": 29493,
+    "total_assets": 69597,
+    "shares_outstanding_m": 10062
+   }
+  },
+  "FY2007": {
+   "ppe": 4350,
+   "ar": 11338,
+   "inv": 1127,
+   "oca": 4292,
+   "op_liab": 22880,
+   "ic_org": -1773,
+   "ic_org_excl_unearned_revenue": 10873,
+   "cash": 6111,
+   "sti": 17300,
+   "stb": 0,
+   "cltd": 0,
+   "ltd": 0,
+   "net_cash": 23411,
+   "eq": 31097,
+   "nci": 0,
+   "src": "10K07/AR07 balance sheet",
+   "detail": {
+    "deferred_income_taxes_current_asset": 1899,
+    "other_current_assets": 2393,
+    "accounts_payable": 3247,
+    "accrued_compensation": 2325,
+    "income_taxes_payable": 1040,
+    "short_term_unearned_revenue": 10779,
+    "other_current_liabilities": 3622,
+    "long_term_unearned_revenue": 1867,
+    "securities_lending_payable": 2741,
+    "equity_and_other_investments": 10117,
+    "goodwill": 4760,
+    "intangible_assets_net": 878,
+    "deferred_income_taxes_long_term_asset": 1389,
+    "other_long_term_assets": 1509,
+    "deferred_income_taxes_liability": null,
+    "other_long_term_liabilities": 6453,
+    "total_liabilities": 32074,
+    "total_assets": 63171,
+    "shares_outstanding_m": 9380
+   }
+  },
+  "FY2008": {
+   "ppe": 6242,
+   "ar": 13589,
+   "inv": 985,
+   "oca": 5006,
+   "op_liab": 29172,
+   "ic_org": -3350,
+   "ic_org_excl_unearned_revenue": 11947,
+   "cash": 10339,
+   "sti": 13323,
+   "stb": 0,
+   "cltd": 0,
+   "ltd": 0,
+   "net_cash": 23662,
+   "eq": 36286,
+   "nci": 0,
+   "src": "10K09/AR09 balance sheet (comparative)",
+   "detail": {
+    "deferred_income_taxes_current_asset": 2017,
+    "other_current_assets": 2989,
+    "accounts_payable": 4034,
+    "accrued_compensation": 2934,
+    "income_taxes_payable": 3248,
+    "short_term_unearned_revenue": 13397,
+    "other_current_liabilities": 3659,
+    "long_term_unearned_revenue": 1900,
+    "securities_lending_payable": 2614,
+    "equity_and_other_investments": 6588,
+    "goodwill": 12108,
+    "intangible_assets_net": 1973,
+    "deferred_income_taxes_long_term_asset": 949,
+    "other_long_term_assets": 1691,
+    "deferred_income_taxes_liability": null,
+    "other_long_term_liabilities": 4721,
+    "total_liabilities": 36507,
+    "total_assets": 72793,
+    "shares_outstanding_m": 9151
+   }
+  },
+  "FY2009": {
+   "ppe": 7535,
+   "ar": 11192,
+   "inv": 717,
+   "oca": 5924,
+   "op_liab": 24631,
+   "ic_org": 737,
+   "ic_org_excl_unearned_revenue": 15021,
+   "cash": 6076,
+   "sti": 25371,
+   "stb": 2000,
+   "cltd": 0,
+   "ltd": 3746,
+   "net_cash": 25701,
+   "eq": 39558,
+   "nci": 0,
+   "src": "10K09/AR09 balance sheet",
+   "detail": {
+    "deferred_income_taxes_current_asset": 2213,
+    "other_current_assets": 3711,
+    "accounts_payable": 3324,
+    "accrued_compensation": 3156,
+    "income_taxes_payable": 725,
+    "short_term_unearned_revenue": 13003,
+    "other_current_liabilities": 3142,
+    "long_term_unearned_revenue": 1281,
+    "securities_lending_payable": 1684,
+    "equity_and_other_investments": 4933,
+    "goodwill": 12503,
+    "intangible_assets_net": 1759,
+    "deferred_income_taxes_long_term_asset": 279,
+    "other_long_term_assets": 1599,
+    "deferred_income_taxes_liability": null,
+    "other_long_term_liabilities": 6269,
+    "total_liabilities": 38330,
+    "total_assets": 77888,
+    "shares_outstanding_m": 8908
+   }
+  },
+  "FY2010": {
+   "ppe": 7630,
+   "ar": 13014,
+   "inv": 740,
+   "oca": 5134,
+   "op_liab": 26143,
+   "ic_org": 375,
+   "ic_org_excl_unearned_revenue": 15205,
+   "cash": 5505,
+   "sti": 31283,
+   "stb": 1000,
+   "cltd": 0,
+   "ltd": 4939,
+   "net_cash": 30849,
+   "eq": 46175,
+   "nci": 0,
+   "src": "10K11 R2 balance sheet (comparative)",
+   "detail": {
+    "deferred_income_taxes_current_asset": 2184,
+    "other_current_assets": 2950,
+    "accounts_payable": 4025,
+    "accrued_compensation": 3283,
+    "income_taxes_payable": 1074,
+    "short_term_unearned_revenue": 13652,
+    "other_current_liabilities": 2931,
+    "long_term_unearned_revenue": 1178,
+    "securities_lending_payable": 182,
+    "equity_and_other_investments": 7754,
+    "goodwill": 12394,
+    "intangible_assets_net": 1158,
+    "deferred_income_taxes_long_term_asset": null,
+    "other_long_term_assets": 1501,
+    "deferred_income_taxes_liability": 229,
+    "other_long_term_liabilities": 7445,
+    "total_liabilities": 39938,
+    "total_assets": 86113,
+    "shares_outstanding_m": 8668
+   }
+  },
+  "FY2011": {
+   "ppe": 8162,
+   "ar": 14987,
+   "inv": 1372,
+   "oca": 5787,
+   "op_liab": 28964,
+   "ic_org": 1344,
+   "ic_org_excl_unearned_revenue": 18464,
+   "cash": 9610,
+   "sti": 43162,
+   "stb": 0,
+   "cltd": 0,
+   "ltd": 11921,
+   "net_cash": 40851,
+   "eq": 57083,
+   "nci": 0,
+   "src": "10K11 R2 balance sheet",
+   "detail": {
+    "deferred_income_taxes_current_asset": 2467,
+    "other_current_assets": 3320,
+    "accounts_payable": 4197,
+    "accrued_compensation": 3575,
+    "income_taxes_payable": 580,
+    "short_term_unearned_revenue": 15722,
+    "other_current_liabilities": 3492,
+    "long_term_unearned_revenue": 1398,
+    "securities_lending_payable": 1208,
+    "equity_and_other_investments": 10865,
+    "goodwill": 12581,
+    "intangible_assets_net": 744,
+    "deferred_income_taxes_long_term_asset": null,
+    "other_long_term_assets": 1434,
+    "deferred_income_taxes_liability": 1456,
+    "other_long_term_liabilities": 8072,
+    "total_liabilities": 51621,
+    "total_assets": 108704,
+    "shares_outstanding_m": 8376
+   }
+  },
+  "FY2012": {
+   "ppe": 8269,
+   "ar": 15780,
+   "inv": 1137,
+   "oca": 5127,
+   "op_liab": 32049,
+   "ic_org": -1736,
+   "ic_org_excl_unearned_revenue": 18323,
+   "cash": 6938,
+   "sti": 56102,
+   "stb": 0,
+   "cltd": 1231,
+   "ltd": 10713,
+   "net_cash": 51096,
+   "eq": 66363,
+   "nci": 0,
+   "src": "10K13 R2 balance sheet (comparative)",
+   "detail": {
+    "deferred_income_taxes_current_asset": 2035,
+    "other_current_assets": 3092,
+    "accounts_payable": 4175,
+    "accrued_compensation": 3875,
+    "income_taxes_payable": 789,
+    "short_term_unearned_revenue": 18653,
+    "other_current_liabilities": 3151,
+    "long_term_unearned_revenue": 1406,
+    "securities_lending_payable": 814,
+    "equity_and_other_investments": 9776,
+    "goodwill": 13452,
+    "intangible_assets_net": 3170,
+    "deferred_income_taxes_long_term_asset": null,
+    "other_long_term_assets": 1520,
+    "deferred_income_taxes_liability": 1893,
+    "other_long_term_liabilities": 8208,
+    "total_liabilities": 54908,
+    "total_assets": 121271,
+    "shares_outstanding_m": 8381
+   }
+  },
+  "FY2013": {
+   "ppe": 9991,
+   "ar": 17486,
+   "inv": 1938,
+   "oca": 5020,
+   "op_liab": 35533,
+   "ic_org": -1098,
+   "ic_org_excl_unearned_revenue": 21301,
+   "cash": 3804,
+   "sti": 73218,
+   "stb": 0,
+   "cltd": 2999,
+   "ltd": 12601,
+   "net_cash": 61422,
+   "eq": 78944,
+   "nci": 0,
+   "src": "10K13 R2 balance sheet",
+   "detail": {
+    "deferred_income_taxes_current_asset": 1632,
+    "other_current_assets": 3388,
+    "accounts_payable": 4828,
+    "accrued_compensation": 4117,
+    "income_taxes_payable": 592,
+    "short_term_unearned_revenue": 20639,
+    "other_current_liabilities": 3597,
+    "long_term_unearned_revenue": 1760,
+    "securities_lending_payable": 645,
+    "equity_and_other_investments": 10844,
+    "goodwill": 14655,
+    "intangible_assets_net": 3083,
+    "deferred_income_taxes_long_term_asset": null,
+    "other_long_term_assets": 2392,
+    "deferred_income_taxes_liability": 1709,
+    "other_long_term_liabilities": 10000,
+    "total_liabilities": 63487,
+    "total_assets": 142431,
+    "shares_outstanding_m": 8328
+   }
+  }
+ },
+ "non_operating_in_op_profit": {
+  "by_year": {
+   "FY2004": 0,
+   "FY2005": 0,
+   "FY2006": 0,
+   "FY2007": 0,
+   "FY2008": 0,
+   "FY2009": 0,
+   "FY2010": 0,
+   "FY2011": 0,
+   "FY2012": 0,
+   "FY2013": 0
+  },
+  "basis": "Microsoft presents investment income, interest, derivative, FX and equity-method results below operating income in every year in the window.",
+  "other_income_below_op_by_year": {
+   "FY2004": 3162,
+   "FY2005": 2067,
+   "FY2006": 1790,
+   "FY2007": 1663,
+   "FY2008": 1543,
+   "FY2009": -542,
+   "FY2010": 915,
+   "FY2011": 910,
+   "FY2012": 504,
+   "FY2013": 288
+  },
+  "components": {
+   "FY2011-13 (10K13 R55)": {
+    "src": "R55.htm Components of Other Income (Expense) (Note: Other Income (Expense))",
+    "units": "USD millions",
+    "FY2013": {
+     "dividends_and_interest_income": 677,
+     "interest_expense": -429,
+     "net_recognized_gains_on_investments": 116,
+     "net_losses_on_derivatives": -196,
+     "net_losses_on_foreign_currency_remeasurements": -74,
+     "other": 194,
+     "total": 288
+    },
+    "FY2012": {
+     "dividends_and_interest_income": 800,
+     "interest_expense": -380,
+     "net_recognized_gains_on_investments": 564,
+     "net_losses_on_derivatives": -364,
+     "net_losses_on_foreign_currency_remeasurements": -117,
+     "other": 1,
+     "total": 504
+    },
+    "FY2011": {
+     "dividends_and_interest_income": 900,
+     "interest_expense": -295,
+     "net_recognized_gains_on_investments": 439,
+     "net_losses_on_derivatives": -77,
+     "net_losses_on_foreign_currency_remeasurements": -26,
+     "other": -31,
+     "total": 910
+    },
+    "cross_check": "components sum to total and to R2 other income for all 3 years"
+   },
+   "FY2009-11 (10K11)": {
+    "FY2011": {
+     "dividends_and_interest_income": 900,
+     "interest_expense": -295,
+     "net_recognized_gains_losses_on_investments": 439,
+     "net_losses_on_derivatives": -77,
+     "net_gains_losses_on_foreign_currency_remeasurements": -26,
+     "other": -31,
+     "total": 910
+    },
+    "FY2010": {
+     "dividends_and_interest_income": 843,
+     "interest_expense": -151,
+     "net_recognized_gains_losses_on_investments": 348,
+     "net_losses_on_derivatives": -140,
+     "net_gains_losses_on_foreign_currency_remeasurements": 1,
+     "other": 14,
+     "total": 915
+    },
+    "FY2009": {
+     "dividends_and_interest_income": 744,
+     "interest_expense": -38,
+     "net_recognized_gains_losses_on_investments": -125,
+     "net_losses_on_derivatives": -558,
+     "net_gains_losses_on_foreign_currency_remeasurements": -509,
+     "other": -56,
+     "total": -542
+    }
+   },
+   "FY2007-09 (AR09 Note 3)": {
+    "dividends_and_interest": {
+     "FY2009": 706,
+     "FY2008": 888,
+     "FY2007": 1319
+    },
+    "net_recognized_gains_losses_on_investments": {
+     "FY2009": -125,
+     "FY2008": 346,
+     "FY2007": 650
+    },
+    "net_gains_losses_on_derivatives": {
+     "FY2009": -558,
+     "FY2008": 226,
+     "FY2007": -358
+    },
+    "net_gains_losses_on_foreign_currency_remeasurements": {
+     "FY2009": -509,
+     "FY2008": 226,
+     "FY2007": 56
+    },
+    "other": {
+     "FY2009": -56,
+     "FY2008": -143,
+     "FY2007": -4
+    },
+    "total": {
+     "FY2009": -542,
+     "FY2008": 1543,
+     "FY2007": 1663
+    },
+    "other_than_temporary_impairments_within_investment_gains": {
+     "FY2009": 862,
+     "FY2008": 312,
+     "FY2007": 25,
+     "quote": "Net recognized gains (losses) on investments included other-than-temporary impairments of $862 million, $312 million, and $25 million in fiscal years 2009, 2008, and 2007, respectively."
+    }
+   },
+   "FY2005-07 (AR07 Note 4)": {
+    "FY2007": {
+     "dividends_and_interest": 1319,
+     "net_gains_on_investments": 650,
+     "net_losses_on_derivatives": -358,
+     "income_losses_from_equity_investees_and_other": -34,
+     "total": 1577
+    },
+    "FY2006": {
+     "dividends_and_interest": 1510,
+     "net_gains_on_investments": 161,
+     "net_losses_on_derivatives": -99,
+     "income_losses_from_equity_investees_and_other": 218,
+     "total": 1790
+    },
+    "FY2005": {
+     "dividends_and_interest": 1460,
+     "net_gains_on_investments": 856,
+     "net_losses_on_derivatives": -262,
+     "income_losses_from_equity_investees_and_other": 13,
+     "total": 2067
+    }
+   },
+   "FY2003-05 (AR05 Note 4)": {
+    "FY2003": {
+     "Dividends and interest": 1957,
+     "Net gains on investments": 44,
+     "Net losses on derivatives": -424,
+     "Income/(losses) from equity investees and other": -68,
+     "Investment income and other": 1509
+    },
+    "FY2004": {
+     "Dividends and interest": 1892,
+     "Net gains on investments": 1563,
+     "Net losses on derivatives": -268,
+     "Income/(losses) from equity investees and other": -25,
+     "Investment income and other": 3162
+    },
+    "FY2005": {
+     "Dividends and interest": 1460,
+     "Net gains on investments": 856,
+     "Net losses on derivatives": -262,
+     "Income/(losses) from equity investees and other": 13,
+     "Investment income and other": 2067
+    },
+    "otti_in_net_gains": {
+     "FY2003": 1150,
+     "FY2004": 82,
+     "FY2005": 152,
+     "quote": "Net gains on investments include other-than-temporary impairments of $1.15 billion in fiscal year 2003"
+    }
+   }
+  },
+  "src": "income statements; other income notes as listed"
+ },
+ "stock_option_cost": {
+  "pre_2005_years_in_window": [
+   "FY2004 (began 2003-07-01)",
+   "FY2005 (began 2004-07-01)"
+  ],
+  "method": "Microsoft adopted the fair value recognition provisions of SFAS No. 123 effective 1 July 2003 using the retroactive restatement method of SFAS No. 148, so reported net income for FY2004 and FY2005 (and FY2003, restated) already deducts fair-value stock compensation. There is therefore no SFAS 123/148 pro forma table for these years: reported NI = fair-value NI.",
+  "quotes": [
+   "Effective July 1, 2003, we adopted the fair value recognition provisions of SFAS No. 123,",
+   "using the retroactive restatement method described in SFAS No. 148,",
+   "income statement amounts were restated for fiscal year 2003 to reflect results as if the fair-value method of SFAS No. 123 had been applied from its original effective date."
+  ],
+  "quotes_src": "AR05 Note 14 Employee Stock and Savings Plans (FY2005 10-K); Item 6 footnote (10K05 sec.gov) says the data 'reflects stock-based compensation expense except fiscal year 2001'",
+  "FY2004": {
+   "reported_ni": 8168,
+   "pro_forma_ni": 8168,
+   "fair_value_expense_net_of_tax_line": "not presented (expense already in reported NI)",
+   "sbc_expense_pretax": 5734,
+   "incl_option_transfer_program_charge": {
+    "pretax": 2210,
+    "after_tax": 1480,
+    "diluted_eps": 0.14,
+    "note": "one-time charge for the stock option transfer program to JPMorgan (345m of 621m eligible options transferred); from FY2004 employees receive stock awards instead of options"
+   },
+   "tax_benefit": null,
+   "src": "AR05 income statement, cash flow statement, Note 14"
+  },
+  "FY2005": {
+   "reported_ni": 12254,
+   "pro_forma_ni": 12254,
+   "fair_value_expense_net_of_tax_line": "not presented (expense already in reported NI)",
+   "sbc_expense_pretax": 2448,
+   "tax_benefit": 857,
+   "net_of_tax_derived": 1591,
+   "src": "AR05 Note 14 (expense); AR07 Note 14 (tax benefit 857, read from a garbled cell)"
+  },
+  "FY2001_unrestated_reference": {
+   "reported_op_income": 11720,
+   "restated_op_income": 8343,
+   "reported_ni": 7346,
+   "restated_ni": 5084,
+   "src": "10K05 Item 6 footnote",
+   "note": "outside the window; shows the size of the option cost before adoption"
+  },
+  "later_years_sbc_line": {
+   "FY2006": {
+    "expense": 1715,
+    "tax_benefit": 600
+   },
+   "FY2007": {
+    "expense": 1550,
+    "tax_benefit": 542
+   },
+   "FY2008": {
+    "expense": 1479,
+    "tax_benefit": 518
+   },
+   "FY2009": {
+    "expense": 1708,
+    "tax_benefit": 598
+   },
+   "FY2010": {
+    "expense": 1891,
+    "tax_benefit": 662
+   },
+   "FY2011": {
+    "expense": 2166,
+    "tax_benefit": 758
+   },
+   "FY2012": {
+    "expense": 2244,
+    "tax_benefit": 785
+   },
+   "FY2013": {
+    "expense": 2406,
+    "tax_benefit": 842
+   },
+   "src": "AR07 Note 14 (FY2006-07), AR09 Note 20 (FY2008; FY2007-09 tax-benefit cells garbled, read as shown), 10K11 R107 (FY2009-11), 10K13 R107 (FY2011-13)",
+   "sfas123r": "SFAS 123(R) adopted 1 July 2005, modified prospective method; 'did not have a significant impact on our financial position or our results of operations' (AR07 Note 14)"
+  },
+  "residual_options": "Options outstanding 524m at 30 Jun 2007 (exercisable 511m, WAEP $27.86), 330m at 30 Jun 2009, 187m at 30 Jun 2010, 93m at 30 Jun 2011 (AR07 Note 14, AR09 Note 20, 10K11 R106)"
+ },
+ "listed_subsidiaries": {
+  "nci": "none",
+  "note": "No balance sheet in the window (30 Jun 2004 to 30 Jun 2013) shows a noncontrolling-interest line, and no listed subsidiary is mentioned in the filings read. Nothing to deduct at market.",
+  "src": "balance sheets as in balance_sheet_USD_million src"
+ },
+ "segments_by_year": {
+  "source": "10K13 Note 21 via R113-R116 (FY2011-13, five segments as recast in FY2013); 10K11 Note 21 via R115/R116 (FY2009-11, earlier segment basis). Note (management) basis; MD&A tables differ.",
+  "basis_10K13": {
+   "FY2013": {
+    "Windows Division": {
+     "revenue": 18680,
+     "operating_income": 8943
+    },
+    "Server and Tools": {
+     "revenue": 20295,
+     "operating_income": 8152
+    },
+    "Online Services Division": {
+     "revenue": 3284,
+     "operating_income": -1298
+    },
+    "Microsoft Business Division": {
+     "revenue": 24738,
+     "operating_income": 16189
+    },
+    "Entertainment and Devices Division": {
+     "revenue": 10213,
+     "operating_income": 888
+    },
+    "Corporate and Reconciling Items": {
+     "revenue": 639,
+     "operating_income": -6110
+    },
+    "Total": {
+     "revenue": 77849,
+     "operating_income": 26764
+    }
+   },
+   "FY2012": {
+    "Windows Division": {
+     "revenue": 18844,
+     "operating_income": 12005
+    },
+    "Server and Tools": {
+     "revenue": 18544,
+     "operating_income": 7256
+    },
+    "Online Services Division": {
+     "revenue": 2935,
+     "operating_income": -8117
+    },
+    "Microsoft Business Division": {
+     "revenue": 24082,
+     "operating_income": 15803
+    },
+    "Entertainment and Devices Division": {
+     "revenue": 9590,
+     "operating_income": 381
+    },
+    "Corporate and Reconciling Items": {
+     "revenue": -272,
+     "operating_income": -5565
+    },
+    "Total": {
+     "revenue": 73723,
+     "operating_income": 21763
+    }
+   },
+   "FY2011": {
+    "Windows Division": {
+     "revenue": 18815,
+     "operating_income": 12040
+    },
+    "Server and Tools": {
+     "revenue": 16571,
+     "operating_income": 6132
+    },
+    "Online Services Division": {
+     "revenue": 2680,
+     "operating_income": -2649
+    },
+    "Microsoft Business Division": {
+     "revenue": 22407,
+     "operating_income": 14467
+    },
+    "Entertainment and Devices Division": {
+     "revenue": 8896,
+     "operating_income": 1299
+    },
+    "Corporate and Reconciling Items": {
+     "revenue": 574,
+     "operating_income": -4128
+    },
+    "Total": {
+     "revenue": 69943,
+     "operating_income": 27161
+    }
+   }
+  },
+  "reconciling_10K13": {
+   "FY2013": {
+    "corporate_level_activity": -6665,
+    "revenue_reconciling_amounts": 400,
+    "other": 155,
+    "total": -6110
+   },
+   "FY2012": {
+    "corporate_level_activity": -5114,
+    "revenue_reconciling_amounts": -484,
+    "other": 33,
+    "total": -5565
+   },
+   "FY2011": {
+    "corporate_level_activity": -4506,
+    "revenue_reconciling_amounts": 380,
+    "other": -2,
+    "total": -4128
+   },
+   "footnote_1": "Corporate-level activity excludes the revenue reconciling amounts presented separately.",
+   "footnote_2": "Revenue reconciling amounts for fiscal years 2012 and 2013 reflect the deferral and subsequent recognition, respectively, of $540 million of revenue related to the Windows Upgrade Offer (paraphrased by fetch tool)."
+  },
+  "basis_10K11": {
+   "FY2011": {
+    "Windows & Windows Live Division": {
+     "revenue": 18778,
+     "operating_income": 11968
+    },
+    "Server and Tools": {
+     "revenue": 17107,
+     "operating_income": 6453
+    },
+    "Online Services Division": {
+     "revenue": 2528,
+     "operating_income": -2638
+    },
+    "Microsoft Business Division": {
+     "revenue": 21986,
+     "operating_income": 13827
+    },
+    "Entertainment and Devices Division": {
+     "revenue": 8716,
+     "operating_income": 1135
+    },
+    "Unallocated and other": {
+     "revenue": 828
+    },
+    "Reconciling amounts": {
+     "operating_income": -3584
+    },
+    "Consolidated": {
+     "revenue": 69943,
+     "operating_income": 27161
+    }
+   },
+   "FY2010": {
+    "Windows & Windows Live Division": {
+     "revenue": 18792,
+     "operating_income": 12253
+    },
+    "Server and Tools": {
+     "revenue": 15390,
+     "operating_income": 5320
+    },
+    "Online Services Division": {
+     "revenue": 2200,
+     "operating_income": -2410
+    },
+    "Microsoft Business Division": {
+     "revenue": 19345,
+     "operating_income": 11642
+    },
+    "Entertainment and Devices Division": {
+     "revenue": 6224,
+     "operating_income": 573
+    },
+    "Unallocated and other": {
+     "revenue": 533
+    },
+    "Reconciling amounts": {
+     "operating_income": -3280
+    },
+    "Consolidated": {
+     "revenue": 62484,
+     "operating_income": 24098
+    }
+   },
+   "FY2009": {
+    "Windows & Windows Live Division": {
+     "revenue": 15563,
+     "operating_income": 9372
+    },
+    "Server and Tools": {
+     "revenue": 14686,
+     "operating_income": 4627
+    },
+    "Online Services Division": {
+     "revenue": 2110,
+     "operating_income": -1749
+    },
+    "Microsoft Business Division": {
+     "revenue": 19211,
+     "operating_income": 11153
+    },
+    "Entertainment and Devices Division": {
+     "revenue": 6416,
+     "operating_income": 288
+    },
+    "Unallocated and other": {
+     "revenue": 451
+    },
+    "Reconciling amounts": {
+     "operating_income": -3328
+    },
+    "Consolidated": {
+     "revenue": 58437,
+     "operating_income": 20363
+    }
+   }
+  },
+  "reconciling_10K11": {
+   "FY2011": {
+    "corporate_level_activity": -4619,
+    "stock_based_compensation_expense": 544,
+    "revenue_reconciling_amounts": 632,
+    "other": -141,
+    "total": -3584
+   },
+   "FY2010": {
+    "corporate_level_activity": -4260,
+    "stock_based_compensation_expense": 556,
+    "revenue_reconciling_amounts": 366,
+    "other": 58,
+    "total": -3280
+   },
+   "FY2009": {
+    "corporate_level_activity": -4318,
+    "stock_based_compensation_expense": 753,
+    "revenue_reconciling_amounts": 256,
+    "other": -19,
+    "total": -3328
+   },
+   "footnote": "Corporate-level activity excludes stock-based compensation expense and revenue reconciling amounts, which are presented separately.",
+   "sign_note": "SBC and revenue reconciling amounts shown positive as rendered in R116; they net to the printed total."
+  },
+  "note": "FY2011 appears in both bases and differs (e.g. Windows revenue 18,815 in 10K13 vs 18,778 in 10K11; Server and Tools 16,571 vs 17,107). Do not mix bases in one growth rate. July 2013 realignment announced but the FY2013 10-K still reports these five segments ('it is possible that our segments may change', Item 1)."
+ },
+ "segments_R1": {
+  "window": "FY2011-FY2013 (2-year revenue CAGR) on one consistent basis (10K13 Note 21)",
+  "source": "10K13 R113-R116",
+  "segments": [
+   {
+    "name": "Windows Division",
+    "revenue_start": 18815,
+    "revenue_latest": 18680,
+    "profit_latest": 8943
+   },
+   {
+    "name": "Server and Tools",
+    "revenue_start": 16571,
+    "revenue_latest": 20295,
+    "profit_latest": 8152
+   },
+   {
+    "name": "Online Services Division",
+    "revenue_start": 2680,
+    "revenue_latest": 3284,
+    "profit_latest": -1298
+   },
+   {
+    "name": "Microsoft Business Division",
+    "revenue_start": 22407,
+    "revenue_latest": 24738,
+    "profit_latest": 16189
+   },
+   {
+    "name": "Entertainment and Devices Division",
+    "revenue_start": 8896,
+    "revenue_latest": 10213,
+    "profit_latest": 888
+   }
+  ],
+  "corporate_and_reconciling_FY2013": {
+   "revenue": 639,
+   "operating_income": -6110,
+   "note": "FY2013 revenue reconciling amount includes recognition of the $540m Windows Upgrade Offer revenue deferred in FY2012"
+  },
+  "basis": "profit_latest = FY2013 segment operating income, note basis; segments sum to consolidated only after corporate and reconciling items (-6,110)",
+  "alt_3yr_mixed_basis": {
+   "window": "FY2010 (10K11 basis) to FY2013 (10K13 basis)",
+   "warning": "segment definitions differ between the two filings",
+   "FY2010_revenue_10K11_basis": {
+    "Windows & Windows Live Division": 18792,
+    "Server and Tools": 15390,
+    "Online Services Division": 2200,
+    "Microsoft Business Division": 19345,
+    "Entertainment and Devices Division": 6224,
+    "Unallocated and other": 533,
+    "Consolidated": 62484
+   }
+  }
+ },
+ "moat_facts": {
+  "gross_margin_series": {
+   "FY2004": 0.8177,
+   "FY2005": 0.8484,
+   "FY2006": 0.8272,
+   "FY2007": 0.7908,
+   "FY2008": 0.808,
+   "FY2009": 0.792,
+   "FY2010": 0.8016,
+   "FY2011": 0.7773,
+   "FY2012": 0.7622,
+   "FY2013": 0.7399
+  },
+  "op_margin_series": {
+   "FY2004": 0.2453,
+   "FY2005": 0.366,
+   "FY2006": 0.372,
+   "FY2007": 0.3607,
+   "FY2008": 0.3686,
+   "FY2009": 0.3485,
+   "FY2010": 0.3857,
+   "FY2011": 0.3883,
+   "FY2012": 0.2952,
+   "FY2013": 0.3438
+  },
+  "segment_op_margins_FY2013_note_basis": {
+   "Windows Division": 0.479,
+   "Server and Tools": 0.402,
+   "Online Services Division": -0.395,
+   "Microsoft Business Division": 0.654,
+   "Entertainment and Devices Division": 0.087
+  },
+  "windows_oem_dependence": {
+   "FY2007": "'the OEM channel accounts for approximately 80% of total Client revenue.' (10K07 MD&A p.22)",
+   "FY2009": "'the OEM channel accounts for over 80% of total Client revenue' (10K09 p.24)",
+   "FY2011": "'approximately 75% of total Windows Division revenue comes from Windows operating system software purchased by original equipment manufacturers' (10K11 MD&A p.26)",
+   "FY2013": "'approximately 65% of total Windows Division revenue comes from Windows operating systems' purchased by OEMs (10K13 p.4)"
+  },
+  "pc_market": {
+   "FY2009": "'OEM revenue decreased $2.3 billion or 16% while OEM license units declined 2%.' 'The decline in OEM revenue reflects a 10 percentage point decline in the OEM premium mix to 64%.' (10K09 p.24)",
+   "FY2011": "'Taken together, the total PC market increased an estimated 2% to 4%.' (10K11 MD&A p.26)",
+   "FY2013": "MD&A estimates the x86 PC market declined about 9%; Windows OEM revenue down 3%, down 10% excluding the Windows Upgrade Offer (10K13 MD&A pp.26, 28)",
+   "FY2007_premium_mix": "'the OEM Premium Mix increased 16 percentage points to 68%.' (10K07 MD&A p.22)"
+  },
+  "recurring_and_contractual_revenue": {
+   "server_multi_year": {
+    "FY2007": "'Approximately 45% of Server revenue comes from multi-year licensing agreements' (10K07 Item 1 p.4)",
+    "FY2011": "'Approximately 50% of Server and Tools revenue comes primarily from multi-year volume licensing agreements' (10K11 MD&A p.27)"
+   },
+   "volume_licensing_unearned_revenue": {
+    "2012-06-30": 16717,
+    "2013-06-30": 18871,
+    "src": "10K13 R92"
+   },
+   "unearned_revenue_total_st_plus_lt": {
+    "FY2004": 8177,
+    "FY2005": 9167,
+    "FY2006": 10902,
+    "FY2007": 12646,
+    "FY2008": 15297,
+    "FY2009": 14284,
+    "FY2010": 14830,
+    "FY2011": 17120,
+    "FY2012": 20059,
+    "FY2013": 22399
+   },
+   "unearned_revenue_by_segment": {
+    "FY2013": {
+     "Windows Division": 2086,
+     "Server and Tools": 8639,
+     "Microsoft Business Division": 10142,
+     "Other segments": 1532,
+     "total": 22399
+    },
+    "FY2012": {
+     "Windows Division": 2444,
+     "Server and Tools": 7445,
+     "Microsoft Business Division": 9015,
+     "Other segments": 1155,
+     "total": 20059
+    }
+   },
+   "software_assurance": "'They can also renew Software Assurance upon the expiration of existing volume licensing agreements.' (10K07 Item 1 p.9; same wording 10K13 p.11)",
+   "office_share_of_mbd": "Office generates over 90% of MBD revenue (10K07 MD&A p.25, paraphrased by the extractor)"
+  },
+  "competition_quotes": [
+   {
+    "q": "Although we are the leader in PC operating system software products",
+    "src": "10K05 Item 1 p.10"
+   },
+   {
+    "q": "The markets for our products are characterized by significant price competition.",
+    "src": "10K05 Risk Factors p.12; 10K07 Item 1 p.7"
+   },
+   {
+    "q": "the popularization of the open source software model continues to pose a significant challenge to our business model.",
+    "src": "10K07 Item 1A p.12"
+   },
+   {
+    "q": "Apple takes an integrated approach to the PC experience and has made inroads in share",
+    "src": "10K09 p.4"
+   },
+   {
+    "q": "Google provides Google Apps, a hosted messaging and productivity suite that competes with Microsoft Office",
+    "src": "10K09 p.7"
+   },
+   {
+    "q": "Our business model has been based upon customers paying a fee to license software that we develop and distribute.",
+    "src": "10K09 p.13 (risk factor)"
+   },
+   {
+    "q": "we anticipate continued pricing pressure from our competitors",
+    "src": "10K11 Item 1 p.8"
+   },
+   {
+    "q": "The market for software, devices, and cloud-based services is dynamic and highly competitive.",
+    "src": "10K13 MD&A p.25"
+   },
+   {
+    "q": "Some of our traditional businesses such as the Windows operating system are in a period of transition.",
+    "src": "10K13 MD&A p.25"
+   },
+   {
+    "q": "If our customers elect to license cloud-based versions of our products and services ... the associated revenue will shift from being recognized at the time of the transaction",
+    "src": "10K13 pp.15, 26"
+   },
+   {
+    "q": "It is uncertain whether our \"One Microsoft\" strategy will yield the anticipated efficiencies",
+    "src": "10K13 p.15"
+   }
+  ],
+  "piracy": "'While piracy adversely affects U.S. revenue, the impact on revenue from outside the U.S. is more significant' (10K09 p.14; 10K11 Item 1A p.16)",
+  "customer_concentration": "'No sales to an individual customer accounted for more than 10% of fiscal year 2009, 2008, or 2007 revenue.' (10K09 p.11)",
+  "loss_making_segment": "Online Services Division operating income FY2011-13: -2,649 / -8,117 (incl. 6,193 goodwill impairment) / -1,298 (10K13 Note 21)",
+  "devices": "Surface RT and Windows 8 general availability 26 Oct 2012 (10K13 p.4); Surface RT inventory charge about $900m in Q4 FY2013 (see unusual_items)",
+  "events_before_as_of": [
+   {
+    "date": "2013-07-11",
+    "fact": "'Today, we are announcing a far-reaching realignment of the company' into four engineering groups (Operating Systems; Devices and Studios; Applications and Services; Cloud and Enterprise)",
+    "src": "PR0711; 10K13 Item 1: 'a change in organizational structure as part of our transformation to a devices and services company'"
+   },
+   {
+    "date": "2013-07-11",
+    "fact": "Office Division president resigned on 10 Jul 2013",
+    "src": "8K0711"
+   },
+   {
+    "date": "2013-07-18",
+    "fact": "Q4 FY2013 release: revenue 19,896, operating income 6,073, includes '$900 million charge, or a $0.07 per share impact' for Surface RT inventory; FY2014 operating expense guidance revised down to $31.3-31.9bn",
+    "src": "8K0718"
+   },
+   {
+    "date": "2013-08-23",
+    "fact": "CEO notified the board on 21 Aug 2013 'that he plans to retire within the next 12 months'; a special committee 'will consider both external and internal candidates'",
+    "src": "8K0823"
+   },
+   {
+    "date": "2013-08-30",
+    "fact": "Cooperation Agreement with ValueAct: 'the Company has agreed, at the ValueAct Group's election, to appoint Mr. Morfit' to the board; standstill includes a 4.9% ownership cap",
+    "src": "8K0830"
+   }
+  ]
+ },
+ "eq_facts": {
+  "unusual_items": [
+   {
+    "year": "FY2003-FY2005",
+    "item": "Legal settlements and contingent liabilities (Note 18 reconciling item)",
+    "amount_musd": {
+     "FY2003": 1079,
+     "FY2004": 2832,
+     "FY2005": 2312
+    },
+    "src": "Note 18",
+    "filing": "10K05/AR05"
+   },
+   {
+    "year": "FY2005",
+    "item": "Legal costs (MD&A corporate-level)",
+    "quote": "Fiscal year 2005 legal costs were $2.08 billion as compared to $2.53 billion in fiscal year 2004.",
+    "src": "MD&A",
+    "filing": "10K05/AR05"
+   },
+   {
+    "year": "FY2004",
+    "item": "Sun Microsystems settlement $1.92bn and European Commission fine EUR 497M ($605M)",
+    "src": "MD&A corporate-level expenses",
+    "filing": "10K05/AR05"
+   },
+   {
+    "year": "FY2004",
+    "item": "Option transfer program SBC charge",
+    "amount_musd": 2210,
+    "src": "Note 14",
+    "filing": "10K05/AR05"
+   },
+   {
+    "year": "FY2003",
+    "item": "Other-than-temporary impairments in investment income (below operating income)",
+    "amount_musd": 1150,
+    "src": "Note 4",
+    "filing": "10K05/AR05"
+   },
+   {
+    "year": "FY2005",
+    "item": "IRS examination settlement lowered the tax rate by 4.7 points (MD&A: $776M accrued-tax reversal)",
+    "src": "Note 10; MD&A",
+    "filing": "10K05/AR05"
+   },
+   {
+    "item": "Legal charges",
+    "year": "FY2007",
+    "amount_musd": 511,
+    "quote": "We incurred $511 million in legal charges during the twelve months ended June 30, 2007.",
+    "page": "MD&A corporate-level activity, p.27 (sec.gov)",
+    "detail": "primarily antitrust and consumer class actions, IP claims, and an extension payment to Sun Microsystems",
+    "filing": "10K07/AR07"
+   },
+   {
+    "item": "Legal charges",
+    "year": "FY2006",
+    "amount_musd": 1320,
+    "quote": "We incurred $1.32 billion in legal charges during fiscal year 2006 which included settlement expense of $361 million.",
+    "page": "MD&A p.27",
+    "detail": "includes EC fine of EUR281m ($351m) (July 2006); also Korean FTC fine ~$34m expensed and paid (Note 17)",
+    "filing": "10K07/AR07"
+   },
+   {
+    "item": "Legal charges",
+    "year": "FY2005",
+    "amount_musd": 2310,
+    "quote": "$2.31 billion in legal charges (paraphrased by extractor; settlements with Novell, Gateway, IBM and other antitrust matters)",
+    "page": "MD&A p.27",
+    "filing": "10K07/AR07"
+   },
+   {
+    "item": "Xbox 360 warranty / inventory / returns charge",
+    "year": "FY2007 (Q4)",
+    "amount_musd": 1060,
+    "quote": "we recorded a $1.06 billion charge for anticipated costs under the warranty policy",
+    "page": "MD&A Entertainment and Devices Division, p.26",
+    "detail": "warranty extended to three years from purchase; charge also covered inventory write-downs and product returns. Product warranty long-term liability 487 at 6/30/2007 (Note 11).",
+    "filing": "10K07/AR07"
+   },
+   {
+    "item": "Express Upgrade revenue deferral recognised (revenue timing, not a charge)",
+    "year": "FY2007",
+    "amount_musd": 1670,
+    "quote": "recognition of $1.67 billion of revenue previously deferred from the Express Upgrade",
+    "page": "MD&A p.20",
+    "filing": "10K07/AR07"
+   },
+   {
+    "item": "Antitrust class action liability",
+    "year": "FY2007",
+    "amount_musd": 1200,
+    "quote": "total estimated cost 'will range between $1.7 billion and $1.9 billion'; liability of 'approximately $1.2 billion' at June 30, 2007",
+    "page": "Note 17 Contingencies",
+    "filing": "10K07/AR07"
+   },
+   {
+    "item": "Other-than-temporary impairments (non-operating)",
+    "year": "FY2006/FY2005",
+    "amount_musd": {
+     "FY2006": 408,
+     "FY2005": 152
+    },
+    "quote": "These were not material in fiscal year 2007, were $408 million in fiscal year 2006, and were $152 million in fiscal year 2005.",
+    "page": "Note 4",
+    "filing": "10K07/AR07"
+   },
+   {
+    "item": "employee severance (separate income statement line)",
+    "year": "FY2009",
+    "amount": 330,
+    "src": "Income statement; MD&A",
+    "quote": "During the current year, we recorded employee severance charges of $330 million",
+    "program": "January 2009 resource management program, up to 5,000 positions by June 30, 2010",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "legal charges (in G&A / corporate-level)",
+    "year": "FY2009",
+    "amount": 283,
+    "src": "MD&A Corporate-Level Activity",
+    "quote": "We incurred $283 million of legal charges during the twelve months ended June 30, 2009 as compared to $1.8 billion",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "legal charges incl. European Commission fine (in G&A)",
+    "year": "FY2008",
+    "amount": 1800,
+    "amount_note": "printed $1.8 billion; EC fine $1.4 billion (EUR 899 million), paid June 2008",
+    "src": "MD&A; Note 17 Contingencies",
+    "quote": "We incurred $1.8 billion of legal charges during fiscal year 2008 primarily related to the European Commission fine of $1.4 billion (EUR 899 million)",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "legal charges",
+    "year": "FY2007",
+    "amount": 511,
+    "src": "MD&A",
+    "quote": "as compared with $511 million of legal charges during fiscal year 2007",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "Xbox 360 warranty expansion charge",
+    "year": "FY2007",
+    "amount": 1100,
+    "amount_note": "printed $1.1 billion",
+    "src": "MD&A",
+    "quote": "the $1.1 billion charge in fiscal year 2007 related to the expansion of our Xbox 360 warranty",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "other-than-temporary impairments of investments (below operating income, in other income)",
+    "year": "FY2007-FY2009",
+    "amount": {
+     "FY2009": 862,
+     "FY2008": 312,
+     "FY2007": 25
+    },
+    "src": "Note 3; MD&A",
+    "quote": "Other-than-temporary impairments were $862 million during the twelve months ended June 30, 2009",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "IRS payment (cash, not P&L)",
+    "year": "FY2009",
+    "amount": 4100,
+    "amount_note": "printed approximately $4.1 billion",
+    "src": "MD&A Cash Flows",
+    "quote": "Cash flow from operations decreased $2.6 billion due to payment of approximately $4.1 billion",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "goodwill/intangible impairment, inventory write-down",
+    "year": "FY2007-FY2009",
+    "amount": null,
+    "src": "MD&A; Notes",
+    "quote": "none stated; MD&A goodwill section describes only the change of annual test date from July 1 to May 1 ('does not result in adjustments ... when applied retrospectively')",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "legal contingencies accrued at 2009-06-30",
+    "year": "FY2009",
+    "amount": 1200,
+    "amount_note": "approx. $800m in other current liabilities + approx. $400m in other long-term liabilities (summary of Note 18); overcharge class actions liability approx. $800m (estimated exposure $1.8bn, ~$1.0bn paid); open verdicts: Alcatel-Lucent $512m (with interest), Uniloc $388m, i4i $200m; reasonably possible additional losses approx. $2.2bn excluding the EC Internet Explorer statement of objections",
+    "src": "Note 17 Contingencies, https://www.microsoft.com/investor/reports/ar09/10k_fr_not_16.html",
+    "quote": "approximately $800 million, which reflects our estimated exposure of $1.8 billion",
+    "filing": "10K09/AR09"
+   },
+   {
+    "item": "Office Deferral",
+    "amount_mn": 254,
+    "year": "deferred FY2010, recognized FY2011",
+    "quote": "Revenue also increased due to the $254 million Office Deferral in fiscal year 2010 and the subsequent recognition of the Office Deferral during fiscal year 2011.",
+    "src": "MD&A p.25-27",
+    "filing": "10K11"
+   },
+   {
+    "item": "Windows 7 Deferral",
+    "amount_mn": 273,
+    "year": "deferred FY2009, recognized FY2010",
+    "quote": "Fiscal year 2009 OEM revenue reflects a $273 million Windows 7 Deferral. This amount was subsequently recognized in fiscal year 2010.",
+    "src": "MD&A p.26-27; quarterly footnote (R115) also cites Windows 7 Deferral revenue of $1.7 billion in Q2 FY2010 and $1.5 billion deferred in Q1 FY2010",
+    "filing": "10K11"
+   },
+   {
+    "item": "KIN phone discontinuation charges (FY2010 cost of revenue)",
+    "amount_mn": null,
+    "year": "FY2010",
+    "quote": "Cost of revenue increased $240 million or 2%, primarily reflecting increased online costs and charges resulting from the discontinuation of the KIN phone",
+    "src": "MD&A p.25",
+    "filing": "10K11"
+   },
+   {
+    "item": "Legal charges and Yahoo! transition (FY2010 G&A)",
+    "amount_mn": null,
+    "year": "FY2010",
+    "quote": "General and administrative expenses increased $33 million or 1% due mainly to increased legal charges and transition expenses associated with the inception of the Yahoo! Commercial Agreement",
+    "src": "MD&A p.25",
+    "filing": "10K11"
+   },
+   {
+    "item": "Puerto Rican excise taxes (FY2011 G&A)",
+    "amount_mn": null,
+    "year": "FY2011",
+    "quote": "General and administrative expenses increased $159 million or 4%, due mainly to higher headcount-related expenses and new Puerto Rican excise taxes",
+    "src": "MD&A p.25",
+    "filing": "10K11"
+   },
+   {
+    "item": "US antitrust state overcharge class actions",
+    "amount_mn": null,
+    "year": "as at 2011-06-30",
+    "quote": "Contingencies note (XBRL R97): total estimated cost of state overcharge class action cases $1.9-2.0 billion; accrual $568 million at 30 Jun 2011; settlement payments $1.3 billion (period as rendered); vouchers up to $2.7 billion.",
+    "src": "R97.htm Contingencies - Additional Information (column-to-period mapping approximate as rendered)",
+    "filing": "10K11"
+   },
+   {
+    "item": "Disclosed loss contingency accruals",
+    "amount_mn": 969,
+    "year": "as at 2011-06-30",
+    "quote": "Accrual for disclosed loss contingencies: current $693 million, noncurrent $276 million; estimated maximum losses not accrued $800 million.",
+    "src": "R97.htm",
+    "filing": "10K11"
+   },
+   {
+    "item": "European Commission fine (prior period, from Selected Financial Data)",
+    "amount_mn": 1400,
+    "year": "FY2008",
+    "quote": "Includes a charge of $1.4 billion (EUR 899 million) related to the fine imposed by the European Commission in February 2008.",
+    "src": "Item 6 p.22 footnote (a)",
+    "filing": "10K11"
+   },
+   {
+    "item": "Surface RT inventory adjustments charge",
+    "year": "FY2013 (Q4)",
+    "amount": 900,
+    "net_income_effect": -596,
+    "diluted_eps_effect": -0.07,
+    "line": "Cost of revenue (Windows Division)",
+    "quote": "cost of revenue ... 'including an approximately $900 million charge for Surface RT inventory adjustments.'",
+    "src": "Item 6 footnote (a); MD&A p.27; R120/R121",
+    "filing": "10K13"
+   },
+   {
+    "item": "European Commission fine (browser choice non-compliance)",
+    "year": "FY2013 (March 2013, Q3)",
+    "amount": 733,
+    "amount_eur_mn": 561,
+    "net_income_effect": -733,
+    "diluted_eps_effect": -0.09,
+    "line": "General and administrative",
+    "quote": "'the European Commission imposed a fine of EUR 561 million (approximately $733 million).' Followed July 2012 announcement of non-compliance with the 2009 browser choice commitment.",
+    "src": "Item 1A p.19; Item 6 footnote (a); MD&A p.27 (G&A up $580m or 13%, mainly the fine); R121",
+    "filing": "10K13"
+   },
+   {
+    "item": "Goodwill impairment, Online Services Division",
+    "year": "FY2012 (Q4, 3 months ended June 30, 2012)",
+    "amount": 6193,
+    "net_income_effect": -6193,
+    "diluted_eps_effect": -0.73,
+    "line": "Separate line 'Goodwill impairment' in operating expenses",
+    "quote": "'Includes a goodwill impairment charge related to our Online Services Division business segment.'",
+    "tax_rate_effect": "+9.7 points on FY2012 effective rate (R87)",
+    "src": "R2; R75; Item 6 footnote (b); R87",
+    "filing": "10K13"
+   },
+   {
+    "item": "Windows Upgrade Offer revenue deferral/recognition",
+    "year": "FY2012 deferral, FY2013 recognition",
+    "amount": 540,
+    "line": "Revenue (shown in Corporate reconciling amounts in Note 21)",
+    "quote": "'$540 million of revenue relating to the Windows Upgrade Offer' deferred in FY2012; recognized FY2013",
+    "src": "MD&A p.27-28; R92 footnote; R115 footnote 2",
+    "filing": "10K13"
+   },
+   {
+    "item": "Nokia payments for joint strategic initiatives",
+    "year": "FY2012 and FY2013",
+    "amount": null,
+    "line": "Cost of revenue",
+    "quote": "'payments made to Nokia related to joint strategic initiatives'",
+    "note": "amount not stated",
+    "src": "MD&A p.27",
+    "filing": "10K13"
+   },
+   {
+    "item": "I.R.S. settlement (tax)",
+    "year": "FY2011",
+    "amount": null,
+    "line": "Provision for income taxes",
+    "quote": "Effective-rate reconciliation shows I.R.S. settlement -1.7 points in FY2011",
+    "src": "R87",
+    "filing": "10K13"
+   },
+   {
+    "item": "Antitrust/overcharge class actions (contingency status, not a FY2013 P&L charge stated)",
+    "year": "as of June 30, 2013",
+    "amount": null,
+    "detail": {
+     "maximum_value_of_vouchers_to_be_issued": 2700,
+     "total_estimated_cost_state_overcharge_cases_min": 1900,
+     "total_estimated_cost_state_overcharge_cases_max": 2000,
+     "accrual_remaining": 500,
+     "settlement_payments_to_date": 1400,
+     "accrual_disclosed_contingencies_current": 412,
+     "accrual_disclosed_contingencies_noncurrent": 162,
+     "amount_not_accrued_estimated_max_losses": 400
+    },
+    "src": "R98 Contingencies - Additional Information (Note 17 text not readable)",
+    "filing": "10K13"
+   }
+  ],
+  "unusual_items_summary_inside_op_profit": {
+   "FY2004": "legal charges $2.53bn (Sun settlement $1.92bn incl., EC fine EUR497m/$605m) + option transfer SBC charge 2,210",
+   "FY2005": "legal charges $2.08bn per 10K05 MD&A ($2.31bn per 10K07 MD&A; IBM, Novell, Gateway, class actions)",
+   "FY2006": "legal charges $1.32bn incl. EC fine EUR281m ($351m)",
+   "FY2007": "legal charges 511; Xbox 360 warranty charge about $1.06-1.1bn; recognition of $1.67bn Express Upgrade revenue deferred in FY2006",
+   "FY2008": "legal charges $1.8bn incl. EC fine $1.4bn (EUR899m)",
+   "FY2009": "legal charges 283; employee severance 330; $273m Windows 7 revenue deferral",
+   "FY2010": "Windows 7 deferral recognised; $254m Office deferral; KIN phone discontinuation charges (amount not stated)",
+   "FY2011": "$254m Office deferral recognised; Puerto Rico excise taxes (amount not stated)",
+   "FY2012": "goodwill impairment 6,193 (Online Services Division); $540m Windows Upgrade Offer revenue deferred",
+   "FY2013": "Surface RT inventory charge about 900; EC fine EUR561m (about $733m); $540m Upgrade Offer revenue recognised",
+   "src": "as in unusual_items"
+  },
+  "stock_based_compensation": {
+   "expense_pretax": {
+    "FY2004": 5734,
+    "FY2005": 2448,
+    "FY2006": 1715,
+    "FY2007": 1550,
+    "FY2008": 1479,
+    "FY2009": 1708,
+    "FY2010": 1891,
+    "FY2011": 2166,
+    "FY2012": 2244,
+    "FY2013": 2406
+   },
+   "presentation": "expensed inside operating expense lines; cash-flow add-back 'Stock-based compensation'",
+   "see": "stock_option_cost"
+  },
+  "share_count": {
+   "weighted_basic_m": {
+    "FY2004": 10803,
+    "FY2005": 10839,
+    "FY2006": 10438,
+    "FY2007": 9742,
+    "FY2008": 9328,
+    "FY2009": 8945,
+    "FY2010": 8813,
+    "FY2011": 8490,
+    "FY2012": 8396,
+    "FY2013": 8375
+   },
+   "weighted_diluted_m": {
+    "FY2004": 10894,
+    "FY2005": 10906,
+    "FY2006": 10531,
+    "FY2007": 9886,
+    "FY2008": 9470,
+    "FY2009": 8996,
+    "FY2010": 8927,
+    "FY2011": 8593,
+    "FY2012": 8506,
+    "FY2013": 8470
+   },
+   "period_end_m": {
+    "FY2004": 10862,
+    "FY2005": 10710,
+    "FY2006": 10062,
+    "FY2007": 9380,
+    "FY2008": 9151,
+    "FY2009": 8908,
+    "FY2010": 8668,
+    "FY2011": 8376,
+    "FY2012": 8381,
+    "FY2013": 8328
+   },
+   "rollforward_FY2011-13": {
+    "FY2013": {
+     "beginning": 8381,
+     "issued": 105,
+     "repurchased": -158,
+     "ending": 8328
+    },
+    "FY2012": {
+     "beginning": 8376,
+     "issued": 147,
+     "repurchased": -142,
+     "ending": 8381
+    },
+    "FY2011": {
+     "beginning": 8668,
+     "issued": 155,
+     "repurchased": -447,
+     "ending": 8376
+    }
+   },
+   "src": "income statements; balance sheets; 10K13 R99"
+  },
+  "repurchases": {
+   "cash_flow_common_stock_repurchased": {
+    "FY2004": 3383,
+    "FY2005": 8057,
+    "FY2006": 19207,
+    "FY2007": 27575,
+    "FY2008": 12533,
+    "FY2009": 9353,
+    "FY2010": 11269,
+    "FY2011": 11555,
+    "FY2012": 5029,
+    "FY2013": 5360
+   },
+   "program_amounts": {
+    "FY2011": {
+     "shares_m": 447,
+     "amount": 11458
+    },
+    "FY2012": {
+     "shares_m": 142,
+     "amount": 4000
+    },
+    "FY2013": {
+     "shares_m": 158,
+     "amount": 4607
+    },
+    "FY2009": {
+     "shares_m": 318,
+     "amount": 8200
+    },
+    "src": "10K13 R100/R101; AR09 Note 18"
+   },
+   "presentation_differences": "Cash paid, program amounts and equity-statement reductions differ each year (e.g. FY2013 4,607 / 5,360 / 5,432); the filings read do not reconcile them.",
+   "authorisations": "$30bn four-year program approved 2004-07-20 (10K05); $40.0bn program approved 2008-09-22, expiring 2013-09-30, $3,614m remaining at 30 Jun 2013 (10K13 Item 5); no new authorisation found in documents dated on or before 2013-08-30. FY2007 included a tender offer (AR09).",
+   "q4_fy2013_purchases": {
+    "April 2013": {
+     "shares": 0,
+     "avg_price": 0.0,
+     "remaining_mn": 4614
+    },
+    "May 2013": {
+     "shares": 7002462,
+     "avg_price": 32.61,
+     "remaining_mn": 4386
+    },
+    "June 2013": {
+     "shares": 23632259,
+     "avg_price": 32.65,
+     "remaining_mn": 3614
+    },
+    "total_shares": 30634721,
+    "note": "Repurchases made in the open market or through call options exercised with a counterparty (per Item 5)."
+   }
+  },
+  "dividends": {
+   "declared_per_share": {
+    "FY2004": 0.16,
+    "FY2005": 3.4,
+    "FY2006": 0.35,
+    "FY2007": 0.4,
+    "FY2008": 0.44,
+    "FY2009": 0.52,
+    "FY2010": 0.52,
+    "FY2011": 0.64,
+    "FY2012": 0.8,
+    "FY2013": 0.92
+   },
+   "cash_paid": {
+    "FY2004": 1729,
+    "FY2005": 36112,
+    "FY2006": 3545,
+    "FY2007": 3805,
+    "FY2008": 4015,
+    "FY2009": 4468,
+    "FY2010": 4578,
+    "FY2011": 5180,
+    "FY2012": 6385,
+    "FY2013": 7455
+   },
+   "FY2005_special": "FY2005 $3.40 declared includes a $3.00 special dividend; cash paid 36,112 (AR05 Note 12)",
+   "latest_declaration": "$0.23 declared 2013-06-12, record 2013-08-15, payable 2013-09-12, total $1,916m (PR0612; 10K13 R102)"
+  },
+  "unearned_revenue_and_deferrals": {
+   "FY2011-13": {
+    "deferral": {
+     "FY2013": 44253,
+     "FY2012": 36104,
+     "FY2011": 31227
+    },
+    "recognition": {
+     "FY2013": -41921,
+     "FY2012": -33347,
+     "FY2011": -28935
+    }
+   },
+   "policy": "Windows 8.1 'did not meet the definition of an upgrade' 'and thus have not deferred revenue related to this planned release.' (10K13 R31)",
+   "deferral_programs": "Express Upgrade (FY2006 deferral, $1.67bn recognised FY2007); Windows 7 upgrade option ($273m deferred FY2009 per 10K11; $1.5bn deferred Q1 FY2010 and $1.7bn recognised Q2 FY2010 per 10K11 quarterly footnote); Office deferral $254m (FY2010 to FY2011); Windows Upgrade Offer $540m (FY2012 to FY2013)"
+  },
+  "cash_conversion": {
+   "ocf_to_ni": {
+    "FY2004": 1.79,
+    "FY2005": 1.36,
+    "FY2006": 1.14,
+    "FY2007": 1.27,
+    "FY2008": 1.22,
+    "FY2009": 1.31,
+    "FY2010": 1.28,
+    "FY2011": 1.17,
+    "FY2012": 1.86,
+    "FY2013": 1.32
+   },
+   "FY2009_irs_payment": "Cash flow from operations decreased $2.6bn 'due to payment of approximately $4.1 billion' to the IRS (AR09 MD&A)"
+  },
+  "acquisitions_and_goodwill": {
+   "acquisitions_cash": {
+    "FY2004": 4,
+    "FY2005": 207,
+    "FY2006": 649,
+    "FY2007": 1150,
+    "FY2008": 8053,
+    "FY2009": 868,
+    "FY2010": 245,
+    "FY2011": 71,
+    "FY2012": 10112,
+    "FY2013": 1584
+   },
+   "goodwill": {
+    "FY2004": 3115,
+    "FY2005": 3309,
+    "FY2006": 3866,
+    "FY2007": 4760,
+    "FY2008": 12108,
+    "FY2009": 12503,
+    "FY2010": 12394,
+    "FY2011": 12581,
+    "FY2012": 13452,
+    "FY2013": 14655
+   },
+   "intangibles": {
+    "FY2004": 569,
+    "FY2005": 499,
+    "FY2006": 539,
+    "FY2007": 878,
+    "FY2008": 1973,
+    "FY2009": 1759,
+    "FY2010": 1158,
+    "FY2011": 744,
+    "FY2012": 3170,
+    "FY2013": 3083
+   },
+   "note": "Large cash acquisitions: FY2008 8,053; FY2012 10,112 (line includes purchases of intangible and other assets). FY2012 goodwill impairment 6,193 in Online Services Division. Target names were not captured from the filings read (gap)."
+  },
+  "investment_portfolio": {
+   "cash_plus_sti": {
+    "FY2004": 60592,
+    "FY2005": 37751,
+    "FY2006": 34161,
+    "FY2007": 23411,
+    "FY2008": 23662,
+    "FY2009": 31447,
+    "FY2010": 36788,
+    "FY2011": 52772,
+    "FY2012": 63040,
+    "FY2013": 77022
+   },
+   "equity_and_other_investments": {
+    "FY2004": 12210,
+    "FY2005": 11004,
+    "FY2006": 9232,
+    "FY2007": 10117,
+    "FY2008": 6588,
+    "FY2009": 4933,
+    "FY2010": 7754,
+    "FY2011": 10865,
+    "FY2012": 9776,
+    "FY2013": 10844
+   },
+   "otti_in_other_income": {
+    "FY2003": 1150,
+    "FY2005": 152,
+    "FY2006": 408,
+    "FY2007": 25,
+    "FY2008": 312,
+    "FY2009": 862
+   },
+   "src": "balance sheets; other income notes"
+  },
+  "taxes": {
+   "effective_rate": {
+    "FY2004": 0.3303,
+    "FY2005": 0.2631,
+    "FY2006": 0.3101,
+    "FY2007": 0.3003,
+    "FY2008": 0.2575,
+    "FY2009": 0.265,
+    "FY2010": 0.25,
+    "FY2011": 0.1753,
+    "FY2012": 0.2375,
+    "FY2013": 0.1918
+   },
+   "FY2011-13_reconciliation": {
+    "FY2013": {
+     "statutory": 35.0,
+     "foreign_earnings_lower_rates": -17.5,
+     "goodwill_impairment": 0.0,
+     "irs_settlement": 0.0,
+     "other": 1.7,
+     "effective": 19.2
+    },
+    "FY2012": {
+     "statutory": 35.0,
+     "foreign_earnings_lower_rates": -21.1,
+     "goodwill_impairment": 9.7,
+     "irs_settlement": 0.0,
+     "other": 0.2,
+     "effective": 23.8
+    },
+    "FY2011": {
+     "statutory": 35.0,
+     "foreign_earnings_lower_rates": -15.6,
+     "goodwill_impairment": 0.0,
+     "irs_settlement": -1.7,
+     "other": -0.2,
+     "effective": 17.5
+    }
+   },
+   "FY2005": "IRS examination settlement lowered the rate by 4.7 points ($776m accrued-tax reversal) (AR05 Note 10, MD&A)"
+  },
+  "legal_contingencies": {
+   "2007-06-30": "antitrust class-action liability about $1.2bn; total estimated cost $1.7-1.9bn (AR07 Note 17)",
+   "2009-06-30": "about $1.2bn legal accruals (AR09 Note 18)",
+   "2011-06-30": "overcharge class actions accrual $568m; disclosed loss contingency accruals $693m current, $276m noncurrent (10K11 R97)",
+   "2013-06-30": "overcharge class actions accrual remaining $500m; total estimated cost $1.9-2.0bn (10K13 R98)"
+  },
+  "employees": "about 99,000 full-time at 30 Jun 2013 (10K13 Item 1 p.13)",
+  "not_captured": [
+   "related-party transactions",
+   "off-balance-sheet arrangements and purchase commitments beyond the FY2009 contractual obligations total",
+   "names of acquired companies"
+  ]
+ },
+ "share_data": {
+  "cover_shares_2013-07-18": 8329956402,
+  "period_end_shares_m": 8328,
+  "w_basic_m": 8375,
+  "w_diluted_m": 8470,
+  "eps_basic": 2.61,
+  "eps_diluted": 2.58,
+  "non_affiliate_value_2012-12-31": 202945146270,
+  "dps_declared_FY2013": 0.92,
+  "quarterly_dividend_latest": 0.23,
+  "src": "10K13 cover page, R2, R4"
+ },
+ "market_cap": {
+  "published": [
+   {
+    "date": "2013-08-22 close (pre-announcement)",
+    "usd_bn": 269,
+    "source": "AP0824",
+    "quote": "Now, Microsoft's market value is $269 billion, less than half of its value when Ballmer came to power.",
+    "price_note": "the article does not say which price; $269bn matches the 2013-08-22 close of $32.39 x about 8.33bn shares, not the 2013-08-23 close of $34.75 also quoted in the article"
+   },
+   {
+    "date": "2013-08-22 (pre-announcement)",
+    "usd_bn": 270,
+    "source": "FORT0823",
+    "quote": "compared to the $270 billion it was at before the news broke of his pending retirement"
+   },
+   {
+    "date": "2012-12-31",
+    "usd_bn": 202.945,
+    "source": "10K13 cover",
+    "note": "non-affiliate shares only"
+   }
+  ],
+  "context_prices_from_news": {
+   "2013-08-22_close": 32.39,
+   "2013-08-23_close": 34.75,
+   "src": "AP0824 ('Microsoft rose $2.36, or 7 percent, to close at $34.75.'); Fortune 2013-08-23 'previous close $32.39'",
+   "note": "news context only, not the as-of price"
+  }
+ },
+ "yields": {
+  "us10y_2013-08-29": 0.0275,
+  "us10y_2013-08-23": 0.0282,
+  "us10y_week_ending_2013-08-23_avg": 0.0286,
+  "local10y": "USD case: local = US",
+  "source": "H15_0826 (published 2013-08-26: 19-23 Aug values 2.88/2.82/2.87/2.90/2.82, weekly average 2.86); H15_0903 for the 2013-08-29 value of 2.75 (released in H.15's daily update the next business day, 2013-08-30; the weekly document itself is dated 2013-09-03)",
+  "note": "The 2013-08-30 value (2.78%) was first published after as-of and is not used."
+ },
+ "price": {
+  "date": "2013-08-29",
+  "close": 33.55,
+  "currency": "USD",
+  "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+  "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
+ },
+ "organic_capital_history": {
+  "year_ends_reachable": [
+   "FY2004",
+   "FY2005",
+   "FY2006",
+   "FY2007",
+   "FY2008",
+   "FY2009",
+   "FY2010",
+   "FY2011",
+   "FY2012",
+   "FY2013"
+  ],
+  "count": 10,
+  "earliest": "2004-06-30",
+  "note": "All ten fiscal year-end balance sheets (30 Jun 2004 to 30 Jun 2013) were read from 10-Ks filed 2005-2013; every one balances (assets = liabilities + equity). An eleventh year-end (30 Jun 2003) is in the FY2004 10-K, which was not read. ic_org is near zero or negative throughout because unearned revenue exceeds net operating assets."
+ },
+ "gaps": [
+  {
+   "field": "Item 8 printed page numbers",
+   "years": "all",
+   "where_looked": "sec.gov 10-K documents; the fetch tool stops at 120,000 characters (about MD&A p.25-30)",
+   "resolution": "src cites XBRL R pages (FY2011, FY2013) or the page name of Microsoft's own copy (FY2005, FY2007, FY2009)"
+  },
+  {
+   "field": "source of Item 8 for FY2005, FY2007, FY2009 10-Ks",
+   "years": "FY2003-FY2009 statements",
+   "where_looked": "sec.gov main document and complete-submission .txt (both cut at 120,000 characters); shell access to sec.gov is blocked",
+   "resolution": "read from microsoft.com/investor/reports/ar05, ar07, ar09 (Microsoft's copy of the same 10-K, published with the annual report); each matched the sec.gov Item 6 figures exactly"
+  },
+  {
+   "field": "FY2004 SBC tax benefit and net-of-tax amount",
+   "years": "FY2004",
+   "where_looked": "AR05 Notes 1, 10, 14 and MD&A",
+   "resolution": "null; FY2004 option transfer charge after tax is given (1,480)"
+  },
+  {
+   "field": "tax-benefit cells FY2005-FY2009",
+   "years": "FY2005-FY2009",
+   "where_looked": "AR07 Note 14, AR09 Note 20",
+   "resolution": "digits read from garbled cells, no printed total to confirm; FY2009 598 confirmed by 10K11 R107"
+  },
+  {
+   "field": "FY2004 as presented in the FY2006 10-K",
+   "years": "FY2004",
+   "where_looked": "not read",
+   "resolution": "FY2004 taken from the FY2005 10-K"
+  },
+  {
+   "field": "amounts for FY2010 KIN charges, FY2010 legal charges, FY2011 Puerto Rico excise taxes, Nokia payments FY2012-13",
+   "years": "FY2010-FY2013",
+   "where_looked": "10K11 and 10K13 MD&A",
+   "resolution": "mentioned without amounts"
+  },
+  {
+   "field": "MD&A after about p.30 of 10K13 (MBD, E&D, corporate, other income, taxes, liquidity)",
+   "years": "FY2013",
+   "where_looked": "10K13 main document (cut at 120,000 characters)",
+   "resolution": "same facts taken from XBRL R pages where available"
+  },
+  {
+   "field": "repurchase amounts by presentation",
+   "years": "FY2005-FY2013",
+   "where_looked": "cash flow statements, equity notes, program tables",
+   "resolution": "all three recorded as printed; not reconciled in the text read"
+  },
+  {
+   "field": "segment bases",
+   "years": "FY2009-FY2013",
+   "where_looked": "10K11, 10K13 Note 21 and MD&A",
+   "resolution": "note basis used; FY2011 differs between filings (recast); R1 window FY2011-13 on one basis"
+  },
+  {
+   "field": "deferred income tax liability line",
+   "years": "FY2004-FY2009",
+   "where_looked": "balance sheets",
+   "resolution": "not presented as a separate line in those years (null by presentation)"
+  },
+  {
+   "field": "related parties, off-balance-sheet items, acquired company names",
+   "years": "all",
+   "where_looked": "not reached in the notes read",
+   "resolution": "not captured"
+  },
+  {
+   "field": "published market cap at a stated price near as-of",
+   "years": "2013-08",
+   "where_looked": "AP, Fortune (two articles), CSM; NPR blocked, The Register paywall",
+   "resolution": "pre-announcement figures only ($269-270bn)"
+  },
+  {
+   "field": "price",
+   "years": "2013-08-29",
+   "where_looked": "n/a",
+   "resolution": "awaiting Mike (actual unadjusted close)"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "start_date": "2014-03-28",
+ "end_date": "2026-12-11",
+ "price_start": 152.64,
+ "price_end": 1542.0,
+ "currency": "CNY",
+ "dividends_per_share": 306.178594,
+ "dividends_per_start_share": 370.476098,
+ "dividend_count": 17,
+ "specials": [
+  {
+   "ex_date": "2022-12-27",
+   "amount": 21.91
+  },
+  {
+   "ex_date": "2023-12-20",
+   "amount": 19.106
+  }
+ ],
+ "split_factor": 1.21,
+ "splits": [
+  {
+   "ex_date": "2014-06-25",
+   "ratio": 1.1,
+   "description": "10送1 bonus shares (FY2013 plan)",
+   "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml"
+  },
+  {
+   "ex_date": "2015-07-17",
+   "ratio": 1.1,
+   "description": "10送1 bonus shares (FY2014 plan)",
+   "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml"
+  }
+ ],
+ "spin_offs": [],
+ "price_end_sources": [
+  "https://finance.yahoo.com/quote/600519.SS?webview=1 (At close: December 11 at 3:00:01 PM GMT+8, 1,542.00 CNY; +16.48 (+1.08%); previous close 1,525.52; day range 1,510.60-1,550.00)",
+  "https://tradingeconomics.com/600519:ch (stored copy retrieved 2026-12-12 12:38 UTC: 'traded at 1,542.00 this Friday December 11th', +16.48 (+1.08%))"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2014-06-25",
+    "amount": 4.374,
+    "type": "final cash dividend FY2013 (10派43.74, alongside 10送1); per pre-bonus share",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 4.8114,
+    "per_end_share": 3.976364
+   },
+   {
+    "ex_date": "2015-07-17",
+    "amount": 4.374,
+    "type": "final cash dividend FY2014 (10派43.74, alongside 10送1); per pre-bonus share as outstanding on ex-date",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 5.29254,
+    "per_end_share": 4.374
+   },
+   {
+    "ex_date": "2016-07-01",
+    "amount": 6.171,
+    "type": "final cash dividend FY2015 (10派61.71)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 7.46691,
+    "per_end_share": 6.171
+   },
+   {
+    "ex_date": "2017-07-07",
+    "amount": 6.787,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 8.21227,
+    "per_end_share": 6.787
+   },
+   {
+    "ex_date": "2018-06-15",
+    "amount": 10.999,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 13.30879,
+    "per_end_share": 10.999
+   },
+   {
+    "ex_date": "2019-06-28",
+    "amount": 14.539,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 17.59219,
+    "per_end_share": 14.539
+   },
+   {
+    "ex_date": "2020-06-24",
+    "amount": 17.025,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 20.60025,
+    "per_end_share": 17.025
+   },
+   {
+    "ex_date": "2021-06-25",
+    "amount": 19.293,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 23.34453,
+    "per_end_share": 19.293
+   },
+   {
+    "ex_date": "2022-06-30",
+    "amount": 21.675,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 26.22675,
+    "per_end_share": 21.675
+   },
+   {
+    "ex_date": "2022-12-27",
+    "amount": 21.91,
+    "type": "special cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://static.cninfo.com.cn/finalpage/2022-12-21/1215407396.PDF ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 26.5111,
+    "per_end_share": 21.91
+   },
+   {
+    "ex_date": "2023-06-30",
+    "amount": 25.911,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 31.35231,
+    "per_end_share": 25.911
+   },
+   {
+    "ex_date": "2023-12-20",
+    "amount": 19.106,
+    "type": "special cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://stock.10jqka.com.cn/20231214/c653148326.shtml ; https://finance.sina.com.cn/roll/2023-12-13/doc-imzxwsyn9510315.shtml ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 23.11826,
+    "per_end_share": 19.106
+   },
+   {
+    "ex_date": "2024-06-19",
+    "amount": 30.876,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 37.35996,
+    "per_end_share": 30.876
+   },
+   {
+    "ex_date": "2024-12-20",
+    "amount": 23.882,
+    "type": "interim cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 28.89722,
+    "per_end_share": 23.882
+   },
+   {
+    "ex_date": "2025-06-26",
+    "amount": 27.673,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://static.cninfo.com.cn/finalpage/2025-06-14/1223879819.PDF ; https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 33.48433,
+    "per_end_share": 27.673
+   },
+   {
+    "ex_date": "2025-12-19",
+    "amount": 23.957,
+    "type": "interim cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 28.98797,
+    "per_end_share": 23.957
+   },
+   {
+    "ex_date": "2026-06-26",
+    "amount": 28.02423,
+    "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+    "source": "https://stock.10jqka.com.cn/20260626/c677729917.shtml ; https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+    "per_start_share": 33.909318,
+    "per_end_share": 28.02423
+   }
+  ],
+  "price_end_total": 1865.82,
+  "dividends_total": 370.476098,
+  "end_value_per_start_share": 2236.296098,
+  "years": 12.706366,
+  "realized_annual_return": 0.235248
+ },
+ "notes": "End price RMB 1542.00 = SSE close Fri 2026-12-11, unadjusted, A-share 600519 (RMB). Two sources agree exactly (Yahoo 600519.SS and Tradingeconomics); Yahoo's previous close 1,525.52 equals the Dec 10 close recorded in ref_600519-2017.json, tying the date. Dividends: 17 cash dividends with ex-dates 2014-06-25 through 2026-06-26, gross (含税), no reinvestment. Per-share amount = (每10股派X元)/10 on shares outstanding at the ex-date; for 2014 and 2015 the cash is paid on pre-bonus shares (bonus and cash share the same record/ex date), so 4.374 per pre-bonus share. First three rows (FY2013, FY2014, FY2015 finals) from CFI fhpx table (gives 股权登记日 and 除权除息日) and matched by Sohu fhsp (dates and amounts agree). The 14 rows from 2017-07-07 to 2026-06-26 are reused from ref_600519-2017.json; I re-fetched CFI and Sohu on 2026-12-13 and every regular row's ex-date and per-10 amount matches; Sohu also lists the two specials (219.1/10 ex 2022-12-27; 191.06/10 ex 2023-12-20) matching the ref. Per year: 2014 1, 2015 1, 2016 1, 2017 1, 2018 1, 2019 1, 2020 1, 2021 1, 2022 2 (final + special), 2023 2 (final + special), 2024 2 (final + interim), 2025 2 (final + interim), 2026 1 (final). EXCLUDED: 2026 interim dividend RMB 25.60/share (每10股派256.00元): CFI shows record date 2026-12-17 and ex-date 2026-12-18, and Sohu lists 2026-12-18 - both after the 2026-12-11 end date. Also excluded: FY2012 final (ex 2013-06-07, before start). Bonus shares: 10送1 ex 2014-06-25 and 10送1 ex 2015-07-17 (CFI 送股 column = 1 for both; Sohu shows the same; Sohu's text for the two rows is identical, but CFI shows them as separate FY2013 and FY2014 plans with distinct record dates 2014-06-24 and 2015-07-16). No 送转 from 2016 onward on CFI or Sohu. split_factor = 1.1 x 1.1 = 1.21. dividends_per_share is per end-of-window share (2014 row /1.21, 2015 row /1.1, later rows /1); dividends_per_start_share multiplies each row by the bonus factor accumulated by its ex-date (2014 x1.0, 2015 x1.1, 2016 onward x1.21). Buybacks/cancellations 2024-2026 are not splits and are ignored. No spin-offs. Start price 152.64 is Mike's unadjusted close for 2014-03-28 as given; not re-verified here.",
+ "entered_at": "2026-12-13T07:27:19+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}

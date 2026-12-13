@@ -1,0 +1,130 @@
+{
+ "ticker": "KHC",
+ "validation": "validation_KHC-2017.json",
+ "owner_earnings": 4082.3881,
+ "treasury": {
+  "cash": 4204,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   645,
+   2046,
+   29713
+  ]
+ },
+ "diluted_shares": 1225.476,
+ "price": 92.94,
+ "price_date": "2017-02-23",
+ "currency": "USD",
+ "discount_rate": 0.12,
+ "discount_rate_reason": "USD base 10% (fixed); Step 3b: variability +0.0 (0 operating-profit falls >15% in FY2014-16), leverage +1.0 (net debt / EBITDA 3.77x), cyclical 0; moat add-on: blind score 17/30 none -> +1.0; total capped at +2.0; r 12.0%",
+ "terminal_growth_cap": 0.0239,
+ "terminal_growth_cap_reason": "min(r - 7 points = 5.00%, US 10-year 2.388% on 23 Feb 2017)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "none",
+  "net_debt_ebitda": 3.771,
+  "cyclical": false,
+  "window": "FY2014-FY2016"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.12,
+  "basis": "lower of 3-year average organic ROIC 63.7% (FY2014-16, entity changes inside) and incremental 130.2% (FY2014->16), house cap 60%; terminal by blind moat class none"
+ },
+ "bridge": [
+  {
+   "label": "Noncontrolling interest (book)",
+   "amount": -216,
+   "reason": "addendum §5: NCI at book (10K16 R4)"
+  }
+ ],
+ "bridge_note": "Series A preferred redeemed before year-end (no claim left); accrued postemployment costs not deducted",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0139,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0239,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.03,
+   "g2": 0.018,
+   "tg": 0.0239,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0139,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0239,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.03,
+   "g2": 0.018,
+   "tg": 0.0239,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": -0.046313166169937636,
+  "weights_basis": "segment revenue",
+  "segments": [
+   {
+    "name": "Kraft Heinz consolidated, pro forma net sales",
+    "weight": 1.0,
+    "cagr": -0.0463,
+    "cagr_used": -0.0463
+   }
+  ],
+  "years": 2,
+  "op_cagr5": 0.0,
+  "g1": 0.0,
+  "window": "FY2014-FY2016 pro forma (2-year)",
+  "sources": "10K16 pro forma net sales (evidence segments_R1.consolidated_pro_forma_total)",
+  "excluded": "segment split not used: pro forma segment sales for FY2014-15 not published",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: no comparable operating-profit history (Kraft Heinz exists from 2 Jul 2015; purchase accounting; pro forma operating income not published): R0's history input set to 0 as a data limit -> g1 0.00%; R1: pro forma net sales CAGR FY2014-16 -4.63% -> g1 0.00%. Owner earnings margins FY2014 13.4%, FY2015 12.7%, FY2016 20.1%. Literal-reading sensitivity: reported operating profit FY2014-16 97.9% a year -> R0 g1 15% cap; valued on 2026-12-13 before the freeze, that reading gives a fair value of $26.91 (vs price $92.94), so the choice between readings changes no signal.",
+ "price_note": "NASDAQ close 2017-02-23 USD 92.94, actual unadjusted (via Mike)"
+}

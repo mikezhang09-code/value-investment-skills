@@ -1,0 +1,128 @@
+{
+ "case": "MSFT-2013",
+ "evidence_cutoff": "2013-08-30",
+ "files_opened": [
+  "backtest/cases/MSFT-2013/backtest_MSFT-2013_data.json (branch backtest/tranche-a, commit 56163e3)",
+  "references/moat-analysis.md (Moat Scorecard)",
+  "references/earnings-quality-and-distortions.md (Gate condition; Report Section Requirements)"
+ ],
+ "moat": {
+  "pricing_power": {
+   "score": 2,
+   "files_only_score": 2,
+   "basis": "files",
+   "evidence": "Between anchors 1 and 3. Gross margin fell from 81.8% (FY2004) and 84.8% (FY2005) to 74.0% (FY2013), down every year since FY2010 (80.2%, 77.7%, 76.2%, 74.0%), a move of more than 5 points (moat_facts.gross_margin_series). Much of the fall is mix (Xbox, Surface, online costs; Surface RT inventory charge ~$900m in cost of revenue FY2013), and core segment margins stay high (Business Division 65%, Windows 48% in FY2013, segment_op_margins_FY2013_note_basis). But the file shows no price rises above inflation and several signs of pressure: 'significant price competition' (10K05, 10K07), 'continued pricing pressure from our competitors' (10K11 p.8), OEM premium mix down 10 points to 64% with OEM revenue -16% on units -2% (10K09 p.24), Windows OEM revenue -10% ex Upgrade Offer in FY2013 (10K13). General knowledge to 2013 adds nothing that moves it."
+  },
+  "customer_retention": {
+   "score": 5,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Files: between anchors 3 and 5. No renewal rate is given, but the contractual base grew steadily: total unearned revenue 8,177 (FY2004) to 22,399 (FY2013), volume-licensing unearned revenue 18,871 at 30 Jun 2013 (10K13 R92); about 45% (FY2007) then about 50% (FY2011) of Server revenue from multi-year volume licensing (10K07 p.4, 10K11 p.27); Software Assurance renewals (10K07 p.9, 10K13 p.11); no customer above 10% of revenue (10K09 p.11). Knowledge to as-of: the switching cost of enterprise Windows/Office/server estates (file formats, directory and server integration, retraining) was widely documented before 2013, which meets the anchor-5 alternative 'switching demonstrably costly (data, integration)'."
+  },
+  "market_share_stability": {
+   "score": 5,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "Files: no market-share figures; only 'we are the leader in PC operating system software products' (10K05 p.10) and 'Apple ... has made inroads in share' (10K09 p.4), so files-only is 2 and a data gap. Knowledge to as-of: Windows held roughly 90% of PC operating systems and Office the large majority of office suites through 2004-2013 (Mac gained only a few points), which meets anchor 5 'holds above 40% of a defined market'. Caveat: in the wider device market (smartphones and tablets, growing fast by 2012-13) Microsoft's share was small; that weakness is scored under moat trend, not here."
+  },
+  "returns_vs_peers": {
+   "score": 5,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Computed from the file (NOPAT = op_profit x (1 - eff_tax)): on ic_org the capital base is near zero or negative in every year, so ROIC is not meaningful; on ic_org_excl_unearned_revenue ROIC was 91-271% (FY2004-13), and adding goodwill and intangibles it was still 47-138%, lowest 47% in FY2012 (goodwill impairment year), 55% in FY2013. Any plausible discount rate (US 10y 2.75% on 2013-08-29, yields) is exceeded by far more than 10 points in all ten years. The file has no peer ROIC, so the peer half of anchor 5 is unproven: files-only 4. Knowledge to as-of: large software and IT peers (Oracle, SAP, IBM) earned well below these returns, so 5."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "evidence": "Between anchors 3 and 5. The core franchises show a structural barrier (installed base, volume licensing, switching costs above) and core revenue held or grew: Business Division revenue 22,407 to 24,738 FY2011-13 at 65% margin, Server and Tools 16,571 to 20,295 (10K13 Note 21). But the file names credible entrants in the period: Google Apps competing with Office (10K09 p.7), Apple's 'inroads in share' (10K09 p.4), open source as 'a significant challenge to our business model' (10K07 p.12). No evidence they took material core revenue, so not 3; not 5 because entrants did establish themselves."
+  },
+  "moat_trend": {
+   "score": 2,
+   "files_only_score": 2,
+   "basis": "files",
+   "evidence": "Between anchors 1 and 3. Gross margin has fallen four years running (80.2% FY2010 to 74.0% FY2013). Operating margin excluding the named charges eased from about 38.8% (FY2011) to 37.9% (FY2012 ex 6,193 impairment) and 36.5% (FY2013 ex ~$900m Surface charge and $733m EC fine), computed from annual figures and eq_facts.unusual_items. Management cites competition and transition: 'Some of our traditional businesses such as the Windows operating system are in a period of transition' (10K13 p.25); PC market down about 9% and Windows OEM revenue down 10% ex Upgrade Offer (10K13 pp.26, 28); Windows OEM share of division revenue 80% to 65% (windows_oem_dependence); July 2013 realignment, Office Division president resigned, CEO to retire (events_before_as_of). Not 1 because Server and Tools and Business Division revenue and margins were rising and the file shows no core share loss."
+  }
+ },
+ "moat_total": 23,
+ "moat_total_files_only": 18,
+ "moat_class": "narrow",
+ "moat_class_files_only": "narrow",
+ "eq": {
+  "one_time_items": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Charges labelled one-off recur almost every year and sit inside operating income: legal charges and fines $2.53bn (FY2004), $2.08-2.31bn (FY2005), $1.32bn (FY2006), $511m (FY2007), $1.8bn incl. $1.4bn EC fine (FY2008), $283m (FY2009), $733m EC fine (FY2013); Xbox 360 warranty ~$1.06bn (FY2007); severance $330m (FY2009); goodwill impairment 6,193 (FY2012); Surface RT ~$900m (FY2013) (eq_facts.unusual_items_summary_inside_op_profit). They depress rather than inflate reported earnings, and amounts are disclosed, but legal costs behave like a recurring cost that a normalized figure should carry. Revenue deferrals (Express Upgrade, Windows 7, Office, Upgrade Offer $540m) shift timing between years. Investment gains and impairments are below the operating line. Several amounts are not stated (KIN, FY2010 legal, Puerto Rico excise, Nokia payments). Acceptable with normalization, not material."
+  },
+  "dilution": {
+   "score": 5,
+   "files_only_score": 5,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Period-end shares fell from 10,862m (FY2004) to 8,328m (FY2013), about -23%; diluted weighted shares 10,894m to 8,470m. Revenue per diluted share rose from $3.38 to $9.19 (about 11.8% a year vs revenue 8.7%); diluted EPS $0.75 to $2.58 (share_count, annual). Cash buybacks totalled about $113bn over FY2004-13 against gross issuance of 105-155m shares a year (rollforward FY2011-13). Q4 FY2013 repurchases at about $32.6 against FY2013 EPS $2.58 (about 12.6x). Note: in FY2012-13 buybacks only roughly offset issuance (shares 8,376m to 8,328m), whereas FY2006-08 and FY2011 cut the count sharply."
+  },
+  "investment_income": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "A large portfolio (cash plus short-term investments $77.0bn and equity and other investments $10.8bn at 30 Jun 2013, against equity $78.9bn) is reported entirely below operating income, with components every year: dividends and interest, realized gains, derivative and FX results, and other-than-temporary impairments (1,150 FY2003, 152 FY2005, 408 FY2006, 862 FY2009) (non_operating_in_op_profit.components). It is not mixed into operating profit (non_operating = 0 in every year). Not 5: realized gains are a swing item (1,563 in FY2004, -125 in FY2009), derivative losses recur, and the file does not say how much of the cash sits in foreign subsidiaries or what repatriation would cost (foreign earnings lowered the FY2013 tax rate by 17.5 points)."
+  },
+  "working_capital": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Customer prepayments exceed net operating assets: ic_org is near zero or negative every year (-4,332 FY2004 to -1,098 FY2013) because unearned revenue grew from 8,177 to 22,399. OCF exceeded net income every year (1.14x-1.86x; 1.31x even in FY2009 after a ~$4.1bn IRS payment). Flags: receivable days rose from about 58 (FY2004) to about 82 (FY2013) (computed AR/revenue x 365), partly June billing of volume-licensing agreements that also lifts unearned revenue; inventory rose to 1,938 at FY2013 after the ~$900m Surface RT write-down. No customer above 10%."
+  },
+  "sbc": {
+   "score": 4,
+   "files_only_score": 4,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Expensed at fair value in every year of the window (SFAS 123 adopted 1 Jul 2003 with retroactive restatement; reported NI equals fair-value NI for FY2004-05; SFAS 123(R) from FY2006) (stock_option_cost). Size fell from 5,734 in FY2004 (incl. the 2,210 option transfer charge) to about 3% of revenue and 8-10% of operating income in FY2007-13 (2,406 in FY2013). Residual options shrank from 524m (2007) to 93m (2011). Not 5: in FY2012-13 the buybacks (about $5bn a year) only roughly offset share issuance, so part of what looks like capital return is SBC absorption."
+  },
+  "related_parties": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": true,
+   "basis": "files",
+   "evidence": "Not captured: eq_facts.not_captured and gaps list 'related-party transactions' as not reached in the notes read. Scored 3 unverified per the missing-evidence rule; no figure supports a higher or lower score."
+  },
+  "off_balance_sheet": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": true,
+   "basis": "files",
+   "evidence": "Partly covered. Legal contingencies are disclosed with accruals and ranges: about $1.2bn accrued at 30 Jun 2009 with reasonably possible additional losses about $2.2bn; at 30 Jun 2013 overcharge accrual $500m remaining, other accruals $412m current and $162m noncurrent, about $400m of estimated maximum losses not accrued (legal_contingencies; unusual_items). Debt was nil before FY2009 and $15.6bn at FY2013 against $77bn cash and short-term investments. But operating leases, purchase commitments and guarantees are not captured (gaps), so the class cannot score above 3: marked unverified."
+  },
+  "acquisitions": {
+   "score": 3,
+   "files_only_score": 3,
+   "unverified": false,
+   "basis": "files",
+   "evidence": "Growth was mostly organic: total acquisition cash about $22.9bn over FY2004-13 against revenue growth from 36,835 to 77,849, and goodwill plus intangibles of 17,738 at FY2013 is 22% of equity. But the two large deals score poorly: 8,053 in FY2008 and 10,112 in FY2012 (that line includes intangibles), and a 6,193 goodwill impairment of the Online Services Division in FY2012, about three quarters of the FY2008 spend, which also added 9.7 points to the FY2012 tax rate. Online Services lost money in every year shown (-1,749 FY2009 to -1,298 FY2013). Target names are not captured. Balance is good, acquisition returns are weak: 3."
+  }
+ },
+ "eq_total": 29,
+ "eq_total_files_only": 29,
+ "gate": "Gate: 0 classes ≤2, composite 29/40 → does not fire.",
+ "unverified_classes": [
+  "related_parties",
+  "off_balance_sheet"
+ ],
+ "data_gaps": [
+  "Moat market_share_stability: no market-share figures in the evidence file (files-only score 2).",
+  "Moat returns_vs_peers: no peer ROIC in the file; ROIC computed by the scorer from op_profit, eff_tax and ic_org_excl_unearned_revenue (plus goodwill and intangibles).",
+  "Moat customer_retention: no renewal or retention rate; proxied by unearned revenue and multi-year licensing share.",
+  "EQ related_parties: not captured in the file (3, unverified).",
+  "EQ off_balance_sheet: operating leases, purchase commitments and guarantees not captured (3, unverified); legal contingencies are covered.",
+  "EQ one_time_items: amounts not stated for FY2010 KIN and legal charges, FY2011 Puerto Rico excise taxes, FY2012-13 Nokia payments.",
+  "EQ acquisitions: names of acquired companies not captured.",
+  "EQ investment_income: share of cash held abroad and repatriation tax not in the file.",
+  "Rubric: the EQ scorecard gives class titles and score bands but no per-class 1/3/5 anchors, so class scores are the scorer's judgment against the class titles."
+ ],
+ "hindsight_caveat": "The scorer recognises Microsoft and knows broadly how it fared after August 2013 (a new CEO in 2014 and a strong share-price rise driven by cloud and subscription businesses). Scores were set from the evidence file and from general knowledge dated on or before 2013-08-30 only; the knowledge-based uplifts (customer retention, market share, returns vs peers) rest on facts widely published before as-of. Use moat_total_files_only (18) as the hindsight-free reading."
+}

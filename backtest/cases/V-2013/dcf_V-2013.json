@@ -1,0 +1,122 @@
+{
+ "ticker": "V",
+ "validation": "validation_V-2013.json",
+ "owner_earnings": 4230.3433,
+ "treasury": {
+  "cash": 2186,
+  "short_term_investments": 4829,
+  "term_deposits": 0,
+  "restricted_cash": 49,
+  "debt": [
+   0
+  ]
+ },
+ "diluted_shares": 639.68,
+ "price": 202.12,
+ "price_date": "2013-11-22",
+ "currency": "USD",
+ "discount_rate": 0.105,
+ "discount_rate_reason": "USD base 10% (fixed); Step 3b: variability +0.5 (1 operating-profit fall >15% in FY2008-13: FY2012), leverage 0 (net cash), cyclical 0; moat add-on: blind score 24/30 wide -> +0.0; r 10.5%",
+ "terminal_growth_cap": 0.0275,
+ "terminal_growth_cap_reason": "min(r - 7 points = 3.50%, US 10-year 2.75% on 22 Nov 2013)",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": false,
+  "moat": "wide",
+  "net_debt_ebitda": -0.919,
+  "cyclical": false,
+  "window": "FY2008-FY2013"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.145,
+  "basis": "organic invested capital is small (386-1,046): 5-year average organic ROIC 601%; incremental not meaningful (capital fell while NOPAT rose); house cap 60%; terminal by blind moat class wide"
+ },
+ "bridge": [],
+ "bridge_note": "no noncontrolling interest and no equity-method investment of note; investment securities are in short-term investments (trading 75 + available-for-sale 1,994 current and 2,760 non-current)",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.1,
+   "g2": 0.06,
+   "tg": 0.0175,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0275,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0275,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0845,
+   "g2": 0.0507,
+   "tg": 0.0175,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1345,
+   "g2": 0.0807,
+   "tg": 0.0275,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0275,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.1345467413160506,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Visa Inc. (single reportable segment)",
+    "weight": 1.0,
+    "cagr": 0.1345,
+    "cagr_used": 0.1345
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.425,
+  "g1": 0.1345,
+  "window": "FY2010-FY2013 (3-year revenue CAGR)",
+  "sources": "10K11 R4, 10K13 R4",
+  "excluded": "none (single reportable segment)",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY2008-13 42.50% (from a FY2008 base after the 1,470 litigation provision) -> g1 = min(15%, half) = 15.00%; R1: single-segment 3-year revenue CAGR 13.45% -> g1 13.45%. Owner earnings margins FY2011 45.3%, FY2012 15.6%, FY2013 46.8%",
+ "price_note": "NYSE close 2013-11-22 USD 202.12, class A, actual unadjusted (via Mike)"
+}

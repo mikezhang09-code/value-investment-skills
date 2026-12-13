@@ -1,0 +1,584 @@
+{
+ "meta": {
+  "ticker": "V",
+  "listing": "NYSE",
+  "analysis_date": "2013-11-25",
+  "fiscal_year_end": "09-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "US GAAP",
+  "moat_evidence_cutoff": "2013-11-25",
+  "blind_scoring": true,
+  "moat_score": 24,
+  "moat_trend": 5,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 32,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Inc. Form 10-K FY2013 (year ended 30 Sep 2013), accession 0001403161-13-000011, accepted 2013-11-21 19:53:37, filing date 2013-11-22: XBRL R pages R1 (cover), R2 (balance sheet), R4 (operations), R7, R8 (cash flows), R10 (Visa Europe), R53 (investment income), R78, R79, R81 (as-converted shares), R82 (repurchases), R86 (share-based compensation), R104 (tax reconciliation); main document Item 1 and 1A (first 100k characters only)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316113000011/0001403161-13-000011-index.html",
+   "period": "10K13",
+   "published": "2013-11-22",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Inc. Form 10-K FY2011, accession 0001193125-11-315956, accepted 2011-11-17 19:39:34, filing date 2011-11-18: XBRL R2 (balance sheet), R4 (operations FY2009-11), R8 (cash flows FY2009-11); main document Item 1 (first 100k characters)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312511315956/d218694d10k.htm",
+   "period": "10K11",
+   "published": "2011-11-18",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "REL10",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Visa Inc. Form 8-K exhibit 99.1, fiscal Q4 and full-year 2010 earnings release dated 27 Oct 2010 (accession 0001193125-10-237985): balance sheet 30 Sep 2010 and 2009, operations FY2010-09, cash flows FY2010-08, adjusted net income reconciliation",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312510237985/dex991.htm",
+   "period": "REL10",
+   "published": "2010-10-27",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "REL09",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Visa Inc. Form 8-K exhibit 99.1, fiscal Q4 and full-year 2009 earnings release dated 27 Oct 2009 (accession 0001193125-09-214847): balance sheet 30 Sep 2009 and 2008, operations FY2009-08, adjusted net income reconciliation FY2009-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312509214847/dex991.htm",
+   "period": "REL09",
+   "published": "2009-10-27",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Inc. Form 10-K FY2010, accession 0001193125-10-265236, accepted 2010-11-19 16:10:39 (index only: no XBRL R pages served; main document text cut by the fetch tool inside Item 1A, before Item 6)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312510265236/0001193125-10-265236-index.html",
+   "period": "10K10",
+   "published": "2010-11-19",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K08",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Inc. Form 10-K FY2008, accession 0001193125-08-240384, accepted 2008-11-20 21:38:24, filing date 2008-11-21 (index only: main document cut by the fetch tool before Item 6; no XBRL)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312508240384/0001193125-08-240384-index.html",
+   "period": "10K08",
+   "published": "2008-11-21",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Inc. Form 10-K FY2007 (period 30 Sep 2007), accession 0001193125-07-270394, filed 2007-12-21: describes the October 2007 reorganization (Visa U.S.A., Visa International, Visa Canada and Inovant became subsidiaries; Visa Europe did not); text cut by the fetch tool before Item 6 and Item 8",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312507270394/0001193125-07-270394.txt",
+   "period": "10K07",
+   "published": "2007-12-21",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "H15",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Federal Reserve statistical release H.15 Selected Interest Rates, release dated 25 Nov 2013 (10-year Treasury constant maturity)",
+   "url": "https://www.federalreserve.gov/releases/h15/20131125/",
+   "period": "H15",
+   "published": "2013-11-25",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "class A as-converted (A + B x 0.4206 + C x 1.0)",
+    "count": 638.0,
+    "source": "10K13 R81: as-converted class A common stock 638 at 30 Sep 2013 (A 508, B 245, C 27)"
+   }
+  ],
+  "count_basis": "as-converted class A",
+  "period_end_count": 638.0,
+  "period_end_date": "2013-09-30",
+  "dilutive": 1.68,
+  "valuation_count": 639.68,
+  "weighted_avg_basic": 656,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 4980,
+  "eps_basic": 7.61,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 26870,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": []
+ },
+ "price": {
+  "value": 202.12,
+  "currency": "USD",
+  "date": "2013-11-22",
+  "basis": "ordinary",
+  "p1_timestamp": "2013-11-22 NYSE close of the class A share, the last close before the 2013-11-25 as-of; actual unadjusted close supplied by Mike 2026-12-13 (pre-2015 4:1 split)",
+  "sources": [
+   {
+    "name": "NYSE close 2013-11-22, class A, unadjusted (via Mike)",
+    "value": 202.12,
+    "date": "2013-11-22"
+   }
+  ],
+  "on_file": [],
+  "move_event": ""
+ },
+ "treasury": {
+  "as_of": "2013-09-30",
+  "cash": 2186,
+  "short_term_investments": 4829,
+  "term_deposits": 0,
+  "restricted_cash": 49,
+  "debt": [
+   0
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2008",
+    "period_end": "2008-09-30",
+    "basis": "filed",
+    "source": "REL09 (operations FY2008 column); REL10 (cash flows FY2008 column)",
+    "revenue": 6263,
+    "op_profit": 1232,
+    "non_operating": 0,
+    "pretax": 1336,
+    "tax": 532,
+    "ni": 804,
+    "da": 237,
+    "capex": 415,
+    "ocf": 531,
+    "invested_capital_organic": 910,
+    "bs_source": "REL09 (30 Sep 2008 column)",
+    "net_cash_end": 5472,
+    "op_profit_basis": "reported operating income, after the litigation provision line (FY2008 1,470; FY2012 4,100); investment income, interest and Visa Europe put revaluations are below it, so non_operating = 0"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-09-30",
+    "basis": "filed",
+    "source": "10K11 R4, R8 (FY2009 column); REL09",
+    "revenue": 6911,
+    "op_profit": 3538,
+    "non_operating": 0,
+    "pretax": 4000,
+    "tax": 1648,
+    "ni": 2353,
+    "da": 226,
+    "capex": 306,
+    "ocf": 558,
+    "invested_capital_organic": 711,
+    "bs_source": "REL10 / REL09 (30 Sep 2009 column)",
+    "net_cash_end": 4844,
+    "op_profit_basis": "reported operating income, after the litigation provision line (FY2008 1,470; FY2012 4,100); investment income, interest and Visa Europe put revaluations are below it, so non_operating = 0",
+    "cash_begin": 4979,
+    "icf": 1830,
+    "cff": -2751,
+    "fx_effect": 1,
+    "cash_end": 4617,
+    "dividends": 318,
+    "buybacks": 0,
+    "issuance": 32,
+    "acquisitions": 0,
+    "other_cash_uses": 594,
+    "break_note": "operating income +187% as the FY2008 litigation provision (1,470) and restructuring fell away; revenue +10%"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-09-30",
+    "basis": "filed",
+    "source": "10K11 R4, R8 (FY2010 column); REL10",
+    "revenue": 8065,
+    "op_profit": 4589,
+    "non_operating": 0,
+    "pretax": 4638,
+    "tax": 1674,
+    "ni": 2966,
+    "da": 265,
+    "capex": 241,
+    "ocf": 2691,
+    "invested_capital_organic": 797,
+    "bs_source": "10K11 R2; REL10 (30 Sep 2010 column)",
+    "net_cash_end": 4031,
+    "op_profit_basis": "reported operating income, after the litigation provision line (FY2008 1,470; FY2012 4,100); investment income, interest and Visa Europe put revaluations are below it, so non_operating = 0",
+    "cash_begin": 4617,
+    "icf": -1904,
+    "cff": -1542,
+    "fx_effect": 5,
+    "cash_end": 3867,
+    "dividends": 368,
+    "buybacks": 1000,
+    "issuance": 56,
+    "acquisitions": 1805,
+    "other_cash_uses": 146
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-09-30",
+    "basis": "filed",
+    "source": "10K13 R4, R8 (FY2011 column); 10K11 R4, R8",
+    "revenue": 9188,
+    "op_profit": 5456,
+    "non_operating": 0,
+    "pretax": 5656,
+    "tax": 2010,
+    "ni": 3650,
+    "da": 288,
+    "capex": 353,
+    "ocf": 3872,
+    "invested_capital_organic": 1046,
+    "bs_source": "10K11 R2 (30 Sep 2011 column)",
+    "net_cash_end": 4109,
+    "op_profit_basis": "reported operating income, after the litigation provision line (FY2008 1,470; FY2012 4,100); investment income, interest and Visa Europe put revaluations are below it, so non_operating = 0",
+    "cash_begin": 3867,
+    "icf": -2299,
+    "cff": -3304,
+    "fx_effect": -9,
+    "cash_end": 2127,
+    "dividends": 423,
+    "buybacks": 2024,
+    "issuance": 99,
+    "acquisitions": 268,
+    "other_cash_uses": 825,
+    "equity_begin": 25011,
+    "equity_end": 26437,
+    "oci_and_other": 124,
+    "equity_note": "back-solved: share-based compensation (154), dividends and repurchases recorded vs paid, and OCI on available-for-sale securities and translation"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-09-30",
+    "basis": "filed",
+    "source": "10K13 R4, R8 (FY2012 column)",
+    "revenue": 10421,
+    "op_profit": 2139,
+    "non_operating": 0,
+    "pretax": 2207,
+    "tax": 65,
+    "ni": 2144,
+    "da": 333,
+    "capex": 376,
+    "ocf": 5009,
+    "invested_capital_organic": 455,
+    "bs_source": "10K13 R2 (30 Sep 2012 column)",
+    "net_cash_end": 6100,
+    "op_profit_basis": "reported operating income, after the litigation provision line (FY2008 1,470; FY2012 4,100); investment income, interest and Visa Europe put revaluations are below it, so non_operating = 0",
+    "cash_begin": 2127,
+    "icf": -2414,
+    "cff": -2655,
+    "fx_effect": 7,
+    "cash_end": 2074,
+    "dividends": 595,
+    "buybacks": 710,
+    "issuance": 174,
+    "acquisitions": 3,
+    "other_cash_uses": 1508,
+    "equity_begin": 26437,
+    "equity_end": 27630,
+    "oci_and_other": 180,
+    "equity_note": "back-solved: share-based compensation (147), dividends and repurchases recorded vs paid, and OCI on available-for-sale securities and translation",
+    "break_note": "operating income -61%: litigation provision 4,100 (interchange class settlement), funded through the escrow"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-09-30",
+    "basis": "filed",
+    "source": "10K13 R4, R8",
+    "revenue": 11778,
+    "op_profit": 7239,
+    "non_operating": 0,
+    "pretax": 7257,
+    "tax": 2277,
+    "ni": 4980,
+    "da": 397,
+    "capex": 471,
+    "ocf": 3022,
+    "invested_capital_organic": 386,
+    "bs_source": "10K13 R2 (30 Sep 2013 column)",
+    "net_cash_end": 7015,
+    "op_profit_basis": "reported operating income, after the litigation provision line (FY2008 1,470; FY2012 4,100); investment income, interest and Visa Europe put revaluations are below it, so non_operating = 0",
+    "cash_begin": 2074,
+    "icf": -1164,
+    "cff": -1746,
+    "fx_effect": 0,
+    "cash_end": 2186,
+    "dividends": 864,
+    "buybacks": 5365,
+    "issuance": 108,
+    "acquisitions": 0,
+    "other_cash_uses": -4485,
+    "equity_begin": 27630,
+    "equity_end": 26870,
+    "oci_and_other": 381,
+    "equity_note": "back-solved: share-based compensation (179), dividends and repurchases recorded vs paid, and OCI on available-for-sale securities and translation",
+    "break_note": "operating income +238% as the FY2012 litigation provision fell away; operating cash flow after paying 4,384 of accrued litigation from the escrow"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2011": {
+    "op_profit": 5456,
+    "non_operating": 0,
+    "da": 288,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2378,
+    "maintenance_capex": 288
+   },
+   "FY2012": {
+    "op_profit": 2139,
+    "non_operating": 0,
+    "da": 333,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2378,
+    "maintenance_capex": 333
+   },
+   "FY2013": {
+    "op_profit": 7239,
+    "non_operating": 0,
+    "da": 397,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2378,
+    "maintenance_capex": 397
+   }
+  },
+  "adjustments": [],
+  "value": 4230.3433,
+  "maintenance_capex_basis": "Greenwald (purchases of property, equipment and technology less prior-year property, equipment and technology, net / prior-year revenue x revenue change), floored at depreciation and amortization because PP&E depreciation is not printed separately in the pages read (as in the MSFT-2017 case); detail {'FY2011': {'capex': 353, 'growth_capex': 189.0, 'floor_da': 288, 'maintenance': 288}, 'FY2012': {'capex': 376, 'growth_capex': 206.8, 'floor_da': 333, 'maintenance': 333}, 'FY2013': {'capex': 471, 'growth_capex': 212.8, 'floor_da': 397, 'maintenance': 397}}",
+  "tax_rate_basis": "3-year average of provision / operating income = 23.78% (addendum §5); FY2012 3.0% after the 4,100 litigation provision"
+ },
+ "notes": {
+  "op": "Operating profit = reported operating income. Inside: total operating revenues net of client (volume and support) incentives, which include the base Visa Europe licence fee of about 143 a year in other revenues (R10); operating expenses incl. share-based compensation (inside personnel), depreciation and amortization incl. amortization of acquired finite-lived intangibles, restructuring (FY2008 140, FY2009 67) and the litigation provision line (FY2008 1,470, FY2009 2, FY2010 -45, FY2011 7, FY2012 4,100, FY2013 3). Investment income, interest expense, equity in affiliates, Visa Europe put revaluations and 'other' sit below operating income in 'non-operating income' / 'other income (expense)', so non-operating items inside op_profit = 0. FY2009 line items were reclassified in later filings (personnel 1,143 -> 1,228, professional fees 353 -> 268); totals unchanged.",
+  "ic": "organic invested capital = property, equipment and technology, net + accounts receivable + settlement receivable + client incentive assets (current and non-current) + prepaid expenses and other current assets - (accounts payable + settlement payable + accrued compensation and benefits + client incentive liabilities + accrued liabilities). Excluded: cash, restricted cash (litigation escrow), trading and available-for-sale investment securities, customer collateral (equal asset and liability), income tax receivable, deferred tax assets and liabilities, other non-current assets and liabilities, goodwill, intangible assets (incl. the indefinite-lived customer relationships and reacquired rights from the 2007 reorganization), accrued litigation, debt and the FY2008 redeemable class C stock.",
+  "history": "Six fiscal years FY2008-13 (Visa Inc. formed by the October 2007 reorganisation; no consolidated statements before FY2008). Ten-year window short by four years: D12 E2 fails as a data limit.",
+  "cyclical": "meta.cyclical false: payments network; the only operating-profit fall >15% is FY2012, a litigation provision. Not a Step 3b industry.",
+  "D3.mcap": "no published market capitalisation with its price was found before as-of (evidence pack; a further search on 2026-12-13 found coverage of Visa joining the Dow in September 2013 but no market value). The 10-K cover gives only the non-affiliate float ($87.8bn at 29 Mar 2013) without the price. Left as a gap.",
+  "D3.weighted": "weighted_avg_basic = 656m diluted weighted-average class A shares as-converted (10K13 R4), the only filed as-converted weighted count: class A EPS is computed on that basis (NI 4,980 / 7.61 = 654m). The 520m basic figure counts class A shares alone. 656m vs 638m at 30 Sep 2013: FY2013 repurchases of 5,365 (class A) and class B conversion-rate reductions",
+  "D5.dates": "treasury and share count both at 30 Sep 2013",
+  "D6.cumulative": "other_cash_uses = investing other than capex and acquisitions net of the change in investment securities, FX, and financing other than dividends, buybacks and option proceeds net of the change in debt; the litigation escrow deposits and releases (financing) land here, against the litigation payments inside operating cash flow",
+  "D7.tax": "provision / operating income: FY2011 36.8%, FY2012 3.0%, FY2013 31.5%",
+  "D7.litigation": "the mechanical rule keeps the FY2012 litigation provision (4,100) inside operating profit and the 3-year margin, and its tax effect inside the 3-year tax rate. Under Visa's retrospective responsibility plan the covered litigation is funded through the escrow by reducing the class B conversion rate; that economics is not modelled here (sensitivity, not an input)",
+  "D13": "all component years (FY2011-13) began after 15 Jun 2005; share-based compensation is expensed inside operating income and not added back",
+  "treasury": "no debt at 30 Sep 2013. Litigation escrow (49) excluded as restricted; accrued litigation (5) not deducted, being payable from the escrow. Customer collateral (866) equal on both sides, excluded",
+  "shares": "valuation count = 638m as-converted class A at 30 Sep 2013 + dilution of 1.68m (basic/diluted class A EPS 7.61/7.59, i.e. 0.26%)",
+  "ronic": "organic invested capital is small (386-1,046): 5-year average organic ROIC 601%; incremental not meaningful (capital fell while NOPAT rose); house cap 60%",
+  "yields": "US 10-year 2.75% on 22 Nov 2013 (H.15 release dated 25 Nov 2013, the as-of date)",
+  "moat_sensitivity": "blind scorer: moat 24/30 wide on file plus pre-cutoff knowledge; files only 21/30. E1 passes on the knowledge reading; D12 fails on E2 (six years)."
+ },
+ "provenance": {
+  "shares.classes[class A as-converted (A + B x 0.4206 + C x 1.0)].count": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R81 Number of Shares of Class A Common Shares Outstanding on an As-Converted Basis, Sep. 30, 2013",
+   "quote": "As-converted class A common stock 638",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 638,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R4 Statements of Operations, FY2013",
+   "quote": "Net income attributable to Visa Inc. 4,980",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4980,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R4 Statements of Operations, FY2013",
+   "quote": "Basic earnings per share, Class A common stock $ 7.61",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7.61,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Balance Sheets, Sep. 30, 2013",
+   "quote": "Total equity 26,870",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 26870,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Balance Sheets, Sep. 30, 2013",
+   "quote": "Cash and cash equivalents 2,186",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2186,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Balance Sheets, Sep. 30, 2013",
+   "quote": "Investment securities: Trading 75; Available-for-sale 1,994; Investment securities, available-for-sale (non-current) 2,760",
+   "quote_scale": 1,
+   "quoted_values": [
+    75,
+    1994,
+    2760
+   ],
+   "verified": {
+    "value_read": 4829,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Balance Sheets, Sep. 30, 2013",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.restricted_cash": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Balance Sheets, Sep. 30, 2013",
+   "quote": "Restricted cash—litigation escrow 49",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 49,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R2 Balance Sheets, Sep. 30, 2013",
+   "quote": "no debt line at 30 Sep 2013",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].revenue": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R4 Statements of Operations, FY2013",
+   "quote": "Total operating revenues 11,778",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11778,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].op_profit": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R4 Statements of Operations, FY2013",
+   "quote": "Operating income 7,239",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7239,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].ni": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R4 Statements of Operations, FY2013",
+   "quote": "Net income attributable to Visa Inc. 4,980",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4980,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].da": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R8 Statements of Cash Flows, FY2013",
+   "quote": "Depreciation and amortization 397",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 397,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].capex": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R8 Statements of Cash Flows, FY2013",
+   "quote": "Purchases of property, equipment, technology and intangible assets (471)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 471,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2013].ocf": {
+   "basis": "filed",
+   "source": "10K13",
+   "page": "10K13 R8 Statements of Cash Flows, FY2013",
+   "quote": "Net cash provided by operating activities 3,022",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3022,
+    "asked_as": "label only: 10-K FY2013 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}

@@ -5987,5 +5987,1829 @@
   "entered_at": "2026-12-12T15:11:08+00:00",
   "entered_by": "outcome agent, separate from the valuation",
   "notes": "Euronext Paris RMS (EUR). Unadjusted close 11 Dec 2026 = EUR 1,230.00 (abcbourse, Zonebourse and eToro agree: -0.36% from 1,234.50, range 1,185.50-1,235.50). A MarketScreener copy showing 1,217.00 for 11 Dec was an intraday snapshot taken 11:47 UTC and was not used; Zonebourse also shows an after-hours indication of 1,219.00 at 21:30, not the official close. Dividends: 27 cash payments, gross EUR, by ex-date 4 Jun 2015 to 21 Apr 2026: interim (acompte, Feb/Mar) and balance (solde, Apr-Jun) each year from 2016, plus exceptional EUR 5.00 (ex 4 Jun 2015), EUR 5.00 (ex 7 Jun 2018), EUR 10.00 (ex 2 May 2024) and EUR 10.00 (ex 5 May 2025). The FY2014 interim of EUR 1.50 went ex 3 Mar 2015, before the 22 Apr 2015 start, and is excluded; the 2015 balance EUR 1.45 and the 2015 exceptional EUR 5.00 (voted at the 2 Jun 2015 AGM) went ex 4 Jun 2015 and are included. Count per ex-year: 2015 2, 2016-2017 2 each, 2018 3, 2019-2023 2 each, 2024 3, 2025 3, 2026 2 (the FY2026 interim will go ex in Feb 2027, outside the window). Sources: Tradingsat (2014-2023, typed acompte/solde/exceptionnel), Investing.com (Feb 2017-Apr 2026), HL (Feb 2022-Apr 2026, typed Interim/Final/Extra), Ideal-Investisseur and StockAnalysis (2021/2022-2026); 2015 and 2016 amounts also confirmed by Hermès's own AMF-filed results releases (FY2014 EUR 2.95 + EUR 5 exceptional; FY2015 EUR 3.35, interim 1.50 each). Annual totals by fiscal year reconcile (e.g. FY2023 3.50+11.50=15 ordinary + 10 exceptional; FY2024 3.50+12.50=16 + 10; FY2025 5.00+13.00=18). The Hermès issuer dividend-history page was not reached; the AMF releases stand in for 2015-2016. No splits (last split 3-for-1 in 2006, before the start), no free-share allotments to shareholders and no in-kind distributions found in the window; split_factor 1.0."
+ },
+ "600519-2014": {
+  "start_date": "2014-03-28",
+  "end_date": "2026-12-11",
+  "price_start": 152.64,
+  "price_end": 1542.0,
+  "currency": "CNY",
+  "dividends_per_share": 306.178594,
+  "dividends_per_start_share": 370.476098,
+  "dividend_count": 17,
+  "specials": [
+   {
+    "ex_date": "2022-12-27",
+    "amount": 21.91
+   },
+   {
+    "ex_date": "2023-12-20",
+    "amount": 19.106
+   }
+  ],
+  "split_factor": 1.21,
+  "splits": [
+   {
+    "ex_date": "2014-06-25",
+    "ratio": 1.1,
+    "description": "10送1 bonus shares (FY2013 plan)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml"
+   },
+   {
+    "ex_date": "2015-07-17",
+    "ratio": 1.1,
+    "description": "10送1 bonus shares (FY2014 plan)",
+    "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml"
+   }
+  ],
+  "spin_offs": [],
+  "price_end_sources": [
+   "https://finance.yahoo.com/quote/600519.SS?webview=1 (At close: December 11 at 3:00:01 PM GMT+8, 1,542.00 CNY; +16.48 (+1.08%); previous close 1,525.52; day range 1,510.60-1,550.00)",
+   "https://tradingeconomics.com/600519:ch (stored copy retrieved 2026-12-12 12:38 UTC: 'traded at 1,542.00 this Friday December 11th', +16.48 (+1.08%))"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2014-06-25",
+     "amount": 4.374,
+     "type": "final cash dividend FY2013 (10派43.74, alongside 10送1); per pre-bonus share",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 4.8114,
+     "per_end_share": 3.976364
+    },
+    {
+     "ex_date": "2015-07-17",
+     "amount": 4.374,
+     "type": "final cash dividend FY2014 (10派43.74, alongside 10送1); per pre-bonus share as outstanding on ex-date",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 5.29254,
+     "per_end_share": 4.374
+    },
+    {
+     "ex_date": "2016-07-01",
+     "amount": 6.171,
+     "type": "final cash dividend FY2015 (10派61.71)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 7.46691,
+     "per_end_share": 6.171
+    },
+    {
+     "ex_date": "2017-07-07",
+     "amount": 6.787,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 8.21227,
+     "per_end_share": 6.787
+    },
+    {
+     "ex_date": "2018-06-15",
+     "amount": 10.999,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 13.30879,
+     "per_end_share": 10.999
+    },
+    {
+     "ex_date": "2019-06-28",
+     "amount": 14.539,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 17.59219,
+     "per_end_share": 14.539
+    },
+    {
+     "ex_date": "2020-06-24",
+     "amount": 17.025,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 20.60025,
+     "per_end_share": 17.025
+    },
+    {
+     "ex_date": "2021-06-25",
+     "amount": 19.293,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 23.34453,
+     "per_end_share": 19.293
+    },
+    {
+     "ex_date": "2022-06-30",
+     "amount": 21.675,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 26.22675,
+     "per_end_share": 21.675
+    },
+    {
+     "ex_date": "2022-12-27",
+     "amount": 21.91,
+     "type": "special cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://static.cninfo.com.cn/finalpage/2022-12-21/1215407396.PDF ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 26.5111,
+     "per_end_share": 21.91
+    },
+    {
+     "ex_date": "2023-06-30",
+     "amount": 25.911,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 31.35231,
+     "per_end_share": 25.911
+    },
+    {
+     "ex_date": "2023-12-20",
+     "amount": 19.106,
+     "type": "special cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://stock.10jqka.com.cn/20231214/c653148326.shtml ; https://finance.sina.com.cn/roll/2023-12-13/doc-imzxwsyn9510315.shtml ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 23.11826,
+     "per_end_share": 19.106
+    },
+    {
+     "ex_date": "2024-06-19",
+     "amount": 30.876,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 37.35996,
+     "per_end_share": 30.876
+    },
+    {
+     "ex_date": "2024-12-20",
+     "amount": 23.882,
+     "type": "interim cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 28.89722,
+     "per_end_share": 23.882
+    },
+    {
+     "ex_date": "2025-06-26",
+     "amount": 27.673,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://static.cninfo.com.cn/finalpage/2025-06-14/1223879819.PDF ; https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 33.48433,
+     "per_end_share": 27.673
+    },
+    {
+     "ex_date": "2025-12-19",
+     "amount": 23.957,
+     "type": "interim cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 28.98797,
+     "per_end_share": 23.957
+    },
+    {
+     "ex_date": "2026-06-26",
+     "amount": 28.02423,
+     "type": "final cash dividend (row reused from ref_600519-2017.json; re-checked against CFI/Sohu 2026-12-13)",
+     "source": "https://stock.10jqka.com.cn/20260626/c677729917.shtml ; https://quote.cfi.cn/fhpx/1243/600519.html ; https://q.stock.sohu.com/cn/600519/fhsp.shtml",
+     "per_start_share": 33.909318,
+     "per_end_share": 28.02423
+    }
+   ],
+   "price_end_total": 1865.82,
+   "dividends_total": 370.476098,
+   "end_value_per_start_share": 2236.296098,
+   "years": 12.706366,
+   "realized_annual_return": 0.235248
+  },
+  "notes": "End price RMB 1542.00 = SSE close Fri 2026-12-11, unadjusted, A-share 600519 (RMB). Two sources agree exactly (Yahoo 600519.SS and Tradingeconomics); Yahoo's previous close 1,525.52 equals the Dec 10 close recorded in ref_600519-2017.json, tying the date. Dividends: 17 cash dividends with ex-dates 2014-06-25 through 2026-06-26, gross (含税), no reinvestment. Per-share amount = (每10股派X元)/10 on shares outstanding at the ex-date; for 2014 and 2015 the cash is paid on pre-bonus shares (bonus and cash share the same record/ex date), so 4.374 per pre-bonus share. First three rows (FY2013, FY2014, FY2015 finals) from CFI fhpx table (gives 股权登记日 and 除权除息日) and matched by Sohu fhsp (dates and amounts agree). The 14 rows from 2017-07-07 to 2026-06-26 are reused from ref_600519-2017.json; I re-fetched CFI and Sohu on 2026-12-13 and every regular row's ex-date and per-10 amount matches; Sohu also lists the two specials (219.1/10 ex 2022-12-27; 191.06/10 ex 2023-12-20) matching the ref. Per year: 2014 1, 2015 1, 2016 1, 2017 1, 2018 1, 2019 1, 2020 1, 2021 1, 2022 2 (final + special), 2023 2 (final + special), 2024 2 (final + interim), 2025 2 (final + interim), 2026 1 (final). EXCLUDED: 2026 interim dividend RMB 25.60/share (每10股派256.00元): CFI shows record date 2026-12-17 and ex-date 2026-12-18, and Sohu lists 2026-12-18 - both after the 2026-12-11 end date. Also excluded: FY2012 final (ex 2013-06-07, before start). Bonus shares: 10送1 ex 2014-06-25 and 10送1 ex 2015-07-17 (CFI 送股 column = 1 for both; Sohu shows the same; Sohu's text for the two rows is identical, but CFI shows them as separate FY2013 and FY2014 plans with distinct record dates 2014-06-24 and 2015-07-16). No 送转 from 2016 onward on CFI or Sohu. split_factor = 1.1 x 1.1 = 1.21. dividends_per_share is per end-of-window share (2014 row /1.21, 2015 row /1.1, later rows /1); dividends_per_start_share multiplies each row by the bonus factor accumulated by its ex-date (2014 x1.0, 2015 x1.1, 2016 onward x1.21). Buybacks/cancellations 2024-2026 are not splits and are ignored. No spin-offs. Start price 152.64 is Mike's unadjusted close for 2014-03-28 as given; not re-verified here.",
+  "entered_at": "2026-12-13T07:27:19+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "MSFT-2013": {
+  "start_date": "2013-08-29",
+  "end_date": "2026-12-11",
+  "price_start": 33.55,
+  "price_end": 439.91,
+  "currency": "USD",
+  "dividends_per_share": 29.3,
+  "dividends_per_start_share": 29.3,
+  "dividend_count": 53,
+  "specials": [],
+  "split_factor": 1.0,
+  "splits": [],
+  "spin_offs": [],
+  "price_end_sources": [
+   "https://www.marketscreener.com/quote/stock/MICROSOFT-CORPORATION-4835/quotes/ (Market Closed - Nasdaq 04:00:00 2026-12-11 pm EST, 439.91; stored copy 2026-12-12 14:44 UTC; 5-day table Dec 10 close 441.60)",
+   "https://finance.yahoo.com/quote/MSFT?webview=1 (At close: December 11 at 4:00:01 PM EST, 439.91; previous close 441.60)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2013-11-19",
+     "amount": 0.28,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2014-02-18",
+     "amount": 0.28,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2014-05-13",
+     "amount": 0.28,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2014-08-19",
+     "amount": 0.28,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2014-11-18",
+     "amount": 0.31,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2015-02-17",
+     "amount": 0.31,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2015-05-19",
+     "amount": 0.31,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2015-08-18",
+     "amount": 0.31,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2015-11-17",
+     "amount": 0.36,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2016-02-16",
+     "amount": 0.36,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2016-05-17",
+     "amount": 0.36,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2016-08-16",
+     "amount": 0.36,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2016-11-15",
+     "amount": 0.39,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2017-02-14",
+     "amount": 0.39,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2017-05-16",
+     "amount": 0.39,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ ; cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2017-08-15",
+     "amount": 0.39,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2017-11-15",
+     "amount": 0.42,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2018-02-14",
+     "amount": 0.42,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2018-05-16",
+     "amount": 0.42,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2018-08-15",
+     "amount": 0.42,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2018-11-14",
+     "amount": 0.46,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2019-02-20",
+     "amount": 0.46,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2019-05-15",
+     "amount": 0.46,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2019-08-14",
+     "amount": 0.46,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2019-11-20",
+     "amount": 0.51,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2020-02-19",
+     "amount": 0.51,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2020-05-20",
+     "amount": 0.51,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2020-08-19",
+     "amount": 0.51,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2020-11-18",
+     "amount": 0.56,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2021-02-17",
+     "amount": 0.56,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2021-05-19",
+     "amount": 0.56,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2021-08-18",
+     "amount": 0.56,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2021-11-17",
+     "amount": 0.62,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-microsoft/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2022-02-16",
+     "amount": 0.62,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2022-05-18",
+     "amount": 0.62,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2022-08-17",
+     "amount": 0.62,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2022-11-16",
+     "amount": 0.68,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2023-02-15",
+     "amount": 0.68,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2023-05-17",
+     "amount": 0.68,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2023-08-16",
+     "amount": 0.68,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2023-11-15",
+     "amount": 0.75,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2024-02-14",
+     "amount": 0.75,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2024-05-15",
+     "amount": 0.75,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2024-08-15",
+     "amount": 0.75,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2024-11-21",
+     "amount": 0.83,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2025-02-20",
+     "amount": 0.83,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2025-05-15",
+     "amount": 0.83,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2025-08-21",
+     "amount": 0.83,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2025-11-20",
+     "amount": 0.91,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2026-02-19",
+     "amount": 0.91,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2026-05-21",
+     "amount": 0.91,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2026-08-20",
+     "amount": 0.91,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    },
+    {
+     "ex_date": "2026-11-19",
+     "amount": 0.98,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/msft/dividend/ (row reused from ref_MSFT-2017.json); cross-checked https://companiesmarketcap.com/microsoft/dividends/"
+    }
+   ],
+   "price_end_total": 439.91,
+   "dividends_total": 29.3,
+   "end_value_per_start_share": 469.21,
+   "realized_annual_return": 0.219676,
+   "years": 13.2841
+  },
+  "notes": "End price US$439.91 = Nasdaq regular-session close 2026-12-11 (unadjusted). MarketScreener quotes page (header 'Market Closed - Nasdaq 04:00:00 2026-12-11 pm EST', stored copy 2026-12-12 14:44 UTC) and Yahoo Finance ('At close: December 11 at 4:00:01 PM EST') agree exactly; both give the Dec 10 close as 441.60. Dividends: 53 regular quarterly cash dividends, ex-dates 2013-11-19 through 2026-11-19, sum US$29.30 per share, no reinvestment; 1 in 2013 and 4 in every year 2014-2026. The $0.23 dividend with ex-date 2013-08-13 precedes the 2013-08-29 start and is excluded. The latest $0.98 (ex 2026-11-19, payable 2026-12-10) is included. Sources: 2013-11-19..2017-05-16 (15 rows) from TopForeignStocks, cross-checked row by row against CompaniesMarketCap (stored copy 2026-12-11 04:18 UTC); identical ex-dates and amounts. 2017-08-15..2026-11-19 (38 rows) reused from ref_MSFT-2017.json (TopForeignStocks to 2021-11-17, StockAnalysis from 2022-02-16); spot-check: all 38 rows match CompaniesMarketCap dates and amounts, and the 20 StockAnalysis rows 2022-02-16..2026-11-19 were re-read from StockAnalysis (stored copy 2026-11-26) and match. CompaniesMarketCap's annual totals (2014 1.15 ... 2026 3.71) are consistent with the rows. No special dividend in window: the only outlier in either table is 2004-11-15 (CompaniesMarketCap 3.08 = $3.00 special + $0.08 regular; Microsoft IR lists the $3.00 special, ex 2004-11-15). No split in window: Microsoft IR states the ninth (last) split was 2-for-1 effective 2003-02-18; split_factor 1.0. No spin-off. Realized annual return computed over (2026-12-11 - 2013-08-29)/365.25 = 13.2841 years.",
+  "entered_at": "2026-12-13T07:27:20+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "GOOGL-2013": {
+  "start_date": "2013-02-14",
+  "end_date": "2026-12-11",
+  "price_start": 787.82,
+  "price_end": 268.85,
+  "currency": "USD",
+  "dividends_per_share": 2.3,
+  "dividends_per_start_share": 46.0,
+  "dividend_count": 11,
+  "specials": [],
+  "split_factor": 20.0,
+  "splits": [
+   {
+    "date": "2022-07-18",
+    "ratio": "20-for-1 (GOOGL and GOOG alike; first split-adjusted trading day)",
+    "source": "https://stockanalysis.com/stocks/googl/statistics/ ; https://stockanalysis.com/stocks/goog/statistics/ (both: forward split Jul 18, 2022, 20:1)"
+   }
+  ],
+  "spin_offs": [
+   {
+    "name": "Class C capital stock (GOOG) distribution - a class distribution, not a split of GOOGL",
+    "ratio": "1 Class C share per Class A/B share",
+    "record_date": "2014-03-27",
+    "distribution_date": "2014-04-02",
+    "ex_date": "2014-04-03",
+    "end_shares_per_start_share": 20.0,
+    "source": "https://press.spglobal.com/2014-02-03-Treatment-of-Google-Stock-Split-in-the-S-P-100-and-S-P-500 (dividend of one share of new class per outstanding share; payable 2014-04-02, ex 2014-04-03) ; https://ir.nasdaq.com/node/81631 (record 2014-03-27, payment 2014-04-02, ex/regular-way GOOG and GOOG->GOOGL ticker change 2014-04-03) ; https://www.sec.gov/Archives/edgar/data/0001288776/000128877615000021/googq12015exhibit991.htm (record 2014-03-27, payment 2014-04-02)"
+   },
+   {
+    "name": "Class C Adjustment Payment (paid in Class C shares)",
+    "ratio": "0.0027455 GOOG per GOOG share held (cash only in lieu of fractions)",
+    "record_date": "2015-04-02",
+    "ex_date": "2015-04-27",
+    "payable_date": "2015-05-04",
+    "total_company_value": "$522 million ($475m in shares + $47m cash, incl. cash in lieu)",
+    "end_shares_per_start_share": 0.05491,
+    "source": "https://www.dtcc.com/-/media/Files/pdf/2015/4/27/0775-15.pdf (stock distribution 0.0027455 Class C per share, record 04/02/2015, ex 04/27/2015, payable 05/04/2015) ; https://miaxglobal.com/sites/default/files/alert-files/GOOG_Distribution_36629.pdf (same ratio and dates) ; https://www.sec.gov/Archives/edgar/data/0001288776/000128877615000021/googq12015exhibit991.htm ($522m, board 2015-04-22 approved payment in Class C shares ~2015-05-04) ; https://www.sec.gov/Archives/edgar/data/1288776/000128877615000035/goog10-qq22015.htm ($475m shares issued, $47m cash)"
+   },
+   {
+    "name": "Combined Class C holding at end",
+    "end_shares_per_start_share": 20.05491,
+    "goog_close_end_date": 264.8,
+    "goog_close_sources": [
+     "https://finance.yahoo.com/quote/GOOG/ (At close: December 11 at 4:00:01 PM EST, 264.80; prev close 268.34)",
+     "https://stockanalysis.com/stocks/goog/history/ (Dec 11, 2026 close 264.80, adj 264.80; O 262.97 H 266.09 L 259.08)"
+    ],
+    "goog_dividends_per_goog_end_share": 2.3,
+    "goog_dividends_per_start_share": 46.126293,
+    "value_per_start_share_ex_dividends": 5310.5402,
+    "value_per_start_share_incl_dividends": 5356.6665
+   }
+  ],
+  "price_end_sources": [
+   "https://uk.marketscreener.com/quote/stock/ALPHABET-INC-24203373/quotes/ (11/12/2026 last 268.85, -1.15%, 21:00:00 GMT, market closed; O 266.22 H 269.72 L 262.07)",
+   "https://stockanalysis.com/stocks/googl/statistics/ (At close: December 11, 2026 4:00 PM EST, 268.85, -3.13 / -1.15%) ; also https://stockanalysis.com/stocks/googl/history/ (Dec 11 close 268.85)"
+  ],
+  "price_end_equivalent": 536.683323,
+  "price_end_equivalent_note": "price_end + (GOOG holding value + dividends on the GOOG holding) per END GOOGL share = 268.85 + (5310.5402 + 46.1263)/20. With dividends_per_share=2.30 (GOOGL only) and split_factor 20 this reproduces end_value. Ex-GOOG-dividend variant (price_end + GOOG value only per end share) = 534.377008.",
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2024-06-10",
+     "amount": 0.2,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2024-09-09",
+     "amount": 0.2,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2024-12-09",
+     "amount": 0.2,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2025-03-10",
+     "amount": 0.2,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2025-06-09",
+     "amount": 0.21,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2025-09-08",
+     "amount": 0.21,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2025-12-08",
+     "amount": 0.21,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2026-03-09",
+     "amount": 0.21,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2026-06-08",
+     "amount": 0.22,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2026-09-04",
+     "amount": 0.22,
+     "type": "regular quarterly cash (post-2022-split share; identical on GOOGL and GOOG)",
+     "source": "https://stockanalysis.com/stocks/googl/dividend/ ; https://stockanalysis.com/stocks/goog/dividend/ (same rows on both classes)"
+    },
+    {
+     "ex_date": "2026-12-07",
+     "amount": 0.22,
+     "type": "regular quarterly cash (identical on GOOGL and GOOG)",
+     "source": "https://marketchameleon.com/Overview/GOOGL/Dividends (ex 7-Dec-2026, $0.22, pay 14-Dec-2026) ; https://stockanalysis.com/stocks/googl/history/ and https://stockanalysis.com/stocks/goog/history/ (adjusted close diverges from close on Dec 4 and not Dec 7: GOOGL 285.39 vs 285.17, GOOG 281.75 vs 281.53, i.e. $0.22 ex on 2026-12-07)"
+    }
+   ],
+   "price_end_total": 10687.5402,
+   "dividends_total": 92.1263,
+   "end_value_per_start_share": 10779.6665,
+   "realized_annual_return": 0.208394,
+   "years": 13.820671
+  },
+  "notes": "Position per start share (one pre-2014 Google Class A share bought 2013-02-14 at 787.82): kept 1 Class A and received 1 Class C in the April 2014 class distribution (record 2014-03-27, paid 2014-04-02, ex 2014-04-03; recorded under spin_offs, not as a split of GOOGL - the scorer formula does not read spin_offs). The 2015 Class C Adjustment Payment ($522m total, owed because GOOG traded below GOOGL over the 365-day lookback ending 2015-04-02) was paid in Class C shares at 0.0027455 GOOG per GOOG held (record 2015-04-02, ex 2015-04-27, paid 2015-05-04; cash only in lieu of fractions, which a single-share holder would actually have received - treated here as shares, valued at the end-date GOOG close as instructed). Alphabet reorganization (effective 2015-10-02/05): each Google share converted one-for-one into the equivalent Alphabet share, tickers unchanged (https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2015-156; Alphabet 10-K FY2015) - no value effect. 20-for-1 split of both classes, first split-adjusted trading 2022-07-18. End holding per start share: 20 GOOGL + 20.05491 GOOG (20 from the 2014 distribution, 0.05491 from the adjustment payment). End closes 2026-12-11 (unadjusted, Nasdaq): GOOGL 268.85 (MarketScreener and StockAnalysis agree; volume 44.9m vs 44.8m, minor feed difference only); GOOG 264.80 (Yahoo Finance and StockAnalysis history agree). Note GOOG closed about 1.5% below GOOGL on the end date; both classes are confirmed by two sources each. Yahoo's GOOGL page and Google Finance/Investing GOOG pages were stale stored copies (Oct-Nov 2026) and were not used. Dividends: Alphabet paid none before June 2024. 11 regular quarterly cash dividends (ex 2024-06-10 to 2026-12-07), all after the 2022 split, $2.30 per share in total, identical amounts and dates on GOOGL and GOOG (StockAnalysis dividend pages for both classes; rows match ref_GOOGL-2018). Dec 2026 $0.22 ex-date 2026-12-07 (on or before 2026-12-11) per MarketChameleon, confirmed by the adjusted-close break between Dec 4 and Dec 7 on StockAnalysis history for both classes ($0.22 implied). MarketChameleon TTM $0.87 = 0.21+0.22+0.22+0.22 consistent. No specials. Counts: 2024 3, 2025 4, 2026 4. dividends_per_share (2.30) is per GOOGL end share only; dividends_per_start_share 46.00 counts the GOOGL holding only; dividends_total (92.1263) adds the GOOG holding's dividends (2.30 x 20.05491 = 46.1263). Because the scorer computes (price_end + dividends_per_share) x split_factor and ignores spin_offs, use price_end_equivalent = 536.683323 = 268.85 + (5310.5402 GOOG value + 46.1263 GOOG dividends)/20, which reproduces end_value 10779.6665 per start share; the variant excluding GOOG dividends is 534.377008. Realized annual return 20.84% over 13.82 years (no reinvestment).",
+  "entered_at": "2026-12-13T07:27:21+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "V-2013": {
+  "start_date": "2013-11-22",
+  "end_date": "2026-12-11",
+  "price_start": 202.12,
+  "price_end": 429.4,
+  "currency": "USD",
+  "dividends_per_share": 17.505,
+  "dividends_per_start_share": 70.02,
+  "dividend_count": 52,
+  "specials": [],
+  "split_factor": 4.0,
+  "splits": [
+   {
+    "date": "2015-03-19",
+    "ratio": "4-for-1 (Class A; split effected 2015-03-18, first split-adjusted trading 2015-03-19)",
+    "source": "https://stockanalysis.com/stocks/v/statistics/ (forward split March 19, 2015, 4:1) ; https://investor.visa.com/stock-information/dividends/default.aspx (footnote: four-for-one Class A split on March 18, 2015)"
+   }
+  ],
+  "spin_offs": [],
+  "price_end_sources": [
+   "https://uk.marketscreener.com/quote/stock/VISA-INC-2277468/quotes/ (11/12/2026 last 429.40, -0.26%, 21:00:03 GMT, market closed)",
+   "https://stockanalysis.com/stocks/v/statistics/ (At close: December 11, 2026 4:00 PM EST, 429.40, -1.11 / -0.26%; after hours 429.22 at 7:28 PM EST)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2014-02-12",
+     "amount": 0.4,
+     "type": "regular quarterly cash (pre-split share; = $0.100 per post-split share)",
+     "record_date": "2014-02-14",
+     "pay_date": "2014-03-04",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2014-05-14",
+     "amount": 0.4,
+     "type": "regular quarterly cash (pre-split share; = $0.100 per post-split share)",
+     "record_date": "2014-05-16",
+     "pay_date": "2014-06-03",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2014-08-13",
+     "amount": 0.4,
+     "type": "regular quarterly cash (pre-split share; = $0.100 per post-split share)",
+     "record_date": "2014-08-15",
+     "pay_date": "2014-09-03",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2014-11-12",
+     "amount": 0.48,
+     "type": "regular quarterly cash (pre-split share; = $0.120 per post-split share)",
+     "record_date": "2014-11-14",
+     "pay_date": "2014-12-02",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2015-02-11",
+     "amount": 0.48,
+     "type": "regular quarterly cash (pre-split share; = $0.120 per post-split share)",
+     "record_date": "2015-02-13",
+     "pay_date": "2015-03-03",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2015-05-13",
+     "amount": 0.12,
+     "type": "regular quarterly cash",
+     "record_date": "2015-05-15",
+     "pay_date": "2015-06-02",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2015-08-12",
+     "amount": 0.12,
+     "type": "regular quarterly cash",
+     "record_date": "2015-08-14",
+     "pay_date": "2015-09-01",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2015-11-10",
+     "amount": 0.14,
+     "type": "regular quarterly cash",
+     "record_date": "2015-11-13",
+     "pay_date": "2015-12-01",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2016-02-17",
+     "amount": 0.14,
+     "type": "regular quarterly cash",
+     "record_date": "2016-02-19",
+     "pay_date": "2016-03-01",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2016-05-11",
+     "amount": 0.14,
+     "type": "regular quarterly cash",
+     "record_date": "2016-05-13",
+     "pay_date": "2016-06-07",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2016-08-17",
+     "amount": 0.14,
+     "type": "regular quarterly cash",
+     "record_date": "2016-08-19",
+     "pay_date": "2016-09-06",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2016-11-16",
+     "amount": 0.165,
+     "type": "regular quarterly cash",
+     "record_date": "2016-11-18",
+     "pay_date": "2016-12-06",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2017-02-15",
+     "amount": 0.165,
+     "type": "regular quarterly cash",
+     "record_date": "2017-02-17",
+     "pay_date": "2017-03-07",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2017-05-17",
+     "amount": 0.165,
+     "type": "regular quarterly cash",
+     "record_date": "2017-05-19",
+     "pay_date": "2017-06-06",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2017-08-16",
+     "amount": 0.165,
+     "type": "regular quarterly cash",
+     "record_date": "2017-08-18",
+     "pay_date": "2017-09-05",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+    },
+    {
+     "ex_date": "2017-11-16",
+     "amount": 0.195,
+     "type": "regular quarterly cash",
+     "record_date": "2017-11-17",
+     "pay_date": "2017-12-05",
+     "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://sec.gov/Archives/edgar/data/1403161/000140316117000039/vex99110172017.htm ($0.195, record 2017-11-17, paid 2017-12-05; TopForeignStocks shows 0.165 for this row - error there)"
+    },
+    {
+     "ex_date": "2018-02-15",
+     "amount": 0.21,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2018-05-17",
+     "amount": 0.21,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2018-08-16",
+     "amount": 0.21,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2018-11-15",
+     "amount": 0.25,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2019-02-14",
+     "amount": 0.25,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2019-05-16",
+     "amount": 0.25,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2019-08-15",
+     "amount": 0.25,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2019-11-14",
+     "amount": 0.3,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2020-02-13",
+     "amount": 0.3,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2020-05-13",
+     "amount": 0.3,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2020-08-13",
+     "amount": 0.3,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2020-11-12",
+     "amount": 0.32,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2021-02-11",
+     "amount": 0.32,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2021-05-13",
+     "amount": 0.32,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2021-08-12",
+     "amount": 0.32,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2021-11-10",
+     "amount": 0.375,
+     "type": "regular quarterly cash",
+     "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2022-02-10",
+     "amount": 0.375,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2022-05-12",
+     "amount": 0.375,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2022-08-11",
+     "amount": 0.375,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2022-11-09",
+     "amount": 0.45,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2023-02-09",
+     "amount": 0.45,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2023-05-11",
+     "amount": 0.45,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2023-08-10",
+     "amount": 0.45,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2023-11-08",
+     "amount": 0.52,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2024-02-08",
+     "amount": 0.52,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2024-05-16",
+     "amount": 0.52,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2024-08-09",
+     "amount": 0.52,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2024-11-12",
+     "amount": 0.59,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2025-02-11",
+     "amount": 0.59,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2025-05-13",
+     "amount": 0.59,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2025-08-12",
+     "amount": 0.59,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2025-11-12",
+     "amount": 0.67,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2026-02-10",
+     "amount": 0.67,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2026-05-12",
+     "amount": 0.67,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2026-08-11",
+     "amount": 0.67,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    },
+    {
+     "ex_date": "2026-11-10",
+     "amount": 0.78,
+     "type": "regular quarterly cash",
+     "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends ; https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000126/v-20261027.htm (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+    }
+   ],
+   "price_end_total": 1717.6,
+   "dividends_total": 70.02,
+   "end_value_per_start_share": 1787.62,
+   "realized_annual_return": 0.181773,
+   "years": 13.051335
+  },
+  "notes": "Start: one pre-split Visa Class A share at 202.12 on 2013-11-22. Only corporate action reaching Class A holders: 4-for-1 split (effected 2015-03-18, first split-adjusted trading 2015-03-19; StockAnalysis statistics and Visa IR dividend-page footnote) - split_factor 4. No spin-off or other in-kind distribution to Class A holders. Class B/C conversions and releases, the as-converted Series A/B/C preferred (Visa Europe, 2016), and the 2024 Class B-1 exchange offer were offered to or affected only Class B/C/preferred holders and add nothing to a Class A holder. End close 2026-12-11 (NYSE, unadjusted) 429.40 from MarketScreener and StockAnalysis, which agree. Yahoo's V page was a stale copy (Oct 2026) and was not used. Dividends: 52 regular quarterly cash dividends, ex 2014-02-12 to 2026-11-10, four per calendar year 2014-2026, no specials. The Nov 2013 dividend (ex 2013-11-13) precedes the start and is excluded. Feb 2014-Nov 2017 (16 rows) from Visa's own investor-relations dividend table (record/pay dates, Class A amounts shown split-adjusted) cross-checked with TopForeignStocks ex-dates and amounts; ex-dates are consistent with the record dates under T+3/T+2 settlement. The five pre-split rows are entered at the amount actually paid per pre-split share (0.40 x3, 0.48 x2) and divided by 4 for dividends_per_share. Disagreement: TopForeignStocks lists $0.165 for ex 2017-11-16; Visa IR and the 8-K exhibit of 2017-10-17 give $0.195 - $0.195 used (ref_V-2017's note had flagged this but the row fell outside its window). Feb 2018-Nov 2026 (36 rows) reused from ref_V-2017 with its sources; spot-checked against the Visa IR table (2018: 0.21, 0.21, 0.21, 0.25; 2026: 0.67, 0.67, 0.67, 0.78 - all match). dividends_per_share 17.505 per end share; dividends_per_start_share 70.02. End value per start share 4 x 429.40 + 70.02 = 1787.62; realized annual return 18.18% over 13.05 years (no reinvestment).",
+  "entered_at": "2026-12-13T07:27:21+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "IBM-2011": {
+  "start_date": "2011-11-11",
+  "end_date": "2026-12-11",
+  "price_start": 187.38,
+  "price_end": 275.3,
+  "currency": "USD",
+  "dividends_per_share": 86.7,
+  "dividends_per_start_share": 86.7,
+  "dividend_count": 60,
+  "specials": [],
+  "split_factor": 1.0,
+  "splits": [],
+  "spin_offs": [
+   {
+    "security": "Kyndryl Holdings, Inc. (NYSE: KD)",
+    "ratio": "1 KD share per 5 IBM shares (0.2 KD per IBM share)",
+    "record_date": "2021-10-25",
+    "distribution_date": "2021-11-03 (after market close)",
+    "ratio_sources": [
+     "https://www.sec.gov/Archives/edgar/data/51143/000110465921125064/tm2128856d3_ex99-1.htm (IBM 8-K ex.99.1, press release 2021-10-12: one Kyndryl share for every five IBM shares held on the record date October 25, 2021; distribution expected after close of market on November 3, 2021)",
+     "https://www.sec.gov/Archives/edgar/data/51143/000155837021014643/ibm-20211103x8k.htm (IBM 8-K: separation completed November 3, 2021; holders of record as of close of business October 25, 2021; one KD share for every five IBM shares)"
+    ],
+    "kd_close_end_date": 16.24,
+    "kd_close_sources": [
+     "https://finance.yahoo.com/quote/KD?webview=1 (At close: December 11 at 4:00:03 PM EST, 16.24; previous close 16.43)",
+     "https://www.benzinga.com/quote/KD/charts (close 16.24 at 4:00 PM EST on December 11, 2026; change -0.19 / -1.16%)",
+     "corroborating: https://www.fool.com/quote/NYSE/KD (16.24 as of December 11, 2026); https://markets.financialcontent.com/spoke/quote?Symbol=ny%3Akd (Dec 10, 2026 close 16.43, matching Yahoo's previous close)"
+    ],
+    "kd_cash_dividends_to_end_date": [],
+    "kd_dividend_sources": [
+     "https://stockanalysis.com/stocks/kd/dividend (no dividend history available for Kyndryl Holdings)",
+     "https://www.sec.gov/Archives/edgar/data/0001867072/000110465926055902/kd-20260505xex99d1.htm (FY2026 results, 2026-05-06: share repurchases only, no dividend)",
+     "https://www.sec.gov/Archives/edgar/data/0001867072/000110465926122363/kd-ex99d1.htm (Q2 FY2027 results, 2026-11-04: cash flow statement for six months to 2026-09-30 has no dividends-paid line; no dividend declared)"
+    ],
+    "value_per_start_share": 3.248,
+    "value_per_end_share": 3.248,
+    "fractional_shares": "cash in lieu of fractional KD shares ignored (treated as if 0.2 KD share per IBM share were held)"
+   }
+  ],
+  "price_end_equivalent": 278.548,
+  "price_end_sources": [
+   "https://www.marketscreener.com/quote/stock/IBM-4828/quotes/ (Market Closed - NYSE 04:00:03 2026-12-11 pm EST, 275.30; stored copy 2026-12-12 02:00 UTC; Dec 10 close 278.38)",
+   "https://finance.yahoo.com/quote/IBM?webview=1 (At close: December 11 at 4:00:03 PM EST, 275.30; previous close 278.38)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2012-02-08",
+     "amount": 0.75,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2012-05-08",
+     "amount": 0.85,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2012-08-08",
+     "amount": 0.85,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2012-11-07",
+     "amount": 0.85,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2013-02-06",
+     "amount": 0.85,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2013-05-08",
+     "amount": 0.95,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2013-08-07",
+     "amount": 0.95,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2013-11-06",
+     "amount": 0.95,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2014-02-06",
+     "amount": 0.95,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2014-05-07",
+     "amount": 1.1,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2014-08-06",
+     "amount": 1.1,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2014-11-06",
+     "amount": 1.1,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2015-02-06",
+     "amount": 1.1,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2015-05-06",
+     "amount": 1.3,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2015-08-06",
+     "amount": 1.3,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2015-11-06",
+     "amount": 1.3,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2016-02-08",
+     "amount": 1.3,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2016-05-06",
+     "amount": 1.4,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2016-08-08",
+     "amount": 1.4,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2016-11-08",
+     "amount": 1.4,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2017-02-08",
+     "amount": 1.4,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2017-05-08",
+     "amount": 1.5,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2017-08-08",
+     "amount": 1.5,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2017-11-09",
+     "amount": 1.5,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2018-02-08",
+     "amount": 1.5,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2018-05-09",
+     "amount": 1.57,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2018-08-09",
+     "amount": 1.57,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2018-11-08",
+     "amount": 1.57,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2019-02-07",
+     "amount": 1.57,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2019-05-09",
+     "amount": 1.62,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2019-08-08",
+     "amount": 1.62,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2019-11-07",
+     "amount": 1.62,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2020-02-07",
+     "amount": 1.62,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2020-05-07",
+     "amount": 1.63,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2020-08-07",
+     "amount": 1.63,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2020-11-09",
+     "amount": 1.63,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2021-02-09",
+     "amount": 1.63,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2021-05-07",
+     "amount": 1.64,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2021-08-09",
+     "amount": 1.64,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2021-11-09",
+     "amount": 1.64,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-ibm/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2022-02-10",
+     "amount": 1.64,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2022-05-09",
+     "amount": 1.65,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2022-08-09",
+     "amount": 1.65,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2022-11-09",
+     "amount": 1.65,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2023-02-09",
+     "amount": 1.65,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2023-05-09",
+     "amount": 1.66,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2023-08-09",
+     "amount": 1.66,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2023-11-09",
+     "amount": 1.66,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2024-02-08",
+     "amount": 1.66,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2024-05-09",
+     "amount": 1.67,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2024-08-09",
+     "amount": 1.67,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2024-11-12",
+     "amount": 1.67,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2025-02-10",
+     "amount": 1.67,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2025-05-09",
+     "amount": 1.68,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2025-08-08",
+     "amount": 1.68,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2025-11-10",
+     "amount": 1.68,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2026-02-10",
+     "amount": 1.68,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2026-05-08",
+     "amount": 1.69,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2026-08-10",
+     "amount": 1.69,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    },
+    {
+     "ex_date": "2026-11-10",
+     "amount": 1.69,
+     "type": "regular quarterly cash",
+     "source": "amount: https://www.ibm.com/investor/governance/ibm-cash-dividends (actual amounts, unadjusted); ex-date: https://stockanalysis.com/stocks/IBM/dividend/; dates cross-checked https://companiesmarketcap.com/ibm/dividends/"
+    }
+   ],
+   "price_end_total": 278.548,
+   "dividends_total": 86.7,
+   "end_value_per_start_share": 365.248,
+   "realized_annual_return": 0.045245,
+   "years": 15.0828,
+   "price_end_total_breakdown": {
+    "ibm_close_x_split_factor": 275.3,
+    "kyndryl_0.2_x_close": 3.248
+   }
+  },
+  "notes": "End IBM price US$275.30 = NYSE regular-session close 2026-12-11 (unadjusted). MarketScreener quotes page (header 'Market Closed - NYSE 04:00:03 2026-12-11 pm EST', stored copy 2026-12-12 02:00 UTC) and Yahoo Finance ('At close: December 11 at 4:00:03 PM EST') agree exactly; both give Dec 10 close 278.38. Dividends: 60 regular quarterly cash dividends, ex-dates 2012-02-08 through 2026-11-10, sum US$86.70 per share, 4 per year 2012-2026, no reinvestment. The Nov 2011 dividend (ex 2011-11-08, record 2011-11-10, $0.75) precedes the 2011-11-11 start and is excluded. The Nov 2026 dividend (ex/record 2026-11-10, $1.69, payable 2026-12-10) is in window and included. Amounts are IBM's own 'IBM cash dividends' table (dividends no. 388-447, actual amounts per share, stated as not adjusted for splits; stored copy 2026-12-09). Ex-dates: TopForeignStocks for 2012-2021, StockAnalysis for 2022-2026; every ex-date also matches CompaniesMarketCap and sits 1-2 business days before IBM's record date. TopForeignStocks amounts match IBM for 2012-2019 and Nov 2021, but its 2020 rows (1.547/1.557) are spin-off-adjusted and its Feb 2021 row shows 1.64 vs IBM's 1.63; IBM's official figures were used. CompaniesMarketCap amounts are adjusted for the Kyndryl spin-off (about x0.96 before Nov 2021) and were used for dates only. No special dividend in window. No split in window: IBM's 'stock splits and stock dividends' page states the last split was 2-for-1 in 1999 (record 1999-05-10, payable 1999-05-26) and the last stock dividend in 1967; split_factor 1.0. Spin-off: Kyndryl, 1 KD share per 5 IBM shares, record date 2021-10-25, distributed after market close 2021-11-03 (IBM 8-K ex.99.1 of 2021-10-12 and IBM 8-K of 2021-11-03). KD close 2026-12-11 US$16.24 (Yahoo 'At close: December 11 at 4:00:03 PM EST'; Benzinga 'close 16.24 at 4:00 PM EST on December 11, 2026'; Motley Fool page also 16.24; FinancialContent Dec 10 close 16.43 matches Yahoo's previous close). Value per start share = 0.2 x 16.24 = 3.248. Kyndryl paid no cash dividend to 2026-12-11: StockAnalysis shows no dividend history; Kyndryl's FY2026 results (2026-05-06) and Q2 FY2027 results (2026-11-04, cash flow to 2026-09-30) show buybacks only and no dividend declared; a dividend declared after 2026-11-04 with an ex-date by 2026-12-11 was not found and is assumed absent. Cash in lieu of fractional KD shares ignored. Kyndryl shares are held, not sold or reinvested. IMPORTANT: the scorer formula end_value = (price_end + dividends_per_share) x split_factor does not read spin_offs. price_end stays the actual IBM close 275.30; price_end_equivalent = 275.30 + 3.248 = 278.548, so (price_end_equivalent + 86.70) x 1.0 = 365.248 = end_value_per_start_share. Using price_end alone would understate end value by 3.248 per share. Realized annual return over (2026-12-11 - 2011-11-11)/365.25 = 15.0828 years.",
+  "entered_at": "2026-12-13T07:27:22+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
+ },
+ "KHC-2017": {
+  "start_date": "2017-02-23",
+  "end_date": "2026-12-11",
+  "price_start": 92.94,
+  "price_end": 24.57,
+  "currency": "USD",
+  "dividends_per_share": 17.75,
+  "dividends_per_start_share": 17.75,
+  "dividend_count": 40,
+  "specials": [],
+  "split_factor": 1.0,
+  "splits": [],
+  "spin_offs": [],
+  "price_end_sources": [
+   "https://finance.yahoo.com/quote/KHC?webview=1 (At close: December 11 at 4:00:03 PM EST, 24.57; -0.43 (-1.72%); previous close 25.00; day range 24.50-25.63)",
+   "https://www.marketscreener.com/quote/stock/KRAFT-HEINZ-22816979/ (stored copy retrieved 2026-12-12 12:41 UTC: last 24.57 USD, 2026-12-11 4:00:03 PM EST, -1.72%; prior closes Dec 10 25.00, Dec 9 24.63, Dec 8 25.34, Dec 7 25.68)"
+  ],
+  "components": {
+   "dividend_rows": [
+    {
+     "ex_date": "2017-03-01",
+     "amount": 0.6,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.6,
+     "per_end_share": 0.6
+    },
+    {
+     "ex_date": "2017-05-17",
+     "amount": 0.6,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.6,
+     "per_end_share": 0.6
+    },
+    {
+     "ex_date": "2017-08-16",
+     "amount": 0.625,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.625,
+     "per_end_share": 0.625
+    },
+    {
+     "ex_date": "2017-11-16",
+     "amount": 0.625,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.625,
+     "per_end_share": 0.625
+    },
+    {
+     "ex_date": "2018-03-08",
+     "amount": 0.625,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.625,
+     "per_end_share": 0.625
+    },
+    {
+     "ex_date": "2018-05-17",
+     "amount": 0.625,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.625,
+     "per_end_share": 0.625
+    },
+    {
+     "ex_date": "2018-08-16",
+     "amount": 0.625,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.625,
+     "per_end_share": 0.625
+    },
+    {
+     "ex_date": "2018-11-15",
+     "amount": 0.625,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.625,
+     "per_end_share": 0.625
+    },
+    {
+     "ex_date": "2019-03-07",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2019-05-30",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2019-08-20",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2019-11-14",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2020-03-12",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2020-05-28",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2020-08-27",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2020-11-25",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2021-03-11",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2021-05-27",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2021-08-31",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2021-11-24",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2022-03-10",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2022-05-26",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2022-08-25",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2022-11-23",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2023-03-09",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2023-06-05",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2023-08-31",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2023-11-30",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2024-03-07",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2024-06-06",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2024-08-30",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2024-11-29",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2025-03-07",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2025-05-30",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2025-08-29",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2025-11-28",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2026-03-06",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2026-06-05",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2026-09-04",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    },
+    {
+     "ex_date": "2026-12-04",
+     "amount": 0.4,
+     "type": "regular quarterly cash dividend",
+     "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+     "per_start_share": 0.4,
+     "per_end_share": 0.4
+    }
+   ],
+   "price_end_total": 24.57,
+   "dividends_total": 17.75,
+   "end_value_per_start_share": 42.32,
+   "years": 9.79603,
+   "realized_annual_return": -0.077167
+  },
+  "notes": "End price USD 24.57 = KHC close Fri 2026-12-11, unadjusted. Two sources agree exactly (Yahoo, MarketScreener); both show previous close 25.00. Cross-check: Tradingeconomics (stored copy 2026-12-08) gives Dec 7 close 25.68, matching MarketScreener's Dec 7 row. Listing note: the brief says Nasdaq; Yahoo, MarketScreener and StockAnalysis all label KHC as NYSE in their current pages. Same common stock either way. Dividends: 40 regular quarterly cash dividends with ex-dates 2017-03-01 through 2026-12-04 (4 per year 2017-2026): $0.60 x2 (2017 Q1-Q2), $0.625 x6 (2017 Q3 to 2018 Q4), $0.40 x32 (2019 Q1 onward). Sum $17.75 per share. No specials. Sources: Fullratio list (all 40 rows) and the Kraft Heinz IR dividend-history table (all 40 rows, same amounts, same declared quarters); StockAnalysis confirms the 20 rows Nov 2021-Sep 2026. Ex-date discrepancy: for dividends after the May 2024 move to T+1 settlement the IR table prints ex-date = record date minus one business day (e.g. 11/27/2025, which was Thanksgiving with markets closed; and an obvious typo 04/28/2025 for the May 2025 dividend with record 05/30/2025). Fullratio and StockAnalysis give ex-date = record date (2024-06-06 onward: e.g. 2025-11-28, 2025-05-30, 2026-12-04), which is correct under T+1; I used those. The IR 2026 Q4 row (declared 11/04/2026, record 12/04/2026, payable 12/23/2026) confirms the Dec 2026 dividend went ex before the end date under either reading. No dividend count or amount is affected by these one-day differences. Corporate actions: no stock split, reverse split, special dividend or spin-off in the window. The planned separation into two companies (announced Sept 2025) was paused on 2026-02-11 by CEO Steve Cahillane (Yahoo Finance / AP reports), and the Q3 2026 release of 2026-11-04 still refers to 'the current pause on work related to the separation'. Nothing was distributed to holders by 2026-12-11. split_factor 1.0; spin_offs empty. Start price 92.94 is Mike's unadjusted close for 2017-02-23 as given; the 2017-03-01 dividend (ex after start) is included.",
+  "entered_at": "2026-12-13T07:27:23+00:00",
+  "entered_by": "outcome agent, separate from the valuation"
  }
 }

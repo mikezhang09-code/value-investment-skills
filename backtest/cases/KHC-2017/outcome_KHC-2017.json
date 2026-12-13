@@ -1,0 +1,350 @@
+{
+ "start_date": "2017-02-23",
+ "end_date": "2026-12-11",
+ "price_start": 92.94,
+ "price_end": 24.57,
+ "currency": "USD",
+ "dividends_per_share": 17.75,
+ "dividends_per_start_share": 17.75,
+ "dividend_count": 40,
+ "specials": [],
+ "split_factor": 1.0,
+ "splits": [],
+ "spin_offs": [],
+ "price_end_sources": [
+  "https://finance.yahoo.com/quote/KHC?webview=1 (At close: December 11 at 4:00:03 PM EST, 24.57; -0.43 (-1.72%); previous close 25.00; day range 24.50-25.63)",
+  "https://www.marketscreener.com/quote/stock/KRAFT-HEINZ-22816979/ (stored copy retrieved 2026-12-12 12:41 UTC: last 24.57 USD, 2026-12-11 4:00:03 PM EST, -1.72%; prior closes Dec 10 25.00, Dec 9 24.63, Dec 8 25.34, Dec 7 25.68)"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2017-03-01",
+    "amount": 0.6,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.6,
+    "per_end_share": 0.6
+   },
+   {
+    "ex_date": "2017-05-17",
+    "amount": 0.6,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.6,
+    "per_end_share": 0.6
+   },
+   {
+    "ex_date": "2017-08-16",
+    "amount": 0.625,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.625,
+    "per_end_share": 0.625
+   },
+   {
+    "ex_date": "2017-11-16",
+    "amount": 0.625,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.625,
+    "per_end_share": 0.625
+   },
+   {
+    "ex_date": "2018-03-08",
+    "amount": 0.625,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.625,
+    "per_end_share": 0.625
+   },
+   {
+    "ex_date": "2018-05-17",
+    "amount": 0.625,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.625,
+    "per_end_share": 0.625
+   },
+   {
+    "ex_date": "2018-08-16",
+    "amount": 0.625,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.625,
+    "per_end_share": 0.625
+   },
+   {
+    "ex_date": "2018-11-15",
+    "amount": 0.625,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.625,
+    "per_end_share": 0.625
+   },
+   {
+    "ex_date": "2019-03-07",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2019-05-30",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2019-08-20",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2019-11-14",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2020-03-12",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2020-05-28",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2020-08-27",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2020-11-25",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2021-03-11",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2021-05-27",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2021-08-31",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2021-11-24",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2022-03-10",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2022-05-26",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2022-08-25",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2022-11-23",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2023-03-09",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2023-06-05",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2023-08-31",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2023-11-30",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2024-03-07",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2024-06-06",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2024-08-30",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2024-11-29",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2025-03-07",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2025-05-30",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2025-08-29",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2025-11-28",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2026-03-06",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2026-06-05",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2026-09-04",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history ; https://stockanalysis.com/stocks/khc/dividend/",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   },
+   {
+    "ex_date": "2026-12-04",
+    "amount": 0.4,
+    "type": "regular quarterly cash dividend",
+    "source": "https://fullratio.com/stocks/nyse-khc/dividend ; https://ir.kraftheinzcompany.com/stock/dividend-history",
+    "per_start_share": 0.4,
+    "per_end_share": 0.4
+   }
+  ],
+  "price_end_total": 24.57,
+  "dividends_total": 17.75,
+  "end_value_per_start_share": 42.32,
+  "years": 9.79603,
+  "realized_annual_return": -0.077167
+ },
+ "notes": "End price USD 24.57 = KHC close Fri 2026-12-11, unadjusted. Two sources agree exactly (Yahoo, MarketScreener); both show previous close 25.00. Cross-check: Tradingeconomics (stored copy 2026-12-08) gives Dec 7 close 25.68, matching MarketScreener's Dec 7 row. Listing note: the brief says Nasdaq; Yahoo, MarketScreener and StockAnalysis all label KHC as NYSE in their current pages. Same common stock either way. Dividends: 40 regular quarterly cash dividends with ex-dates 2017-03-01 through 2026-12-04 (4 per year 2017-2026): $0.60 x2 (2017 Q1-Q2), $0.625 x6 (2017 Q3 to 2018 Q4), $0.40 x32 (2019 Q1 onward). Sum $17.75 per share. No specials. Sources: Fullratio list (all 40 rows) and the Kraft Heinz IR dividend-history table (all 40 rows, same amounts, same declared quarters); StockAnalysis confirms the 20 rows Nov 2021-Sep 2026. Ex-date discrepancy: for dividends after the May 2024 move to T+1 settlement the IR table prints ex-date = record date minus one business day (e.g. 11/27/2025, which was Thanksgiving with markets closed; and an obvious typo 04/28/2025 for the May 2025 dividend with record 05/30/2025). Fullratio and StockAnalysis give ex-date = record date (2024-06-06 onward: e.g. 2025-11-28, 2025-05-30, 2026-12-04), which is correct under T+1; I used those. The IR 2026 Q4 row (declared 11/04/2026, record 12/04/2026, payable 12/23/2026) confirms the Dec 2026 dividend went ex before the end date under either reading. No dividend count or amount is affected by these one-day differences. Corporate actions: no stock split, reverse split, special dividend or spin-off in the window. The planned separation into two companies (announced Sept 2025) was paused on 2026-02-11 by CEO Steve Cahillane (Yahoo Finance / AP reports), and the Q3 2026 release of 2026-11-04 still refers to 'the current pause on work related to the separation'. Nothing was distributed to holders by 2026-12-11. split_factor 1.0; spin_offs empty. Start price 92.94 is Mike's unadjusted close for 2017-02-23 as given; the 2017-03-01 dividend (ex after start) is included.",
+ "entered_at": "2026-12-13T07:27:23+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}

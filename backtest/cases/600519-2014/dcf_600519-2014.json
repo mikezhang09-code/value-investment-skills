@@ -1,0 +1,139 @@
+{
+ "ticker": "600519",
+ "validation": "validation_600519-2014.json",
+ "owner_earnings": 14066.9566,
+ "treasury": {
+  "cash": 25185.0,
+  "short_term_investments": 140.5,
+  "term_deposits": 0,
+  "restricted_cash": 3193.3,
+  "debt": [
+   2773.2
+  ]
+ },
+ "diluted_shares": 1038.18,
+ "price": 152.64,
+ "price_date": "2014-03-28",
+ "currency": "RMB",
+ "discount_rate": 0.12,
+ "discount_rate_reason": "RMB base = 10% + (China 10-year 4.48% - US 10-year 2.72%, both 28 Mar 2014) = 11.76%, rounded half-up to 0.5 -> 12.0% (floor 8%); Step 3b: variability +0.0 (0 operating-profit falls >15% in FY2004-13), leverage 0 (net cash), cyclical 0; moat add-on: blind score 26/30 wide -> +0; r 12.0%",
+ "terminal_growth_cap": 0.0448,
+ "terminal_growth_cap_reason": "min(r - 7 points = 5.00%, China 10-year 4.48% on 28 Mar 2014)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "wide",
+  "net_debt_ebitda": 0.0,
+  "cyclical": false,
+  "window": "FY2004-FY2013"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.16,
+  "basis": "lower of 5-yr average organic ROIC 102.2% (FY2009-13, NOPAT on year-end organic capital) and incremental 68.1% (FY2008->13), house cap 60%; terminal by blind moat class wide"
+ },
+ "bridge": [
+  {
+   "label": "Minority interests (book)",
+   "amount": -1506.9,
+   "reason": "unlisted subsidiaries only (FS13 p49-50): at book"
+  },
+  {
+   "label": "Long-term equity investment (carrying value)",
+   "amount": 4.0,
+   "reason": "investments at carrying value (addendum §5)"
+  }
+ ],
+ "bridge_note": "not added: interest receivable 188.6, deferred tax assets 825.4",
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.1,
+   "g2": 0.06,
+   "tg": 0.0348,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0448,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0448,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.1,
+   "g2": 0.06,
+   "tg": 0.0348,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0448,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0448,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.25,
+  "weights_basis": "segment gross profit (segment operating profit not filed)",
+  "segments": [
+   {
+    "name": "茅台酒",
+    "weight": 0.9566,
+    "cagr": 0.3887,
+    "cagr_used": 0.25
+   },
+   {
+    "name": "系列酒 (FY2010 label 其他系列酒)",
+    "weight": 0.0434,
+    "cagr": 0.3355,
+    "cagr_used": 0.25
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.3208,
+  "g1": 0.15,
+  "window": "FY2010-FY2013",
+  "sources": "AR11 p83; FS13 p43",
+  "excluded": "none (two product segments; region split not used)",
+  "recorded": "built before any outcome; valued at the same freeze as R0"
+ },
+ "mechanical_note": "R0: operating profit (after non-operating items) 5-yr CAGR FY2008-13 32.08% -> g1 = min(15%, half) = 15.00%; R1: driver 25.00% (segment CAGRs clipped at 25%), cap 15.00% -> g1 15.00%. Owner earnings margins FY2011 48.5%, FY2012 48.2%, FY2013 39.8%; FY2013 maintenance capex 4044.0 of capex 5405.7",
+ "price_note": "SSE close 2014-03-28 RMB 152.64, actual unadjusted (via Mike)"
+}
