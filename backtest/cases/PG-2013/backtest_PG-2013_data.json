@@ -1337,9 +1337,10 @@
   },
   "price": {
     "date": "2013-08-14",
-    "close": null,
+    "close": 81.25,
     "currency": "USD",
-    "source": "awaiting Mike"
+    "source": "Mike, supplied 2026-12-13 (unadjusted close)",
+    "verification": "Unadjusted close for the date shown, checked against at least two sources; split- and dividend-adjusted series not used."
   },
   "organic_capital_history": {
     "note": "ten balance sheets FY2004-FY2013 all reached; ic_org from each year's face statement (see notes.ic). FY2004-08 from year-end releases (condensed: other current assets not split), FY2009-13 from XBRL statements.",
