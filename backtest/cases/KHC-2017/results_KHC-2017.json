@@ -1,0 +1,83 @@
+{
+  "id": "KHC-2017",
+  "role": "trap",
+  "as_of": "2017-02-24",
+  "frozen_at": "2026-12-13T05:43:35+00:00",
+  "inputs_sha256": "27267f724d6bf41f407760bc633138859d8675bd3f83fff25e5b7d547715c388",
+  "dcf_sha256": "b9d8d15d3fff4dae8ca72af89969d8ffebf6f73c73e0717415e23b3ba70dc0d0",
+  "data_status": "QUALIFIED",
+  "eligibility": {
+    "eligible": false,
+    "cap_years": null,
+    "roic_streak_years": 0,
+    "hurdle": 0.15,
+    "roic_by_year": {
+      "FY2014": 0.5792,
+      "FY2015": 0.3441,
+      "FY2016": 0.9875
+    },
+    "passed": [
+      "E4 meta.cyclical = False (must be stated false)",
+      "E7 3-year free cash flow 7,551 vs NOPAT 8,807 (86%, need >= 50%); latest year 3,991"
+    ],
+    "failed": [
+      "E1 moat 17/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2017-02-24, on or before analysis date 2017-02-24",
+      "E2 needs 10 usable years with invested_capital_organic (has 3), a known cash-flow currency (USD) and a tax rate",
+      "E3 3 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E6 EQ 22/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ],
+    "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+  },
+  "r1": {
+    "valued_at": "2026-12-13T05:43:35+00:00",
+    "growth": {
+      "g_driver": -0.046313166169937636,
+      "weights_basis": "segment revenue",
+      "segments": [
+        {
+          "name": "Kraft Heinz consolidated, pro forma net sales",
+          "weight": 1.0,
+          "cagr": -0.0463,
+          "cagr_used": -0.0463
+        }
+      ],
+      "years": 2,
+      "op_cagr5": 0.0,
+      "g1": 0.0,
+      "window": "FY2014-FY2016 pro forma (2-year)",
+      "sources": "10K16 pro forma net sales (evidence segments_R1.consolidated_pro_forma_total)",
+      "excluded": "segment split not used: pro forma segment sales for FY2014-15 not published",
+      "recorded": "built before any outcome; valued at the same freeze as R0"
+    },
+    "fair_value": 4.7,
+    "mos_pct": -1877.4,
+    "implied_return_pct": 4.38,
+    "signal": false
+  },
+  "discount_rate": 0.12,
+  "zero_growth": {
+    "value": 4.57,
+    "price_per_share": 92.94,
+    "multiple": 20.337
+  },
+  "current": {
+    "fair_value": 4.7,
+    "mos_pct": -1877.4,
+    "implied_return_pct": 4.38,
+    "signal": false
+  },
+  "track": {
+    "eligible": false,
+    "signal": false,
+    "gated_by": [
+      "E1 moat 17/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2017-02-24, on or before analysis date 2017-02-24",
+      "E2 needs 10 usable years with invested_capital_organic (has 3), a known cash-flow currency (USD) and a tax rate",
+      "E3 3 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+      "E5 incremental organic ROIC not computable (see E2)",
+      "E6 EQ 22/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)",
+      "E8 data status QUALIFIED (must be VERIFIED)"
+    ]
+  }
+}

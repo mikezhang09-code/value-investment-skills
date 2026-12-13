@@ -1,0 +1,283 @@
+{
+  "ticker": "KHC",
+  "stage": "final",
+  "status": "QUALIFIED",
+  "summary": {
+    "PASS": 23,
+    "NOTE": 2,
+    "FLAG": 2,
+    "SKIP": 6,
+    "GAP": 1,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "PROVISIONAL tag on the verdict",
+    "conviction_cap": 6,
+    "margin_of_safety_add_pts": 10,
+    "report": "data-status box at the top of every deliverable; gaps become the next refresh's fetch list"
+  },
+  "conflicts": [],
+  "gaps": [
+    "D3.mcap (share count): shares.published_market_caps is empty: record at least one published figure"
+  ],
+  "derived": {
+    "owner_earnings": 4082.3881,
+    "owner_earnings_alternative": null,
+    "valuation_count": 1225.476,
+    "net_debt": 28200,
+    "price": 92.94,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 92.94,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 1216.47574,
+    "usable_history": [
+      "FY2014",
+      "FY2015",
+      "FY2016"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2014-FY2016",
+      "tax_rate_used": 0.149,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.6369,
+      "organic_incremental": 1.3023,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 0,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY2014": 0.5792,
+        "FY2015": 0.3441,
+        "FY2016": 0.9875
+      },
+      "passed": [
+        "E4 meta.cyclical = False (must be stated false)",
+        "E7 3-year free cash flow 7,551 vs NOPAT 8,807 (86%, need >= 50%); latest year 3,991"
+      ],
+      "failed": [
+        "E1 moat 17/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2017-02-24, on or before analysis date 2017-02-24",
+        "E2 needs 10 usable years with invested_capital_organic (has 3), a known cash-flow currency (USD) and a tax rate",
+        "E3 3 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+        "E5 incremental organic ROIC not computable (see E2)",
+        "E6 EQ 22/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)",
+        "E8 data status QUALIFIED (must be VERIFIED)"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "17 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 1,216.48 vs period-end count 1,216.48 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 1,225.48 vs period-end 1,216.48 + dilution 9"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 3,632 − senior 180) ÷ EPS 2.84 = 1,215.49 vs weighted average 1,217 (gap 0.12%); passes at ±0.176% resolution; senior gate = equity"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.04%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "DPS × shares vs dividends declared: 2,859.95 vs 2,862 (gap 0.07%)"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "GAP",
+      "affects": "share count",
+      "detail": "shares.published_market_caps is empty: record at least one published figure"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: 2017-02-23 NASDAQ close, the last close before the 2017-02-24 as-of; actual unadjusted close supplied by Mike 2026-12-13 (no split since issue)"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (NASDAQ close 2017-02-23, unadjusted (via Mike)) — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 4,204 − debt 32,404 + subsequent events 0 = net cash -28,200; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2016-12-31"
+    },
+    {
+      "id": "D8.years",
+      "status": "NOTE",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "3 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2014', 'FY2015', 'FY2016']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2014",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2014 cash roll-forward: 2,298 vs 2,298 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2014",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2014 equity roll-forward: 7,117 vs 7,117 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 cash roll-forward: 4,837 vs 4,837 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 equity roll-forward: 57,685 vs 57,685 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2016",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2016 cash roll-forward: 5,238 vs 5,238 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2016",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2016 equity roll-forward: 57,358 vs 57,358 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "2-year free cash flow 5,810 vs distributions, acquisitions and change in net cash 5,810: 5,810 vs 5,810 (gap 0.00%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 4,082.39 vs computed (latest revenue 26,487 × 3-year average owner-earnings margin) 4,082.39 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "NOTE",
+      "affects": "owner earnings",
+      "detail": "owner earnings 4,082.39 vs average free cash flow 2,517 over the same years — owner earnings vs free cash flow: maintenance capex equals capex in every year (the D&A floor binds); the 3-year margin mixes Heinz alone (FY2014), part-combined (FY2015) and combined (FY2016)"
+    },
+    {
+      "id": "D13",
+      "status": "SKIP",
+      "affects": "stock-option cost in owner earnings",
+      "detail": "every component year expensed option cost (US: fiscal years from 2005-06-15); no stock-compensation add-back"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 17/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2017-02-24, on or before analysis date 2017-02-24; E2 needs 10 usable years with invested_capital_organic (has 3), a known cash-flow currency (USD) and a tax rate; E3 3 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1); E5 incremental organic ROIC not computable (see E2); E6 EQ 22/40 (need >= 28), Step 3.5 gate fired: True (must be stated false); E8 data status QUALIFIED (must be VERIFIED)"
+    }
+  ],
+  "inputs_file": "inputs_KHC-2017.json",
+  "inputs_sha256": "27267f724d6bf41f407760bc633138859d8675bd3f83fff25e5b7d547715c388"
+}

@@ -130,7 +130,7 @@
       "as_of": "2017-02-24",
       "currency": "USD",
       "non_us": false,
-      "status": "PENDING_DATA",
+      "status": "READY",
       "why": "brand-moat thesis at the post-merger peak; Berkshire's own write-down",
       "fetch": [
         "FY2016 10-K",

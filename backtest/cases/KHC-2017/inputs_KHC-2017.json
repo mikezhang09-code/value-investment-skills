@@ -1,0 +1,512 @@
+{
+ "meta": {
+  "ticker": "KHC",
+  "listing": "NASDAQ",
+  "analysis_date": "2017-02-24",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "accounting_standard": "US GAAP",
+  "moat_evidence_cutoff": "2017-02-24",
+  "blind_scoring": true,
+  "moat_score": 17,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-13",
+  "eq_score": 22,
+  "eq_gate_fired": true
+ },
+ "sources": [
+  {
+   "id": "10K16",
+   "tier": "filing",
+   "annual": true,
+   "doc": "The Kraft Heinz Company Form 10-K for the year ended 31 Dec 2016, accession 0001637459-17-000007, accepted 2017-02-23 13:32:18, filing date 2017-02-23: XBRL R pages R1 (cover), R2 (operations), R4 (balance sheet), R7 (cash flows), R8 (background), R9 (merger consideration), R53 (pro forma), R69 (tax rate), R78 (share-based compensation), R120 (EPS shares), R123-R127 (segments, product categories); main document Item 1 and Item 1A (first 100k characters only)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000007/0001637459-17-000007-index.htm",
+   "period": "10K16",
+   "published": "2017-02-23",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "10K15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "The Kraft Heinz Company Form 10-K for the 53 weeks ended 3 Jan 2016, accession 0001637459-16-000100, accepted 2016-03-03 12:53:54: XBRL R4 (balance sheet at 3 Jan 2016 and 28 Dec 2014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/0001637459-16-000100-index.htm",
+   "period": "10K15",
+   "published": "2016-03-03",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "KRFT14",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Kraft Foods Group, Inc. Form 10-K for the year ended 27 Dec 2014, accession 0001545158-15-000018, accepted 2015-02-19 12:07:12: XBRL R2 (operations 2012-14); main document Item 1 and Item 6 selected financial data 2010-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1545158/000154515815000018/0001545158-15-000018-index.htm",
+   "period": "KRFT14",
+   "published": "2015-02-19",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "HNZII14",
+   "tier": "filing",
+   "annual": true,
+   "doc": "H. J. Heinz Corporation II Form 10-K for the year ended 28 Dec 2014, CIK 1600508, accession 0001600508-15-000011, accepted 2015-03-13 14:03:06: XBRL R2 (operations, successor and predecessor periods, $ thousands)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600508/000160050815000011/0001600508-15-000011-index.htm",
+   "period": "HNZII14",
+   "published": "2015-03-13",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "HNZ12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "H. J. Heinz Company Form 10-K for the fiscal year ended 29 Apr 2012, accession 0000046640-12-000012, accepted 2012-06-15 11:47:53, filing date 2012-06-15: Item 6 selected financial data FY2008-12 ($ thousands) and Item 7 text (main document read to 100k characters, cut inside Item 7)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000046640/000004664012000012/hnz10k42912.htm",
+   "period": "HNZ12",
+   "published": "2012-06-15",
+   "retrieved": "2026-12-13"
+  },
+  {
+   "id": "RTR",
+   "tier": "aggregator",
+   "annual": false,
+   "doc": "Reuters market report 'TREASURIES-U.S. 10-year yields tumble to 5-week lows in line with Europe', dateline New York, 24 Feb 2017 (afternoon): gives the late-Thursday 23 Feb 2017 10-year yield",
+   "url": "https://uk.finance.yahoo.com/news/treasuries-u-10-yields-tumble-202309166.html",
+   "period": "RTR",
+   "published": "2017-02-24",
+   "retrieved": "2026-12-13"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 1216.47574,
+    "source": "10K16 R4: 1,216,475,740 shares outstanding at 31 Dec 2016"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 1216.47574,
+  "period_end_date": "2016-12-31",
+  "dilutive": 9,
+  "valuation_count": 1225.476,
+  "weighted_avg_basic": 1217,
+  "senior_instrument": {
+   "classification": "equity",
+   "distribution": 180,
+   "note": "9.00% Series A preferred (Berkshire Hathaway), redeemed 7 Jun 2016 for 8,320; FY2016 dividends 180 come before common EPS; nothing outstanding at 31 Dec 2016"
+  },
+  "ni_attributable": 3632,
+  "eps_basic": 2.84,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 57358,
+  "dps": 2.35,
+  "dividends_declared": 2862,
+  "per_share_currency": "USD",
+  "published_market_caps": []
+ },
+ "price": {
+  "value": 92.94,
+  "currency": "USD",
+  "date": "2017-02-23",
+  "basis": "ordinary",
+  "p1_timestamp": "2017-02-23 NASDAQ close, the last close before the 2017-02-24 as-of; actual unadjusted close supplied by Mike 2026-12-13 (no split since issue)",
+  "sources": [
+   {
+    "name": "NASDAQ close 2017-02-23, unadjusted (via Mike)",
+    "value": 92.94,
+    "date": "2017-02-23"
+   }
+  ],
+  "on_file": [],
+  "move_event": "FY2016 10-K filed 2017-02-23"
+ },
+ "treasury": {
+  "as_of": "2016-12-31",
+  "cash": 4204,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   645,
+   2046,
+   29713
+  ],
+  "subsequent_cash_events": [],
+  "issuer_liquidity": null,
+  "issuer_liquidity_includes_restricted": false,
+  "reconciling_items": ""
+ },
+ "fx": [],
+ "stakes": [],
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-28",
+    "basis": "filed",
+    "source": "10K16 R2, R7 (FY2014 column)",
+    "revenue": 10922,
+    "op_profit": 1568,
+    "non_operating": 0,
+    "pretax": 803,
+    "tax": 131,
+    "ni": 657,
+    "da": 530,
+    "capex": 399,
+    "ocf": 2140,
+    "invested_capital_organic": 2304,
+    "bs_source": "10K15 R4 (28 Dec 2014 column, Heinz alone)",
+    "net_cash_end": -11060,
+    "op_profit_basis": "reported operating income (after integration, restructuring and merger costs); interest expense and other expense/(income) are below it, so non_operating = 0",
+    "cash_begin": 2459,
+    "icf": -349,
+    "cff": -1820,
+    "fx_effect": -132,
+    "cash_end": 2298,
+    "dividends": 720,
+    "issuance": 0,
+    "acquisitions": 0,
+    "buybacks": 0,
+    "equity_begin": 7976,
+    "equity_end": 7117,
+    "oci_and_other": -796,
+    "equity_note": "other = OCI -806 + stock options and other +10 (10K16 R6)",
+    "basis_note": "H. J. Heinz Holding (the accounting acquirer) alone; not comparable with the combined company"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2016-01-03",
+    "basis": "filed",
+    "source": "10K16 R2, R7 (FY2015 column)",
+    "revenue": 18338,
+    "op_profit": 2639,
+    "non_operating": 0,
+    "pretax": 1013,
+    "tax": 366,
+    "ni": 634,
+    "da": 740,
+    "capex": 648,
+    "ocf": 2467,
+    "invested_capital_organic": 6526,
+    "bs_source": "10K16 R4 (3 Jan 2016 column)",
+    "net_cash_end": -20397,
+    "op_profit_basis": "reported operating income (after integration, restructuring and merger costs); interest expense and other expense/(income) are below it, so non_operating = 0",
+    "cash_begin": 2298,
+    "icf": -9704,
+    "cff": 10183,
+    "fx_effect": -407,
+    "cash_end": 4837,
+    "dividends": 2202,
+    "issuance": 10000,
+    "acquisitions": 9468,
+    "buybacks": 0,
+    "other_cash_uses": 9486,
+    "equity_begin": 7117,
+    "equity_end": 57685,
+    "oci_and_other": 42136,
+    "equity_note": "other = Kraft Foods Group acquisition paid in stock +42,855, OCI -97, stock options +140, NCI dividends -6, and dividends declared vs paid (10K16 R6)",
+    "break_note": "revenue +68%: Kraft Foods Group consolidated from 2 Jul 2015 (acquisition; 53-week year)"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "10K16 R2, R7 (2016 column)",
+    "revenue": 26487,
+    "op_profit": 6142,
+    "non_operating": 0,
+    "pretax": 5023,
+    "tax": 1381,
+    "ni": 3632,
+    "da": 1337,
+    "capex": 1247,
+    "ocf": 5238,
+    "invested_capital_organic": 5293,
+    "bs_source": "10K16 R4 (31 Dec 2016 column)",
+    "net_cash_end": -28200,
+    "op_profit_basis": "reported operating income (after integration, restructuring and merger costs); interest expense and other expense/(income) are below it, so non_operating = 0",
+    "cash_begin": 4837,
+    "icf": -1113,
+    "cff": -4621,
+    "fx_effect": -137,
+    "cash_end": 4204,
+    "dividends": 3764,
+    "issuance": 0,
+    "acquisitions": 0,
+    "buybacks": 0,
+    "other_cash_uses": 8030,
+    "equity_begin": 57685,
+    "equity_end": 57358,
+    "oci_and_other": -195,
+    "equity_note": "other = OCI -957, stock options +40, NCI dividends -8, and common dividends declared 2,862 vs paid 3,584 (10K16 R6)",
+    "break_note": "revenue +44%: first full year of the combined company (pro forma net sales fell 3.5%: 27,447 -> 26,487)"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2014": {
+    "op_profit": 1568,
+    "non_operating": 0,
+    "da": 530,
+    "wc_adjustment": 0,
+    "tax_rate": 0.149,
+    "maintenance_capex": 399
+   },
+   "FY2015": {
+    "op_profit": 2639,
+    "non_operating": 0,
+    "da": 740,
+    "wc_adjustment": 0,
+    "tax_rate": 0.149,
+    "maintenance_capex": 648
+   },
+   "FY2016": {
+    "op_profit": 6142,
+    "non_operating": 0,
+    "da": 1337,
+    "wc_adjustment": 0,
+    "tax_rate": 0.149,
+    "maintenance_capex": 1247
+   }
+  },
+  "adjustments": [],
+  "value": 4082.3881,
+  "maintenance_capex_basis": "Greenwald (capital expenditures less prior-year PP&E, net / prior-year revenue x revenue change), floored at depreciation and amortization (PP&E depreciation not printed separately in the pages read); the floor exceeds capex in every year, so maintenance = capex; detail {'FY2014': {'capex': 399, 'growth_capex': None, 'floor_da': 530, 'maintenance': 399}, 'FY2015': {'capex': 648, 'growth_capex': 1605.8, 'floor_da': 740, 'maintenance': 648}, 'FY2016': {'capex': 1247, 'growth_capex': 2899.1, 'floor_da': 1337, 'maintenance': 1247}}",
+  "tax_rate_basis": "3-year average of provision / operating income = 14.90% (addendum §5); low because the provision is struck after 686-1,321 of interest expense a year"
+ },
+ "notes": {
+  "op": "op = reported operating income: after integration and restructuring (1,012 in FY2016), merger costs, impairments and unrealised commodity hedges, and including the non-cash postretirement prior-service credit amortisation (333 in FY2016). Interest expense and other expense/(income) are below it.",
+  "ic": "organic invested capital = property, plant and equipment, net + trade receivables + sold receivables + inventories + other current assets - (trade payables + accrued marketing + other current liabilities). Excluded: cash, goodwill, intangible assets (the brands and customer relationships recorded at the 2013 Heinz buyout and the 2015 Kraft merger: 103.4bn of 120.5bn total assets at 31 Dec 2016), other non-current assets, income taxes and interest and dividends payable, deferred taxes, accrued postemployment costs (current and non-current, treated as debt-like), commercial paper and debt, other non-current liabilities, Series A preferred stock and redeemable non-controlling interest.",
+  "history": "Three fiscal years FY2014-16 on the KHC filings: FY2014 Heinz alone (accounting acquirer), FY2015 part-combined (Kraft from 2 Jul 2015, 53 weeks), FY2016 the first full combined year. Predecessor figures are context only. D12 E2 fails on history as a data limit.",
+  "cyclical": "meta.cyclical false: packaged food; no operating-profit fall in FY2014-16. Not a Step 3b industry.",
+  "D3.mcap": "no published market capitalisation with its price found before as-of (evidence pack); the 10-K cover gives only the non-affiliate float (about $107bn at 1 Jul 2016) without a price. A cap computed from the share count is not a published figure (S1 addendum, DGE). Left as a gap.",
+  "D8.years": "three fiscal years exist for Kraft Heinz as reported: the company was formed by the merger of H. J. Heinz Holding and Kraft Foods Group on 2 Jul 2015 (purchase accounting, Heinz the acquirer); FY2014 is Heinz alone and earlier years are predecessor companies on other bases",
+  "D5.dates": "treasury and share count both at 31 Dec 2016",
+  "D6.cumulative": "two-year window FY2015-16 (KHC history). other_cash_uses = investing other than capex and acquisitions, FX, and financing other than dividends and stock issued, net of the change in debt: it carries the 8,320 Series A preferred redemption (FY2016) and Kraft's debt assumed in the merger (FY2015, non-cash). FY2014 debt is long-term debt only (13,358); its short-term part sits inside other current liabilities (evidence gap).",
+  "D7.tax": "provision / operating income: FY2014 8.4%, FY2015 13.9%, FY2016 22.5%",
+  "D7.vs_fcf": "owner earnings vs free cash flow: maintenance capex equals capex in every year (the D&A floor binds); the 3-year margin mixes Heinz alone (FY2014), part-combined (FY2015) and combined (FY2016)",
+  "D7.sensitivity": "FY2016-only owner earnings margin 20.1% would give owner earnings 5,317 vs 4,082 on the 3-year rule",
+  "D13": "all component years (FY2014-16) began after 15 Jun 2005; stock compensation (46 in FY2016) expensed and not added back",
+  "treasury": "debt = commercial paper and other short-term 645 + current portion 2,046 + long-term 29,713 at 31 Dec 2016; Series A preferred fully redeemed in June 2016",
+  "pension": "accrued postemployment costs (157 current, 2,038 non-current) not deducted, as in the other cases",
+  "shares": "valuation count = 1,216.5m outstanding at 31 Dec 2016 + dilution of 9m (FY2016 weighted diluted - basic)",
+  "ronic": "lower of 3-year average organic ROIC 63.7% (FY2014-16, entity changes inside) and incremental 130.2% (FY2014->16), house cap 60%",
+  "growth": "no comparable operating-profit history (Kraft Heinz exists from 2 Jul 2015; purchase accounting; pro forma operating income not published): R0's history input set to 0 as a data limit",
+  "yields": "US 10-year 2.388% late Thursday 23 Feb 2017 (Reuters, 24 Feb 2017, in the evidence pack)",
+  "moat_sensitivity": "blind scorer: moat 17/30 none on file plus pre-cutoff knowledge; files only 15/30; EQ 22/40, gate fires (one-time items, working capital, acquisitions). D12 fails on E1, E2 and E6."
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R4 Consolidated Balance Sheets, Dec. 31, 2016",
+   "quote": "Common stock, shares outstanding 1,216,475,740",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 1216.47574,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R2 Consolidated Statements of Income, 2016",
+   "quote": "Net income attributable to Kraft Heinz 3,632",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3632,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R2 Consolidated Statements of Income, 2016",
+   "quote": "Basic EPS $ 2.84",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2.84,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R4 Consolidated Balance Sheets, Dec. 31, 2016",
+   "quote": "Total shareholders' equity 57,358",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 57358,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "shares.senior_instrument.distribution": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R2 Consolidated Statements of Income, 2016",
+   "quote": "Preferred dividends 180",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 180,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R4 Consolidated Balance Sheets, Dec. 31, 2016",
+   "quote": "Cash and cash equivalents $ 4,204",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4204,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R4 Consolidated Balance Sheets, Dec. 31, 2016",
+   "quote": "no short-term investment line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R4 Consolidated Balance Sheets, Dec. 31, 2016",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R4 Consolidated Balance Sheets, Dec. 31, 2016",
+   "quote": "Commercial paper and other short-term debt 645",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 645,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R4 Consolidated Balance Sheets, Dec. 31, 2016",
+   "quote": "Current portion of long-term debt 2,046",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2046,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R4 Consolidated Balance Sheets, Dec. 31, 2016",
+   "quote": "Long-term debt 29,713",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 29713,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2016].revenue": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R2 Consolidated Statements of Income, 2016",
+   "quote": "Net sales $ 26,487",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 26487,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2016].op_profit": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R2 Consolidated Statements of Income, 2016",
+   "quote": "Operating income 6,142",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6142,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2016].ni": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R2 Consolidated Statements of Income, 2016",
+   "quote": "Net income attributable to Kraft Heinz 3,632",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3632,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2016].da": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R7 Consolidated Statements of Cash Flows, 2016",
+   "quote": "Depreciation and amortization 1,337",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1337,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2016].capex": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R7 Consolidated Statements of Cash Flows, 2016",
+   "quote": "Capital expenditures (1,247)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1247,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  },
+  "statements.years[FY2016].ocf": {
+   "basis": "filed",
+   "source": "10K16",
+   "page": "10K16 R7 Consolidated Statements of Cash Flows, 2016",
+   "quote": "Net cash provided by operating activities 5,238",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5238,
+    "asked_as": "label only: 10-K FY2016 XBRL page re-opened 2026-12-13 and each line requested by its printed label, values not supplied",
+    "read_on": "2026-12-13"
+   }
+  }
+ }
+}
