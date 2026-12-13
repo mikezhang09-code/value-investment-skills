@@ -1,0 +1,118 @@
+{
+ "case": "V-2013",
+ "evidence_cutoff": "2013-11-25",
+ "scorer": "blind scoring thread (Claude Duet); opened only backtest/cases/V-2013/backtest_V-2013_data.json (branch backtest/tranche-a, commit f8a3b32), references/moat-analysis.md 'Moat Scorecard' and references/earnings-quality-and-distortions.md 'Gate condition' and 'Report Section Requirements' (main, merge 30e2d75)",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "evidence": "Between anchors 3 and 5. Operating margin (Visa has no cost of goods, so operating margin stands in for gross margin) rose every year once the two litigation provisions are taken out: company-adjusted 46% FY2008 and 53% FY2009 (REL09), then 56.9% FY2010, 59.4% FY2011, 59.9% FY2012 before the 4,100 provision, 61.5% FY2013 (annual_USD_million, moat_facts.pricing_power_margin). Revenue rose every year FY2008-FY2013 including FY2009 (6,263 to 11,778). Revenue grew about 13.7% a year FY2010-FY2012 against payments volume of about 10.8% a year CY2010-CY2012 (3,273 to 4,018 bn), so yield per dollar of volume edged up. Held back from 5 because the window is six years, not ten, client incentives rose from 15.6% to 16.5% of gross revenue (moat_facts.client_incentives), and the 10-K says the Fed debit rules 'have adversely affected our U.S. debit business and associated revenues'."
+  },
+  "customer_retention": {
+   "score": 3,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "Files only: no renewal or retention figure in the file. Indirect signs only: no customer at 10% or more of revenue FY2011-13 (moat_facts.customers), cards rose from 1,897m (CY2010) to 2,128m (CY2012), revenue grew every year; risk factors list bank consolidation, exclusive issuer relationships with competitors and pressure on client incentives. No evidence against an anchor, so 2 and a data gap. With knowledge dated before as-of: issuer relationships run on multi-year incentive agreements and the large U.S. issuers had stayed with Visa for well over five years (Chase renewed and extended its Visa relationship in July 2013), which meets the 3 anchor (top customers stable for 5+ years); not 4, because issuers do move portfolios when incentives are rebid, which the rising incentive ratio reflects."
+  },
+  "market_share_stability": {
+   "score": 4,
+   "files_only_score": 2,
+   "basis": "files+knowledge",
+   "evidence": "Files only: the file states Visa is 'the largest retail electronic payments network in the world' by payments volume, total volume and transactions (10K13 Item 1) and gives Visa's own volume for CY2010 and CY2012 only; competitor volumes are not carried, so share cannot be measured from the file. Scored 2 as a data gap. With knowledge dated before as-of: Visa held well above 40% of U.S. general-purpose card purchase volume and of global card purchase volume outside China through the 2000s (industry tallies such as the Nilson Report), which meets the 5 anchor's 'above 40% of a defined market'; marked down to 4 because the Fed's dual-network debit routing rule (effective 2011-12) moved part of U.S. debit volume to PIN networks, which the 10-K's 'adversely affected' line confirms."
+  },
+  "returns_vs_peers": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "evidence": "Between anchors 3 and 5. After-tax operating profit on organic invested capital (notes.ic) was far above any plausible discount rate in all six reachable years: FY2013 about 4,966 / 386 (over 1,000%), FY2011 about 3,517 / 1,046, and even FY2012 after the 4,100 provision about 2,076 / 455. Including the ~23bn of goodwill and intangibles from the 2007 reorganization and CyberSource, the return is still about 15% FY2011 and about 21% FY2013 (annual and balance_sheet blocks). The discount rate itself is not in the three files I may open, but the margin over any rate in the 8-10% range is far more than 10 points on the organic base. Held back from 5 because the rubric asks for 8 of 10 years above the peer median and the file has six years and no peer data."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "evidence": "Between anchors 3 and 5. The file shows an incumbent network at large scale (2,128m cards, 81.6bn transactions, 6,409bn total volume CY2012) earning about 60% operating margins, with no evidence of an entrant taking share: new entrants are named (PayPal, Google, Isis) only as risks (moat_facts.competition). Not 5 because two cracks are in the file: China UnionPay is the sole domestic processor in China with government support (a successful entrant in its own market), and U.S. regulation now requires a second unaffiliated network on every debit card. The general knowledge used (UnionPay's founding in 2002 and growth since) agrees with the file and does not change the score."
+  },
+  "moat_trend": {
+   "score": 5,
+   "files_only_score": 5,
+   "basis": "files",
+   "evidence": "Anchor 5 met on margins: operating margin before litigation provisions rose for five straight years, 46% (FY2008, company-adjusted) to 53%, 56.9%, 59.4%, 59.9% and 61.5% (FY2013), while revenue rose every year including through FY2009, so the cause is not cyclical (notes.cyclical). Counterweights noted but not enough to drop a point under the anchor wording ('margins or share rising'): U.S. debit pressure from the Fed rules and client incentives rising from 15.2% (FY2009) to 16.5% (FY2013) of gross revenue."
+  }
+ },
+ "moat_total": 24,
+ "moat_total_files_only": 21,
+ "moat_class": "wide",
+ "moat_class_files_only": "narrow",
+ "eq": {
+  "one_time_items": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Large items, all disclosed and separable: litigation provisions 1,470 (FY2008) and 4,100 (FY2012), restructuring 140 and 67, a 473 investment gain in FY2009, untaxed Visa Europe put revaluations of 79 and 122 in non-operating income, and 507 of tax benefits in FY2012 (eq_facts.non_recurring_items). Company reconciliations exist (REL09, REL10). Scored 3, not higher, because the litigation cost recurs (two provisions in six years plus escrow deposits every year FY2008-12, notes.litigation) and is partly funded outside the income statement by cutting the class B conversion rate, so reported EPS alone understates what covered litigation costs class A holders. Not ≤2: the items can be normalized from the file."
+  },
+  "dilution": {
+   "score": 5,
+   "files_only_score": 5,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Weighted diluted as-converted class A shares fell every year, 769m (FY2008) to 656m (FY2013), about 3% a year (eq_facts.share_count). Repurchases 1,000, 2,024, 710 and 5,365 (FY2010-13) far exceed SBC. Net income rose from 804 to 4,980 and diluted EPS reached 7.59 in FY2013. Part of the share decline comes from escrow deposits that lower the class B conversion rate, which is a real cash cost (litigation), but it shrinks the count rather than diluting it."
+  },
+  "investment_income": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Cash 2,186 and trading/AFS securities 4,829 at 30 Sep 2013, no debt (eq_facts.investments); investment income is reported below operating income and is small (22 in FY2013, 36 in FY2012), with the FY2009 gain of 473 and FY2011 gain of 92 called out. Not 5 because of the FY2008 episode of 983 frozen in the Reserve Primary Fund inside other current assets (balance_sheet FY2008 note) and because a residual may sit unseparated in FY2009."
+  },
+  "working_capital": {
+   "score": 4,
+   "files_only_score": 4,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "Organic invested capital fell from 910 (FY2008) to 386 (FY2013) as settlement payables and client incentive liabilities grew faster than receivables, so clients fund the working capital. Accounts receivable grew a little faster than revenue (342 to 761 against revenue 6,263 to 11,778; 5.5% to 6.5% of revenue). Reported OCF/NI swings from 0.24 to 2.34 because covered litigation payments run through OCF while escrow funding runs through financing; adding back litigation paid gives FY2013 OCF of about 7,406 against NI 4,980 (eq_facts.ocf_vs_ni). Client incentive prepayments are a capitalised contract cost to watch. No customer at 10% of revenue."
+  },
+  "sbc": {
+   "score": 5,
+   "files_only_score": 5,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "SBC 74 (FY2008) to 179 (FY2013), about 1.5% of revenue and 3.6% of net income in FY2013 (eq_facts.stock_based_compensation); expensed in personnel cost and not removed in the company's adjusted figures (the REL09/REL10 adjustments are litigation, restructuring and step-up amortization only). Buybacks of 5,365 in FY2013 are about 30 times SBC, so capital return is not just an offset to grants."
+  },
+  "related_parties": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files",
+   "unverified": true,
+   "evidence": "Unverified: the related-party note (R98) was not read (eq_facts.related_parties). Structural features are in the file: class B and class C shares are held by member banks that are also Visa's clients and receive client incentives (notes.share_classes), and Visa Europe, owned by European member banks, pays a licence fee and holds the put (notes.visa_europe). These are disclosed, contractual relationships rather than evidence of abuse, so no basis to go below 3, and no evidence to go above it."
+  },
+  "off_balance_sheet": {
+   "score": 3,
+   "files_only_score": 3,
+   "basis": "files",
+   "unverified": false,
+   "evidence": "No debt and a small pension item (AOCI -60). But two large obligations sit outside the balance-sheet figures: the Visa Europe perpetual put, carried at about 145 while the filing says the price 'could be several billion dollars or more' (notes.visa_europe), and settlement-guarantee exposure listed among risk factors without a figure in the file. The retrospective responsibility plan shifts covered-litigation cost to class B holders, but the plan note (R11) returned no figures. Leases and commitments notes not read. Disclosed, so not ≤2; the size of the put keeps it at 3."
+  },
+  "acquisitions": {
+   "score": 5,
+   "files_only_score": 4,
+   "basis": "files+knowledge",
+   "unverified": false,
+   "evidence": "Files only: goodwill 10,213 and intangibles about 10.9bn at FY2008 came from the 2007 reorganization, not from buying growth; later deals were CyberSource (FY2010, 1,805 net of cash) and PlaySpan/Fundamo (FY2011, 268), and goodwill rose only 1.47bn over five years (eq_facts.acquisitions_goodwill). Payments volume grew about 11% a year, close to revenue growth, which points to mostly organic growth, but the file does not separate CyberSource revenue, so 4. With knowledge dated before as-of: CyberSource had annual revenue of roughly a quarter of a billion dollars when bought in 2010, about 3% of Visa's FY2010 revenue, so organic growth dominates: 5."
+  }
+ },
+ "eq_total": 32,
+ "eq_total_files_only": 31,
+ "gate": "Gate: 0 classes ≤2, composite 32/40 → does not fire. (Files only: 0 classes ≤2, composite 31/40 → does not fire.) Unverified: related_parties.",
+ "data_gaps": [
+  "History: only FY2008-FY2013 reachable (Visa Inc. formed by the October 2007 reorganization); every 10-year anchor is judged on six years",
+  "Customer retention: no renewal or retention data in the file (files-only score 2)",
+  "Market share: competitor volumes not carried, share not measurable from the file (files-only score 2); Visa volume for CY2010 and CY2012 only",
+  "Returns vs peers: no peer ROIC in the file; discount rate not in the files the brief allows, judged against any rate in the 8-10% range",
+  "Related parties: note R98 not read (EQ class marked unverified)",
+  "Off-balance-sheet: leases and commitments notes not read; settlement-guarantee exposure and RRP note R11 figures not in the file",
+  "Acquisitions: CyberSource revenue contribution not separated in the file"
+ ],
+ "hindsight_caveat": "I recognise Visa and know in broad terms that it did very well in the years after November 2013 (strong share-price gains, a later share split, and the eventual purchase of Visa Europe). I scored from the evidence file and the rubrics, with general knowledge limited to facts dated on or before 2013-11-25, and used no outcome, results, valuation or other case file."
+}
