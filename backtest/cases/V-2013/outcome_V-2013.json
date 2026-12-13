@@ -1,0 +1,380 @@
+{
+ "start_date": "2013-11-22",
+ "end_date": "2026-12-11",
+ "price_start": 202.12,
+ "price_end": 429.4,
+ "currency": "USD",
+ "dividends_per_share": 17.505,
+ "dividends_per_start_share": 70.02,
+ "dividend_count": 52,
+ "specials": [],
+ "split_factor": 4.0,
+ "splits": [
+  {
+   "date": "2015-03-19",
+   "ratio": "4-for-1 (Class A; split effected 2015-03-18, first split-adjusted trading 2015-03-19)",
+   "source": "https://stockanalysis.com/stocks/v/statistics/ (forward split March 19, 2015, 4:1) ; https://investor.visa.com/stock-information/dividends/default.aspx (footnote: four-for-one Class A split on March 18, 2015)"
+  }
+ ],
+ "spin_offs": [],
+ "price_end_sources": [
+  "https://uk.marketscreener.com/quote/stock/VISA-INC-2277468/quotes/ (11/12/2026 last 429.40, -0.26%, 21:00:03 GMT, market closed)",
+  "https://stockanalysis.com/stocks/v/statistics/ (At close: December 11, 2026 4:00 PM EST, 429.40, -1.11 / -0.26%; after hours 429.22 at 7:28 PM EST)"
+ ],
+ "components": {
+  "dividend_rows": [
+   {
+    "ex_date": "2014-02-12",
+    "amount": 0.4,
+    "type": "regular quarterly cash (pre-split share; = $0.100 per post-split share)",
+    "record_date": "2014-02-14",
+    "pay_date": "2014-03-04",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2014-05-14",
+    "amount": 0.4,
+    "type": "regular quarterly cash (pre-split share; = $0.100 per post-split share)",
+    "record_date": "2014-05-16",
+    "pay_date": "2014-06-03",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2014-08-13",
+    "amount": 0.4,
+    "type": "regular quarterly cash (pre-split share; = $0.100 per post-split share)",
+    "record_date": "2014-08-15",
+    "pay_date": "2014-09-03",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2014-11-12",
+    "amount": 0.48,
+    "type": "regular quarterly cash (pre-split share; = $0.120 per post-split share)",
+    "record_date": "2014-11-14",
+    "pay_date": "2014-12-02",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2015-02-11",
+    "amount": 0.48,
+    "type": "regular quarterly cash (pre-split share; = $0.120 per post-split share)",
+    "record_date": "2015-02-13",
+    "pay_date": "2015-03-03",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2015-05-13",
+    "amount": 0.12,
+    "type": "regular quarterly cash",
+    "record_date": "2015-05-15",
+    "pay_date": "2015-06-02",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2015-08-12",
+    "amount": 0.12,
+    "type": "regular quarterly cash",
+    "record_date": "2015-08-14",
+    "pay_date": "2015-09-01",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2015-11-10",
+    "amount": 0.14,
+    "type": "regular quarterly cash",
+    "record_date": "2015-11-13",
+    "pay_date": "2015-12-01",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2016-02-17",
+    "amount": 0.14,
+    "type": "regular quarterly cash",
+    "record_date": "2016-02-19",
+    "pay_date": "2016-03-01",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2016-05-11",
+    "amount": 0.14,
+    "type": "regular quarterly cash",
+    "record_date": "2016-05-13",
+    "pay_date": "2016-06-07",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2016-08-17",
+    "amount": 0.14,
+    "type": "regular quarterly cash",
+    "record_date": "2016-08-19",
+    "pay_date": "2016-09-06",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2016-11-16",
+    "amount": 0.165,
+    "type": "regular quarterly cash",
+    "record_date": "2016-11-18",
+    "pay_date": "2016-12-06",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2017-02-15",
+    "amount": 0.165,
+    "type": "regular quarterly cash",
+    "record_date": "2017-02-17",
+    "pay_date": "2017-03-07",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2017-05-17",
+    "amount": 0.165,
+    "type": "regular quarterly cash",
+    "record_date": "2017-05-19",
+    "pay_date": "2017-06-06",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2017-08-16",
+    "amount": 0.165,
+    "type": "regular quarterly cash",
+    "record_date": "2017-08-18",
+    "pay_date": "2017-09-05",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (ex-date, split-adjusted amount)"
+   },
+   {
+    "ex_date": "2017-11-16",
+    "amount": 0.195,
+    "type": "regular quarterly cash",
+    "record_date": "2017-11-17",
+    "pay_date": "2017-12-05",
+    "source": "https://investor.visa.com/stock-information/dividends/default.aspx (Class A, split-adjusted; record/pay dates) ; https://sec.gov/Archives/edgar/data/1403161/000140316117000039/vex99110172017.htm ($0.195, record 2017-11-17, paid 2017-12-05; TopForeignStocks shows 0.165 for this row - error there)"
+   },
+   {
+    "ex_date": "2018-02-15",
+    "amount": 0.21,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2018-05-17",
+    "amount": 0.21,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2018-08-16",
+    "amount": 0.21,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2018-11-15",
+    "amount": 0.25,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2019-02-14",
+    "amount": 0.25,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2019-05-16",
+    "amount": 0.25,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2019-08-15",
+    "amount": 0.25,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2019-11-14",
+    "amount": 0.3,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2020-02-13",
+    "amount": 0.3,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2020-05-13",
+    "amount": 0.3,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2020-08-13",
+    "amount": 0.3,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2020-11-12",
+    "amount": 0.32,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2021-02-11",
+    "amount": 0.32,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2021-05-13",
+    "amount": 0.32,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2021-08-12",
+    "amount": 0.32,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2021-11-10",
+    "amount": 0.375,
+    "type": "regular quarterly cash",
+    "source": "https://topforeignstocks.com/stock-lists/the-complete-dividend-history-of-visa/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2022-02-10",
+    "amount": 0.375,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2022-05-12",
+    "amount": 0.375,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2022-08-11",
+    "amount": 0.375,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2022-11-09",
+    "amount": 0.45,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://marketxls.com/stocks/V/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2023-02-09",
+    "amount": 0.45,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2023-05-11",
+    "amount": 0.45,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2023-08-10",
+    "amount": 0.45,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2023-11-08",
+    "amount": 0.52,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2024-02-08",
+    "amount": 0.52,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2024-05-16",
+    "amount": 0.52,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2024-08-09",
+    "amount": 0.52,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2024-11-12",
+    "amount": 0.59,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2025-02-11",
+    "amount": 0.59,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2025-05-13",
+    "amount": 0.59,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2025-08-12",
+    "amount": 0.59,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2025-11-12",
+    "amount": 0.67,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2026-02-10",
+    "amount": 0.67,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2026-05-12",
+    "amount": 0.67,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2026-08-11",
+    "amount": 0.67,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   },
+   {
+    "ex_date": "2026-11-10",
+    "amount": 0.78,
+    "type": "regular quarterly cash",
+    "source": "https://stockanalysis.com/stocks/v/dividend/ ; https://www.hl.co.uk/shares/shares-search-results/v/visa-inc-usd0.0001-a-b2pzn04/dividends ; https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000126/v-20261027.htm (reused from ref_V-2017; amount matches investor.visa.com table where spot-checked)"
+   }
+  ],
+  "price_end_total": 1717.6,
+  "dividends_total": 70.02,
+  "end_value_per_start_share": 1787.62,
+  "realized_annual_return": 0.181773,
+  "years": 13.051335
+ },
+ "notes": "Start: one pre-split Visa Class A share at 202.12 on 2013-11-22. Only corporate action reaching Class A holders: 4-for-1 split (effected 2015-03-18, first split-adjusted trading 2015-03-19; StockAnalysis statistics and Visa IR dividend-page footnote) - split_factor 4. No spin-off or other in-kind distribution to Class A holders. Class B/C conversions and releases, the as-converted Series A/B/C preferred (Visa Europe, 2016), and the 2024 Class B-1 exchange offer were offered to or affected only Class B/C/preferred holders and add nothing to a Class A holder. End close 2026-12-11 (NYSE, unadjusted) 429.40 from MarketScreener and StockAnalysis, which agree. Yahoo's V page was a stale copy (Oct 2026) and was not used. Dividends: 52 regular quarterly cash dividends, ex 2014-02-12 to 2026-11-10, four per calendar year 2014-2026, no specials. The Nov 2013 dividend (ex 2013-11-13) precedes the start and is excluded. Feb 2014-Nov 2017 (16 rows) from Visa's own investor-relations dividend table (record/pay dates, Class A amounts shown split-adjusted) cross-checked with TopForeignStocks ex-dates and amounts; ex-dates are consistent with the record dates under T+3/T+2 settlement. The five pre-split rows are entered at the amount actually paid per pre-split share (0.40 x3, 0.48 x2) and divided by 4 for dividends_per_share. Disagreement: TopForeignStocks lists $0.165 for ex 2017-11-16; Visa IR and the 8-K exhibit of 2017-10-17 give $0.195 - $0.195 used (ref_V-2017's note had flagged this but the row fell outside its window). Feb 2018-Nov 2026 (36 rows) reused from ref_V-2017 with its sources; spot-checked against the Visa IR table (2018: 0.21, 0.21, 0.21, 0.25; 2026: 0.67, 0.67, 0.67, 0.78 - all match). dividends_per_share 17.505 per end share; dividends_per_start_share 70.02. End value per start share 4 x 429.40 + 70.02 = 1787.62; realized annual return 18.18% over 13.05 years (no reinvestment).",
+ "entered_at": "2026-12-13T07:27:21+00:00",
+ "entered_by": "outcome agent, separate from the valuation"
+}
