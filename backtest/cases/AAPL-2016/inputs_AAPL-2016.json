@@ -1,0 +1,626 @@
+{
+ "meta": {
+  "ticker": "AAPL",
+  "listing": "NASDAQ",
+  "analysis_date": "2016-05-16",
+  "fiscal_year_end": "09-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2016-05-16",
+  "blind_scoring": true,
+  "moat_score": 21,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 37,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm",
+   "period": "10K15",
+   "published": "2015-10-28",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm",
+   "period": "10K13",
+   "published": "2013-10-30",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm",
+   "period": "10K11",
+   "published": "2011-10-26",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10KA09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K/A FY2009 (retrospective revenue-recognition adoption)",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312510012091/d10ka.htm",
+   "period": "10KA09",
+   "published": "2010-01-25",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K07",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000104746907009340/a2181030z10-k.htm",
+   "period": "10K07",
+   "published": "2007-11-15",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10Q2Q16",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Apple Form 10-Q quarter ended 26 Mar 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312516559625/d165350d10q.htm",
+   "period": "10Q2Q16",
+   "published": "2016-04-27",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 5478.446,
+    "source": "10-Q p.5"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 5478.446,
+  "period_end_date": "2016-03-26",
+  "dilutive": 30.85,
+  "valuation_count": 5509.296,
+  "weighted_avg_basic": 5536.656,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 28877,
+  "eps_basic": 5.22,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 130457,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "AFP via phys.org: Apple ended the day valued at $494.8 billion",
+    "value": 494800.0,
+    "currency": "USD"
+   }
+  ]
+ },
+ "price": {
+  "value": 90.34,
+  "currency": "USD",
+  "date": "2016-05-12",
+  "basis": "ordinary",
+  "p1_timestamp": "Thursday 12 May 2016 close, stated in two dated wire reports of that evening",
+  "sources": [
+   {
+    "name": "Reuters (Business Standard, 13 May 2016)",
+    "value": 90.34,
+    "date": "2016-05-12"
+   },
+   {
+    "name": "Zacks (Investing.com, 12 May 2016)",
+    "value": 90.34,
+    "date": "2016-05-12"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2016-03-26",
+  "cash": 21514,
+  "short_term_investments": 33769,
+  "term_deposits": 0,
+  "other_liquid": 177645,
+  "restricted_cash": 0,
+  "debt": [
+   7998,
+   2500,
+   69374
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2006",
+    "period_end": "2006-09-30",
+    "basis": "filed",
+    "source": "10K07",
+    "revenue": 19315,
+    "op_profit": 2453,
+    "non_operating": 0,
+    "pretax": 2818,
+    "tax": 829,
+    "ni": 1989,
+    "invested_capital_organic": -1370,
+    "net_cash_end": 10110,
+    "basis_note": "pre-restatement (original FY2007 10-K)"
+   },
+   {
+    "fy": "FY2007",
+    "period_end": "2007-09-30",
+    "basis": "filed",
+    "source": "10K07+10KA09",
+    "revenue": 24578,
+    "op_profit": 4407,
+    "non_operating": 0,
+    "pretax": 5006,
+    "tax": 1511,
+    "ni": 3495,
+    "invested_capital_organic": -1679,
+    "net_cash_end": 15386,
+    "da": 327,
+    "ocf": 5470,
+    "capex": 986,
+    "basis_note": "income statement as amended (10-K/A FY2009); balance sheet original"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-09-30",
+    "basis": "filed",
+    "source": "10KA09",
+    "revenue": 37491,
+    "op_profit": 8327,
+    "non_operating": 0,
+    "pretax": 8947,
+    "tax": 2828,
+    "ni": 6119,
+    "invested_capital_organic": -2823,
+    "net_cash_end": 24490,
+    "da": 496,
+    "ocf": 9596,
+    "capex": 1199,
+    "break_note": "revenue +53%: iPhone and Mac growth; FY2007-onward income on the amended revenue-recognition basis (10-K/A FY2009)"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-09-30",
+    "basis": "filed",
+    "source": "10KA09",
+    "revenue": 42905,
+    "op_profit": 11740,
+    "non_operating": 0,
+    "pretax": 12066,
+    "tax": 3831,
+    "ni": 8235,
+    "invested_capital_organic": -2449,
+    "net_cash_end": 33992,
+    "da": 734,
+    "ocf": 10159,
+    "capex": 1213
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-09-30",
+    "basis": "filed",
+    "source": "10K11",
+    "revenue": 65225,
+    "op_profit": 18385,
+    "non_operating": 0,
+    "pretax": 18540,
+    "tax": 4527,
+    "ni": 14013,
+    "invested_capital_organic": -2671,
+    "net_cash_end": 51011,
+    "da": 1027,
+    "ocf": 18595,
+    "capex": 2121,
+    "break_note": "revenue +52%: iPhone, first iPad year; organic, no restatement"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-09-30",
+    "basis": "filed",
+    "source": "10K11",
+    "revenue": 108249,
+    "op_profit": 33790,
+    "non_operating": 0,
+    "pretax": 34205,
+    "tax": 8283,
+    "ni": 25922,
+    "invested_capital_organic": -4857,
+    "net_cash_end": 81570,
+    "da": 1814,
+    "ocf": 37529,
+    "capex": 7452,
+    "dividends": 0,
+    "buybacks": 0,
+    "acquisitions": 244,
+    "issuance": 0,
+    "other_cash_uses": 718,
+    "break_note": "revenue +66%: iPhone and iPad; organic, no restatement"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-09-30",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 156508,
+    "op_profit": 55241,
+    "non_operating": 0,
+    "pretax": 55763,
+    "tax": 14030,
+    "ni": 41733,
+    "invested_capital_organic": 203,
+    "net_cash_end": 121251,
+    "da": 3277,
+    "ocf": 50856,
+    "capex": 9402,
+    "dividends": 2488,
+    "buybacks": 0,
+    "acquisitions": 350,
+    "issuance": 0,
+    "other_cash_uses": -275
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-09-30",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 170910,
+    "op_profit": 48999,
+    "non_operating": 0,
+    "pretax": 50155,
+    "tax": 13118,
+    "ni": 37037,
+    "invested_capital_organic": -399,
+    "net_cash_end": 129801,
+    "da": 6757,
+    "ocf": 53666,
+    "capex": 9076,
+    "dividends": 10564,
+    "buybacks": 22860,
+    "acquisitions": 496,
+    "issuance": 0,
+    "other_cash_uses": 2205,
+    "cash_begin": 10746,
+    "icf": -33774,
+    "cff": -16379,
+    "fx_effect": 0,
+    "cash_end": 14259,
+    "equity_begin": 118210,
+    "equity_end": 123549,
+    "oci_and_other": 1726,
+    "equity_note": "back-solved from the balance sheets and cash dividends/buybacks paid: holds share-based compensation credits, net shares withheld for taxes, OCI on securities and the declared-vs-paid timing of dividends"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-09-30",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 182795,
+    "op_profit": 52503,
+    "non_operating": 0,
+    "pretax": 53483,
+    "tax": 13973,
+    "ni": 39510,
+    "invested_capital_organic": -411,
+    "net_cash_end": 119944,
+    "da": 7946,
+    "ocf": 59713,
+    "capex": 9813,
+    "dividends": 11126,
+    "buybacks": 45000,
+    "acquisitions": 3765,
+    "issuance": 0,
+    "other_cash_uses": 108,
+    "cash_begin": 14259,
+    "icf": -22579,
+    "cff": -37549,
+    "fx_effect": 0,
+    "cash_end": 13844,
+    "equity_begin": 123549,
+    "equity_end": 111547,
+    "oci_and_other": 4614,
+    "equity_note": "back-solved from the balance sheets and cash dividends/buybacks paid: holds share-based compensation credits, net shares withheld for taxes, OCI on securities and the declared-vs-paid timing of dividends"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-09-30",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 233715,
+    "op_profit": 71230,
+    "non_operating": 0,
+    "pretax": 72515,
+    "tax": 19121,
+    "ni": 53394,
+    "invested_capital_organic": -8533,
+    "net_cash_end": 141204,
+    "da": 11257,
+    "ocf": 81266,
+    "capex": 11488,
+    "dividends": 11561,
+    "buybacks": 35253,
+    "acquisitions": 343,
+    "issuance": 0,
+    "other_cash_uses": 1292,
+    "cash_begin": 13844,
+    "icf": -56274,
+    "cff": -17716,
+    "fx_effect": 0,
+    "cash_end": 21120,
+    "equity_begin": 111547,
+    "equity_end": 119355,
+    "oci_and_other": 1228,
+    "equity_note": "back-solved from the balance sheets and cash dividends/buybacks paid: holds share-based compensation credits, net shares withheld for taxes, OCI on securities and the declared-vs-paid timing of dividends"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2013": {
+    "op_profit": 48999,
+    "non_operating": 0,
+    "da": 6757,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2674,
+    "maintenance_capex": 7325.3
+   },
+   "FY2014": {
+    "op_profit": 52503,
+    "non_operating": 0,
+    "da": 7946,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2674,
+    "maintenance_capex": 8202.8
+   },
+   "FY2015": {
+    "op_profit": 71230,
+    "non_operating": 0,
+    "da": 11257,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2674,
+    "maintenance_capex": 11257
+   }
+  },
+  "adjustments": [],
+  "value": 49781.2225,
+  "maintenance_capex_basis": "Greenwald (capex incl. intangible purchases less (PP&E + acquired intangibles) / revenue x revenue growth), floored at total D&A because the 10-K does not print PP&E depreciation separately (addendum \u00a75)",
+  "tax_rate_basis": "3-year average of tax / operating income = 26.7% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D6.cumulative": "other_cash_uses = net investing outflow less capex, acquisitions and the change in marketable securities (which net cash already counts); share issuance to employees and tax withholding are not itemised"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "Common stock and additional paid-in capital ... 5,478,446 shares issued and outstanding (thousands)",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 5478.446,
+    "asked_as": "shares issued and outstanding (thousands), 26 Mar 2016",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "3",
+   "quote": "Net income (six months ended March 26, 2016) 28,877",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 28877,
+    "asked_as": "Net income, six months to 26 Mar 2016",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "3",
+   "quote": "Basic earnings per share 5.22",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5.22,
+    "asked_as": "Basic EPS, six months",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "Total shareholders' equity 130,457",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 130457,
+    "asked_as": "Total shareholders' equity",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "Cash and cash equivalents 21,514",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 21514,
+    "asked_as": "Cash and cash equivalents",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "Short-term marketable securities 33,769",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 33769,
+    "asked_as": "Short-term marketable securities",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "no term-deposit line; long-term marketable securities are recorded under other_liquid",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "term deposits (no line)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.other_liquid": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "Long-term marketable securities 177,645",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 177645,
+    "asked_as": "Long-term marketable securities",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2015].revenue": {
+   "basis": "filed",
+   "source": "10K15",
+   "page": "39",
+   "quote": "Net sales 233,715",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 233715,
+    "asked_as": "Net sales FY2015",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2015].op_profit": {
+   "basis": "filed",
+   "source": "10K15",
+   "page": "39",
+   "quote": "Operating income 71,230",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 71230,
+    "asked_as": "Operating income FY2015",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2015].ni": {
+   "basis": "filed",
+   "source": "10K15",
+   "page": "39",
+   "quote": "Net income 53,394",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 53394,
+    "asked_as": "Net income FY2015",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2015].da": {
+   "basis": "filed",
+   "source": "10K15",
+   "page": "43",
+   "quote": "Depreciation and amortization 11,257",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11257,
+    "asked_as": "Depreciation and amortization FY2015",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2015].capex": {
+   "basis": "filed",
+   "source": "10K15",
+   "page": "43",
+   "quote": "Payments for acquisition of property, plant and equipment (11,247); Payments for acquisition of intangible assets (241)",
+   "quote_scale": 1,
+   "quoted_values": [
+    11247,
+    241
+   ],
+   "verified": {
+    "value_read": 11488,
+    "asked_as": "PP&E + intangible asset payments FY2015",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2015].ocf": {
+   "basis": "filed",
+   "source": "10K15",
+   "page": "43",
+   "quote": "Cash generated by operating activities 81,266",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 81266,
+    "asked_as": "Cash generated by operating activities FY2015",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "Commercial paper 7,998",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7998,
+    "asked_as": "Commercial paper",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "Current portion of long-term debt 2,500",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2500,
+    "asked_as": "Current portion of long-term debt",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "10Q2Q16",
+   "page": "5",
+   "quote": "Long-term debt 69,374",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 69374,
+    "asked_as": "Long-term debt",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

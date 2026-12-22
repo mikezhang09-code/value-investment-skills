@@ -1,0 +1,325 @@
+{
+  "ticker": "KO",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 31,
+    "NOTE": 0,
+    "FLAG": 2,
+    "SKIP": 6,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 3497.6036,
+    "owner_earnings_alternative": null,
+    "valuation_count": 2475.979137,
+    "net_debt": 3011,
+    "price": 40.39,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 40.39,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 2470.979137,
+    "usable_history": [
+      "FY1992",
+      "FY1993",
+      "FY1994",
+      "FY1995",
+      "FY1996",
+      "FY1997",
+      "FY1998",
+      "FY1999",
+      "FY2000",
+      "FY2001",
+      "FY2002"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY1993-FY2002",
+      "tax_rate_used": 0.3087,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.7023,
+      "organic_incremental": 0.6163,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 10,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY1993": 0.5974,
+        "FY1994": 0.687,
+        "FY1995": 0.6879,
+        "FY1996": 0.7135,
+        "FY1997": 0.97,
+        "FY1998": 0.8449,
+        "FY1999": 0.6183,
+        "FY2000": 0.5811,
+        "FY2001": 0.717,
+        "FY2002": 0.6054
+      },
+      "passed": [
+        "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E5 incremental organic ROIC FY1993-FY2002 = 61.6% (need >= 15.0%)",
+        "E7 3-year free cash flow 10,084 vs NOPAT 10,024.5 (101%, need >= 50%); latest year 3,891",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 24/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2003-04-02, on or before analysis date 2003-04-02",
+        "E6 EQ 24/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "16 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 2,470.98 vs period-end count 2,470.98 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 2,475.98 vs period-end 2,470.98 + dilution 5"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 3,050 − senior 0) ÷ EPS 1.23 = 2,479.67 vs weighted average 2,478 (gap 0.07%); passes at ±0.407% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.28%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × 43.84 (price the cap was struck at, 2002-12-31) vs published market cap (KO 2002 annual report (EX-13.1), Selected Financial Data: Total market value of common stock $108,328m at 31 Dec 2002): 108,328 vs 108,328 (gap 0.00%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Tuesday 1 Apr 2003 NYSE close (last close before the 2003-04-02 as-of; FY2002 10-K filed 2003-03-26). Supplied by Mike. A Google AI answer gave $20.20 'unadjusted' and a ~$49.5bn cap; rejected: KO had 2,471m shares (10-K cover, 21 Feb 2003) and no split between 1996 and 2012, so $20.20 implies half the company's value — it is the 2012-split-adjusted figure, and the cap was computed from it"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (User-supplied close (Mike)) — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 2,345 − debt 5,356 + subsequent events 0 = net cash -3,011; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2002-12-31"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "11 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY1992', 'FY1993', 'FY1994', 'FY1995', 'FY1996', 'FY1997', 'FY1998', 'FY1999', 'FY2000', 'FY2001', 'FY2002']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY1994",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1994 cash roll-forward: 3,361 vs 3,361 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY1995",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1995 cash roll-forward: 3,328 vs 3,328 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY1996",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1996 cash roll-forward: 3,463 vs 3,463 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY1997",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1997 cash roll-forward: 4,033 vs 4,033 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY1998",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1998 cash roll-forward: 3,433 vs 3,433 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY1999",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1999 cash roll-forward: 3,883 vs 3,883 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2000",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2000 cash roll-forward: 3,585 vs 3,585 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2000",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2000 equity roll-forward: 9,316 vs 9,316 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2001",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2001 cash roll-forward: 4,110 vs 4,110 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2001",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2001 equity roll-forward: 11,366 vs 11,366 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2002",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2002 cash roll-forward: 4,742 vs 4,742 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2002",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2002 equity roll-forward: 11,800 vs 11,800 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "5-year free cash flow 15,468 vs distributions, acquisitions and change in net cash 15,468: 15,468 vs 15,468 (gap 0.00%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 3,497.6 vs computed (latest revenue 19,564 × 3-year average owner-earnings margin) 3,497.6 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 3,497.6 vs average free cash flow 3,361.33"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 24/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2003-04-02, on or before analysis date 2003-04-02; E6 EQ 24/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+    }
+  ],
+  "inputs_file": "inputs_KO-2003.json",
+  "inputs_sha256": "b926a81587a1c98e198d7b846a986115a9af9910d3ff05d80a9f20e9b46e6a6e"
+}

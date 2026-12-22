@@ -1,0 +1,280 @@
+{
+  "ticker": "AAPL",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 26,
+    "NOTE": 0,
+    "FLAG": 1,
+    "SKIP": 6,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 49781.2225,
+    "owner_earnings_alternative": null,
+    "valuation_count": 5509.296,
+    "net_debt": -153056,
+    "price": 90.34,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 90.34,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 5478.446,
+    "usable_history": [
+      "FY2006",
+      "FY2007",
+      "FY2008",
+      "FY2009",
+      "FY2010",
+      "FY2011",
+      "FY2012",
+      "FY2013",
+      "FY2014",
+      "FY2015"
+    ],
+    "windows": null,
+    "roic": null,
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 10,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY2006": "n/m",
+        "FY2007": "n/m",
+        "FY2008": "n/m",
+        "FY2009": "n/m",
+        "FY2010": "n/m",
+        "FY2011": "n/m",
+        "FY2012": 199.3574,
+        "FY2013": "n/m",
+        "FY2014": "n/m",
+        "FY2015": "n/m"
+      },
+      "passed": [
+        "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 9 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E5 incremental organic ROIC FY2006-FY2015: NOPAT +50,386 with organic capital -7,163 — n/m; passes only if NOPAT grew",
+        "E6 EQ 37/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+        "E7 3-year free cash flow 164,268 vs NOPAT 126,543 (130%, need >= 50%); latest year 69,778",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 21/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2016-05-16, on or before analysis date 2016-05-16"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "16 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 5,478.45 vs period-end count 5,478.45 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 5,509.3 vs period-end 5,478.45 + dilution 30.85"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 28,877 − senior 0) ÷ EPS 5.22 = 5,531.99 vs weighted average 5,536.66 (gap 0.08%); passes at ±0.096% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 1.06%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × price vs published market cap (AFP via phys.org: Apple ended the day valued at $494.8 billion): 494,923 vs 494,800 (gap 0.02%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Thursday 12 May 2016 close, stated in two dated wire reports of that evening"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 4 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "2 sources within ±2% of 90.34"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 232,928 − debt 79,872 + subsequent events 0 = net cash 153,056; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2016-03-26"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2006', 'FY2007', 'FY2008', 'FY2009', 'FY2010', 'FY2011', 'FY2012', 'FY2013', 'FY2014', 'FY2015']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2013",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2013 cash roll-forward: 53,666 vs 53,666 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2013",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2013 equity roll-forward: 123,549 vs 123,549 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2014",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2014 cash roll-forward: 59,713 vs 59,713 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2014",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2014 equity roll-forward: 111,547 vs 111,547 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 cash roll-forward: 81,266 vs 81,266 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 equity roll-forward: 119,355 vs 119,355 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "5-year free cash flow 235,799 vs distributions, acquisitions and change in net cash 238,291: 233,307 vs 235,799 (gap 1.06%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 49,781.2 vs computed (latest revenue 233,715 × 3-year average owner-earnings margin) 49,781.2 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 49,781.2 vs average free cash flow 54,756"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 21/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2016-05-16, on or before analysis date 2016-05-16"
+    }
+  ],
+  "inputs_file": "inputs_AAPL-2016.json",
+  "inputs_sha256": "b425577cdbb1a9af57da41bc539141b117a4ff04192d2ce94b48a066cc141f40"
+}

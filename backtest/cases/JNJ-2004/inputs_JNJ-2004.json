@@ -1,0 +1,573 @@
+{
+ "meta": {
+  "ticker": "JNJ",
+  "listing": "NYSE",
+  "analysis_date": "2004-03-18",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2004-03-18",
+  "blind_scoring": true,
+  "moat_score": 22,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 30,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "AR03",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Johnson & Johnson Form 10-K FY2003, Exhibit 13 (pages 28-62 of 2003 Annual Report: statements, notes, summary of operations 1993-2003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012304003155/y94471exv13.txt",
+   "period": "AR03",
+   "published": "2004-03-11",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K03",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Johnson & Johnson Form 10-K FY2003 (cover)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000095012304003155/y94471e10vk.txt",
+   "period": "10K03",
+   "published": "2004-03-11",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "AR01",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Johnson & Johnson Form 10-K FY2001, Exhibit 13 (statements restated for the ALZA pooling)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000095012302002712/y58008ex13.txt",
+   "period": "AR01",
+   "published": "2002-03-20",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 2967.973,
+    "source": "AR03 balance sheet, 28 Dec 2003"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 2967.973,
+  "period_end_date": "2003-12-28",
+  "dilutive": 40.0,
+  "valuation_count": 3007.973,
+  "weighted_avg_basic": 2968.1,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 7197,
+  "eps_basic": 2.42,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 26869,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": []
+ },
+ "price": {
+  "value": 50.88,
+  "currency": "USD",
+  "date": "2004-03-17",
+  "basis": "ordinary",
+  "p1_timestamp": "Wednesday 17 Mar 2004 NYSE close $50.88 (O 51.30 / H 51.64 / L 50.62, volume 7,599,200; prior close 51.08); last close before the 2004-03-18 as-of; FY2003 10-K filed 2004-03-11. Supplied by Mike: Yahoo raw and stockspricehistory agree",
+  "sources": [
+   {
+    "name": "Yahoo Finance raw close via Mike",
+    "value": 50.88,
+    "date": "2004-03-17"
+   },
+   {
+    "name": "stockspricehistory via Mike",
+    "value": 50.88,
+    "date": "2004-03-17"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2003-12-28",
+  "cash": 5377,
+  "short_term_investments": 4230,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1139,
+   2955
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY1993",
+    "period_end": "1993-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 13877,
+    "op_profit": 2380,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 1786,
+    "tax": 533,
+    "capex": 1001,
+    "da": 649
+   },
+   {
+    "fy": "FY1994",
+    "period_end": "1994-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 15454,
+    "op_profit": 2712,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 1961,
+    "tax": 654,
+    "capex": 979,
+    "da": 754
+   },
+   {
+    "fy": "FY1995",
+    "period_end": "1995-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 18537,
+    "op_profit": 3377,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 2418,
+    "tax": 926,
+    "capex": 1307,
+    "da": 886
+   },
+   {
+    "fy": "FY1996",
+    "period_end": "1996-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 21387,
+    "op_profit": 4123,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 2958,
+    "tax": 1185,
+    "capex": 1427,
+    "da": 1047
+   },
+   {
+    "fy": "FY1997",
+    "period_end": "1997-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 22522,
+    "op_profit": 4258,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 3105,
+    "tax": 1237,
+    "capex": 1454,
+    "da": 1117
+   },
+   {
+    "fy": "FY1998",
+    "period_end": "1998-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 23811,
+    "op_profit": 4217,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 3101,
+    "tax": 1232,
+    "capex": 1610,
+    "da": 1335
+   },
+   {
+    "fy": "FY1999",
+    "period_end": "1999-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 27357,
+    "op_profit": 5866,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 4273,
+    "tax": 1604,
+    "ocf": 5920,
+    "capex": 1822,
+    "da": 1510
+   },
+   {
+    "fy": "FY2000",
+    "period_end": "2000-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 29172,
+    "op_profit": 6643,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 4953,
+    "tax": 1915,
+    "ocf": 6903,
+    "capex": 1689,
+    "da": 1592,
+    "invested_capital_organic": 10403,
+    "bs_source": "AR01",
+    "net_cash_end": 2762
+   },
+   {
+    "fy": "FY2001",
+    "period_end": "2001-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 32317,
+    "op_profit": 7595,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 5668,
+    "tax": 2230,
+    "ocf": 8864,
+    "capex": 1731,
+    "da": 1605,
+    "invested_capital_organic": 9549,
+    "bs_source": "AR01",
+    "net_cash_end": 6159,
+    "cash_begin": 4278,
+    "icf": -4093,
+    "cff": -5251,
+    "fx_effect": -40,
+    "cash_end": 3758,
+    "dividends": 2047,
+    "buybacks": 2570,
+    "issuance": 514,
+    "acquisitions": 225,
+    "other_cash_uses": 1455,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": 2137,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -722,
+     "fx": 40
+    },
+    "equity_begin": 20395,
+    "equity_end": 24233,
+    "oci_and_other": 2273,
+    "equity_note": "back-solved: currency translation, unrealized gains, tax benefit on options, employee compensation and other"
+   },
+   {
+    "fy": "FY2002",
+    "period_end": "2002-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 36298,
+    "op_profit": 9195,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 6597,
+    "tax": 2694,
+    "ocf": 8176,
+    "capex": 2099,
+    "da": 1662,
+    "invested_capital_organic": 9750,
+    "bs_source": "AR03",
+    "net_cash_end": 3457,
+    "cash_begin": 3758,
+    "icf": -2197,
+    "cff": -6953,
+    "fx_effect": 110,
+    "cash_end": 2894,
+    "dividends": 2381,
+    "buybacks": 6538,
+    "issuance": 390,
+    "acquisitions": 478,
+    "other_cash_uses": -709,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": -380,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -219,
+     "fx": -110
+    },
+    "equity_begin": 24233,
+    "equity_end": 22697,
+    "oci_and_other": 396,
+    "equity_note": "back-solved: currency translation, unrealized gains, tax benefit on options, employee compensation and other"
+   },
+   {
+    "fy": "FY2003",
+    "period_end": "2003-12-31",
+    "basis": "filed",
+    "source": "AR03 summary of operations 1993-2003 (restated for ALZA pooling; 2001 2-for-1 split adjusted)",
+    "revenue": 41862,
+    "op_profit": 10338,
+    "non_operating": 0,
+    "op_profit_basis": "earnings before taxes + interest expense - interest income (no operating-income line printed)",
+    "ni": 7197,
+    "tax": 3111,
+    "ocf": 10595,
+    "capex": 2262,
+    "da": 1869,
+    "invested_capital_organic": 9483,
+    "bs_source": "AR03",
+    "net_cash_end": 5513,
+    "cash_begin": 2894,
+    "icf": -4526,
+    "cff": -3863,
+    "fx_effect": 277,
+    "cash_end": 5377,
+    "dividends": 2746,
+    "buybacks": 1183,
+    "issuance": 311,
+    "acquisitions": 2812,
+    "other_cash_uses": -625,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": -548,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 200,
+     "fx": -277
+    },
+    "equity_begin": 22697,
+    "equity_end": 26869,
+    "oci_and_other": 593,
+    "equity_note": "back-solved: currency translation, unrealized gains, tax benefit on options, employee compensation and other"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2001": {
+    "op_profit": 7595,
+    "non_operating": 0,
+    "da": 1605,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2958,
+    "maintenance_capex": 1605
+   },
+   "FY2002": {
+    "op_profit": 9195,
+    "non_operating": 0,
+    "da": 1662,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2958,
+    "maintenance_capex": 1662
+   },
+   "FY2003": {
+    "op_profit": 10338,
+    "non_operating": 0,
+    "da": 1869,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2958,
+    "maintenance_capex": 1869
+   }
+  },
+  "adjustments": [],
+  "value": 7225.2552,
+  "maintenance_capex_basis": "Greenwald (property and equipment expenditures less net P&E / revenues x revenue growth), floored at depreciation and amortization, capped at capex",
+  "tax_rate_basis": "3-year average of provision for income taxes / operating income = 29.6% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "op": "J&J prints no operating-income line; operating profit = earnings before provision for taxes + interest expense - interest income (so it keeps purchased in-process R&D, litigation and other income/expense). Segment operating profit total less unallocated expense equals earnings before taxes (10,308 in 2003)",
+  "ic": "organic invested capital = PP&E net + trade receivables + inventories + prepaid and other receivables - accounts payable - accrued liabilities - accrued rebates/returns/promotions - accrued salaries - taxes on income. Cash, marketable securities, intangibles, deferred taxes and other assets excluded. 2001 and 2000 accrued liabilities include rebates (no separate line)",
+  "history": "balance sheets obtained for 2000-2003 only (AR03, AR01, both on the ALZA-pooled basis); pre-2001 10-K filings are single files the fetch tool truncates at ~53k characters, so 1994-1999 balance sheets were not read",
+  "split": "per-share figures adjusted for the 2001 2-for-1 split",
+  "D7.tax": "provision for taxes / operating profit 29.4% (2001), 29.3% (2002), 30.1% (2003)",
+  "D6.cumulative": "other_cash_uses = investing flows other than capex and acquisitions (net purchases of marketable securities, disposals, other) + financing flows other than dividends, repurchases, option proceeds and net borrowing - FX. Marketable securities are counted as cash-like, so the net purchases inside investing move between cash and investments",
+  "shares": "valuation count = 2,968.0m outstanding at 28 Dec 2003 + dilution of average diluted over basic shares (3,008.1 - 2,968.1; includes 14.8m convertible-debt shares)",
+  "D4.price": "two providers via Mike (Yahoo raw close, stockspricehistory), agree; the issuer prints the 2003 year-end close 50.62, which matches Yahoo raw to the cent",
+  "leases": "operating lease and pension funded status not obtained; listed as a data gap",
+  "iprd": "operating profit keeps purchased in-process R&D (918 in 2003, 189 in 2002, 105 in 2001): J&J buys R&D in most years (7 of 11), so it is treated as recurring, not added back"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Common stock issued 3,119,842,000 shares; less common stock held in treasury 151,869,000 shares -> 2,967.973 million outstanding; cover: 2,967,840,022 shares on 24 Feb 2004",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2967.973,
+    "asked_as": "label only (AR03 re-opened, values not supplied); issued 3,119,842,000 less treasury 151,869,000",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statement of earnings",
+   "quote": "Net earnings 7,197",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7197,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Note: earnings per share",
+   "quote": "Basic net earnings per share 2.42",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2.42,
+    "asked_as": "label only (AR03 re-opened, values not supplied); read from the EPS note (separate pass, label only)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Total shareholders' equity 26,869",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 26869,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Cash and cash equivalents 5,377",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5377,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Marketable securities 4,230 (current 4,146 + non-current 84)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4230,
+    "asked_as": "label only (AR03 re-opened, values not supplied); current 4,146 + non-current 84",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR03 re-opened, values not supplied); no line",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Loans and notes payable 1,139",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1139,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheet",
+   "quote": "Long-term debt 2,955",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2955,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].revenue": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statement of earnings",
+   "quote": "Sales to customers 41,862",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 41862,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].op_profit": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statement of earnings",
+   "quote": "Earnings before provision for taxes on income 10,308 + interest expense 207 - interest income 177 = 10,338",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10338,
+    "asked_as": "label only (AR03 re-opened, values not supplied); EBT 10,308 + interest expense 207 - interest income 177",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].ni": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statement of earnings",
+   "quote": "Net earnings 7,197",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7197,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].da": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Depreciation and amortization of property and intangibles 1,869",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1869,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].capex": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Additions to property, plant and equipment (2,262)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2262,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2003].ocf": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Net cash flows from operating activities 10,595",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10595,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

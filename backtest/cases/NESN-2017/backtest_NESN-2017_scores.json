@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2017-03-14",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: trading operating margin 15.0/15.2/15.3/15.1/15.3% (2012-16) and EBIT/TOP margin 14.0-15.9% across 2007-2016 (basis breaks: Alcon to Aug 2010, EBIT->TOP 2010) - stable within +/-3 pts, anchor 3. No gross margin or price/volume split in files. General knowledge (pre-2017 Nestle disclosures): pricing positive every year 2008-2016 (about 6% in 2008, 1-3% in most years, 0.8% in 2016) with real internal growth positive every year (2.4% in 2016) - price at or above developed-market inflation with rising volume, between anchors 3 and 5 -> 4; 2016 pricing weakness in a low-inflation setting keeps it off 5."
+  },
+  "customer_retention": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "No retention or repeat-purchase data in the files (data gap -> 2 files-only). General knowledge: habitual repeat-purchase staples (Nescafe, Nespresso capsule system, Purina, infant formula, Maggi) sold through broad retail; repeat purchase high but not measured, and context notes private-label and small-brand competition -> anchor 3."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Files carry no market-share data (data gap -> 2). Segment sales FY2015->FY2016 roughly flat (EMENA 16,403->16,249; AMS 25,844->26,356; Nutrition 10,461->10,326). General knowledge: world's largest food company, leading global positions in soluble coffee, infant nutrition and a top-two petcare position broadly held over 2007-2016; some category losses (US frozen, Indian Maggi 2015 recall then recovery) -> within about +/-2 pts overall, anchor 3."
+  },
+  "returns_on_capital": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Organic invested capital (PP&E+inventory+receivables+prepayments-payables-accruals-current tax): 25,234 (2016); NOPAT at an assumed 25% tax on trading operating profit 13,693 = ~10,270 -> ROIC ~41% (2016), 32-47% across 2007-2016. Including goodwill 33,007 and intangibles 20,397: ~13% (2016), 12.6-19.8% over 2007-2016 (2007-09 include Alcon). Above a ~7-8% CHF discount rate by 25+ pts ex-goodwill but only ~5-6 pts including acquired intangibles; no peer data in files to test the 8-of-10-years peer condition -> 4."
+  },
+  "barriers_to_entry": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Files: CHF 89.5bn sales across all regions and categories (scale and distribution reach), but the context notes private-label and small-brand competition and slower volume growth in packaged food. General knowledge: scale, brands, retail shelf access and R&D deter most entrants, yet small/challenger brands and private label won share in parts of developed-market packaged food 2012-2016 -> anchor 3, not structural enough for 5."
+  },
+  "moat_trend": {
+   "score": 3,
+   "basis": "files",
+   "files_only_score": 3,
+   "evidence": "Trading operating margin 15.0% (2012) -> 15.3% (2016), flat to slightly up; CHF sales 89,721 -> 89,469 (FX-driven); 2016 organic growth 3.2%, below the 5-6% 'Nestle model' in 2014-2016, 2017 guided 2-4% with higher restructuring; outside CEO from 1 Jan 2017. Margins not falling and share not shown falling -> stable, anchor 3; growth deceleration and sector headwinds keep it off 4."
+  },
+  "total": 20,
+  "files_only_total": 17,
+  "class": "narrow (18-23)",
+  "files_only_class": "none (<18)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Large one-offs flagged but frequent: 2010 NI 34,233 includes Alcon disposal gain; 2014 NI 14,456 includes the partial L'Oreal/Galderma gain; goodwill impairments 2014, 338 (2015), 439 (2016); 2016 tax 4,413 includes a one-time CHF 0.5bn Swiss deferred-tax charge. Underlying EPS 3.40 vs basic 2.76 in 2016 -> normalized NI ~10,510 (3.40 x 3,091) vs reported 8,531, a 23% gap (10-25% band: use normalized). Impairments recur 3 years running -> 3."
+  },
+  "class2": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Weighted shares 3,186m (2012) -> 3,091m (2016), -3.0% (~0.75%/yr accretion); buyback 6,377 in 2015, net treasury sale 760 in 2016; no equity issuance for M&A. Underlying EPS 3.25 -> 3.40 (+1.1%/yr) on flat CHF sales; DPS 2.05 -> 2.30. Negative dilution drag; buyback price vs IV not testable from files -> 4."
+  },
+  "class3": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Single material strategic stake: 23% of L'Oreal held as an associate (associates 10,709 in 2016, 12% of total equity of ~66.0bn incl. NCI); listed, separately disclosed and markable. Associate income and stake transactions flow through NI (2014 gain) and must be excluded from operating earnings; other financial assets 5,719 non-core. Transparent but requires SOTP-style separation -> 4."
+  },
+  "class4": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "DSO ~55 days (2012) -> ~51 (2016); inventory 10.2% -> 9.4% of sales; OCF/NI 2012-16 = 75,244/52,296 = 1.44 (2016 1.83). Trade payables rose 14,455 -> 18,629 (+29%) on flat sales, so part of the cash conversion comes from stretched supplier terms -> 4, not 5."
+  },
+  "class5": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "No share-based compensation figure in the evidence file; missing evidence scores 3 per rule. No non-GAAP SBC add-back is evident (underlying EPS adjusts impairments, restructuring, disposals, one-offs only). Share count falling 3,186m -> 3,091m 2012-16."
+  },
+  "class6": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "No related-party note in the evidence file; missing evidence scores 3 per rule. (Widely held company with no controlling shareholder; L'Oreal is the only large associate.)"
+  },
+  "class7": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Net financial debt 13,913 (2016); employee benefit liabilities 8,420 recognised on balance sheet -> debt plus pensions ~22.3bn vs 2016 operating profit 13,163 (~1.7x). Operating leases (pre-IFRS 16) and guarantees not in the evidence (gap); asset-heavy owned base (PP&E 27,554) limits likely lease exposure -> 4."
+  },
+  "class8": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Goodwill 33,007 = 51% of equity 64,590 (warning band 30-100%); goodwill + intangibles 53,404 = 83% of equity. Intangibles stepped 9,356 (2011) -> 13,643 (2012) -> 19,800 (2014) with large deals (Skin Health/Galderma consolidated 2014); impairments 2014-2016. Acquisitions small recently (530 / 585 in 2015 / 2016) and 2016 organic growth 3.2% positive. ROIC ex-goodwill ~41% vs ~13% including acquired intangibles -> acquisitions earned far less than the base business -> 3."
+  },
+  "total": 28,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 28/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 (lowest are 3: classes 1, 5, 6, 8; 5 and 6 unverified) and composite 28/40 is above the 24/40 floor."
+ },
+ "hindsight_caveat": "Scored blind from the evidence file (2007-2016 statements, context public by 2017-03-14) and pre-cutoff general knowledge only; no post-March-2017 share-price, business, activist or portfolio information used. General-knowledge items (pricing/volume split, market share, retention, barriers) are marked and carry files-only scores; files-only moat total is 17 (none). ROIC uses an assumed 25% tax rate on trading operating profit; 2007-2009 figures include Alcon and 2007-2010 use pre-2011 EBIT/TOP bases, so long-run margin and ROIC series cross a corporate-transaction break. The scorer cannot fully exclude unconscious hindsight about Nestle's later history."
+}

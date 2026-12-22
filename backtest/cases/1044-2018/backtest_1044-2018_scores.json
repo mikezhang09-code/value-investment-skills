@@ -1,0 +1,83 @@
+{
+ "evidence_cutoff": "2018-04-19",
+ "moat": {
+  "pricing_power": {
+   "score": 2,
+   "basis": "files",
+   "files_only_score": 2,
+   "evidence": "Gross margin ranged 40.0% (FY2008) and 39.9% (FY2011, pulp-cost spike) to 48.8% (FY2016), then 46.9% (FY2017 as pulp rose) - a swing of ~9 points that tracks pulp input costs (anchor 1 element), but with no price collapse and a rising trend from FY2011, and sanitary napkins earning a ~46% segment margin in FY2017 (3,196/6,972). Between anchors 1 and 3 -> 2. No price/volume disclosure in the files to test above-inflation pricing."
+  },
+  "customer_retention": {
+   "score": 2,
+   "basis": "files",
+   "files_only_score": 2,
+   "evidence": "No retention, repeat-purchase or customer-concentration data in the files or in pre-cutoff disclosures (retail consumer staples sold through distributors/retailers). Rubric missing-evidence rule applied: score 2, listed as data gap."
+  },
+  "market_share_stability": {
+   "score": 2,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Files carry no market-share data (files-only: missing-evidence rule -> 2). Pre-cutoff general knowledge: Hengan was the leading domestic sanitary-napkin brand but well below 40% of that market; tissue (47% of FY2017 revenue, 9,390/19,825) is a fragmented market where share is single-digit/low-teens; in diapers Hengan lost ground in 2015-17 to Japanese/multinational brands and cross-border e-commerce imports - consistent with files showing diaper revenue down 18% (2,451 FY2015 -> 1,999 FY2017) while the China diaper market grew. Mixed: napkins roughly held, diapers lost, tissue not measurable -> between 1 and 3 -> 2."
+  },
+  "returns_on_capital": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "After-tax return on organic invested capital (op = revenue-COGS-dist-admin, excluding grants/interest; IC = ppe+cip+lur+inv_prop+intang+prepay_nc+inv+trade_rec+oth_rec-ap-bills_pay-oth_pay-tax_pay): FY2008 18.6%, FY2009 29.4%, FY2010 24.0%, FY2011 20.6%, FY2012 22.9%, FY2013 20.3%, FY2014 21.2%, FY2015 22.8%, FY2016 23.6%, FY2017 22.0%; 10-yr average ~22.6% vs an ~11% RMB discount rate (spread ~11.6 pts). Spread exceeds 10 pts in 7 of 10 years at 11% (not the 8 of 10 the 5-anchor needs) and no peer series is in the files; above 3-anchor (0-5 pts) -> 4. FY2008-14 include the Qinqin food business (break FY2015)."
+  },
+  "barriers_to_entry": {
+   "score": 2,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Files show no entrant data (files-only: missing-evidence rule -> 2; diaper contribution falling 555 FY2015 -> 435 FY2016 -> 327 FY2017 shows competitive loss but not who). Pre-cutoff general knowledge: in diapers, Kao/Unicharm/P&G and cross-border e-commerce imports took share in 2013-17 (anchor 1 for that segment); in tissue, capacity additions by Vinda, APP (Gold Hongye) and others kept the market competitive, capital being the main barrier; in napkins Hengan's national distribution network and brand (Anerle/Space7) deter most entrants (anchor 3). Between 1 and 3 -> 2."
+  },
+  "moat_trend": {
+   "score": 2,
+   "basis": "files",
+   "files_only_score": 2,
+   "evidence": "Comparable (continuing-operations) window is FY2015-17 only: operating margin 23.3% -> 21.8% -> 20.8%; gross margin 47.9% -> 48.8% -> 46.9%; revenue CAGR ~3.1% (18,663 -> 19,825); diaper revenue -18% and diaper contribution -41% over FY2015-17, while napkins grew (6,185 -> 6,972; contribution 2,865 -> 2,851 -> 3,196). Margins falling 2 years (not 3 on a comparable basis), share loss confined to diapers -> between 1 (falling 3+ yrs, competition cited) and 3 (stable) -> 2."
+  },
+  "total": 14,
+  "files_only_total": 14,
+  "class": "none (<18)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "evidence": "'Other income and other gains' = 1,156m in FY2017 = 22% of reported operating profit (5,272m), up from 11% in FY2015-16 (546m, 543m). It contains government grants 485m (policy-contingent, recurring ~480-530m since FY2014) and interest income on deposits 411m (financing income booked above the operating line, while 405m finance costs sit below), leaving ~260m of other gains (FX etc.) in FY2017 that look one-off. Removing the ~260m non-recurring item and stress-testing grants cuts NI 3,794m by ~5% (FX only) to ~15% (FX + grants, at 23% tax) - the 10-25% band: use normalized."
+  },
+  "class2": {
+   "score": 4,
+   "evidence": "No equity placements in the files; buybacks of 433m (FY2014), 387m (FY2015), 720m (FY2016); convertible bond (4,174m FY2013, 4,657m FY2015) largely retired by FY2016 (473m) without visible equity step-up; Qinqin spun off by distribution in specie (7 Jul 2016). Dividends ~2.1-2.5bn a year. Share count is not in the files, so per-share CAGR is not computed (data gap); general knowledge: share count ~1.2bn and broadly flat. NI FY2008-17 1,196m -> 3,794m (crosses FY2015 break)."
+  },
+  "class3": {
+   "score": 3,
+   "evidence": "No strategic equity portfolio, but a large gross-cash/gross-debt structure: cash+long-term deposits+restricted 20,932m vs borrowings+CB 19,079m at end-FY2017 (net cash ~1.9bn); gross both sides since FY2013 (16.3bn vs 15.5bn). Deposit interest (411m FY2017) is booked inside reported operating profit while finance cost (405m) sits below it, flattering operating profit and margin; the economics are a near-zero net carry. Transparent once separated, but not presented that way."
+  },
+  "class4": {
+   "score": 4,
+   "evidence": "DSO 36-43 days FY2008-15, spiked to 52 in FY2016, back to 43 in FY2017 (trade rec 2,312m); inventory days 118-124 in FY2015-17, down from ~135-138 in FY2009-13; bills payable nil since FY2010; OCF/NI FY2013-17 = 1.04, 1.28, 1.06, 1.14, 1.06 (5-yr avg 1.12 > 1.0). FY2016 DSO spike is the only warning sign. Customer concentration not disclosed (retail consumer goods)."
+  },
+  "class5": {
+   "score": 4,
+   "evidence": "Files carry no SBC line. Pre-cutoff general knowledge: Hengan reports HKFRS earnings only (no non-GAAP add-back), and its share-option scheme is small relative to ~3.8bn NI; buybacks FY2014-16 reduced rather than offset share count. Not verified in files."
+  },
+  "class6": {
+   "score": 4,
+   "evidence": "Files carry no RPT note. Pre-cutoff general knowledge: founder-controlled (Sze Man Bok / Hui Lin Chit families); disclosed related-party transactions in annual reports are small (leases/purchases with director-related entities, far below 5% of revenue); no tunnelling or guarantee issues reported before April 2018. The 2016 Qinqin spin-off was by pro-rata distribution in specie to all shareholders. Not verified in files."
+  },
+  "class7": {
+   "score": 4,
+   "evidence": "Leverage is on balance sheet and visible: short-term borrowings 15,375m + long-term 3,247m + CB 456m + finance lease 0.55m vs gross cash 20,932m (FY2017). Asset-owning manufacturer (PPE 8,045m), so pre-IFRS16 operating leases are likely small (lease note not in files). Heavy reliance on short-term bank debt is a refinancing/ rollover dependency but is matched by deposits."
+  },
+  "class8": {
+   "score": 5,
+   "evidence": "Intangibles including goodwill 503m = 3% of FY2017 equity (16,106m), 3-10% throughout FY2008-17; no material acquisitions in the files; growth is organic (and slow: FY2015-17 revenue CAGR ~3%). The only portfolio change was the 2016 Qinqin disposal by distribution in specie, which breaks the series at FY2015 (handled separately)."
+  },
+  "total": 31,
+  "gate_fired": false,
+  "gate_fired_le3": false,
+  "gate_reason": "Gate requires 3+ material classes. Reading (a) material = score <=3: 2 classes (class1, class3) -> not fired. Reading (b) material = score <=2: 0 classes -> not fired. Normalized earnings (ex FX gains; grants stress-tested; deposit interest moved below operating line) are still recommended for valuation."
+ },
+ "hindsight_caveat": "Scores use only the FY2008-FY2017 filed figures and facts public by 19 Apr 2018; market-share, entrant and SBC/RPT points rest on pre-cutoff general knowledge and are flagged as such. No post-cutoff results or price path were used, but an analyst's recollection of 'what was known' can be coloured by later outcomes, so the general-knowledge dimensions carry that risk."
+}

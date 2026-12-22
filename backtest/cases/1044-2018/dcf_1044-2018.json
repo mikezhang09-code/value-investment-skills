@@ -1,0 +1,145 @@
+{
+ "ticker": "1044.HK",
+ "validation": "validation_1044-2018.json",
+ "owner_earnings": 3029.1327,
+ "treasury": {
+  "cash": 18429.72,
+  "short_term_investments": 0,
+  "term_deposits": 2499.74,
+  "restricted_cash": 3.0,
+  "debt": [
+   3247.23,
+   15375.39,
+   455.54,
+   0.553
+  ]
+ },
+ "diluted_shares": 1205.910917,
+ "price": 60.203616,
+ "currency": "RMB",
+ "discount_rate": 0.115,
+ "discount_rate_reason": "RMB base = 10% + (China 10y 3.50% - US 10y 2.867%) = 10.63%, rounded to 0.5 -> 10.5%; Step 3b: variability +0.0 (0 operating-profit falls >15% in FY2008-17), moat none, leverage 0 (net cash), cyclical 0",
+ "terminal_growth_cap": 0.035,
+ "terminal_growth_cap_reason": "min(r - 7 points, China 10-year 3.50% on 18 Apr 2018)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "none",
+  "net_debt_ebitda": 0.0,
+  "cyclical": false,
+  "window": "FY2008-FY2017"
+ },
+ "reinvestment": {
+  "ronic": 0.1855,
+  "terminal_ronic": 0.115,
+  "basis": "lower of 5-yr average organic ROIC 21.2% (FY2013-17) and incremental 18.6% (FY2012->17), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Non-controlling interests (book)",
+   "amount": -237.88,
+   "reason": "addendum §5: NCI at book"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.025,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0195,
+   "g2": 0.0117,
+   "tg": 0.035,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0495,
+   "g2": 0.0297,
+   "tg": 0.035,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.025,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.046,
+   "g2": 0.0276,
+   "tg": 0.035,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.076,
+   "g2": 0.0456,
+   "tg": 0.035,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.04603083463614085,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Sanitary napkins",
+    "weight": 0.7654,
+    "cagr": 0.0617,
+    "cagr_used": 0.0617
+   },
+   {
+    "name": "Disposable diapers",
+    "weight": 0.0783,
+    "cagr": -0.0968,
+    "cagr_used": -0.0968
+   },
+   {
+    "name": "Tissue paper",
+    "weight": 0.1306,
+    "cagr": 0.0393,
+    "cagr_used": 0.0393
+   },
+   {
+    "name": "Others",
+    "weight": 0.0256,
+    "cagr": 0.048,
+    "cagr_used": 0.048
+   }
+  ],
+  "years": 2,
+  "op_cagr5": 0.0391,
+  "g1": 0.046,
+  "window": "FY2015-FY2017 (2-year: FY2015 is the first RMB, continuing-operations year)",
+  "sources": "AR16 and AR17 Report of the Directors (revenue and contribution to operating profit)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY2012-17 3.91% -> g1 = min(15%, half) = 1.95%; R1: driver growth 4.60%, cap 8.91% -> g1 4.60%; price HK$75.2 x 0.80058"
+}

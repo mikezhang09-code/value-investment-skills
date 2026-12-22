@@ -1,0 +1,70 @@
+{
+ "evidence_cutoff": "2017-11-24",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "evidence": "Between anchors 3 and 5. Net operating revenue rose from 6,911 (FY2009) to 13,880 (FY2015) with no material acquisitions, about 12.3% a year. Operating margin excluding one-offs rose from 51.2% (FY2009) to 59.4% (FY2011), 61.5% (FY2013), 65.3% (FY2015) and 66.2% (FY2017). That is stable to rising, so it meets the margin condition of anchor 5. It is held at 4 because client incentives rose from 17.1% of gross revenue (FY2015: 2,861/16,741) to 18.4% (FY2016) and 19.9% (FY2017: 4,565/22,923), which shows large issuers capturing more of the price. The file also holds no per-transaction yield or list-price series that would show price rises above inflation in most of the last 10 years."
+  },
+  "customer_retention": {
+   "score": 4,
+   "evidence": "Between anchors 3 and 5. The clients are card issuers and acquirers (banks) on multi-year incentive agreements, and the file holds no renewal-rate data. Switching is costly: a portfolio conversion means reissuing cards and retooling processing, and merchant acceptance depends on the network. Pre-cutoff facts: the largest US issuers stayed with Visa through FY2010-17, and Visa won the Costco co-brand from American Express in 2016. It is held at 4 because issuers do move portfolios between Visa and Mastercard when contracts come up, and the incentive cost of keeping them rose from 17.1% to 19.9% of gross revenue (FY2015-17)."
+  },
+  "market_share_stability": {
+   "score": 4,
+   "evidence": "Between anchors 3 and 5. The file holds no share data. Pre-cutoff industry data (Nilson Report) put Visa as the largest global card network outside China's domestic market, above 50% of purchase volume, which meets anchor 5's condition of holding above 40% of a defined market. It is held at 4 because the Durbin Amendment's debit routing rules (Regulation II, effective October 2011 to April 2012) cost Visa US debit volume share to PIN networks, a decline Visa itself disclosed, and China UnionPay overtook it on global card count and volume behind China's regulatory wall."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "evidence": "Organic invested capital is ppe + intang + opr - opl. On that basis, after-tax operating return was 23.9% in FY2010 (NOPAT 2,933 on 12,275), 28.2% in FY2011, about 34% in FY2012 (excluding the 4,100 litigation provision), 42% in FY2013, about 48% in FY2014 (excluding the 453 provision) and 53% in FY2015 (6,377 on 11,943). After Visa Europe, FY2017 return was about 30% on 27,983 at a 30% normalised tax rate, and about 20% even with goodwill of 15,110 included. Excluding the acquired intangibles, operating capital is close to zero (135 in FY2017). The FY2010-17 average of about 37% exceeds the 10% discount rate by more than 10 points in every year. Pre-cutoff peer data: Visa's margins and returns exceeded American Express and Discover every year. Only Mastercard was comparable, so Visa sits above the peer median."
+  },
+  "barriers_to_entry": {
+   "score": 5,
+   "evidence": "Visa earned operating margins of 60-66% (FY2011, FY2013, FY2015 and FY2017, excluding one-offs), yet no new open-loop network gained share in the developed markets in the 10 years to 2017. The barrier is a structural two-sided network effect plus acceptance infrastructure. Newer payment entrants (PayPal, and Apple Pay from 2014) largely run on Visa's rails: PayPal signed an agreement with Visa in 2016 to steer more volume onto Visa cards. UnionPay's scale rests on China's domestic regulation, not on displacing Visa in open markets."
+  },
+  "moat_trend": {
+   "score": 4,
+   "evidence": "Between anchors 3 and 5. Operating margin excluding one-offs rose from 51.2% (FY2009) to 59.4% (FY2011), 61.5% (FY2013), 64.2% (FY2014) and 65.3% (FY2015). It then went to 64.7% in FY2016 (adding back the 1,877 Framework Agreement loss, with the lower-margin Visa Europe business consolidated) and to a new high of 66.2% in FY2017. The cause is non-cyclical operating leverage from scale. It is not scored 5 because the last three years are roughly flat (65.3, 64.7, 66.2) and client incentives rose from 17.1% to 19.9% of gross revenue over FY2015-17."
+  },
+  "total": 26,
+  "class": "wide (>=24)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "evidence": "Material one-offs fall in 4 of 9 years. FY2012 had a 4,100 litigation provision, which put operating margin at 20.5% against 59.9% without it. FY2014 had a 453 litigation provision. FY2016 had the 1,877 non-cash Visa Europe Framework Agreement loss. In FY2017 the effective tax rate was 42.7% (4,995/11,694) against 25-36% in FY2010-16, which points to a non-recurring tax charge: at about 30% net income would be about 8,190 against 6,699 reported, a gap of about 22%. All are costs, disclosed and not hidden gains. But the US covered litigation recurs, since the Second Circuit vacated the 2012 interchange settlement in June 2016, so normalised figures are needed (the 10-25% band)."
+  },
+  "class2": {
+   "score": 5,
+   "evidence": "Buybacks over FY2013-17 totalled 26,441, against cumulative net income of 29,436 (90%). Dividends added 5,976. FY2010 diluted EPS was $4.01 pre-split, or about $1.00 after the 4-for-1 split of March 2015 and about 740m shares (about 2,960m after the split). FY2017 EPS was $2.80 on 2,395m weighted as-converted diluted shares. Per-share net income therefore grew about 15.8% a year over FY2010-17 against 12.3% for aggregate net income (2,966 to 6,699), so dilution drag was negative. Forward dilution: the Series B/C convertible preferred (5,526) issued for Visa Europe and Class B/C (245.5m x 1.6483 and 12.7m x 4.0) are already in the 2,350m as-converted count. Their conversion rates can only fall through the litigation-loss mechanisms. SBC was 235 in FY2017."
+  },
+  "class3": {
+   "score": 5,
+   "evidence": "Cash and investments in FY2017 were 15,364 (cash 9,874, short-term 3,564, long-term 1,926), held mainly for liquidity and settlement. There are no material strategic stakes. Non-operating items are small against operating income: pretax minus operating income was -69 in FY2015, +129 in FY2016 and -450 in FY2017, the last mostly interest on the senior notes. Investment income does not drive earnings."
+  },
+  "class4": {
+   "score": 4,
+   "evidence": "Operating working capital is negative every year: operating payables exceed operating receivables (FY2017: 7,263 against 5,145; FY2010: 2,855 against 2,295). Operating cash flow over net income was 0.61 in FY2013 (depressed by litigation settlement payments), 1.32 in FY2014, 1.04 in FY2015, 0.93 in FY2016 and 1.37 in FY2017. Cumulatively that is 31,593/29,436 = 1.07. Operating receivables moved from 21.9% of revenue (FY2015) to 31.8% (FY2016) and 28.0% (FY2017) with Visa Europe. Capitalised client-incentive prepayments within receivables and the concentration among large bank clients involve judgment, so it is held below 5."
+  },
+  "class5": {
+   "score": 5,
+   "evidence": "SBC in FY2017 was 235, or 1.3% of revenue (the Normal band). Earnings are GAAP. Buybacks (6,891 in FY2017) far exceed SBC, and the share count fell (diluted EPS growth is above NI growth over FY2010-17), so buybacks are not merely offsetting SBC."
+  },
+  "class6": {
+   "score": 4,
+   "evidence": "There is no controlling shareholder and the board is independent. The structure is related-party-like, however. Clients (US member banks and former Visa Europe members) hold Class B/C stock and Series B/C preferred, and receive client incentives of 4,565 in FY2017 (19.9% of gross revenue). The Visa Europe purchase price (about $23bn, FY2016) was paid to the member banks. Those holders bear covered litigation through conversion-rate reductions, which favours Class A."
+  },
+  "class7": {
+   "score": 4,
+   "evidence": "Debt of 18,367 (FY2017) is on the balance sheet. The off-balance-sheet items are the settlement-indemnification guarantee, which is large and partly collateralised, and litigation contingencies. The US interchange MDL was reopened after the Second Circuit vacated the settlement on 30 June 2016, and there are UK merchant interchange claims. Both are disclosed and structurally backstopped by the US retrospective responsibility plan (escrow, plus Class B conversion-rate reductions) and the Visa Europe UK loss-sharing agreement and preferred conversion-rate mechanism. No material pension or lease burden is disclosed in the file."
+  },
+  "class8": {
+   "score": 3,
+   "evidence": "There was one transformative acquisition: Visa Europe in June 2016 (acquisition outflow of 9,082 in FY2016, about $23bn including preferred). Goodwill rose from 11,825 to 15,066 and intangibles from 11,361 to 27,234. Goodwill/equity was 46% in FY2017 (15,110/32,760, the Warning band), and goodwill plus intangibles of 42,958 exceed equity, so tangible book is negative. The 1,877 Framework Agreement loss effectively priced the unwinding of a prior contract. This is not a serial-acquirer pattern: other acquisitions were 0, 149, 93 and 302 over FY2013-17, and organic growth over FY2009-15 was about 12.3% a year. FY2016 is a corporate-transaction break, so any FY2015-to-FY2017 growth rate (13,880 to 18,358) is non-meaningful as organic growth."
+  },
+  "total": 33,
+  "gate_fired": false,
+  "gate_fired_le3": false,
+  "gate_reason": "Step 3.5 fires when 3 or more classes are material. (a) Material means a score of 3 or less: 2 classes (class1 = 3, class8 = 3), so it does not fire. (b) Material means a score of 2 or less: 0 classes, so it does not fire. The composite is 33/40 (Exceptional band), but class 1 still requires a normalised tax rate and add-backs for FY2016-17 in valuation inputs."
+ },
+ "hindsight_caveat": "The scores use only the FY2009-FY2017 10-K figures in the file and facts dated on or before 24 Nov 2017. Industry-share and peer-return claims rest on pre-cutoff general knowledge (Nilson, peer filings), not on the file. The FY2017 tax anomaly is treated as non-recurring from file arithmetic only, without later information."
+}

@@ -1,0 +1,559 @@
+{
+ "meta": {
+  "ticker": "MCD",
+  "listing": "NYSE",
+  "analysis_date": "1999-04-07",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "1999-04-07",
+  "blind_scoring": true,
+  "moat_score": 19,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 30,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K98",
+   "tier": "filing",
+   "annual": true,
+   "doc": "McDonald's Form 10-K FY1998 (eleven-year summary 1988-98; statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000095013199001938/0000950131-99-001938.txt",
+   "period": "10K98",
+   "published": "1999-03-31",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "10K96",
+   "tier": "filing",
+   "annual": true,
+   "doc": "McDonald's Form 10-K FY1996",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390897000007/0000063908-97-000007.txt",
+   "period": "10K96",
+   "published": "1997-03-28",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 1356.2,
+    "source": "10K98 balance sheet, 31 Dec 1998 (split-restated)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 1356.2,
+  "period_end_date": "1998-12-31",
+  "dilutive": 40.4,
+  "valuation_count": 1396.6000000000001,
+  "weighted_avg_basic": 1365.3,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 1550.1,
+  "eps_basic": 1.14,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 9464.7,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com, McDonald's year-end 1998 market cap $52.08B",
+    "value": 52080,
+    "currency": "USD",
+    "struck_at_price": 38.4375,
+    "struck_on": "1998-12-31",
+    "basis_note": "aggregator-published year-end figure; implied shares 1,354.9m vs 1,356.2m outstanding (10-K), 0.1%"
+   }
+  ]
+ },
+ "price": {
+  "value": 46.0625,
+  "currency": "USD",
+  "date": "1999-04-06",
+  "basis": "ordinary",
+  "p1_timestamp": "Tuesday 6 Apr 1999 NYSE close $46 1/16 (O 46.375 / H 46.6875 / L 45.6875, volume 2,755,600; prior close 46.375); last close before the 1999-04-07 as-of; FY1998 10-K filed 1999-03-31. Post 2-for-1 split (March 1999). Supplied by Mike: Yahoo raw and stockspricehistory agree",
+  "sources": [
+   {
+    "name": "Yahoo Finance raw close via Mike",
+    "value": 46.0625,
+    "date": "1999-04-06"
+   },
+   {
+    "name": "stockspricehistory via Mike",
+    "value": 46.0625,
+    "date": "1999-04-06"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "1998-12-31",
+  "cash": 299.2,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   686.8,
+   168.0,
+   6188.6
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY1988",
+    "period_end": "1988-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 5521,
+    "op_profit": 1288,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 646
+   },
+   {
+    "fy": "FY1989",
+    "period_end": "1989-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 6066,
+    "op_profit": 1438,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 727
+   },
+   {
+    "fy": "FY1990",
+    "period_end": "1990-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 6640,
+    "op_profit": 1596,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 802
+   },
+   {
+    "fy": "FY1991",
+    "period_end": "1991-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 6695,
+    "op_profit": 1679,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 860
+   },
+   {
+    "fy": "FY1992",
+    "period_end": "1992-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 7133,
+    "op_profit": 1862,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 959
+   },
+   {
+    "fy": "FY1993",
+    "period_end": "1993-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 7408,
+    "op_profit": 1984,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 1083
+   },
+   {
+    "fy": "FY1994",
+    "period_end": "1994-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 8321,
+    "op_profit": 2241,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 1224
+   },
+   {
+    "fy": "FY1995",
+    "period_end": "1995-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 9795,
+    "op_profit": 2601,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 1427,
+    "invested_capital_organic": 12333.0,
+    "bs_source": "10K96"
+   },
+   {
+    "fy": "FY1996",
+    "period_end": "1996-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 10687,
+    "op_profit": 2633,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 1573,
+    "tax": 678.4,
+    "ocf": 2461.0,
+    "capex": 2375.3,
+    "da": 742.9,
+    "invested_capital_organic": 13804.4,
+    "bs_source": "10K96",
+    "net_cash_end": -5193.5,
+    "cash_begin": 334.8,
+    "icf": -2570.3,
+    "cff": 104.4,
+    "fx_effect": 0,
+    "cash_end": 329.9,
+    "dividends": 232.0,
+    "buybacks": 599.9,
+    "issuance": 0,
+    "acquisitions": 137.7,
+    "other_cash_uses": -191.6,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": 57.3,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -248.9,
+     "fx": 0
+    },
+    "equity_begin": 7861.3,
+    "equity_end": 8718.2,
+    "oci_and_other": 115.8,
+    "equity_note": "back-solved: stock options exercised and tax benefits, ESOP, translation adjustments, put-option reclassification"
+   },
+   {
+    "fy": "FY1997",
+    "period_end": "1997-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 11409,
+    "op_profit": 2808,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 1642,
+    "tax": 764.8,
+    "ocf": 2442.3,
+    "capex": 2111.2,
+    "da": 793.8,
+    "invested_capital_organic": 14514.3,
+    "bs_source": "10K98",
+    "net_cash_end": -6122.1,
+    "cash_begin": 329.9,
+    "icf": -2217.2,
+    "cff": -213.6,
+    "fx_effect": 0,
+    "cash_end": 341.4,
+    "dividends": 247.7,
+    "buybacks": 755.1,
+    "issuance": 0,
+    "acquisitions": 113.6,
+    "other_cash_uses": 143.3,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": -7.6,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 150.9,
+     "fx": 0
+    },
+    "equity_begin": 8718.2,
+    "equity_end": 8851.6,
+    "oci_and_other": -505.8,
+    "equity_note": "back-solved: stock options exercised and tax benefits, ESOP, translation adjustments, put-option reclassification"
+   },
+   {
+    "fy": "FY1998",
+    "period_end": "1998-12-31",
+    "basis": "filed",
+    "source": "10K98 eleven-year summary",
+    "revenue": 12421,
+    "op_profit": 2762,
+    "non_operating": 0,
+    "op_profit_basis": "operating income as reported (1998 after $322m special charges)",
+    "ni": 1550.1,
+    "tax": 757.3,
+    "ocf": 2766.3,
+    "capex": 1879.3,
+    "da": 881.1,
+    "invested_capital_organic": 15541.8,
+    "bs_source": "10K98",
+    "net_cash_end": -6744.2,
+    "cash_begin": 341.4,
+    "icf": -1948.2,
+    "cff": -860.3,
+    "fx_effect": 0,
+    "cash_end": 299.2,
+    "dividends": 240.5,
+    "buybacks": 1089.8,
+    "issuance": 0,
+    "acquisitions": 118.4,
+    "other_cash_uses": 60.4,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": -49.5,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 109.9,
+     "fx": 0
+    },
+    "equity_begin": 8851.6,
+    "equity_end": 9464.7,
+    "oci_and_other": 393.3,
+    "equity_note": "back-solved: stock options exercised and tax benefits, ESOP, translation adjustments, put-option reclassification"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY1996": {
+    "op_profit": 2633,
+    "non_operating": 0,
+    "da": 742.9,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2681,
+    "maintenance_capex": 1177.4
+   },
+   "FY1997": {
+    "op_profit": 2808,
+    "non_operating": 0,
+    "da": 793.8,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2681,
+    "maintenance_capex": 1164.4
+   },
+   "FY1998": {
+    "op_profit": 2762,
+    "non_operating": 0,
+    "da": 881.1,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2681,
+    "maintenance_capex": 881.1
+   }
+  },
+  "adjustments": [],
+  "value": 1863.4262,
+  "maintenance_capex_basis": "Greenwald (property and equipment expenditures less net P&E / revenues x revenue growth), floored at depreciation and amortization, capped at capex",
+  "tax_rate_basis": "3-year average of provision for income taxes / operating income = 26.8% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "op": "operating income as reported in the eleven-year summary; 1998 includes $322m of special charges (Made For You $162m, home-office productivity $160m)",
+  "ic": "organic invested capital = net property and equipment + accounts and notes receivable + inventories + prepaid and other current assets - accounts payable - income taxes - other taxes - other accrued liabilities. Cash, intangibles, investments in affiliates, miscellaneous assets and accrued interest excluded",
+  "history": "balance-sheet detail obtained for 1995-1998 only (two 10-Ks read); organic ROIC was 12-14% in all four years, below the 15% USD hurdle (10% + 5), so E2 (>= 8 of 10 years at or above the hurdle) cannot pass whatever the six earlier years show",
+  "split": "per-share figures restated for the 2-for-1 split of March 1999 (before the as-of)",
+  "D7.tax": "provision / operating income 25.8% (1996), 27.2% (1997), 27.4% (1998)",
+  "D6.cumulative": "other_cash_uses = investing flows other than capex and restaurant-business purchases (sales of restaurants and property, other) + financing flows other than dividends, treasury purchases and net borrowing (option exercises, ESOP, other); no separate FX line",
+  "shares": "valuation count = 1,356.2m outstanding at 31 Dec 1998 + dilution of average diluted over basic shares (1,405.7 - 1,365.3)",
+  "D7.vs_fcf": "free cash flow is after growth capex: 1996-98 capex 6,366 vs D&A 2,418 funded about 2,000 new restaurants a year; Greenwald maintenance capex (1,177 / 1,164 / 881) leaves growth capex of about 2,100 over three years, which is the gap. Owner earnings kept on the house basis",
+  "D4.price": "two providers via Mike (Yahoo raw, stockspricehistory), agree",
+  "leases": "operating lease commitments not obtained (restaurant leases are material); net debt understates the lease burden \u2014 listed as a data gap",
+  "equity_affiliates": "equity in earnings of unconsolidated affiliates is reported within operating income in this period, so investments in affiliates (854.1) are not added in the bridge"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated balance sheet",
+   "quote": "Common stock issued 1,660.6 million shares; common stock in treasury 304.4 million shares (split-restated) -> 1,356.2 million outstanding; cover: 1,357,952,498 shares at 31 Jan 1999",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1356.2,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated statement of income",
+   "quote": "Net income 1,550.1",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1550.1,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated statement of income",
+   "quote": "Net income per common share 1.14",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1.14,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated balance sheet",
+   "quote": "Total shareholders' equity 9,464.7",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9464.7,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated balance sheet",
+   "quote": "Cash and equivalents 299.2",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 299.2,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated balance sheet",
+   "quote": "no short-term investment line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated balance sheet",
+   "quote": "Notes payable 686.8",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 686.8,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated balance sheet",
+   "quote": "Current maturities of long-term debt 168.0",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 168.0,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated balance sheet",
+   "quote": "Long-term debt 6,188.6",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6188.6,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY1998].revenue": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated statement of income",
+   "quote": "Total revenues 12,421.4",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12421.4,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY1998].op_profit": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated statement of income",
+   "quote": "Operating income 2,761.9",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2761.9,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY1998].ni": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated statement of income",
+   "quote": "Net income 1,550.1",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1550.1,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY1998].da": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Depreciation and amortization 881.1",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 881.1,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY1998].capex": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Property and equipment expenditures (1,879.3)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1879.3,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY1998].ocf": {
+   "basis": "filed",
+   "source": "10K98",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Cash provided by operations 2,766.3",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2766.3,
+    "asked_as": "label only (10K98 re-opened, values not supplied); share count = issued 1,660.6 less treasury 304.4",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

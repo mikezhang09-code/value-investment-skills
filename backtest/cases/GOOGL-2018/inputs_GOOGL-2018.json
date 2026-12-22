@@ -1,0 +1,591 @@
+{
+ "meta": {
+  "ticker": "GOOGL",
+  "listing": "NASDAQ",
+  "analysis_date": "2018-02-13",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2018-02-13",
+  "blind_scoring": true,
+  "moat_score": 21,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 30,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Alphabet Form 10-K FY2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+   "period": "10K17",
+   "published": "2018-02-06",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Alphabet Form 10-K FY2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204416000012/goog10-k2015.htm",
+   "period": "10K15",
+   "published": "2016-02-11",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Google Form 10-K FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1288776/000128877614000020/goog2013123110-k.htm",
+   "period": "10K13",
+   "published": "2014-02-12",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Google Form 10-K FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312512025336/d260164d10k.htm",
+   "period": "10K11",
+   "published": "2012-01-26",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Google Form 10-K FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312510030774/d10k.htm",
+   "period": "10K09",
+   "published": "2010-02-12",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 695.298,
+    "source": "10-K FY2017 cover, Class A + B + C at 31 January 2018"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 695.298,
+  "period_end_date": "2018-01-31",
+  "dilutive": 10.4,
+  "valuation_count": 705.698,
+  "weighted_avg_basic": 693.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 12662,
+  "eps_basic": 18.27,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 152502,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "user-supplied, 12 Feb 2018: US$732.69bn",
+    "value": 732690,
+    "currency": "USD",
+    "struck_at_price": 1054.56,
+    "struck_on": "2018-02-12",
+    "basis_note": "USER-SUPPLIED: implies 694.8m shares at 1,054.56, matching the cover's class A + B + C total of 695.3m (class C priced at the class A close)"
+   }
+  ]
+ },
+ "price": {
+  "value": 1054.56,
+  "currency": "USD",
+  "date": "2018-02-12",
+  "basis": "ordinary",
+  "p1_timestamp": "Monday 12 Feb 2018 Nasdaq close of GOOGL (class A), the last close before the 2018-02-13 as-of; unadjusted, pre the 20-for-1 split of July 2022; supplied by the user (open 1,056.67, high 1,065.57, low 1,045.49; adjusted close 52.19)",
+  "sources": [
+   {
+    "name": "User-supplied (2026-12-10), unadjusted daily close",
+    "value": 1054.56,
+    "date": "2018-02-12"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2017-12-31",
+  "cash": 10715,
+  "short_term_investments": 91156,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   3969
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "10K09",
+    "revenue": 21796,
+    "op_profit": 6632,
+    "non_operating": 0,
+    "pretax": 5854,
+    "tax": 1627,
+    "ni": 4227,
+    "invested_capital_organic": 8378,
+    "net_cash_end": 15846,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "10K09",
+    "revenue": 23651,
+    "op_profit": 8312,
+    "non_operating": 0,
+    "pretax": 8381,
+    "tax": 1861,
+    "ni": 6520,
+    "invested_capital_organic": 7261,
+    "net_cash_end": 24485,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "10K11",
+    "revenue": 29321,
+    "op_profit": 10381,
+    "non_operating": 0,
+    "pretax": 10796,
+    "tax": 2291,
+    "ni": 8505,
+    "invested_capital_organic": 10618,
+    "net_cash_end": 29899,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 37905,
+    "op_profit": 11742,
+    "non_operating": 0,
+    "pretax": 12326,
+    "tax": 2589,
+    "ni": 9737,
+    "invested_capital_organic": 13120,
+    "net_cash_end": 39160,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 50175,
+    "op_profit": 12760,
+    "non_operating": 0,
+    "pretax": 13386,
+    "tax": 2598,
+    "ni": 10737,
+    "invested_capital_organic": 21645,
+    "net_cash_end": 41578,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)",
+    "basis_note": "as presented in the FY2013 10-K: includes Motorola Mobility (acquired May 2012); later 10-Ks present Motorola as discontinued, so FY2012 and FY2013+ are not on one basis"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 55519,
+    "op_profit": 15403,
+    "non_operating": 0,
+    "pretax": 15899,
+    "tax": 2739,
+    "ni": 12733,
+    "invested_capital_organic": 25037,
+    "net_cash_end": 52198,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)",
+    "ocf": 18659,
+    "capex": 7358,
+    "da": 2781,
+    "dividends": 0,
+    "buybacks": 0,
+    "acquisitions": 1448,
+    "issuance": 0,
+    "other_cash_uses": -1335,
+    "cash_begin": 14778,
+    "icf": -13679,
+    "cff": -857,
+    "fx_effect": -3,
+    "cash_end": 18898,
+    "equity_begin": 71715,
+    "equity_end": 87309,
+    "oci_and_other": 2861,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)",
+    "basis_note": "income statement as presented in the FY2015 10-K (Motorola discontinued: revenue 55,519, operating income 15,403 vs 59,825 / 13,966 in the FY2013 10-K); balance sheet from the FY2013 10-K"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 66001,
+    "op_profit": 16496,
+    "non_operating": 0,
+    "pretax": 17259,
+    "tax": 3639,
+    "ni": 14136,
+    "invested_capital_organic": 32376,
+    "net_cash_end": 57255,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)",
+    "ocf": 22376,
+    "capex": 10959,
+    "da": 3523,
+    "dividends": 0,
+    "buybacks": 0,
+    "acquisitions": 4888,
+    "issuance": 0,
+    "other_cash_uses": -392,
+    "cash_begin": 18898,
+    "icf": -21055,
+    "cff": -1439,
+    "fx_effect": -433,
+    "cash_end": 18347,
+    "equity_begin": 87309,
+    "equity_end": 103860,
+    "oci_and_other": 2415,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 74989,
+    "op_profit": 19360,
+    "non_operating": 0,
+    "pretax": 19651,
+    "tax": 3303,
+    "ni": 16348,
+    "invested_capital_organic": 36931,
+    "net_cash_end": 65868,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)",
+    "ocf": 26572,
+    "capex": 9950,
+    "da": 4132,
+    "dividends": 0,
+    "buybacks": 1780,
+    "acquisitions": 236,
+    "issuance": 0,
+    "other_cash_uses": 3131,
+    "cash_begin": 18347,
+    "icf": -23711,
+    "cff": -4225,
+    "fx_effect": -434,
+    "cash_end": 16549,
+    "equity_begin": 103860,
+    "equity_end": 120331,
+    "oci_and_other": 1903,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)",
+    "basis_note": "income statement and cash flow as presented in the FY2017 10-K; balance sheet from the FY2015 10-K"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 90272,
+    "op_profit": 23716,
+    "non_operating": 0,
+    "pretax": 24150,
+    "tax": 4672,
+    "ni": 19478,
+    "invested_capital_organic": 41382,
+    "net_cash_end": 82398,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)",
+    "ocf": 36036,
+    "capex": 10212,
+    "da": 5267,
+    "dividends": 0,
+    "buybacks": 3693,
+    "acquisitions": 986,
+    "issuance": 0,
+    "other_cash_uses": 1091,
+    "cash_begin": 16549,
+    "icf": -31165,
+    "cff": -8332,
+    "fx_effect": -170,
+    "cash_end": 12918,
+    "equity_begin": 120331,
+    "equity_end": 139036,
+    "oci_and_other": 2920,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)"
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-12-31",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 110855,
+    "op_profit": 26146,
+    "non_operating": 0,
+    "pretax": 27193,
+    "tax": 14531,
+    "ni": 12662,
+    "invested_capital_organic": 45292,
+    "net_cash_end": 97902,
+    "op_profit_basis": "reported income from operations (FY2017 after the 2,736 European Commission fine)",
+    "ocf": 37091,
+    "capex": 13184,
+    "da": 6103,
+    "dividends": 0,
+    "buybacks": 4846,
+    "acquisitions": 287,
+    "issuance": 0,
+    "other_cash_uses": 189,
+    "cash_begin": 12918,
+    "icf": -31401,
+    "cff": -8298,
+    "fx_effect": 405,
+    "cash_end": 10715,
+    "equity_begin": 139036,
+    "equity_end": 152502,
+    "oci_and_other": 5650,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2015": {
+    "op_profit": 19360,
+    "non_operating": 0,
+    "da": 4132,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3078,
+    "maintenance_capex": 6011.1
+   },
+   "FY2016": {
+    "op_profit": 23716,
+    "non_operating": 0,
+    "da": 5267,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3078,
+    "maintenance_capex": 5267
+   },
+   "FY2017": {
+    "op_profit": 26146,
+    "non_operating": 0,
+    "da": 6103,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3078,
+    "maintenance_capex": 6103
+   }
+  },
+  "adjustments": [],
+  "value": 18430.0583,
+  "maintenance_capex_basis": "Greenwald (additions to PP&E less (PP&E + intangibles) / revenue x revenue growth), floored at depreciation of PP&E, which is printed separately (addendum \u00a75); amortization of intangibles (812) not added back, as NKE-2021 and INTC-2020",
+  "tax_rate_basis": "3-year average of tax / operating profit = 30.8% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D7.tax": "the mechanical rate is the FY2015-17 average of tax / operating income; FY2015 17.1%, FY2016 19.7%, FY2017 55.6% (US Tax Act charge)",
+  "D5.dates": "share count is the 10-K cover count at 31 January 2018 (after the 31 December balance sheet)",
+  "D6.cumulative": "other_cash_uses = net investing outflow less capex, acquisitions and the change in marketable securities net of repos and securities lending; stock-based compensation is non-cash and settled in shares (net share settlement taxes sit in financing)",
+  "dilution": "dilutive shares estimated from basic vs diluted EPS (18.27 / 18.00)",
+  "transition_tax": "non-current income taxes payable 12,812 (incl. the Tax Act transition tax, payable over eight years) is not deducted, as AAPL-2019 and MSFT-2017",
+  "basis": "FY2012 is as filed with Motorola Mobility; FY2013+ exclude it (discontinued). R0's FY2012-17 CAGR spans that change",
+  "bridge": "non-marketable investments (7,813) added at carrying value (addendum \u00a75)"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R1 cover",
+   "quote": "31 Jan 2018: Class A 298,492,525; Class B 46,961,288; Class C 349,843,717 (695.298m)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 695.298,
+    "asked_as": "R1: 'Class A, Class B and Class C shares on the cover (298,492,525; 46,961,288; 349,843,717 at 31 Jan 2018)', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 income statement",
+   "quote": "Net income 12,662",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12662,
+    "asked_as": "R4: 'Net income', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 income statement",
+   "quote": "Basic net income per share of Class A and B common stock and Class C capital stock 18.27",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 18.27,
+    "asked_as": "R4: 'basic net income per share of Class A and B common stock and Class C capital stock', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Total stockholders' equity 152,502",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 152502,
+    "asked_as": "R2: 'Total stockholders' equity', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Cash and cash equivalents 10,715",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10715,
+    "asked_as": "R2: 'Cash and cash equivalents', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Marketable securities 91,156",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 91156,
+    "asked_as": "R2: 'Marketable securities', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "R2: 'any term or time deposits line \u2014 none printed', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].revenue": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 income statement",
+   "quote": "Revenues 110,855",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 110855,
+    "asked_as": "R4: 'Revenues', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].op_profit": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 income statement",
+   "quote": "Income from operations 26,146",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 26146,
+    "asked_as": "R4: 'Income from operations', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].ni": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 income statement",
+   "quote": "Net income 12,662",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12662,
+    "asked_as": "R4: 'Net income', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].da": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R8 cash flows",
+   "quote": "Depreciation and impairment of property and equipment 6,103",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6103,
+    "asked_as": "R8: 'Depreciation and impairment of property and equipment', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].capex": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R8 cash flows",
+   "quote": "Purchases of property and equipment (13,184)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 13184,
+    "asked_as": "R8: 'Purchases of property and equipment (printed -13,184)', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].ocf": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R8 cash flows",
+   "quote": "Net cash provided by operating activities 37,091",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 37091,
+    "asked_as": "R8: 'Net cash provided by operating activities', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Long-term debt 3,969",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3969,
+    "asked_as": "R2: 'Long-term debt (no short-term debt line printed)', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

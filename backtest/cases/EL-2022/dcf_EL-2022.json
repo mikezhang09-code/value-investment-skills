@@ -1,0 +1,150 @@
+{
+ "ticker": "EL",
+ "validation": "validation_EL-2022.json",
+ "owner_earnings": 1545.9243,
+ "treasury": {
+  "cash": 3957,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   268,
+   5144
+  ]
+ },
+ "diluted_shares": 361.804,
+ "price": 277.32,
+ "currency": "USD",
+ "discount_rate": 0.11,
+ "discount_rate_reason": "USD base 10.0% + Step 3b: variability +0.5 (1 operating-income fall >15% in FY2013-22: FY2020, impairments and COVID), moat narrow, leverage 0 (net debt / EBITDA 0.37), cyclical 0",
+ "terminal_growth_cap": 0.0311,
+ "terminal_growth_cap_reason": "min(r - 7 points, US 10-year 3.11% on 25 Aug 2022)",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 0.37,
+  "cyclical": false,
+  "window": "FY2013-FY2022"
+ },
+ "reinvestment": {
+  "ronic": 0.2196,
+  "terminal_ronic": 0.13,
+  "basis": "lower of 5-yr average organic ROIC 28.2% (FY2018-22) and incremental 22.0% (FY2017->22), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Redeemable noncontrolling interest (DECIEM)",
+   "amount": -842,
+   "reason": "addendum \u00a75: NCI at book"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0169,
+   "g2": 0.0101,
+   "tg": 0.0211,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0669,
+   "g2": 0.0401,
+   "tg": 0.0311,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0969,
+   "g2": 0.0581,
+   "tg": 0.0311,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0841,
+   "g2": 0.0505,
+   "tg": 0.0211,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1341,
+   "g2": 0.0805,
+   "tg": 0.0311,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0311,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.13409647889309312,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Skin Care",
+    "weight": 0.8238,
+    "cagr": 0.147,
+    "cagr_used": 0.147
+   },
+   {
+    "name": "Makeup",
+    "weight": 0.0398,
+    "cagr": -0.0731,
+    "cagr_used": -0.0731
+   },
+   {
+    "name": "Fragrance",
+    "weight": 0.1364,
+    "cagr": 0.1165,
+    "cagr_used": 0.1165
+   },
+   {
+    "name": "Hair Care",
+    "weight": 0.0,
+    "cagr": 0.0261,
+    "cagr_used": 0.0261
+   },
+   {
+    "name": "Other",
+    "weight": 0.0,
+    "cagr": -0.1078,
+    "cagr_used": -0.1
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.1338,
+  "g1": 0.1341,
+  "window": "FY2019-FY2022 (3-year)",
+  "sources": "10-K FY2022 XBRL R138 (FY2022 sales and operating income by product category); 10-K FY2020 XBRL R134 (FY2019 sales)",
+  "excluded": "returns and charges associated with restructuring (not a segment)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating income 5-yr CAGR FY2017-22 13.38% -> g1 = half = 6.69%; R1: driver growth 13.41%, cap 15.00% -> g1 13.41%. The 18 Aug 2022 guide (FY2023 sales +3-5%, Q1 -8 to -10%) is not an input to either rule"
+}

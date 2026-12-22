@@ -1,0 +1,69 @@
+{
+ "evidence_cutoff": "2021-07-23",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "evidence": "Scored 4, between anchors 3 and 5. Gross margin (file, gp/revenue) stayed in a 43.4%-46.2% band from FY2012 to FY2021: 43.5% FY2012, 46.0% FY2015, 46.2% FY2016, 43.8% FY2018, 43.4% FY2020 (COVID), 44.8% FY2021. That is within +/-1.5 points of the ~44.5% mean, ending above its start. Revenue nearly doubled at the same time, 23,331 to 44,538 (6.7% CAGR), so volume did not fall. Pre-cutoff 10-Ks repeatedly cite higher full-price average selling prices as a driver. Not 5: the file has no price-versus-inflation series, and margin dipped 2.4 points from FY2016 to FY2018 (FX, product costs, markdowns)."
+  },
+  "customer_retention": {
+   "score": 3,
+   "evidence": "Anchored at 3, at the low edge of the evidence. No renewal or repeat-purchase metric is in the files. The habit of a consumer brand is the retention mechanism. Pre-cutoff facts: NIKE's Membership and digital push under the Consumer Direct Acceleration (June 2020) aims to lift repeat engagement. In the wholesale channel, Nike chose in 2017 to concentrate on about 40 strategic partners, and no single customer was 10%+ of revenue. North America revenue rose from 14,855 (FY2018) to 17,179 (FY2021). Switching cost for a shoe buyer is close to zero, so 5 is not supportable. Data gap: no repeat-purchase data."
+  },
+  "market_share_stability": {
+   "score": 4,
+   "evidence": "Scored 4, between 3 and 5. Nike stayed the global #1 athletic footwear and apparel brand throughout FY2012-FY2021 (general knowledge to 2021). Revenue grew from 23,331 to 44,538 (6.7% CAGR), faster than the global sportswear market's mid-single-digit growth, which implies share gains in most years. Greater China revenue grew from 5,134 (FY2018) to 8,290 (FY2021), +61%. Against that, North America share was lost to adidas around FY2017: NA EBIT fell from 3,875 (FY2017) to 3,600 (FY2018). APLA revenue was flat (5,166 to 5,343). The March 2021 Xinjiang-cotton backlash in China, a pre-cutoff fact, put local brands (Anta, Li Ning) in the share debate. Market share is not in the files, so this rests on revenue growth relative to the market."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "evidence": "Organic invested capital (ppe+rou+intang+ar+inv+pre-ap-accr-itp) was 6,235 in FY2012, 8,056 in FY2016, 9,038 in FY2019 and 11,896 in FY2021 (it includes ROU assets of 3,113 from FY2020). After-tax ROIC at a normalized 17% tax on op was 41% FY2012, 51% FY2015, 41% FY2018, 44% FY2019, 21% FY2020 (COVID) and 48% FY2021. The 10-year average is about 42%, more than 30 points above the ~10% discount rate in every year, including the COVID trough. That is above any plausible peer median (adidas and Under Armour run far lower returns, per general knowledge) in at least 9 of 10 years."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "Scored 4, between 3 and 5. The barriers are brand and endorsement scale, the global sourcing and wholesale distribution network, and demand-creation spend of several billion a year inside sga (13,025 in FY2021, about 29% of revenue). Under Armour's 2010-2016 US apparel attack faded, and Nike's North America revenue and EBIT reached a record (EBIT 5,089 in FY2021). Not 5: the barrier is brand, not a structural network, regulation or switching cost. Chinese domestic brands gained momentum in 2021 (the Xinjiang backlash, March 2021), and adidas took US share around 2016-2017."
+  },
+  "moat_trend": {
+   "score": 3,
+   "evidence": "Stable, so scored 3. Operating margin was 13.2-13.9% FY2012-FY2017, 12.2% FY2018-FY2019, 8.3% FY2020 (COVID store closures) and a record 15.6% FY2021. Gross margin was 44.8% in FY2021 against 43.5% in FY2012. Greater China EBIT more than doubled, from 1,507 (FY2017) to 3,243 (FY2021), now ~25% of positive segment EBIT (3,243/12,840). The FY2021 peak is one year, partly a reopening rebound, so margins have not risen for 3+ years. The DTC/digital shift (Consumer Direct Acceleration, June 2020) is plausibly structural but unproven, and the China backlash (March 2021) adds a risk to the largest profit driver. Not 4."
+  },
+  "total": 23,
+  "class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 4,
+   "evidence": "One-time items are visible and correctly labelled. FY2018 tax was 2,392 on pretax 4,325 (55.3%), including the one-off US Tax Act charge. Normalized at a ~15% rate, FY2018 NI is about 3,680 against the reported 1,933. FY2020 NI of 2,539 was depressed by COVID store closures (Q4 net loss). FY2021 has no large one-offs, but its 14.0% tax rate (934/6,661) is below the 22-25% of FY2012-FY2015, helped by discrete and stock-comp benefits. At a 17% rate, FY2021 NI would be about 5,530, a 3.5% gap (<10%), so reported is a reliable proxy."
+  },
+  "class2": {
+   "score": 5,
+   "evidence": "The share count fell. FY2021 diluted weighted shares were 1,609.4 (file) against about 1,860 split-adjusted in FY2012 (930m pre the 2015 2:1 split, from the FY2012 10-K as general knowledge): -13.5%, about -1.6% a year. Per-share NI growth therefore beat aggregate NI CAGR (2,223 to 5,727 = 11.1%). Buybacks were 4,286 (FY2019) and 3,067 (FY2020) but only 608 in FY2021, roughly equal to SBC of 611, so FY2021 return came via dividends (1,638). Buybacks were done at high earnings multiples, so value-creation per dollar is modest, but there is no dilution drag."
+  },
+  "class3": {
+   "score": 5,
+   "evidence": "No investment portfolio distortion. Short-term investments of 3,587 (FY2021) are treasury and agency-type liquidity, not strategic stakes, and no fair-value or associate gains drive earnings. Pretax 6,661 against op 6,937 in FY2021 shows the non-operating line is small and negative (interest)."
+  },
+  "class4": {
+   "score": 4,
+   "evidence": "DSO fell from 49 days (FY2012) to 37 (FY2021). Inventory days (inv/COGS) rose from 89 (FY2012) to 94-101 (FY2014-FY2019) and spiked to 127 in FY2020 (inventory 7,367 at COVID closures). They came back to 102 in FY2021 (6,854), still above the FY2012 level. OCF/NI was 1.47 in FY2019 (5,903/4,029), 0.98 in FY2020 (2,485/2,539) and 1.16 in FY2021 (6,657/5,727). The 3-year total is 15,045/12,295 = 1.22. No customer reached 10% of revenue. The minor flag is the inventory-days drift."
+  },
+  "class5": {
+   "score": 4,
+   "evidence": "GAAP earnings already deduct SBC. SBC was 325 (0.8% of revenue) in FY2019, 429 (1.1%) in FY2020 and 611 (1.4%) in FY2021, so it is within the 0-2% 'normal' band but rising. FY2021 buybacks (608) only offset SBC (611), so that spend was an SBC cost paid in cash, not capital return. Diluted (1,609.4) against basic (1,573.0) shares implies ~2.3% option/RSU overhang."
+  },
+  "class6": {
+   "score": 4,
+   "evidence": "The files carry no RPT data. As general knowledge to 2021, Nike's 10-K/proxy discloses no material related-party sales, purchases or loans. Governance caveat: the Class A shares controlled by Swoosh, LLC (the Knight family) elect three-quarters of the board, so control is concentrated even though no extraction is evident. Scored 4, not 5, because the files cannot confirm this and the structure is dual-class."
+  },
+  "class7": {
+   "score": 4,
+   "evidence": "Leases are on the balance sheet from FY2020 (ASC 842): lease liability 3,398 and ROU 3,113 in FY2021. Debt is 9,415 (ncd 2 + ltd 9,413), up from 3,479 in FY2019 after the 2020 COVID bond issuance. Cash plus short-term investments of 13,476 give net cash of ~4,061 before leases and ~663 after them (FY2021). Off-balance endorsement and purchase obligations (multi-billion athlete contracts, per the 10-K commitments note) are real fixed commitments and are not in the files, hence 4."
+  },
+  "class8": {
+   "score": 5,
+   "evidence": "Growth is organic. Goodwill was 242 against equity 12,767 (1.9%) in FY2021 and 131-242 across FY2012-FY2021. Intangibles were 269. Acquisitions were small tuck-ins (Zodiac, Celect, Datalogue in 2018-2019, general knowledge). Umbro and Cole Haan were divested (FY2013), not bought. Revenue roughly doubled (23,331 to 44,538) with no acquired revenue, and ROIC ex-goodwill is effectively the same as reported (~48% FY2021)."
+  },
+  "total": 35,
+  "gate_fired": false,
+  "gate_reason": "No class shows a material issue (no class at 2 or below). The FY2018 tax charge and FY2020 COVID hit are identifiable and easy to normalize, and FY2021 reported NI is within ~4% of normalized. Minor flags in Classes 4 (inventory days), 5 (buybacks only offsetting SBC in FY2021) and 7 (higher post-COVID debt plus leases) are not material. That is fewer than the 3 material classes the gate needs, so reported earnings are a reliable proxy."
+ },
+ "hindsight_caveat": "Scored from the FY2012-FY2021 10-K figures and facts public by 23 Jul 2021. The moat-trend score of 3 treats the record FY2021 margin as one rebound year rather than a proven structural widening. The China backlash and the DTC shift were open questions at the cutoff, and no later outcome was used."
+}

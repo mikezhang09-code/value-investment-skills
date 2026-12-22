@@ -1,0 +1,93 @@
+{
+ "evidence_cutoff": "2003-04-03",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "evidence": "Gross margin rose 85.6% (2000: 26,045 rev, 3,755 COGS) -> 86.8% (2001: 29,024/3,823) -> 87.5% (2002: 32,373/4,045) while revenue grew 11.5%/yr; pharma segment 2002 revenue 29,843 vs 26,670 (+11.9%). Only 3 comparable years, not 10, and US price-pressure (Medicare drug-benefit debate, re-importation) public by cutoff, so 4 not 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "customer_retention": {
+   "score": 3,
+   "evidence": "No retention data in files. Core products (Lipitor, Norvasc, Zoloft, Neurontin) are chronic repeat-prescription therapies with physician-habit stickiness, but retention collapses molecule by molecule at patent expiry (several majors expire later in the decade per files). Repeat purchase strong while exclusivity lasts -> 3. Files alone: no evidence -> 2 per rubric.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "market_share_stability": {
+   "score": 4,
+   "evidence": "Files: largest pharma company by sales and US sales force; Lipitor world's best-selling drug; revenue 26,045 -> 32,373 (2000-02, +11.5%/yr, no acquisitions, pooled basis). General knowledge (pre-2003): Pfizer gained global share through the late 1990s on Lipitor/Norvasc/Zoloft/Viagra launches and reached #1 after Warner-Lambert, but global pharma is fragmented (single-digit share), so 4 not 5. Files give no share figures -> files-only 2.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "evidence": "Organic IC (PP&E+AR+inv+prepaid - AP - tax payable - accrued comp - OCL): 1999 12,089; 2000 12,613; 2001 12,406; 2002 12,589. After-tax op profit / IC: 1999 41% (6,945 x 0.717); 2000 28% reported, 45% ex 3,223 merger costs; 2001 61% (9,984 x 0.756); 2002 73% (11,796 x 0.779). Far above any ~9-10% discount rate in every year. No peer data and only 4 years in files -> files-only 4; general knowledge that Pfizer ranked at/above large-pharma peer returns supports 5.",
+   "basis": "general knowledge",
+   "files_only_score": 4
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "R&D above $5bn/yr (5,176 in 2002), largest US sales force, FDA approval and patent protection: no new entrant reached big-pharma scale in the decade (industry consolidated instead). But the barrier is time-limited per molecule: generics enter at patent expiry and several major products expire later in the decade (files) -> 4, not 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "moat_trend": {
+   "score": 4,
+   "evidence": "Pretax margin 1997 21.0%, 1998 19.1%, 1999 25.8%, 2000 21.1% (33.5% ex merger costs 3,223), 2001 34.4% (37.2% ex 819), 2002 36.4% (38.4% ex 630); gross margin 85.6->86.8->87.5% (2000-02). Rising 3+ years on product mix (Lipitor) and Warner-Lambert synergies, not cyclical. Held to 4 because part of the rise is one-time merger synergy and tax/cost step, and patent expiries plus US pricing pressure were known threats at the cutoff.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "total": 24,
+  "files_only_total": 20,
+  "class": "wide (>=24)",
+  "files_only_class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 4,
+   "evidence": "Merger-related costs 630/819/3,223 (2002/01/00) recur three years but are tied to one deal (Warner-Lambert) and disclosed separately; 2001 revenue includes 175 Medicaid accrual adjustment; 2002 NI includes -410 SFAS 142 cumulative effect; net other income +120 (2002). Normalized 2002 NI ~ 9,181 continuing + ~490 after-tax merger costs (at 22.1%) = ~9,670 vs reported 9,126: gap ~6% (<10%, reported a reliable proxy). Watch: tax rate fell 35.4% -> 24.4% -> 22.1% (2000 inflated by merger costs), and Pharmacia will bring new integration charges.",
+   "unverified": false
+  },
+  "class2": {
+   "score": 3,
+   "evidence": "Weighted diluted shares 6,368 -> 6,361 -> 6,241 (2000-02, -2.0%) on buybacks 1,005/3,665/4,996 (9,666 total) and dividends 2,197/2,715/3,168; buybacks of 4,996 in 2002 cut diluted count by only 120m, so part absorbed option exercises. Forward: pending all-stock Pharmacia deal at 1.4 PFE shares per PHA share -- dilution clearly well above 5% (general knowledge of Pharmacia's ~1.3bn shares implies ~1.8bn new PFE shares, ~29% of 6,162 outstanding); value impact depends on PFE price vs IV. Warner-Lambert (2000) was also all-stock. Files-only score also 3.",
+   "unverified": false,
+   "files_only_score": 3
+  },
+  "class3": {
+   "score": 4,
+   "evidence": "Short-term investments 10,673 + long-term loans and investments 5,161 vs short-term borrowings 8,669 + LTD 3,140 (Dec 2002): net cash/investments ~4,025. Portfolio is treasury cash, not a strategic book; net other income +120 is ~1% of 11,796 pretax. Disclosed, immaterial to operating earnings.",
+   "unverified": false
+  },
+  "class4": {
+   "score": 4,
+   "evidence": "DSO (AR/revenue) 1999 73d, 2000 77d, 2001 60d, 2002 65d -- stable/declining. Inventory days on COGS 2000 263d -> 2002 242d. OCF/NI 2000 1.67 (5,912/3,542, depressed NI from merger costs), 2001 1.18 (8,861/7,537), 2002 1.07 (9,864/9,181); 3-yr avg 1.31 > 1.0, though trending down. No customer-concentration data in files (US wholesaler concentration typical of the industry).",
+   "unverified": false
+  },
+  "class5": {
+   "score": 3,
+   "evidence": "No SBC figure in files. Era practice (APB 25) meant option costs were not expensed in GAAP income, only pro forma in the notes (general knowledge); diluted-basic gap 85m shares (6,241 vs 6,156, 1.4%) and employee benefit trust contra -1,786 indicate meaningful option programs. Magnitude unverified -> 3.",
+   "unverified": true
+  },
+  "class6": {
+   "score": 3,
+   "evidence": "No related-party disclosure in files. US large-cap with no known material RPT pattern (general knowledge suggests clean), but untested from the evidence -> 3 unverified.",
+   "unverified": true
+  },
+  "class7": {
+   "score": 3,
+   "evidence": "No pension, lease or quantified litigation figures in files. Known contingency: Neurontin off-label marketing investigation (Warner-Lambert/Parke-Davis) under way, unquantified; 2002 equity declines likely widened pension underfunding (not quantified). Untested -> 3 unverified.",
+   "unverified": true
+  },
+  "class8": {
+   "score": 4,
+   "evidence": "2000-02 growth organic: Warner-Lambert pooled and restated in all years, acquisitions 0 in each year; revenue 26,045 -> 32,373 (+11.5%/yr). Goodwill 1,200 = 6% of equity 19,950 (after -410 SFAS 142 write-down). Flag: second mega-deal in three years (Pharmacia, purchase accounting) will add large goodwill/intangibles and break the series -- strategy tilting toward acquired growth.",
+   "unverified": false
+  },
+  "total": 28,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 28/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 and the composite 28/40 is above 24; three classes (5 SBC, 6 RPT, 7 off-balance-sheet) are unverified at 3 for missing evidence and cannot fire the gate. Reported earnings are a usable proxy after removing Warner-Lambert merger costs; the main forward per-share risk is the all-stock Pharmacia issuance (class 2)."
+ },
+ "hindsight_caveat": "Scored blind from the FY2000 and FY2002 annual-report figures and facts public by 2003-04-03; nothing after the cutoff (Pharmacia integration outcome, later patent expiries, litigation results, share-price path) was used. General-knowledge inputs are limited to pre-2003 facts (pre-2003 share gains, peer return ranking, APB 25 option accounting, Pharmacia share count) and are marked; files-only moat total is 20 (narrow), so the wide class rests on general knowledge for customer retention, market share and peer returns. The scorer cannot fully exclude unconscious knowledge of Pfizer's later history."
+}

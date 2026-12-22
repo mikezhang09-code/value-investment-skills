@@ -1,0 +1,71 @@
+{
+ "ticker": "AAPL",
+ "validation": "validation_AAPL-2016.json",
+ "owner_earnings": 49781.2225,
+ "treasury": {
+  "cash": 21514,
+  "short_term_investments": 33769,
+  "term_deposits": 0,
+  "other_liquid": 177645,
+  "restricted_cash": 0,
+  "debt": [
+   7998,
+   2500,
+   69374
+  ]
+ },
+ "diluted_shares": 5509.296,
+ "price": 90.34,
+ "currency": "USD",
+ "discount_rate": 0.10500000000000001,
+ "discount_rate_reason": "USD base 10.0% (house hurdle) + Step 3b: variability 0 (no operating-income fall >15% FY2006-15), moat narrow +0.5, leverage 0 (net cash), cyclical 0",
+ "terminal_growth_cap": 0.0175,
+ "terminal_growth_cap_reason": "min(r - 7 points, US 10-year 1.77% on 11 May 2016) = 1.75%",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 0.0,
+  "cyclical": false,
+  "window": "FY2006-FY2015"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.125,
+  "basis": "organic invested capital <= 0 in most years (supplier- and customer-funded): measured returns n/m; 60% house cap binds"
+ },
+ "bridge": [],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.1,
+   "g2": 0.06,
+   "tg": 0.0075000000000000015,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0175,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0175,
+   "p": 0.15
+  }
+ ],
+ "mechanical_note": "operating income 5-yr CAGR FY2010-15 31.1% -> g1 = min(15%, half) = 15.0%. Not applied (mechanical rules are silent): US tax on repatriating offshore cash"
+}

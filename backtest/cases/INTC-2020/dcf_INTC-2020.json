@@ -1,0 +1,150 @@
+{
+ "ticker": "INTC",
+ "validation": "validation_INTC-2020.json",
+ "owner_earnings": 12967.6148,
+ "treasury": {
+  "cash": 4194,
+  "short_term_investments": 8929,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   3693,
+   25308
+  ]
+ },
+ "diluted_shares": 4333.0,
+ "price": 68.47,
+ "currency": "USD",
+ "discount_rate": 0.12,
+ "discount_rate_reason": "USD base 10.0% + Step 3b: variability +1.0 (2 operating-income falls >15% in FY2010-19: FY2012, FY2013), moat none, leverage 0 (net debt / EBITDA 0.48), cyclical 0",
+ "terminal_growth_cap": 0.0174,
+ "terminal_growth_cap_reason": "min(r - 7 points, US 10-year 1.74% on 24 Jan 2020)",
+ "risk": {
+  "op_profit_declines": 2,
+  "operating_loss_year": false,
+  "moat": "none",
+  "net_debt_ebitda": 0.48,
+  "cyclical": false,
+  "window": "FY2010-FY2019"
+ },
+ "reinvestment": {
+  "ronic": 0.1648,
+  "terminal_ronic": 0.12,
+  "basis": "lower of 5-yr average organic ROIC 25.2% (FY2015-19) and incremental 16.5% (FY2014->19), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Equity investments and other long-term investments (carrying value)",
+   "amount": 7243,
+   "reason": "addendum \u00a75: investments at carrying value"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0074,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0375,
+   "g2": 0.0225,
+   "tg": 0.0174,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0675,
+   "g2": 0.0405,
+   "tg": 0.0174,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.026,
+   "g2": 0.0156,
+   "tg": 0.0074,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.076,
+   "g2": 0.0456,
+   "tg": 0.0174,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.106,
+   "g2": 0.0636,
+   "tg": 0.0174,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.0759686015025126,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Client Computing Group",
+    "weight": 0.5612,
+    "cagr": 0.0452,
+    "cagr_used": 0.0452
+   },
+   {
+    "name": "Data Center Group",
+    "weight": 0.3775,
+    "cagr": 0.1098,
+    "cagr_used": 0.1098
+   },
+   {
+    "name": "Internet of Things Group incl. Mobileye",
+    "weight": 0.0495,
+    "cagr": 0.1794,
+    "cagr_used": 0.1794
+   },
+   {
+    "name": "Programmable Solutions Group",
+    "weight": 0.0117,
+    "cagr": 0.0221,
+    "cagr_used": 0.0221
+   },
+   {
+    "name": "Non-Volatile Memory Solutions Group",
+    "weight": 0.0,
+    "cagr": 0.1132,
+    "cagr_used": 0.1132
+   }
+  ],
+  "years": 2,
+  "op_cagr5": 0.075,
+  "g1": 0.076,
+  "window": "FY2017-FY2019 (2-year; segments as presented in the FY2019 10-K)",
+  "sources": "10-K FY2019 XBRL R48 (net revenue and operating income by segment)",
+  "excluded": "All other (operating loss -3,878: amortization, share-based pay and corporate items). Mobileye's revenue is shown separately only for 2019 (879); in 2017-18 it sat inside the other segments' totals, so IOTG and Mobileye are combined (2019: 3,821 + 879 = 4,700; operating income 1,097 + 245 = 1,342), matching the filing's own market-category figures",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating income 5-yr CAGR FY2014-19 7.50% -> g1 = half = 3.75%; R1: driver growth 7.60%, cap 12.50% -> g1 7.60%. The 23 Jan 2020 guide (2020 revenue ~$73.5bn) is not an input to either rule"
+}

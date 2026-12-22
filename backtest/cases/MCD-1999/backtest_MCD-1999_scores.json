@@ -1,0 +1,91 @@
+{
+ "evidence_cutoff": "1999-04-07",
+ "moat": {
+  "pricing_power": {
+   "score": 3,
+   "evidence": "No gross margin in files; operating margin on revenues 23.3% FY1988, 26.1% FY1992, 26.9% FY1994, 26.6% FY1995, 24.6% FY1996-97, 22.2% FY1998 (24.8% before $322m special charges): ex-charges range 23.3-26.9%, i.e. within about +/-2 pts of ~25% over 11 years. Context to Apr 1999: 1997 '55' discount promotion abandoned and US same-store sales weak 1996-98, so no evidence of above-inflation price rises with stable volume. Anchor 3.",
+   "basis": "files",
+   "files_only_score": 3
+  },
+  "customer_retention": {
+   "score": 3,
+   "evidence": "Files carry no repeat-visit, franchisee renewal or customer retention data. General knowledge to Apr 1999: QSR visits are high-frequency habitual purchases and franchisees operate under long-term (typically 20-year) franchise agreements on McDonald's-controlled real estate, supporting roughly anchor-3 repeat behaviour; consumer switching cost is nil (Burger King/Wendy's a short drive away). Files alone: data gap -> 2.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "market_share_stability": {
+   "score": 4,
+   "evidence": "Files: revenue 5,521 FY1988 -> 12,421 FY1998 (CAGR 8.4%), systemwide sales 35,979 FY1998, ~25,000 restaurants in 115 countries adding ~2,000 units/yr, international >60% of operating income - but no measured share series. General knowledge to Apr 1999: McDonald's held roughly 40%+ of the US hamburger QSR segment and was by far the largest global QSR chain, but lost some US share in 1996-98 (weak same-store sales, failed Arch Deluxe and '55' promotion, Burger King gaining). Holds >40% of a defined market (anchor 5) offset by recent US share slippage -> 4. Files only: share not measured -> data gap 2.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "returns_on_capital": {
+   "score": 3,
+   "evidence": "Organic ROIC (NOPAT at reported tax rate on organic IC per file definition): FY1995 14.1% (IC 12,333), FY1996 13.3% (13,804), FY1997 13.2% (14,514), FY1998 11.9% reported / 13.3% before special charges (15,542). ROE 18.2%/18.0%/18.6%/16.4%. Against a ~10% USD discount rate this is ~2-4 pts above -> anchor 3; it is below the file's 15% hurdle (10%+5) in all four years, and only 4 years of balance-sheet data exist, so the >10-pt / 8-of-10-years anchor-5 test cannot pass. No peer series in files.",
+   "basis": "files",
+   "files_only_score": 3
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "No new entrant built national scale in US or global burger QSR in the 10 years to 1999; the competitive set (Burger King, Wendy's) is long-established. Barriers: brand (among the most valuable in the world), real-estate ownership under franchised units, supply-chain and advertising scale (systemwide sales 35,979 vs revenues 12,421). Barrier is scale/brand/real estate rather than network, regulation or switching cost, and rivals remain credible in the US -> between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "moat_trend": {
+   "score": 2,
+   "evidence": "Operating margin 26.9% FY1994 -> 26.6% FY1995 -> 24.6% FY1996-97 -> 22.2% FY1998 (24.8% ex-charges): falling 3+ years. U.S. operating income 1,210.8 FY1997 -> 1,043.9 FY1998; US same-store sales weak 1996-98; management responses (Arch Deluxe 1996, '55' 1997, Made For You 1998-99, CEO change 1998) cite competition from Burger King/Wendy's; franchisee tension over discounting and cannibalisation. ROIC 14.1% FY1995 -> 13.2-13.3% FY1996-98 ex-charges. Offset: international segments growing (Europe revenue 3,931.5 -> 4,466.7 FY1997-98) and ~2,000 new units/yr, so not a full anchor 1. Between falling (1) and stable (3).",
+   "basis": "files",
+   "files_only_score": 2
+  },
+  "total": 19,
+  "files_only_total": 16,
+  "class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "evidence": "FY1998 special charges 322 (Made For You franchisee support 162, home-office productivity 160) = 14.0% of pretax 2,307; $0.16 of $1.10 diluted EPS. Normalized NI ~1,775 (1,550 + ~225 after tax) vs reported 1,550 -> gap ~14.5%, in the 10-25% band (use normalized). Made For You support is arguably a recurring cost of the US turnaround rather than one-time. No other special items visible in the FY1988-97 summary.",
+   "unverified": false
+  },
+  "class2": {
+   "score": 4,
+   "evidence": "Per-share accretion, not dilution: NI CAGR FY1988-98 9.1% vs diluted EPS CAGR 10.1% (0.42 -> 1.10). Buybacks 600/755/1,090 FY1996-98, issuance 0; shares outstanding 1,356.2 FY1998 (treasury 304.4); diluted 1,405.7 vs basic 1,365.3 (3.0% overhang); equity put options 59.5. Quality caveat: buybacks plus dividends (832/1,003/1,330) exceeded FCF (86/331/887) and were partly debt-funded (total debt 4,836 FY1995 -> 7,043 FY1998), at ~35x 1998 EPS (year-end price 38 7/16). -> 4.",
+   "unverified": false
+  },
+  "class3": {
+   "score": 4,
+   "evidence": "No financial investment portfolio: cash 299.2 FY1998. Investments in affiliates 854.1 (FY1998; 656.9 FY1995) are equity-accounted restaurant operating affiliates, core to the business, but their income share is not separated from operating income in the files -> 4 not 5.",
+   "unverified": false
+  },
+  "class4": {
+   "score": 5,
+   "evidence": "OCF/NI FY1996-98: 1.56, 1.49, 1.78 (3-yr avg 1.61). Receivables 413.6 -> 609.4 FY1995-98, DSO ~15.4 -> 17.9 days (rise ~2.5 days, within healthy range); inventories 58-77 (<1% of revenue). No customer concentration (consumer retail / ~25,000 restaurants).",
+   "unverified": false
+  },
+  "class5": {
+   "score": 3,
+   "evidence": "Files contain no stock-option or SFAS 123 pro forma figures; diluted vs basic share gap 40.4m (3.0%) suggests a material option overhang but its cost cannot be measured. Missing evidence -> 3, cannot fire gate.",
+   "unverified": true
+  },
+  "class6": {
+   "score": 3,
+   "evidence": "Files contain no related-party transactions note or volumes. Franchisee and affiliate relationships are arm's-length operating arrangements, but no RPT figures are in evidence. Missing evidence -> 3, cannot fire gate.",
+   "unverified": true
+  },
+  "class7": {
+   "score": 3,
+   "evidence": "On-balance-sheet debt 7,043 FY1998 (LTD 6,188.6 + current 168.0 + notes payable 686.8) and equity put options 59.5 disclosed. Operating lease commitments - material for a restaurant chain that leases a large share of its sites - and any franchisee financial support commitments are not in the evidence file, so true net debt cannot be computed. Scored 3 as missing evidence on the main item.",
+   "unverified": true
+  },
+  "class8": {
+   "score": 5,
+   "evidence": "Growth organic (~2,000 new units/yr): acquisitions 137.7/113.6/118.4 FY1996-98 = 5.8%/5.4%/6.3% of capex 2,375/2,111/1,879. Intangibles 973.1 = 10.3% of equity 9,464.7 FY1998. Organic ROIC (ex-intangibles) 11.9-14.1% FY1995-98; Chipotle stake (1998) small. No serial-acquirer pattern.",
+   "unverified": false
+  },
+  "total": 30,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 30/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 and composite is above 24/40. Class 1 (special charges, ~14.5% normalization gap) is the only material adjustment. Classes 5, 6 and 7 are unverified (scored 3 for missing evidence) and cannot fire the gate in any case."
+ },
+ "hindsight_caveat": "Scored only from the evidence file (FY1988-FY1998 10-K figures, balance-sheet detail FY1995-98, facts public by 7 Apr 1999) plus general knowledge public by that date (US burger QSR share ~40%+ and its 1996-98 slippage, habitual QSR purchase behaviour, long-term franchise agreements). No post-April-1999 business or stock outcomes were used. The scorer nonetheless knows McDonald's later history, so some unconscious hindsight cannot be ruled out; criteria marked 'general knowledge' carry a files_only_score to bound that."
+}

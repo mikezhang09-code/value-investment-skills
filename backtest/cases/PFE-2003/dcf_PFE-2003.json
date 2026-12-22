@@ -1,0 +1,142 @@
+{
+ "ticker": "PFE",
+ "validation": "validation_PFE-2003.json",
+ "owner_earnings": 6672.5277,
+ "treasury": {
+  "cash": 1878,
+  "short_term_investments": 10673,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   8669,
+   3140
+  ]
+ },
+ "diluted_shares": 6247.0,
+ "price": 32.48,
+ "currency": "USD",
+ "discount_rate": 0.105,
+ "discount_rate_reason": "USD base 10%; Step 3b: variability +0.5 (1 pre-tax income falls >15% in FY1998-2002, the pooled years available), moat wide, leverage 0 (net debt / EBITDA -0.06), cyclical 0",
+ "terminal_growth_cap": 0.035,
+ "terminal_growth_cap_reason": "min(r - 7 points, US 10-year 3.80% (early April 2003))",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": false,
+  "moat": "wide",
+  "net_debt_ebitda": -0.06,
+  "cyclical": false,
+  "window": "FY1998-FY2002 (pooled history available)"
+ },
+ "reinvestment": {
+  "ronic": 0.5003,
+  "terminal_ronic": 0.145,
+  "basis": "lower of 4-yr average organic ROIC 50.0% (FY1999-2002) and incremental 705.4% (FY1999->2002), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Long-term loans and investments (carrying value)",
+   "amount": 5161,
+   "reason": "financial assets outside organic capital"
+  },
+  {
+   "label": "Short-term loans (carrying value)",
+   "amount": 399,
+   "reason": "financial assets outside organic capital"
+  },
+  {
+   "label": "Discontinued businesses held for sale, net (carrying value)",
+   "amount": 994,
+   "reason": "Adams, Schick-Wilkinson Sword, Tetra: being sold; carrying value, not announced prices"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0714,
+   "g2": 0.0428,
+   "tg": 0.025,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1214,
+   "g2": 0.0728,
+   "tg": 0.035,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.035,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0672,
+   "g2": 0.0403,
+   "tg": 0.025,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1172,
+   "g2": 0.0703,
+   "tg": 0.035,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1472,
+   "g2": 0.0883,
+   "tg": 0.035,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.1171802160338365,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Pharmaceutical (incl. animal health)",
+    "weight": 0.9595,
+    "cagr": 0.119,
+    "cagr_used": 0.119
+   },
+   {
+    "name": "Consumer Products",
+    "weight": 0.0405,
+    "cagr": 0.0748,
+    "cagr_used": 0.0748
+   }
+  ],
+  "years": 1,
+  "op_cagr5": 0.2428,
+  "g1": 0.1172,
+  "window": "FY2001-FY2002 (1-year)",
+  "sources": "AR02 segment note",
+  "excluded": "Corporate/other pretax -1,670 (no revenue)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: pre-tax income 5-yr CAGR FY1997-2002 24.28% -> g1 = half = 12.14%; R1: driver growth 11.72%, cap 15.00% -> g1 11.72%"
+}

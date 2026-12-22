@@ -1,0 +1,312 @@
+{
+  "ticker": "INTC",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 26,
+    "NOTE": 3,
+    "FLAG": 2,
+    "SKIP": 6,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 12967.6148,
+    "owner_earnings_alternative": null,
+    "valuation_count": 4333.0,
+    "net_debt": 15878,
+    "price": 68.47,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 68.47,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 4277.0,
+    "usable_history": [
+      "FY2010",
+      "FY2011",
+      "FY2012",
+      "FY2013",
+      "FY2014",
+      "FY2015",
+      "FY2016",
+      "FY2017",
+      "FY2018",
+      "FY2019"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2010-FY2019",
+      "tax_rate_used": 0.2764,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.327,
+      "organic_incremental": 0.1,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 10,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY2010": 0.637,
+        "FY2011": 0.4607,
+        "FY2012": 0.3238,
+        "FY2013": 0.272,
+        "FY2014": 0.3174,
+        "FY2015": 0.2833,
+        "FY2016": 0.2065,
+        "FY2017": 0.2432,
+        "FY2018": 0.2787,
+        "FY2019": 0.2478
+      },
+      "passed": [
+        "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+        "E7 3-year free cash flow 41,515 vs NOPAT 45,877 (90%, need >= 50%); latest year 16,932",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 17/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2020-01-24, on or before analysis date 2020-01-24",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1)",
+        "E5 incremental organic ROIC FY2010-FY2019 = 10.0% (need >= 15.0%)"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "15 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 4,277 vs period-end count 4,277 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 4,333 vs period-end 4,277 + dilution 56"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 21,048 − senior 0) ÷ EPS 4.77 = 4,412.58 vs weighted average 4,417 (gap 0.10%); passes at ±0.105% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "NOTE",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 3.27% — period-end count is 3.2% below the weighted average because of buybacks: repurchase of common stock 13,576 in FY2019 (10,730 in FY2018), with no split or placement"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × 63.32 (price the cap was struck at, 2020-01-23) vs published market cap (user-supplied (East Money), ~US$271bn on 23 Jan 2020): 270,820 vs 271,000 (gap 0.07%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Friday 24 Jan 2020 close: the first close after the FY2019 results (released after the 23 Jan close) and the 10-K (accepted 23 Jan 18:39, filing date 24 Jan). Mike supplied the 23 Jan close of 63.32 (East Money), which predates the results and so is not used as the as-of price"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 0 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (HPCwire, 24 Jan 2020: 'from $62.80 per share at the start of trading yesterday to $68.47 as of today's market close') — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 13,123 − debt 29,001 + subsequent events 0 = net cash -15,878; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "NOTE",
+      "affects": "net cash",
+      "detail": "treasury as of 2019-12-28 but share count as of 2020-01-17 — share count is the 10-K cover count at 17 January 2020 (after the 28 December balance sheet), the latest filed count before the as-of date"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2010', 'FY2011', 'FY2012', 'FY2013', 'FY2014', 'FY2015', 'FY2016', 'FY2017', 'FY2018', 'FY2019']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 cash roll-forward: 19,018 vs 19,018 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 equity roll-forward: 61,085 vs 61,085 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2016",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2016 cash roll-forward: 21,808 vs 21,808 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2016",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2016 equity roll-forward: 66,226 vs 66,226 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2017",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2017 cash roll-forward: 22,110 vs 22,110 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2017",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2017 equity roll-forward: 69,019 vs 69,019 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2018",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2018 cash roll-forward: 29,432 vs 29,432 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2018",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2018 equity roll-forward: 74,563 vs 74,563 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2019",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2019 cash roll-forward: 33,145 vs 33,145 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2019",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2019 equity roll-forward: 77,504 vs 77,504 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "NOTE",
+      "affects": "statements behind owner earnings",
+      "detail": "5-year free cash flow 65,390 vs distributions, acquisitions and change in net cash 56,700: 74,080 vs 65,390 (gap 13.29%) — other_cash_uses = net investing outflow less capex, acquisitions and the change in short-term investments and trading assets; debt flows sit in financing"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 12,967.6 vs computed (latest revenue 71,965 × 3-year average owner-earnings margin) 12,967.6 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 12,967.6 vs average free cash flow 13,838.3"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 17/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2020-01-24, on or before analysis date 2020-01-24; E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1); E5 incremental organic ROIC FY2010-FY2019 = 10.0% (need >= 15.0%)"
+    }
+  ],
+  "inputs_file": "inputs_INTC-2020.json",
+  "inputs_sha256": "0ffa9a26a2eba3b428219c1b083f8e4743ca261dff227061f535cb7741272038"
+}

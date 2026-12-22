@@ -1,0 +1,660 @@
+{
+ "meta": {
+  "ticker": "MSFT",
+  "listing": "NASDAQ",
+  "analysis_date": "2003-09-12",
+  "fiscal_year_end": "06-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2003-09-12",
+  "blind_scoring": true,
+  "moat_score": 26,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-11",
+  "eq_score": 24,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K03",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2003 (FYE 30 Jun 2003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312503045632/d10k.htm",
+   "period": "10K03",
+   "published": "2003-09-05",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "10K01",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2001",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000789019/000103221001501099/d10k.txt",
+   "period": "10K01",
+   "published": "2001-09-18",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "10K99",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY1999, EX-13.4 financial statements",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000789019/000103221099001375/0001032210-99-001375.txt",
+   "period": "10K99",
+   "published": "1999-09-28",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "10K97",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY1997, EX-13.4 financial statements",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000789019/000101706297001764/0001017062-97-001764.txt",
+   "period": "10K97",
+   "published": "1997-09-29",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "10K95",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY1995",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000789019/000089102095000433/0000891020-95-000433.txt",
+   "period": "10K95",
+   "published": "1995-09-25",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 10771.0,
+    "source": "10-K FY2003 balance sheet"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 10771.0,
+  "period_end_date": "2003-06-30",
+  "dilutive": 159.0,
+  "valuation_count": 10930.0,
+  "weighted_avg_basic": 10723.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 9993,
+  "eps_basic": 0.93,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 61020,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "Wall Street Journal Global 100 (22 Sep 2003, via Mike): Microsoft $283.576bn at the 29 Aug 2003 close $26.52",
+    "value": 283576,
+    "currency": "USD",
+    "struck_at_price": 26.52,
+    "struck_on": "2003-08-29",
+    "basis_note": "published after the as-of date; used only to test the share count (283,576 / 26.52 = 10,693m vs 10,771m on the 30 Jun balance sheet), enters no valuation figure. No pre-as-of total market value with a stated price was found (the 10-K cover's $235.4bn covers non-affiliates only)"
+   }
+  ]
+ },
+ "price": {
+  "value": 27.84,
+  "currency": "USD",
+  "date": "2003-09-11",
+  "basis": "ordinary",
+  "p1_timestamp": "Thursday 11 Sep 2003 Nasdaq close (last close before the 2003-09-12 as-of; FY2003 10-K filed 2003-09-05). Supplied by Mike: O 27.66 / H 28.11 / L 27.59 / C 27.84, volume ~37.8m, prior close 27.55. Raw close; no split after Feb 2003, so dividend-adjusted series (~$16-17 on some sites, 27.68 adj close on Yahoo) are rejected",
+  "sources": [
+   {
+    "name": "Yahoo Finance daily history, raw close field (via Mike)",
+    "value": 27.84,
+    "date": "2003-09-11"
+   },
+   {
+    "name": "stockspricehistory.com (via Mike)",
+    "value": 27.84,
+    "date": "2003-09-11"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2003-06-30",
+  "cash": 6438,
+  "short_term_investments": 42610,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   0,
+   0,
+   0
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY1993",
+    "period_end": "1993-06-30",
+    "basis": "filed",
+    "source": "10K95",
+    "revenue": 3753,
+    "op_profit": 1326,
+    "non_operating": 0,
+    "pretax": 1401,
+    "tax": 448,
+    "ni": 953,
+    "ocf": 1074,
+    "capex": 236,
+    "da": 151
+   },
+   {
+    "fy": "FY1994",
+    "period_end": "1994-06-30",
+    "basis": "filed",
+    "source": "10K95",
+    "revenue": 4649,
+    "op_profit": 1726,
+    "non_operating": 0,
+    "pretax": 1722,
+    "tax": 576,
+    "ni": 1146,
+    "invested_capital_organic": 715,
+    "net_cash_end": 3614,
+    "bs_source": "10K95",
+    "bs_note": "cash = cash and short-term investments (one line); accr = accrued compensation 96 + income taxes 305 + other 188",
+    "ocf": 1593,
+    "capex": 278,
+    "da": 237
+   },
+   {
+    "fy": "FY1995",
+    "period_end": "1995-06-30",
+    "basis": "filed",
+    "source": "10K97",
+    "revenue": 5937,
+    "op_profit": 2038,
+    "non_operating": 0,
+    "pretax": 2167,
+    "tax": 714,
+    "ni": 1453,
+    "invested_capital_organic": 715,
+    "net_cash_end": 4750,
+    "bs_source": "10K95",
+    "bs_note": "accr = 130 + 410 + 244",
+    "ocf": 1990,
+    "capex": 495,
+    "da": 269
+   },
+   {
+    "fy": "FY1996",
+    "period_end": "1996-06-30",
+    "basis": "filed",
+    "source": "10K97",
+    "revenue": 8671,
+    "op_profit": 3078,
+    "non_operating": 0,
+    "pretax": 3379,
+    "tax": 1184,
+    "ni": 2195,
+    "invested_capital_organic": -200,
+    "net_cash_end": 6940,
+    "bs_source": "10K97",
+    "bs_note": "accr = 202 + 484 + 371",
+    "ocf": 3719,
+    "capex": 494,
+    "da": 480
+   },
+   {
+    "fy": "FY1997",
+    "period_end": "1997-06-30",
+    "basis": "filed",
+    "source": "10K99",
+    "revenue": 11936,
+    "op_profit": 4871,
+    "non_operating": 0,
+    "pretax": 5314,
+    "tax": 1860,
+    "ni": 3454,
+    "invested_capital_organic": -738,
+    "net_cash_end": 8966,
+    "bs_source": "10K97",
+    "bs_note": "balance sheet as printed in the FY1997 10-K (before the FY1999 restatement of FY1997 revenue); accr = 336 + 466 + 669",
+    "ocf": 4689,
+    "capex": 499,
+    "da": 557
+   },
+   {
+    "fy": "FY1998",
+    "period_end": "1998-06-30",
+    "basis": "filed",
+    "source": "10K99",
+    "revenue": 15262,
+    "op_profit": 6414,
+    "non_operating": 0,
+    "pretax": 7117,
+    "tax": 2627,
+    "ni": 4490,
+    "invested_capital_organic": -2263,
+    "net_cash_end": 13927,
+    "bs_source": "10K99",
+    "bs_note": "accr = 359 + 915 + 809; preferred stock 980 inside equity",
+    "ocf": 6880,
+    "capex": 656,
+    "da": 1024
+   },
+   {
+    "fy": "FY1999",
+    "period_end": "1999-06-30",
+    "basis": "filed",
+    "source": "10K01",
+    "revenue": 19747,
+    "op_profit": 10010,
+    "non_operating": 0,
+    "pretax": 11891,
+    "tax": 4106,
+    "ni": 7785,
+    "invested_capital_organic": -4110,
+    "net_cash_end": 17236,
+    "bs_source": "10K99",
+    "bs_note": "accr = 396 + 1,607 + 1,602",
+    "ocf": 12146,
+    "capex": 583,
+    "da": 926,
+    "dividends": 28,
+    "buybacks": 2950,
+    "acquisitions": 0,
+    "issuance": 1350,
+    "other_cash_uses": 7444,
+    "cash_begin": 3839,
+    "icf": -10200,
+    "cff": -862,
+    "fx_effect": 52,
+    "cash_end": 4975,
+    "equity_begin": 16627,
+    "equity_end": 28438,
+    "oci_and_other": 5654,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital, dividends declared vs paid, repurchases recorded vs paid, and OCI on investments"
+   },
+   {
+    "fy": "FY2000",
+    "period_end": "2000-06-30",
+    "basis": "filed",
+    "source": "10K01",
+    "revenue": 22956,
+    "op_profit": 11006,
+    "non_operating": 0,
+    "pretax": 14275,
+    "tax": 4854,
+    "ni": 9421,
+    "invested_capital_organic": -3050,
+    "net_cash_end": 23798,
+    "bs_source": "10K01",
+    "bs_note": "accr = 557 + 585 + 2,714; current deferred taxes 1,708 excluded",
+    "ocf": 11426,
+    "capex": 879,
+    "da": 1250,
+    "dividends": 13,
+    "buybacks": 4896,
+    "acquisitions": 0,
+    "issuance": 2245,
+    "other_cash_uses": 1822,
+    "cash_begin": 4975,
+    "icf": -9392,
+    "cff": -2192,
+    "fx_effect": 29,
+    "cash_end": 4846,
+    "equity_begin": 28438,
+    "equity_end": 41368,
+    "oci_and_other": 6173,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital, dividends declared vs paid, repurchases recorded vs paid, and OCI on investments"
+   },
+   {
+    "fy": "FY2001",
+    "period_end": "2001-06-30",
+    "basis": "filed",
+    "source": "10K03",
+    "revenue": 25296,
+    "op_profit": 11720,
+    "non_operating": 0,
+    "pretax": 11525,
+    "tax": 3804,
+    "ni": 7346,
+    "invested_capital_organic": -2735,
+    "net_cash_end": 31600,
+    "bs_source": "10K01",
+    "bs_note": "accr = 742 + 1,468 + 2,120; current deferred taxes 1,949 excluded",
+    "ocf": 13422,
+    "capex": 1103,
+    "da": 1536,
+    "dividends": 0,
+    "buybacks": 6074,
+    "acquisitions": 0,
+    "issuance": 1620,
+    "other_cash_uses": -1095,
+    "cash_begin": 4846,
+    "icf": -8734,
+    "cff": -5586,
+    "fx_effect": -26,
+    "cash_end": 3922,
+    "equity_begin": 41368,
+    "equity_end": 47289,
+    "oci_and_other": 3029,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital, dividends declared vs paid, repurchases recorded vs paid, and OCI on investments"
+   },
+   {
+    "fy": "FY2002",
+    "period_end": "2002-06-30",
+    "basis": "filed",
+    "source": "10K03",
+    "revenue": 28365,
+    "op_profit": 11910,
+    "non_operating": 0,
+    "pretax": 11513,
+    "tax": 3684,
+    "ni": 7829,
+    "invested_capital_organic": -4487,
+    "net_cash_end": 38652,
+    "bs_source": "10K03",
+    "bs_note": "accr = 1,145 + 2,022 + 2,449; defrev = 5,920 short-term + 1,823 long-term; current deferred taxes 2,112 excluded",
+    "ocf": 14509,
+    "capex": 770,
+    "da": 1084,
+    "dividends": 0,
+    "buybacks": 6069,
+    "acquisitions": 0,
+    "issuance": 1497,
+    "other_cash_uses": 2117,
+    "cash_begin": 3922,
+    "icf": -10845,
+    "cff": -4572,
+    "fx_effect": 2,
+    "cash_end": 3016,
+    "equity_begin": 47289,
+    "equity_end": 52180,
+    "oci_and_other": 1634,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital, dividends declared vs paid, repurchases recorded vs paid, and OCI on investments"
+   },
+   {
+    "fy": "FY2003",
+    "period_end": "2003-06-30",
+    "basis": "filed",
+    "source": "10K03",
+    "revenue": 32187,
+    "op_profit": 13217,
+    "non_operating": 0,
+    "pretax": 14726,
+    "tax": 4733,
+    "ni": 9993,
+    "invested_capital_organic": -6122,
+    "net_cash_end": 49048,
+    "bs_source": "10K03",
+    "bs_note": "accr = 1,416 + 2,044 + 1,716; defrev = 7,225 + 1,790; current deferred taxes 2,506 excluded",
+    "ocf": 15797,
+    "capex": 891,
+    "da": 1439,
+    "dividends": 857,
+    "buybacks": 6486,
+    "acquisitions": 0,
+    "issuance": 2120,
+    "other_cash_uses": -652,
+    "cash_begin": 3016,
+    "icf": -7213,
+    "cff": -5223,
+    "fx_effect": 61,
+    "cash_end": 6438,
+    "equity_begin": 52180,
+    "equity_end": 61020,
+    "oci_and_other": 4070,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital, dividends declared vs paid, repurchases recorded vs paid, and OCI on investments"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2001": {
+    "op_profit": 11720,
+    "non_operating": 0,
+    "da": 1536,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3307,
+    "maintenance_capex": 1103
+   },
+   "FY2002": {
+    "op_profit": 11910,
+    "non_operating": 0,
+    "da": 1084,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3307,
+    "maintenance_capex": 770
+   },
+   "FY2003": {
+    "op_profit": 13217,
+    "non_operating": 0,
+    "da": 1439,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3307,
+    "maintenance_capex": 891
+   }
+  },
+  "adjustments": [],
+  "value": 9775.9751,
+  "maintenance_capex_basis": "Greenwald (additions to PP&E less (PP&E + intangibles) / revenue x revenue growth), floored at 'depreciation, amortization, and other' because PP&E depreciation is not printed separately (addendum \u00a75)",
+  "tax_rate_basis": "3-year average of tax / operating income = 33.1% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D7.tax": "the mechanical rate is the FY2001-03 average of income taxes / operating income (32.5%, 30.9%, 35.8%); the reported effective rate on pre-tax income (which includes investment income and impairments) was 33.0%, 32.0% and 32.1%",
+  "D8.basis": "each year taken from the latest filing that prints it (FY1999-2003 income from the FY2003/FY2001 10-K selected data and statements; FY1997-98 from the FY1999 10-K, which restated FY1997 revenue to 11,936 and operating income to 4,871 from 11,358/5,130; FY1995-96 from the FY1997 10-K; FY1993-94 from the FY1995 10-K). FY1999 operating income 10,010 as restated in the FY2001 10-K (9,928 in the FY1999 10-K); FY1999 OCF 12,146 as restated (10,030 originally; tax benefit of stock options reclassified)",
+  "ic": "organic invested capital = PP&E + receivables + inventories + other current assets - accounts payable - accrued compensation - income taxes payable - other current liabilities - unearned revenue (current and long-term). Cash, short-term investments, equity and other investments, goodwill, intangibles and deferred taxes excluded. FY1996-97 and FY2000-01 have no separate inventory line (inside other current assets); FY1994-95 print no unearned revenue line",
+  "da": "'Depreciation, amortization, and other noncash items' (cash-flow statement); PP&E depreciation is not printed separately",
+  "options": "Microsoft did not expense stock options under APB 25 through FY2003; pro forma option cost is disclosed in the notes (not used: the method uses reported operating income)",
+  "shares": "valuation count = 10,771m at 30 Jun 2003 (balance sheet) + 159m dilutive (weighted diluted 10,882 - basic 10,723); 10-K cover: 10,813,984,831 at 15 Aug 2003",
+  "D4.price": "price two-source via Mike (Yahoo raw close and stockspricehistory.com agree at 27.84)",
+  "D6.cumulative": "other_cash_uses = net investing outflow less capex and the change in short-term investments (acquisitions such as Navision and equity-investment purchases and sales are inside it); acquisitions not itemised (acq = 0)"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Balance sheets",
+   "quote": "Common stock and paid-in capital \u2013 shares issued and outstanding 10,771",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10771,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Income statements",
+   "quote": "Net income 9,993",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9993,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Income statements",
+   "quote": "Earnings per share: Basic $0.93",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0.93,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Balance sheets",
+   "quote": "Total stockholders' equity 61,020",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 61020,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Balance sheets",
+   "quote": "Cash and equivalents 6,438",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6438,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Balance sheets",
+   "quote": "Short-term investments 42,610",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 42610,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Balance sheets",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].revenue": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Income statements",
+   "quote": "Revenue $32,187",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 32187,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].op_profit": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Income statements",
+   "quote": "Operating income 13,217",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 13217,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].ni": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Income statements",
+   "quote": "Net income $9,993",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9993,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].da": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Cash flows statements",
+   "quote": "Depreciation, amortization, and other noncash items 1,439",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1439,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].capex": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Cash flows statements",
+   "quote": "Additions to property and equipment (891)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 891,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].ocf": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Cash flows statements",
+   "quote": "Net cash from operations 15,797",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 15797,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Item 7 MD&A",
+   "quote": "we have no material long-term debt; no short-term borrowings on the balance sheet",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Item 7 MD&A",
+   "quote": "we have no material long-term debt; no short-term borrowings on the balance sheet",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "10K03",
+   "page": "Item 7 MD&A",
+   "quote": "we have no material long-term debt; no short-term borrowings on the balance sheet",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (FY2003 10-K re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  }
+ }
+}

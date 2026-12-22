@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "ticker": "1044.HK",
+  "listing": "HKEX",
+  "analysis_date": "2018-04-19",
+  "fiscal_year_end": "12-31",
+  "currency": "RMB",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2018-04-19",
+  "blind_scoring": true,
+  "moat_score": 14,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 31,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "AR17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Hengan International Annual Report 2017",
+   "url": "https://doc.irasia.com/listco/hk/hengan/annual/2017/ar2017.pdf",
+   "period": "AR17",
+   "published": "2018-04-12",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR16",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Hengan International Annual Report 2016",
+   "url": "https://doc.irasia.com/listco/hk/hengan/annual/2016/ar2016.pdf",
+   "period": "AR16",
+   "published": "2017-04-10",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Hengan International Annual Report 2015",
+   "url": "https://doc.irasia.com/listco/hk/hengan/annual/2015/ar2015.pdf",
+   "period": "AR15",
+   "published": "2016-04-17",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Hengan International Annual Report 2013",
+   "url": "https://doc.irasia.com/listco/hk/hengan/annual/2013/ar2013.pdf",
+   "period": "AR13",
+   "published": "2014-04-30",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Hengan International Annual Report 2011",
+   "url": "https://doc.irasia.com/listco/hk/hengan/annual/2011/ar2011.pdf",
+   "period": "AR11",
+   "published": "2012-04-30",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Hengan International Annual Report 2009",
+   "url": "https://doc.irasia.com/listco/hk/hengan/annual/2009/ar2009.pdf",
+   "period": "AR09",
+   "published": "2010-04-30",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 1205.910917,
+    "source": "AR17 Note 25 (31 Dec 2017); 1,206,187,417 at 31 Mar 2018 per Mike (+0.02%, option exercises)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 1205.910917,
+  "period_end_date": "2017-12-31",
+  "dilutive": 0.0,
+  "valuation_count": 1205.910917,
+  "weighted_avg_basic": 1204.928,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 3794.04,
+  "eps_basic": 3.149,
+  "eps_dp": 3,
+  "bvps": null,
+  "equity_attributable": 16106.42,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "RMB",
+  "published_market_caps": [
+   {
+    "source": "user-derived, 18 Apr 2018: 75.20 x 1,206,187,417 shares (31 Mar 2018) = HK$90,705,293,758",
+    "value": 90705.293758,
+    "currency": "HKD",
+    "struck_at_price": 75.2,
+    "struck_on": "2018-04-18",
+    "basis_note": "USER-DERIVED, not a published figure; it tests the share count only (1,206.19m vs 1,205.91m filed at 31 Dec 2017: +0.02%, option exercises)"
+   }
+  ]
+ },
+ "price": {
+  "value": 75.2,
+  "currency": "HKD",
+  "date": "2018-04-18",
+  "basis": "ordinary",
+  "p1_timestamp": "Wednesday 18 Apr 2018 HKEX close (last close before the 2018-04-19 as-of; FY2017 annual report published 12 Apr 2018 per the company's 2018 ESG report). Supplied by Mike: East Money unadjusted and Yahoo agree",
+  "sources": [
+   {
+    "name": "East Money unadjusted close (user-supplied)",
+    "value": 75.2,
+    "date": "2018-04-18"
+   },
+   {
+    "name": "Yahoo Finance close (user-supplied, same figure)",
+    "value": 75.2,
+    "date": "2018-04-18"
+   }
+  ],
+  "on_file": []
+ },
+ "fx": [
+  {
+   "from": "HKD",
+   "to": "RMB",
+   "rate": 0.80058,
+   "date": "2018-04-03",
+   "basis": "fixing",
+   "source": "CFETS central parity, 100 HKD = 80.058 RMB, 3 Apr 2018 (SAFE Ningbo daily table)"
+  }
+ ],
+ "treasury": {
+  "as_of": "2017-12-31",
+  "cash": 18429.72,
+  "short_term_investments": 0,
+  "term_deposits": 2499.74,
+  "restricted_cash": 3.0,
+  "debt": [
+   3247.23,
+   15375.39,
+   455.54,
+   0.553
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "AR09",
+    "revenue": 7136.58,
+    "op_profit": 1282.62,
+    "non_operating": 0,
+    "pretax": 1347.38,
+    "tax": 148.08,
+    "ni": 1195.96,
+    "invested_capital_organic": 6128.07,
+    "net_cash_end": -160.82,
+    "da": 248.47,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "basis_note": "presented in HK$; translated at the 2008 annual-average rate 0.8919 RMB per HK$",
+    "ocf": 1180.94,
+    "capex": 895.82
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "AR09",
+    "revenue": 9547.1,
+    "op_profit": 2197.55,
+    "non_operating": 0,
+    "pretax": 2275.98,
+    "tax": 366.33,
+    "ni": 1866.01,
+    "invested_capital_organic": 6262.34,
+    "net_cash_end": 1938.21,
+    "da": 282.89,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "basis_note": "presented in HK$; translated at the 2009 annual-average rate 0.88123 RMB per HK$",
+    "ocf": 2216.78,
+    "capex": 686.68
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "AR11",
+    "revenue": 11703.03,
+    "op_profit": 2396.85,
+    "non_operating": 0,
+    "pretax": 2647.33,
+    "tax": 480.91,
+    "ni": 2124.52,
+    "invested_capital_organic": 8163.34,
+    "net_cash_end": 1326.37,
+    "da": 310.72,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "basis_note": "presented in HK$; translated at the 2010 annual-average rate 0.8713 RMB per HK$",
+    "ocf": 1986.22,
+    "capex": 973.04
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "AR11",
+    "revenue": 14146.51,
+    "op_profit": 2354.39,
+    "non_operating": 0,
+    "pretax": 2700.92,
+    "tax": 472.86,
+    "ni": 2197.69,
+    "invested_capital_organic": 9432.99,
+    "net_cash_end": 1165.31,
+    "da": 344.14,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "basis_note": "presented in HK$; translated at the 2011 annual-average rate 0.82968 RMB per HK$",
+    "ocf": 2784.32,
+    "capex": 2014.32,
+    "break_note": "organic growth; HK$ figures at a stronger RMB average rate"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "AR13",
+    "revenue": 15074.28,
+    "op_profit": 3398.26,
+    "non_operating": 0,
+    "pretax": 3693.62,
+    "tax": 814.76,
+    "ni": 2863.38,
+    "invested_capital_organic": 11574.86,
+    "net_cash_end": 182.57,
+    "da": 429.16,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "basis_note": "presented in HK$; translated at the 2012 annual-average rate 0.81376 RMB per HK$",
+    "ocf": 2405.64,
+    "capex": 1876.41,
+    "icf": -2435.84,
+    "cff": 1545.76,
+    "fx_effect": 5.82,
+    "cash_end": 4962.8
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "AR13",
+    "revenue": 16916.26,
+    "op_profit": 3442.43,
+    "non_operating": 0,
+    "pretax": 4004.6,
+    "tax": 993.98,
+    "ni": 2971.06,
+    "invested_capital_organic": 12737.34,
+    "net_cash_end": 813.12,
+    "da": 530.89,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "basis_note": "presented in HK$; translated at the 2013 annual-average rate 0.79845 RMB per HK$",
+    "ocf": 3085.97,
+    "capex": 1123.54,
+    "icf": -4166.33,
+    "cff": 4709.78,
+    "fx_effect": 53.55,
+    "cash_end": 8552.4,
+    "dividends": 1769.76,
+    "buybacks": 0,
+    "other_cash_uses": -531.25,
+    "other_cash_uses_parts": {
+     "other_investing_ex_deposit_placements": -367.08,
+     "financing_ex_dividends_buybacks_net_borrowing": -110.62,
+     "fx_and_spin_off_cash": -53.55,
+     "non_cash_part_of_dividends": -0.0
+    }
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "AR15",
+    "revenue": 18878.74,
+    "op_profit": 3633.01,
+    "non_operating": 0,
+    "pretax": 4232.63,
+    "tax": 1084.3,
+    "ni": 3102.11,
+    "invested_capital_organic": 12757.99,
+    "net_cash_end": 1487.9,
+    "da": 562.79,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "basis_note": "presented in HK$; translated at the 2014 annual-average rate 0.7922 RMB per HK$",
+    "ocf": 3983.19,
+    "capex": 1315.4,
+    "icf": -1865.8,
+    "cff": -1830.74,
+    "fx_effect": -8.4,
+    "cash_end": 8763.7,
+    "dividends": 1799.1,
+    "buybacks": 433.36,
+    "other_cash_uses": -306.4,
+    "other_cash_uses_parts": {
+     "other_investing_ex_deposit_placements": -690.83,
+     "financing_ex_dividends_buybacks_net_borrowing": 376.03,
+     "fx_and_spin_off_cash": 8.4,
+     "non_cash_part_of_dividends": -0.0
+    }
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "AR16",
+    "revenue": 18662.58,
+    "op_profit": 4341.81,
+    "non_operating": 0,
+    "pretax": 4548.67,
+    "tax": 1299.21,
+    "ni": 3259.86,
+    "invested_capital_organic": 13602.19,
+    "net_cash_end": 1384.02,
+    "da": 571.08,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "ocf": 3470.73,
+    "capex": 867.63,
+    "icf": -1224.48,
+    "cff": -5134.64,
+    "fx_effect": 54.89,
+    "cash_begin": 8727.19,
+    "cash_end": 5893.7,
+    "equity_begin": 14058.21,
+    "oci_and_other": -151.44,
+    "equity_end": 14710.87,
+    "dividends": 2068.64,
+    "buybacks": 387.12,
+    "equity_note": "dividends incl. the 2016 distribution in specie of Qinqin (536); oci_and_other = currency translation + share options/CB redemption",
+    "break_note": "currency of presentation changed to RMB (restated by the company) and the food business (Qinqin) re-presented as discontinued",
+    "other_cash_uses": 214.72,
+    "other_cash_uses_parts": {
+     "other_investing_ex_deposit_placements": -479.07,
+     "financing_ex_dividends_buybacks_net_borrowing": 748.68,
+     "fx_and_spin_off_cash": -54.89,
+     "non_cash_part_of_dividends": -0.0
+    }
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "AR17",
+    "revenue": 19277.4,
+    "op_profit": 4199.91,
+    "non_operating": 0,
+    "pretax": 4559.01,
+    "tax": 1079.44,
+    "ni": 3596.82,
+    "invested_capital_organic": 13586.91,
+    "net_cash_end": 733.52,
+    "da": 626.16,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "ocf": 4086.84,
+    "capex": 901.11,
+    "icf": -1780.19,
+    "cff": -2390.85,
+    "fx_effect": -246.7,
+    "cash_begin": 5893.7,
+    "cash_end": 5562.8,
+    "equity_begin": 14710.87,
+    "oci_and_other": -128.18,
+    "equity_end": 14726.79,
+    "dividends": 2733.15,
+    "buybacks": 719.57,
+    "equity_note": "dividends incl. the 2016 distribution in specie of Qinqin (536); oci_and_other = currency translation + share options/CB redemption",
+    "other_cash_uses": 383.51,
+    "other_cash_uses_parts": {
+     "other_investing_ex_deposit_placements": -364.1,
+     "financing_ex_dividends_buybacks_net_borrowing": 1036.92,
+     "fx_and_spin_off_cash": 246.7,
+     "non_cash_part_of_dividends": -536.01
+    }
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-12-31",
+    "basis": "filed",
+    "source": "AR17",
+    "revenue": 19825.03,
+    "op_profit": 4115.97,
+    "non_operating": 0,
+    "pretax": 4960.6,
+    "tax": 1159.14,
+    "ni": 3794.04,
+    "invested_capital_organic": 14363.17,
+    "net_cash_end": 1853.75,
+    "da": 666.56,
+    "op_profit_basis": "revenue - cost of goods sold - distribution costs - administrative expenses (other income and other gains, incl. government grants and deposit interest, excluded)",
+    "ocf": 4026.24,
+    "capex": 888.78,
+    "icf": -3547.92,
+    "cff": 952.62,
+    "fx_effect": -209.15,
+    "cash_begin": 5562.8,
+    "cash_end": 6784.58,
+    "equity_begin": 14726.79,
+    "equity_end": 16106.42,
+    "dividends": 2531.44,
+    "buybacks": 0.0,
+    "equity_note": "dividends incl. the 2016 distribution in specie of Qinqin (536); oci_and_other = currency translation + share options/CB redemption",
+    "other_cash_uses": -514.22,
+    "other_cash_uses_parts": {
+     "other_investing_ex_deposit_placements": -402.04,
+     "financing_ex_dividends_buybacks_net_borrowing": -259.91,
+     "fx_and_spin_off_cash": 209.15,
+     "non_cash_part_of_dividends": -61.42
+    }
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2015": {
+    "op_profit": 4341.81,
+    "non_operating": 0,
+    "da": 571.08,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2793,
+    "maintenance_capex": 867.6
+   },
+   "FY2016": {
+    "op_profit": 4199.91,
+    "non_operating": 0,
+    "da": 626.16,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2793,
+    "maintenance_capex": 627.0
+   },
+   "FY2017": {
+    "op_profit": 4115.97,
+    "non_operating": 0,
+    "da": 666.56,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2793,
+    "maintenance_capex": 666.6
+   }
+  },
+  "adjustments": [],
+  "value": 3029.1327,
+  "maintenance_capex_basis": "Greenwald (capex less (PP&E + land use rights + intangibles) / revenue x revenue growth), floored at depreciation of PP&E, capped at capex (PP&E, CIP and land use rights purchases)",
+  "tax_rate_basis": "3-year average of income tax / operating profit (other gains excluded) = 27.9% (addendum §5)"
+ },
+ "stakes": [],
+ "notes": {
+  "D10.age": "the latest CFETS HKD central parity read is 3 Apr 2018 (80.058); USD/CNY parity moved 6.2833 -> 6.2817 (-0.03%) from 3 to 18 Apr 2018 and HK$ is pegged to US$, so the 3 Apr HKD fixing is within ~0.1% of the 18 Apr one",
+  "D8.translation": "FY2008-FY2014 were presented in HK$ and are translated here at the official annual-average RMB per 100 HKD (NBS series as tabulated in Wikipedia 'List of renminbi exchange rates': 2008 89.190, 2009 88.123, 2010 87.130, 2011 82.968, 2012 81.376, 2013 79.845, 2014 79.220) — income, cash-flow AND balance-sheet lines at the average rate (closing rates not read; ratios are unaffected, levels within ~2%). FY2015-17 are as presented in RMB (FY2015 restated by the company: continuing operations, closing rate for the balance sheet, average for income).",
+  "D8.break": "FY2015 onwards excludes the food and snacks business (Qinqin), spun off by distribution in specie on 7 July 2016 and shown as discontinued; FY2014 and earlier include it.",
+  "D6.cumulative": "other_cash_uses per year = other investing flows excluding placements of bank time deposits (inside net cash) + financing flows other than dividends, buybacks and net borrowing (interest paid, NCI dividends, CB redemption) - FX; FY2016 also adds back the cash of Qinqin derecognised in the distribution in specie (336). HK$ years translated at annual-average rates, so years before FY2015 are approximate",
+  "carry": "gross cash and bank deposits RMB 20.9bn against gross borrowings and convertible bonds RMB 19.1bn at end-2017: the treasury bridge uses both at book; interest income on deposits sits in 'other gains' and is excluded from operating profit",
+  "minority": "non-controlling interests (238) deducted at book (addendum §5)",
+  "grants": "government grants (RMB 0.48bn in FY2017, ~10% of pre-tax profit) are in 'other gains' and excluded from operating profit by §5; they recur every year in the record — a reading that lowers owner earnings for this case",
+  "fetch_budget": "~25 fetches (guide 16): five annual reports needed two to three part-reads each (300-370k characters), plus yields and FX"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Note 25 share capital",
+   "quote": "1,205,910,917 ordinary shares issued and fully paid at 31 December 2017",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 1205.910917,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated statement of profit or loss",
+   "quote": "Profit attributable to shareholders of the Company 3,794,041",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 3794.041,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated statement of profit or loss",
+   "quote": "Basic earnings per share (RMB) 3.149",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3.149,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "equity attributable to shareholders of the Company 16,106,418",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 16106.418,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "Cash and bank balances 18,429,716",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 18429.716,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "Long-term bank time deposits 2,499,738",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 2499.738,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.restricted_cash": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "Restricted bank deposits 3,002",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 3.002,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "no short-term investment line",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "Borrowings (non-current) 3,247,233",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 3247.233,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "Borrowings (current) 15,375,385",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 15375.385,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "Convertible bonds (current) 455,537",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 455.537,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[3]": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated balance sheet",
+   "quote": "Finance lease payable 264 + 289",
+   "quote_scale": 0.001,
+   "quoted_values": [
+    264,
+    289
+   ],
+   "verified": {
+    "value_read": 0.553,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].revenue": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated statement of profit or loss",
+   "quote": "Revenue 19,825,031",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 19825.031,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].op_profit": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated statement of profit or loss",
+   "quote": "Revenue 19,825,031; Cost of goods sold (10,525,679); Selling and distribution costs (3,891,035); Administrative expenses (1,292,354)",
+   "quote_scale": 0.001,
+   "quoted_values": [
+    19825031,
+    -10525679,
+    -3891035,
+    -1292354
+   ],
+   "verified": {
+    "value_read": 4115.963,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].ni": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated statement of profit or loss",
+   "quote": "Shareholders of the Company 3,794,041",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 3794.041,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].da": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Note 7",
+   "quote": "Depreciation of property, plant and equipment 666,556",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 666.556,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].capex": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated cash flow statement",
+   "quote": "Purchase of property, plant and equipment and land use rights, including additions of construction-in-progress (888,776)",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 888.776,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].ocf": {
+   "basis": "filed",
+   "source": "AR17",
+   "page": "Consolidated cash flow statement",
+   "quote": "Net cash generated from operating activities 4,026,237",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 4026.237,
+    "asked_as": "label only (AR17 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

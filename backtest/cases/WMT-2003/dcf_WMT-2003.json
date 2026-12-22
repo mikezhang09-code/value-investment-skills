@@ -1,0 +1,141 @@
+{
+ "ticker": "WMT",
+ "validation": "validation_WMT-2003.json",
+ "owner_earnings": 9224.0061,
+ "treasury": {
+  "cash": 2758,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1079,
+   4538,
+   176,
+   16607,
+   3001
+  ]
+ },
+ "diluted_shares": 4411.0,
+ "price": 54.98,
+ "currency": "USD",
+ "discount_rate": 0.105,
+ "discount_rate_reason": "USD base 10%; Step 3b: variability +0.0 (0 operating-profit falls >15% in FY1994-2003), moat narrow, leverage 0 (net debt / EBITDA 1.33), cyclical 0",
+ "terminal_growth_cap": 0.035,
+ "terminal_growth_cap_reason": "min(r - 7 points, US 10-year 3.81% (Mar 2003 average, published 7 Apr 2003))",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 1.33,
+  "cyclical": false,
+  "window": "FY1994-FY2003"
+ },
+ "reinvestment": {
+  "ronic": 0.1753,
+  "terminal_ronic": 0.125,
+  "basis": "lower of 5-yr average organic ROIC 17.5% (FY1999-2003) and incremental 19.7% (FY1998->2003), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Minority interest (carrying value)",
+   "amount": -1362,
+   "reason": "operating profit includes the minority share (Wal-Mart de Mexico float)"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0308,
+   "g2": 0.0185,
+   "tg": 0.025,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0808,
+   "g2": 0.0485,
+   "tg": 0.035,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1108,
+   "g2": 0.0665,
+   "tg": 0.035,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0786,
+   "g2": 0.0472,
+   "tg": 0.025,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1286,
+   "g2": 0.0772,
+   "tg": 0.035,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.035,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.1285691881374037,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Wal-Mart Stores",
+    "weight": 0.795,
+    "cagr": 0.1293,
+    "cagr_used": 0.1293
+   },
+   {
+    "name": "SAM'S CLUB",
+    "weight": 0.0688,
+    "cagr": 0.0785,
+    "cagr_used": 0.0785
+   },
+   {
+    "name": "International",
+    "weight": 0.1361,
+    "cagr": 0.1496,
+    "cagr_used": 0.1496
+   }
+  ],
+  "years": 1,
+  "op_cagr5": 0.1616,
+  "g1": 0.1286,
+  "window": "FY2002-FY2003 (1-year; FY2002 reclassified to the FY2003 presentation)",
+  "sources": "AR03 segment note",
+  "excluded": "Other (McLane wholesale third-party sales and US real estate, net of unallocated corporate costs): revenue 14,907, operating income -1,290",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY1998-2003 16.16% -> g1 = half = 8.08%; R1: driver growth 12.86%, cap 15.00% -> g1 12.86%"
+}

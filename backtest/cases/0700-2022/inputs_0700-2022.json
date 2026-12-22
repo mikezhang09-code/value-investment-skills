@@ -1,0 +1,666 @@
+{
+ "meta": {
+  "ticker": "0700.HK",
+  "listing": "HKEX",
+  "analysis_date": "2022-10-31",
+  "fiscal_year_end": "12-31",
+  "currency": "RMB",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2022-10-31",
+  "blind_scoring": true,
+  "moat_score": 21,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 25,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "AR13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Tencent Annual Report 2013",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0331/ltn20140331919.pdf",
+   "period": "FY2013",
+   "published": "2014-03-31",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Tencent Annual Report 2015",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2016/0329/ltn201603291387.pdf",
+   "period": "FY2015",
+   "published": "2016-03-29",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Tencent Annual Report 2017",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0410/ltn20180410929.pdf",
+   "period": "FY2017",
+   "published": "2018-04-10",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR19",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Tencent Annual Report 2019",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0402/2020040201883.pdf",
+   "period": "FY2019",
+   "published": "2020-04-02",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR21",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Tencent Annual Report 2021",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0407/2022040701694.pdf",
+   "period": "FY2021",
+   "published": "2022-04-07",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "IR22",
+   "tier": "filing",
+   "annual": false,
+   "doc": "Tencent Interim Report 2022",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0901/2022090102816.pdf",
+   "period": "1H2022",
+   "published": "2022-09-01",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "ordinary",
+    "count": 9622.348978,
+    "source": "IR22 p.85"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 9622.348978,
+  "period_end_date": "2022-06-30",
+  "dilutive": 192.076,
+  "valuation_count": 9814.425,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 42032,
+  "eps_basic": 4.407,
+  "eps_dp": 3,
+  "bvps": null,
+  "equity_attributable": 736494,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "RMB",
+  "published_market_caps": [
+   {
+    "source": "CMBI company note, 28 Oct 2022 (p.1 stock data)",
+    "value": 2034301.1,
+    "currency": "HKD",
+    "struck_at_price": 213.2,
+    "struck_on": "2022-10-27"
+   }
+  ]
+ },
+ "price": {
+  "value": 200.8,
+  "currency": "HKD",
+  "date": "2022-10-28",
+  "basis": "ordinary",
+  "p1_timestamp": "close of Friday 28 Oct 2022 (last close before the 31 Oct as-of date), East Money, supplied by Mike",
+  "sources": [
+   {
+    "name": "East Money (user-supplied)",
+    "value": 200.8,
+    "date": "2022-10-28",
+    "week52_low": null,
+    "week52_high": null
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2022-06-30",
+  "cash": 184658,
+  "short_term_investments": 0,
+  "term_deposits": 116615,
+  "restricted_cash": 2594,
+  "debt": [
+   162577,
+   20473,
+   143232,
+   10062,
+   18372,
+   6086
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "AR13",
+    "revenue": 43894,
+    "op_profit": 15479,
+    "non_operating": 552,
+    "ni": 12732,
+    "pretax": 15051,
+    "tax": 2266,
+    "ocf": 19429,
+    "capex": 4839,
+    "invested_capital_organic": -1009,
+    "net_cash_end": 27381
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "AR13",
+    "revenue": 60437,
+    "op_profit": 19194,
+    "non_operating": 2218,
+    "ni": 15502,
+    "pretax": 19281,
+    "tax": 3718,
+    "ocf": 24374,
+    "capex": 6081,
+    "invested_capital_organic": -6522,
+    "net_cash_end": 36218
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "AR15",
+    "revenue": 78932,
+    "op_profit": 30542,
+    "non_operating": 4435,
+    "ni": 23810,
+    "pretax": 29013,
+    "tax": 5125,
+    "ocf": 32711,
+    "capex": 6639,
+    "invested_capital_organic": -18904,
+    "net_cash_end": 22758
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "AR15",
+    "revenue": 102863,
+    "op_profit": 40627,
+    "non_operating": 4213,
+    "ni": 28806,
+    "pretax": 36216,
+    "tax": 7108,
+    "ocf": 45431,
+    "capex": 13105,
+    "invested_capital_organic": -64845,
+    "net_cash_end": 19114
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "AR17",
+    "revenue": 151938,
+    "op_profit": 56117,
+    "non_operating": 6213,
+    "ni": 41095,
+    "pretax": 51640,
+    "tax": 10193,
+    "ocf": 65518,
+    "capex": 18754,
+    "invested_capital_organic": -17453,
+    "net_cash_end": 18140,
+    "dividends": 3699,
+    "buybacks": 0,
+    "acquisitions": -1285,
+    "other_cash_uses": 53454
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-12-31",
+    "basis": "filed",
+    "source": "AR17",
+    "revenue": 237760,
+    "op_profit": 90302,
+    "non_operating": 24080,
+    "ni": 71510,
+    "pretax": 88215,
+    "tax": 15744,
+    "ocf": 106140,
+    "capex": 32004,
+    "invested_capital_organic": -39227,
+    "net_cash_end": 15881,
+    "dividends": 5052,
+    "buybacks": 0,
+    "acquisitions": 21,
+    "other_cash_uses": 64367,
+    "break_note": "revenue +56%: organic growth in games, social ads and payments; no restatement or major consolidation"
+   },
+   {
+    "fy": "FY2018",
+    "period_end": "2018-12-31",
+    "basis": "filed",
+    "source": "AR19",
+    "revenue": 312694,
+    "op_profit": 97648,
+    "non_operating": 21283,
+    "ni": 78719,
+    "pretax": 94466,
+    "tax": 14482,
+    "ocf": 110936,
+    "capex": 54061,
+    "invested_capital_organic": -27137,
+    "net_cash_end": -18557,
+    "dividends": 6776,
+    "buybacks": 783,
+    "acquisitions": 3206,
+    "other_cash_uses": 94646
+   },
+   {
+    "fy": "FY2019",
+    "period_end": "2019-12-31",
+    "basis": "filed",
+    "source": "AR19",
+    "revenue": 377289,
+    "op_profit": 118694,
+    "non_operating": 26003,
+    "ni": 93310,
+    "pretax": 109400,
+    "tax": 13512,
+    "ocf": 148590,
+    "capex": 56988,
+    "invested_capital_organic": -3812,
+    "net_cash_end": -33618,
+    "da": 44577,
+    "cash_begin": 97814,
+    "icf": -116170,
+    "cff": 1672,
+    "fx_effect": 1085,
+    "cash_end": 132991,
+    "equity_end": 432706,
+    "dividends": 8315,
+    "buybacks": 1046,
+    "acquisitions": 428,
+    "other_cash_uses": 58754,
+    "equity_begin": 323510,
+    "issuance": 0,
+    "oci_and_other": 25247,
+    "equity_note": "back-solved: the statement of changes in equity was not read; 'other' holds OCI (fair-value marks on FVOCI investments, FX), share-based compensation credits and transactions with non-controlling interests"
+   },
+   {
+    "fy": "FY2020",
+    "period_end": "2020-12-31",
+    "basis": "filed",
+    "source": "AR21",
+    "revenue": 482064,
+    "op_profit": 184237,
+    "non_operating": 64088,
+    "ni": 159847,
+    "pretax": 180022,
+    "tax": 19897,
+    "ocf": 194119,
+    "capex": 66599,
+    "invested_capital_organic": 3819,
+    "net_cash_end": -9498,
+    "da": 50531,
+    "cash_begin": 132991,
+    "icf": -181955,
+    "cff": 13647,
+    "fx_effect": -6004,
+    "cash_end": 152798,
+    "equity_end": 703984,
+    "dividends": 10339,
+    "buybacks": 0,
+    "acquisitions": 15097,
+    "other_cash_uses": 100259,
+    "equity_begin": 432706,
+    "issuance": 0,
+    "oci_and_other": 121770,
+    "equity_note": "back-solved: the statement of changes in equity was not read; 'other' holds OCI (fair-value marks on FVOCI investments, FX), share-based compensation credits and transactions with non-controlling interests"
+   },
+   {
+    "fy": "FY2021",
+    "period_end": "2021-12-31",
+    "basis": "filed",
+    "source": "AR21",
+    "revenue": 560118,
+    "op_profit": 271620,
+    "non_operating": 156117,
+    "ni": 224822,
+    "pretax": 248062,
+    "tax": 20252,
+    "ocf": 175186,
+    "capex": 62165,
+    "invested_capital_organic": 41544,
+    "net_cash_end": -52206,
+    "da": 57596,
+    "cash_begin": 152798,
+    "icf": -178549,
+    "cff": 21620,
+    "fx_effect": -3089,
+    "cash_end": 167966,
+    "equity_end": 806299,
+    "dividends": 114954,
+    "buybacks": 2170,
+    "acquisitions": 21944,
+    "other_cash_uses": 94440,
+    "equity_begin": 703984,
+    "issuance": 0,
+    "oci_and_other": -5383,
+    "equity_note": "back-solved: the statement of changes in equity was not read; 'other' holds OCI (fair-value marks on FVOCI investments, FX), share-based compensation credits and transactions with non-controlling interests"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2019": {
+    "op_profit": 118694,
+    "non_operating": 26003,
+    "tax_rate": 0.1622,
+    "da": 44577,
+    "maintenance_capex": 37560.3,
+    "wc_adjustment": 0
+   },
+   "FY2020": {
+    "op_profit": 184237,
+    "non_operating": 64088,
+    "tax_rate": 0.1622,
+    "da": 50531,
+    "maintenance_capex": 35040.5,
+    "wc_adjustment": 0
+   },
+   "FY2021": {
+    "op_profit": 271620,
+    "non_operating": 156117,
+    "tax_rate": 0.1622,
+    "da": 57596,
+    "maintenance_capex": 39066.9,
+    "wc_adjustment": 0
+   }
+  },
+  "adjustments": [],
+  "value": 125320.1063,
+  "non_operating_note": "'Other gains, net' (investment disposals, fair-value changes, impairments) and interest income are booked inside Tencent's operating profit; they are removed and the investments are valued in the bridge",
+  "maintenance_capex_basis": "Greenwald: total capex (PP&E/CIP/investment property + land use rights + intangible purchases, mostly content licences) less (net fixed and intangible assets ex goodwill ÷ revenue × revenue growth), floored at PP&E depreciation (addendum §5). Below D&A because D&A carries amortisation of acquired intangibles and the growth share of content spend",
+  "tax_rate_basis": "3-year average of income tax ÷ operating profit excluding other gains and interest income = 16.2% (addendum §5); the reported effective rate is lower because investment gains are largely untaxed"
+ },
+ "fx": [
+  {
+   "from": "HKD",
+   "to": "RMB",
+   "rate": 0.91343,
+   "date": "2022-10-28",
+   "basis": "fixing",
+   "source": "CFETS central parity, 100 HKD = 91.343 RMB, published by Xinhua 2022-10-28"
+  }
+ ],
+ "stakes": [],
+ "notes": {
+  "D3.eps": "the issued count (period end) includes shares held in trust for award schemes and repurchased shares awaiting cancellation; the weighted average used for EPS excludes them (IR22 Note 7 and share-award note)",
+  "D7.tax": "normal rate is struck on operating profit excluding investment gains (16% band); the reported effective rate (8-12%) is diluted by largely untaxed gains",
+  "D6.cumulative": "other_cash_uses is the whole net investing outflow less capex and acquisitions, so it also carries net placements of term deposits, which net cash already counts; FX on cash and non-controlling-interest flows are not itemised. The cash-flow lines for term deposits were not read (budget)",
+  "D7.vs_fcf": "owner earnings use maintenance capex; free cash flow deducts growth capex (content and data centres) as well"
+ },
+ "provenance": {
+  "shares.classes[ordinary].count": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "85 (Note 7)",
+   "quote": "the total number of issued shares of the Company was 9,622,348,978",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 9622.348978,
+    "asked_as": "total number of issued shares as at 30 June 2022",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "24",
+   "quote": "Attributable to equity holders of the Company 42,032",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 42032,
+    "asked_as": "Profit attributable to equity holders, 1H22",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "24",
+   "quote": "Basic EPS (RMB per share) 4.407",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4.407,
+    "asked_as": "Basic EPS, 1H22",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "27",
+   "quote": "Equity attributable to equity holders of the Company 736,494",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 736494,
+    "asked_as": "Equity attributable to equity holders, 30 Jun 2022",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "26",
+   "quote": "Cash and cash equivalents 184,658",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 184658,
+    "asked_as": "Cash and cash equivalents, 30 Jun 2022",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "26",
+   "quote": "no short-term investment line; current financial assets at FVPL 14,762 are valued in the bridge, not as cash",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "short-term investment line (none: current FVPL is in the bridge)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "26",
+   "quote": "Term deposits 24,945 (non-current); Term deposits 91,670 (current)",
+   "quote_scale": 1,
+   "quoted_values": [
+    24945,
+    91670
+   ],
+   "verified": {
+    "value_read": 116615,
+    "asked_as": "Term deposits non-current + current, 30 Jun 2022",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].revenue": {
+   "basis": "filed",
+   "source": "AR21",
+   "page": "170",
+   "quote": "Revenues 560,118",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 560118,
+    "asked_as": "Revenues FY2021",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].op_profit": {
+   "basis": "filed",
+   "source": "AR21",
+   "page": "170",
+   "quote": "Operating profit 271,620",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 271620,
+    "asked_as": "Operating profit FY2021",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].ni": {
+   "basis": "filed",
+   "source": "AR21",
+   "page": "170",
+   "quote": "Profit attributable to equity holders of the Company 224,822",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 224822,
+    "asked_as": "Profit attributable FY2021",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].da": {
+   "basis": "filed",
+   "source": "AR21",
+   "page": "Note 8",
+   "quote": "Depreciation of property, plant and equipment, investment properties and right-of-use assets 26,166; Amortisation of intangible assets 31,430",
+   "quote_scale": 1,
+   "quoted_values": [
+    26166,
+    31430
+   ],
+   "verified": {
+    "value_read": 57596,
+    "asked_as": "Depreciation (PP&E, investment property, right-of-use) + amortisation of intangibles, Note 8",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].capex": {
+   "basis": "filed",
+   "source": "AR21",
+   "page": "179-180",
+   "quote": "Purchase of PP&E, CIP and investment properties (29,302); Purchase of land use rights (1,704); Purchase of intangible assets (31,159)",
+   "quote_scale": 1,
+   "quoted_values": [
+    29302,
+    1704,
+    31159
+   ],
+   "verified": {
+    "value_read": 62165,
+    "asked_as": "Purchase of PP&E/CIP/IP + land use rights + intangible assets",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].ocf": {
+   "basis": "filed",
+   "source": "AR21",
+   "page": "179",
+   "quote": "Net cash flows generated from operating activities 175,186",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 175186,
+    "asked_as": "Net cash flows generated from operating activities FY2021",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "27",
+   "quote": "Borrowings (non-current) 162,577",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 162577,
+    "asked_as": "Borrowings, non-current",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "28",
+   "quote": "Borrowings (current) 20,473",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 20473,
+    "asked_as": "Borrowings, current",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "27",
+   "quote": "Notes payable (non-current) 143,232",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 143232,
+    "asked_as": "Notes payable, non-current",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[3]": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "28",
+   "quote": "Notes payable (current) 10,062",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10062,
+    "asked_as": "Notes payable, current",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[4]": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "27",
+   "quote": "Lease liabilities (non-current) 18,372",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 18372,
+    "asked_as": "Lease liabilities, non-current",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[5]": {
+   "basis": "filed",
+   "source": "IR22",
+   "page": "28",
+   "quote": "Lease liabilities (current) 6,086",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6086,
+    "asked_as": "Lease liabilities, current",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

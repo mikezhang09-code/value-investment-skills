@@ -34,8 +34,10 @@ adopts or rejects them.
 | `backtest-handoff_2026-12-12.md` | Handoff note for the Stock Deep Analysis project |
 | `UPLOAD_LIST_2026-12-12.md` | Which branch files go into that project's Project Knowledge, under which names, in what order |
 
-The evidence, inputs and validation files for the 17 cases before ULVR-2019 are kept in the Stock Deep Analysis
-project, not here yet.
+The evidence, blind scores, inputs, DCF and validation files for the 19 cases before ULVR-2019 were added on 2026-12-22 from
+the Stock Deep Analysis project. Every inputs and DCF file matches the checksum in its results file, except
+`dcf_AAPL-2019.json`: it also carries `scenarios_R1` and `growth_R1`, added after the freeze as a diagnostic; without
+those two keys it matches.
 
 ## Run
 

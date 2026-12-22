@@ -1,0 +1,69 @@
+{
+ "evidence_cutoff": "2022-08-26",
+ "moat": {
+  "pricing_power": {
+   "score": 3,
+   "evidence": "Scored 3. Gross margin is not in the file. From pre-cutoff 10-Ks (general knowledge, approximate) it drifted from about 80% in FY2013 to about 76% in FY2022, a fall of about 4 points. That misses the 3 anchor's +/-3-point band but is not the 1 anchor's >5-point swing. Operating margin (file) excluding impairment years was 15.0% FY2013, 16.7% FY2014, 14.3% FY2016-17, 15.6% FY2019, 14.2% FY2020 (606 + 1,426 impairments = 2,032 on 14,294), 16.1% FY2021 and 17.9% FY2022, so it held while revenue rose from 10,182 to 17,737 (6.4% CAGR). Prestige price increases are routine, but the file has no price-versus-inflation series, so 5 is not supportable."
+  },
+  "customer_retention": {
+   "score": 2,
+   "evidence": "Scored 2 under the missing-evidence rule, and listed as a data gap. The files have no repeat-purchase, retention or retailer-tenure metric. The products are repeat consumables (skin care was 9,886 of 17,737 FY2022 sales), so 1 does not fit, but there is no figure that would support 3."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "evidence": "Scored 3. Market share is not in the files. Before the cutoff (general knowledge), EL was the #2 global prestige beauty group behind L'Oreal Luxe. Total revenue grew 6.4% a year FY2013-FY2022, roughly in line with or slightly ahead of mid-single-digit prestige beauty growth, so overall share is about stable (+/-2 points). The mix shifted inside that total. Skin Care sales went from 5,595 (FY2018) to 6,551 (FY2019) to 9,886 (FY2022), up 51% over FY2019-22. Makeup went from 5,633 (FY2018) to 5,860 (FY2019) to 4,667 (FY2022), down 20%. Fragrance went from 1,802 to 2,508, up 39%. That points to share gains in skin care and losses in makeup."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "evidence": "Organic invested capital (ppe+rou+intang+ar+inv+pre-ap-accr), with NOPAT at op x (1-22%), gives after-tax ROIC of 49.5% FY2013, 50.6% FY2014, 52.7% FY2015, 51.9% FY2016, 36.8% FY2017, 46.8% FY2018, 53.0% FY2019, 6.8% reported / 22.8% ex-impairment FY2020, 24.1% FY2021 and 30.2% FY2022. FY2020 onward includes ROU assets of about 2.0-2.3bn; excluding ROU, FY2022 is about 40%. Including goodwill, ROIC was 18-38% in every year except reported FY2020 (5.7%). That beats the ~10% discount rate by more than 10 points in 9 of 10 years, and by more in all 10 on an ex-impairment basis. The file has no peer data. On general knowledge, EL's ROIC sits at or above the prestige peer median (L'Oreal, Shiseido, Coty)."
+  },
+  "barriers_to_entry": {
+   "score": 2,
+   "evidence": "Scored 2, between anchors 1 and 3. New entrants clearly took share in prestige makeup in the last 5 years: social- and digital-native and celebrity brands. EL's makeup operating income fell from 549 (FY2018) to 438 (FY2019), -1,438 (FY2020, including impairments) and -384 (FY2021), then 133 (FY2022). EL also wrote off 1.43bn in FY2020 on acquired indie brands (Too Faced, BECCA, GlamGlow). In skin care, DECIEM/The Ordinary (an entrant EL bought into, then consolidated in May 2021, adding intangibles of 4,095 FY2021 vs 2,338 FY2020) shows that a newcomer can build a scaled brand. Skin care does have real deterrents: heritage brands, prestige department-store and travel-retail distribution, and heavy brand spending. Skin care was 83% of FY2022 category operating income (2,753 of 3,314), so the moat is concentrated there."
+  },
+  "moat_trend": {
+   "score": 3,
+   "evidence": "Scored 3 (stable). Operating margin ex-impairment rose for three years: 14.2% FY2020, 16.1% FY2021, 17.9% FY2022. The driver is mix (skin care, and Asia travel retail and mainland China), which is partly channel- and COVID-cyclical rather than structural. Skin Care operating income fell from 3,036 (FY2021) to 2,753 (FY2022) despite higher sales. Makeup share is still below FY2019 (4,667 vs 5,860). FY2023 guidance on 18 Aug 2022 was net sales +3% to +5%, Q1 sales down 8-10%, and adjusted EPS below consensus, with China COVID restrictions hitting Asia and travel retail. That does not support a 3+ year non-cyclical rise (anchor 5), and margins are not falling (anchor 1)."
+  },
+  "total": 18,
+  "class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "evidence": "One-time items are disclosed but frequent, and three of the last five years need normalizing. FY2018: tax of 863 on pretax 1,980 (43.6% ETR) includes the US Tax Act charge; normal is ~22-28%. FY2020: op 606 is after 1,426 of goodwill (812) and intangible/long-lived (614) impairments, so ex-impairment op is 2,032 and normalized NI is about 2x reported 684. FY2021: NI of 2,870 includes the 847 DECIEM remeasurement gain below operating income (pretax 3,331 vs op 2,618), so normalized NI is about 2.0-2.1bn, a >25% adjustment. Restructuring charges (Leading Beauty Forward, then the Post-COVID Business Acceleration Program) recur almost every year, so they are not truly one-time. FY2022 is close to clean: op 3,170 against pretax 3,036, ETR 20.7%. Material: the 10-year series cannot be used unadjusted."
+  },
+  "class2": {
+   "score": 4,
+   "evidence": "Diluted shares fell from about 395m in FY2013 (1,019.8 NI / 2.58 diluted EPS, pre-cutoff 10-K) to 364.9m in FY2022, about 0.9% a year. Diluted EPS CAGR was 10.9% (2.58 to 6.55) against NI CAGR of 9.9% (1,019.8 to 2,390), so per-share growth beats aggregate growth: no dilution drag. Buybacks were 759 (FY2018), 1,555 (FY2019), 893 (FY2020), 733 (FY2021) and 2,309 (FY2022). FY2022's 2,309 is 77% of OCF of 3,040 and was spent at the highest valuations in the company's history, which is questionable buyback timing. That is why this is 4, not 5."
+  },
+  "class3": {
+   "score": 5,
+   "evidence": "No material investment portfolio. Short- and long-term investments were 0 from FY2019 to FY2022 (earlier ~1.0-1.6bn of treasury-type securities, FY2015-FY2018). The only non-operating investment item is the one-off DECIEM equity-stake remeasurement (847, FY2021), which is handled in Class 1."
+  },
+  "class4": {
+   "score": 3,
+   "evidence": "Cash conversion is strong: OCF/NI was 2.31 (FY2018), 1.41 (FY2019), 3.33 (FY2020), 1.27 (FY2021) and 1.27 (FY2022), or 1.59 on cumulative 14,030 / 8,837. DSO is healthy at 34-46 days (34 days FY2022). Inventory is the warning. It rose from 10.9% of sales (FY2013) to 13.5% (FY2019), 15.4% (FY2021) and 16.5% (FY2022), or about 40 to 60 days of sales. FY2022 inventory rose 16.6% (2,505 to 2,920) against sales up 9.4%, while the company guided Q1 FY2023 sales down 8-10%. Concentration of profit in Asia travel retail and mainland China (stated in the brief) adds channel risk. Material: the inventory trend is in the rubric's 'rising fast' zone."
+  },
+  "class5": {
+   "score": 5,
+   "evidence": "SBC was 331 in FY2022, 1.9% of revenue (17,737), which is in the normal band. EL's adjusted EPS excludes restructuring and impairments but not SBC. The diluted share count fell (395m to 364.9m), so buybacks more than offset SBC and are real capital return."
+  },
+  "class6": {
+   "score": 4,
+   "evidence": "No material commercial related-party flows are known before the cutoff. Governance concentration: the Lauder family controls a majority of voting power through Class B shares (general knowledge, proxy). The disclosed RPTs are small (family employment, registration rights, office and aircraft arrangements), far below 5% of revenue. That is why this is 4, not 5."
+  },
+  "class7": {
+   "score": 4,
+   "evidence": "Leases are on the balance sheet from FY2020 (lease liability 2,233, FY2022). True net debt for FY2022: debt 268 + 5,144 = 5,412, less cash 3,957 = 1,455, plus leases 2,233 = 3,688, plus redeemable NCI 842 (the DECIEM put/call on the remaining stake, a debt-like obligation) = about 4,530. That is about 1.1x FY2022 EBITDA (op 3,170 + D&A 727 = 3,897). It is visible and manageable, but true leverage is about 3x reported net debt. Pension plans are not in the file (data gap)."
+  },
+  "class8": {
+   "score": 3,
+   "evidence": "Organic growth dominates: Skin Care growth was led by legacy brands (Estee Lauder, La Mer, Clinique), and acquisitions were 0 in FY2018-19, 1,047 FY2020 (Have & Be / Dr.Jart+), 1,065 FY2021 (DECIEM) and 3 FY2022, so not a serial acquirer. But the makeup acquisitions destroyed value. The 1.43bn FY2020 impairment hit Too Faced, BECCA and GlamGlow, all bought in 2015-16, and BECCA was later closed. Goodwill + intangibles were 5,949 in FY2022 against equity of 5,590, so tangible book is negative. Goodwill/equity is 45% (warning band). ROIC ex-goodwill is 30% FY2022 vs 23% including it. Material: there is an impairment history, and the post-DECIEM intangible base of 3,428 carries impairment risk."
+  },
+  "total": 31,
+  "gate_fired": true,
+  "gate_reason": "Three classes show material issues, so the gate fires. Class 1: FY2018 Tax Act charge, FY2020 impairments of 1.43bn (NI about half of normalized), FY2021 DECIEM gain of 847 (>25% of NI), and restructuring every year. Class 4: inventory rose from 10.9% to 16.5% of sales, and grew 16.6% in FY2022 against 9.4% sales growth, ahead of guided Q1 FY2023 sales down 8-10%. Class 8: the 1.43bn write-off of acquired makeup brands and negative tangible book. The valuation must use normalized operating income (ex-impairment, ex-DECIEM gain, normalized tax) throughout. FY2022 reported is close to normalized, so the effect on the latest-year base is small. Class 7 (leases plus 842 redeemable NCI) is flagged but not material."
+ },
+ "hindsight_caveat": "Scores use only the FY2013-FY2022 10-K figures and facts public by 26 Aug 2022. The weak FY2023 guidance and rising inventory were visible then, but how they played out was not, and that later knowledge was deliberately set aside. Gross margin, market share and FY2013 diluted shares come from general pre-cutoff knowledge, not from the file, and are approximate."
+}

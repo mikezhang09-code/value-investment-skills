@@ -1,0 +1,166 @@
+{
+ "ticker": "NESN",
+ "validation": "validation_NESN-2017.json",
+ "owner_earnings": 8105.2461,
+ "treasury": {
+  "cash": 7990,
+  "short_term_investments": 1306,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   12118,
+   11091
+  ]
+ },
+ "diluted_shares": 3104.0,
+ "price": 75.9,
+ "currency": "CHF",
+ "discount_rate": 0.09,
+ "discount_rate_reason": "CHF base = 10% + (Swiss 10y -0.10% - US 10y 2.50%) = 7.40%, rounded, floor 8% -> 8.0%; Step 3b: variability +0.5 (1 trading-operating-profit falls >15% in FY2007-16: the 2011 Alcon exit), moat narrow, leverage 0 (net debt / EBITDA 0.85), cyclical 0",
+ "terminal_growth_cap": -0.001,
+ "terminal_growth_cap_reason": "min(r - 7 points, Swiss 10-year -0.10%) \u2014 the local yield binds",
+ "risk": {
+  "op_profit_declines": 1,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 0.85,
+  "cyclical": false,
+  "window": "FY2007-FY2016"
+ },
+ "reinvestment": {
+  "ronic": 0.363,
+  "terminal_ronic": 0.11,
+  "basis": "lower of 5-yr average organic ROIC 36.3% (FY2012-16) and incremental 999.0% (FY2011->16; organic capital fell), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Investments in associates and joint ventures (carrying value; mainly L'Or\u00e9al 23%)",
+   "amount": 10709,
+   "reason": "not in organic capital or owner earnings (taxes exclude associates' income)"
+  },
+  {
+   "label": "Financial assets, non-current (carrying value)",
+   "amount": 5719,
+   "reason": "financial assets outside organic capital"
+  },
+  {
+   "label": "Non-controlling interests (carrying value)",
+   "amount": -1391,
+   "reason": "operating profit includes the minority share"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0089,
+   "g2": 0.0053,
+   "tg": -0.001,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0389,
+   "g2": 0.0233,
+   "tg": -0.001,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0071,
+   "g2": 0.0043,
+   "tg": -0.001,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.0371,
+   "g2": 0.0223,
+   "tg": -0.001,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.007057302594773854,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Zone EMENA",
+    "weight": 0.1698,
+    "cagr": -0.0094,
+    "cagr_used": -0.0094
+   },
+   {
+    "name": "Zone AMS",
+    "weight": 0.3176,
+    "cagr": 0.0198,
+    "cagr_used": 0.0198
+   },
+   {
+    "name": "Zone AOA",
+    "weight": 0.1725,
+    "cagr": 0.0108,
+    "cagr_used": 0.0108
+   },
+   {
+    "name": "Nestl\u00e9 Waters",
+    "weight": 0.0592,
+    "cagr": 0.0395,
+    "cagr_used": 0.0395
+   },
+   {
+    "name": "Nestl\u00e9 Nutrition",
+    "weight": 0.1466,
+    "cagr": -0.0129,
+    "cagr_used": -0.0129
+   },
+   {
+    "name": "Other businesses",
+    "weight": 0.1342,
+    "cagr": 0.0004,
+    "cagr_used": 0.0004
+   }
+  ],
+  "years": 1,
+  "op_cagr5": 0.0178,
+  "g1": 0.0071,
+  "window": "FY2015-FY2016 (1-year)",
+  "sources": "FS16 note 3.1",
+  "excluded": "Unallocated items (trading operating profit -2,281)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: trading operating profit 5-yr CAGR FY2011-16 1.78% -> g1 = half = 0.89%; R1: driver growth 0.71%, cap 6.78% -> g1 0.71%"
+}

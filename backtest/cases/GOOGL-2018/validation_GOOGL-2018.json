@@ -1,0 +1,312 @@
+{
+  "ticker": "GOOGL",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 27,
+    "NOTE": 2,
+    "FLAG": 2,
+    "SKIP": 6,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 18430.0583,
+    "owner_earnings_alternative": null,
+    "valuation_count": 705.698,
+    "net_debt": -97902,
+    "price": 1054.56,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 1054.56,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 695.298,
+    "usable_history": [
+      "FY2008",
+      "FY2009",
+      "FY2010",
+      "FY2011",
+      "FY2012",
+      "FY2013",
+      "FY2014",
+      "FY2015",
+      "FY2016",
+      "FY2017"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2008-FY2017",
+      "tax_rate_used": 0.3078,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.4982,
+      "organic_incremental": 0.3659,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 10,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY2008": 0.5479,
+        "FY2009": 0.7924,
+        "FY2010": 0.6767,
+        "FY2011": 0.6195,
+        "FY2012": 0.4081,
+        "FY2013": 0.4258,
+        "FY2014": 0.3527,
+        "FY2015": 0.3629,
+        "FY2016": 0.3967,
+        "FY2017": 0.3996
+      },
+      "passed": [
+        "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E5 incremental organic ROIC FY2008-FY2017 = 36.6% (need >= 15.0%)",
+        "E6 EQ 30/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+        "E7 3-year free cash flow 66,353 vs NOPAT 47,915.5 (138%, need >= 50%); latest year 23,907",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 21/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2018-02-13, on or before analysis date 2018-02-13"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "14 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 695.298 vs period-end count 695.298 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 705.698 vs period-end 695.298 + dilution 10.4"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 12,662 − senior 0) ÷ EPS 18.27 = 693.049 vs weighted average 693 (gap 0.01%); passes at ±0.027% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.33%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × 1054.56 (price the cap was struck at, 2018-02-12) vs published market cap (user-supplied, 12 Feb 2018: US$732.69bn): 733,233 vs 732,690 (gap 0.07%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Monday 12 Feb 2018 Nasdaq close of GOOGL (class A), the last close before the 2018-02-13 as-of; unadjusted, pre the 20-for-1 split of July 2022; supplied by the user (open 1,056.67, high 1,065.57, low 1,045.49; adjusted close 52.19)"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (User-supplied (2026-12-10), unadjusted daily close) — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 101,871 − debt 3,969 + subsequent events 0 = net cash 97,902; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "NOTE",
+      "affects": "net cash",
+      "detail": "treasury as of 2017-12-31 but share count as of 2018-01-31 — share count is the 10-K cover count at 31 January 2018 (after the 31 December balance sheet)"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2008', 'FY2009', 'FY2010', 'FY2011', 'FY2012', 'FY2013', 'FY2014', 'FY2015', 'FY2016', 'FY2017']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2013",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2013 cash roll-forward: 18,898 vs 18,898 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2013",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2013 equity roll-forward: 87,309 vs 87,309 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2014",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2014 cash roll-forward: 22,376 vs 22,376 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2014",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2014 equity roll-forward: 103,860 vs 103,860 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 cash roll-forward: 26,572 vs 26,572 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 equity roll-forward: 120,331 vs 120,331 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2016",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2016 cash roll-forward: 36,036 vs 36,036 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2016",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2016 equity roll-forward: 139,036 vs 139,036 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2017",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2017 cash roll-forward: 37,091 vs 37,091 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2017",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2017 equity roll-forward: 152,502 vs 152,502 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "NOTE",
+      "affects": "statements behind owner earnings",
+      "detail": "5-year free cash flow 89,071 vs distributions, acquisitions and change in net cash 77,172: 100,970 vs 89,071 (gap 13.36%) — other_cash_uses = net investing outflow less capex, acquisitions and the change in marketable securities net of repos and securities lending; stock-based compensation is non-cash and settled in shares (net share settlement taxes sit in financing)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 18,430.1 vs computed (latest revenue 110,855 × 3-year average owner-earnings margin) 18,430.1 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 18,430.1 vs average free cash flow 22,117.7"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 21/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2018-02-13, on or before analysis date 2018-02-13"
+    }
+  ],
+  "inputs_file": "inputs_GOOGL-2018.json",
+  "inputs_sha256": "f7b568ba75622f09c3b7116747c153d49dd5b009b29e8898c5875aabb6d32e05"
+}

@@ -1,0 +1,91 @@
+{
+ "evidence_cutoff": "2004-03-18",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "evidence": "Gross margin 64.6% FY1993, 67.7% FY1998, 71.2% FY2002, 70.9% FY2003 (AR03 summary of operations): rising about 6 pts over 10 yrs with no swing down, while sales compounded 11.7%/yr (13,877 -> 41,862). Operating margin 17.2% FY1993 -> 24.7% FY2003. Files show margins, not list-price increases vs inflation with volume, so the anchor-5 price test cannot be confirmed; pharma margin fell 33.7% -> 30.2% FY2002-03 under Procrit/Aranesp competition. Between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "customer_retention": {
+   "score": 3,
+   "evidence": "Files carry no repeat-purchase, renewal or customer-tenure data. General knowledge to Mar 2004: physician prescribing habit for chronic drugs (Risperdal, Topamax, Procrit), surgeon training on device platforms (Cordis, DePuy, Ethicon) and repeat purchase of consumer brands (Band-Aid, Tylenol, Neutrogena) support anchor-3 repeat behaviour; but Procrit lost share to Aranesp 2001-03, showing prescribers do switch. Files alone: data gap -> 2.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "market_share_stability": {
+   "score": 3,
+   "evidence": "Files show sales growth in every year FY1994-2003 (5.3%-19.9%; 15.3% FY2003) and segment sales FY2001-03 (Pharma 14,851 -> 19,517; MD&D 11,146 -> 14,914; Consumer 6,320 -> 7,431) but no market-share series; growth includes ALZA/Centocor poolings and 2003 purchases (acquisitions 2,812). General knowledge to Mar 2004: share mixed across ~200 businesses - CYPHER took drug-eluting-stent share from Apr 2003, while Procrit/Eprex lost share to Aranesp and Eprex was hit by PRCA in 2002. Roughly stable overall -> 3. Files alone: share not measurable -> 2.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "returns_on_capital": {
+   "score": 4,
+   "evidence": "Organic ROIC (NOPAT = op x (1 - tax/EBT) on average organic IC per basis_notes.ic): FY2001 54.6%, FY2002 67.7%, FY2003 75.1% (op 10,338; IC 9,483; FY2000 year-end 46.1%). Including intangibles (11,539 FY2003): 29.8% / 34.7% / 36.1%. ROE 22.2%-30.1% in every year FY1993-2003 with a net cash balance sheet (net cash 5,513 FY2003). Far above a ~9% rate (>20 pts), but IC is only available for 2000-2003 and the files carry no peer series to test 'above peer median 8 of 10 years' -> 4 rather than 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "Barriers are structural: patents and FDA approval (R&D 4,684 = 11.2% of sales FY2003, rising from 9.3% FY1993), surgeon/device switching costs and consumer brands, plus breadth (about 200 operating companies in 57 countries). But credible entrants have taken or threaten share: Amgen's Aranesp vs Procrit from 2001-02, Boston Scientific TAXUS expected in the US 2004, Duragesic US patent challenged with generics expected ~2005. Between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "moat_trend": {
+   "score": 4,
+   "evidence": "Operating margin rose 17.7% FY1998 -> 21.4% FY1999 -> 22.8% -> 23.5% -> 25.3% FY2002, 24.7% FY2003 (26.9% ex the 918 in-process R&D charge); gross margin 67.7% -> 70.9% over the same span; organic ROIC 54.6% -> 75.1% FY2001-03; MD&D margin 19.8% -> 22.6% FY2002-03 on CYPHER. Offsets: Pharmaceutical margin down 33.7% -> 30.2% FY2002-03, Procrit/Eprex competitive and safety pressure, Duragesic patent challenge. Between stable (3) and rising (5).",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "total": 22,
+  "files_only_total": 20,
+  "class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 4,
+   "evidence": "One-time items are separately disclosed. FY2003: in-process R&D 918 (Scios 730, Link 170, others) and a 230 gain from the ACS/Guidant stent litigation inside other (income) expense; FY2002: Amgen arbitration 150 damages + 85 fees (gain); Propulsid settlement proposed (69.5-90 plus fund and fees). Normalized FY2003 NI ~7,197 + 918 (IPRD, generally non-deductible) - 230 x (1 - 30.2%) = ~7,954, +10.5% vs reported; FY1999-2002 gaps under 5% (IPRD 0-189). IPRD appears in 7 of 11 years, so it is partly a recurring cost of buying pipeline. Gains are small (2% of EBT) and the large item depresses rather than inflates earnings. 2003 gap just over 10% -> 4.",
+   "unverified": false
+  },
+  "class2": {
+   "score": 4,
+   "evidence": "Average diluted shares 2,840.8 FY1993 -> 3,008.1 FY2003 (+0.57%/yr, mainly the Centocor 1999 and ALZA 2001 stock poolings); diluted EPS CAGR 14.3% vs NI CAGR 15.0% -> dilution drag ~0.6 pts (healthy band). Diluted shares fell 3,099.3 FY2001 -> 3,008.1 FY2003 on buybacks 2,570 / 6,538 / 1,183 vs issuance 514 / 390 / 311; shares outstanding 2,967.8 (24 Feb 2004). Overhang: options 166.6m potential shares (25.2m net after treasury method) and 14.8m from convertible debt. DPS raised every year 0.253 -> 0.925. Pooling share issuance and option overhang -> 4 not 5.",
+   "unverified": false
+  },
+  "class3": {
+   "score": 5,
+   "evidence": "No investment portfolio distorting earnings: cash 5,377 + marketable securities 4,146 current + 84 non-current FY2003 vs notes payable 1,139 and LTD 2,955 (net cash 5,513); interest income 177 = 1.7% of EBT 10,308 (456 = 5.8% in FY2001); no fair-value gains or strategic stakes in the evidence. Operating profit is defined ex net interest, so the small treasury income is separable.",
+   "unverified": false
+  },
+  "class4": {
+   "score": 5,
+   "evidence": "OCF/NI FY1999-2003: 1.39, 1.39, 1.56, 1.24, 1.47 (5-yr avg 1.41). DSO 58 FY2000, 52, 54, 57 FY2003 (stable over 3 yrs); inventory days 118, 114, 115, 108 (falling). Accrued rebates/returns/promotions 1,761 -> 2,308 FY2002-03 (+31%) grew faster than sales (+15%) - an estimate to watch, but conservative in direction. No customer-concentration figure in the files; customers are wholesalers, hospitals and retailers.",
+   "unverified": false
+  },
+  "class5": {
+   "score": 3,
+   "evidence": "SFAS 123 pro forma option expense is not in the excerpt read, so the earnings effect of options cannot be measured. Options outstanding imply 166.6m potential shares (5.5% of diluted 3,008.1), 141.4m bought back under the treasury method; no non-GAAP add-back is presented. Missing the key figure -> 3, cannot fire gate.",
+   "unverified": true
+  },
+  "class6": {
+   "score": 3,
+   "evidence": "Files contain no related-party transactions note or volumes. (Widely held US company with no controlling shareholder; no RPT figures in evidence.) Missing evidence -> 3, cannot fire gate.",
+   "unverified": true
+  },
+  "class7": {
+   "score": 3,
+   "evidence": "Reported net cash 5,513 FY2003 and long-term debt 2,955 (incl. convertible debt worth 14.8m shares). Pension/retiree-medical funded status and operating lease commitments are not in the evidence file, so true net debt cannot be computed; litigation contingencies (Propulsid settlement, Ortho Evra suits) are disclosed but not quantified beyond the Propulsid proposal. Missing evidence on the main items -> 3.",
+   "unverified": true
+  },
+  "class8": {
+   "score": 3,
+   "evidence": "Intangibles 7,535 FY2000 -> 11,539 FY2003 = 37% -> 43% of equity (26,869), above the 30% healthy line, and understated because the Centocor (1999) and ALZA (2001) poolings carried no purchase goodwill and restated history as if always combined - so the 10-yr sales CAGR of 11.7% cannot be split into organic and acquired from the files. Purchases: acquisitions 151 / 225 / 478 / 2,812 FY2000-03 (Scios FY2003) plus IPRD in 7 of 11 years = serial bolt-on acquirer. Organic ROIC 75.1% vs 36.1% incl. intangibles FY2003 shows the acquired capital earns far less than the base business, though still well above the rate. -> 3.",
+   "unverified": false
+  },
+  "total": 30,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 30/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 and the composite is above 24/40. Classes 5, 6 and 7 are unverified (scored 3 for missing evidence: SFAS 123 pro forma, RPT note, pension/lease figures) and cannot fire the gate in any case; class 8 (3) reflects pooling-hidden acquired growth and intangibles at 43% of equity, a caution rather than a material distortion."
+ },
+ "hindsight_caveat": "Scored only from the evidence file (FY1993-FY2003 summary-of-operations figures, FY2000-03 balance sheets and cash flows, FY2001-03 segments, and context public by 18 Mar 2004) plus general knowledge public by that date (prescriber/surgeon/consumer repeat behaviour, Procrit vs Aranesp and CYPHER share dynamics). No post-March-2004 business or stock outcomes were used. The scorer nonetheless knows Johnson & Johnson's later history, so some unconscious hindsight cannot be ruled out; criteria marked 'general knowledge' carry a files_only_score to bound that."
+}

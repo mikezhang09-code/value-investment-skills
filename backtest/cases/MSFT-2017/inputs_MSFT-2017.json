@@ -1,0 +1,583 @@
+{
+ "meta": {
+  "ticker": "MSFT",
+  "listing": "NASDAQ",
+  "analysis_date": "2017-08-09",
+  "fiscal_year_end": "06-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2017-08-09",
+  "blind_scoring": true,
+  "moat_score": 22,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 31,
+  "eq_gate_fired": true
+ },
+ "sources": [
+  {
+   "id": "10K17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/msft-10k_20170630.htm",
+   "period": "10K17",
+   "published": "2017-08-02",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312515272806/d918813d10k.htm",
+   "period": "10K15",
+   "published": "2015-07-31",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312513310206/d527745d10k.htm",
+   "period": "10K13",
+   "published": "2013-07-30",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312511200680/d10k.htm",
+   "period": "10K11",
+   "published": "2011-07-28",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Microsoft Form 10-K FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312509158735/d10k.htm",
+   "period": "10K09",
+   "published": "2009-07-30",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 7708.0,
+    "source": "10-K FY2017 balance sheet"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 7708.0,
+  "period_end_date": "2017-06-30",
+  "dilutive": 86.0,
+  "valuation_count": 7794.0,
+  "weighted_avg_basic": 7746.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 21204,
+  "eps_basic": 2.74,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 72394,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "Anadolu Agency, 21 Jul 2017: market cap $570.5bn at the $74.30 intraday high on 20 Jul 2017",
+    "value": 570500,
+    "currency": "USD",
+    "struck_at_price": 74.3,
+    "struck_on": "2017-07-20"
+   }
+  ]
+ },
+ "price": {
+  "value": 72.79,
+  "currency": "USD",
+  "date": "2017-08-08",
+  "basis": "ordinary",
+  "p1_timestamp": "Tuesday 8 Aug 2017 close (last close before the 2017-08-09 as-of), raw traded price supplied by the user from East Money; dividend-adjusted series shows about 65.71",
+  "sources": [
+   {
+    "name": "East Money, unadjusted daily close (user-supplied 2026-12-10)",
+    "value": 72.79,
+    "date": "2017-08-08"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2017-06-30",
+  "cash": 7663,
+  "short_term_investments": 125318,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   9072,
+   1049,
+   76073
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2008",
+    "period_end": "2008-06-30",
+    "basis": "filed",
+    "source": "10K09",
+    "revenue": 60420,
+    "op_profit": 22271,
+    "non_operating": 0,
+    "pretax": 23814,
+    "tax": 6133,
+    "ni": 17681,
+    "invested_capital_organic": -5367,
+    "net_cash_end": 23662
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-06-30",
+    "basis": "filed",
+    "source": "10K09",
+    "revenue": 58437,
+    "op_profit": 20363,
+    "non_operating": 0,
+    "pretax": 19821,
+    "tax": 5252,
+    "ni": 14569,
+    "invested_capital_organic": -1476,
+    "net_cash_end": 25701
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-06-30",
+    "basis": "filed",
+    "source": "10K11",
+    "revenue": 62484,
+    "op_profit": 24098,
+    "non_operating": 0,
+    "pretax": 25013,
+    "tax": 6253,
+    "ni": 18760,
+    "invested_capital_organic": -1809,
+    "net_cash_end": 30849
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-06-30",
+    "basis": "filed",
+    "source": "10K11",
+    "revenue": 69943,
+    "op_profit": 27161,
+    "non_operating": 0,
+    "pretax": 28071,
+    "tax": 4921,
+    "ni": 23150,
+    "invested_capital_organic": -1123,
+    "net_cash_end": 40851,
+    "ocf": 26994,
+    "capex": 2355
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-06-30",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 73723,
+    "op_profit": 21763,
+    "non_operating": 0,
+    "pretax": 22267,
+    "tax": 5289,
+    "ni": 16978,
+    "invested_capital_organic": -3771,
+    "net_cash_end": 51096,
+    "ocf": 31626,
+    "capex": 2305
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-06-30",
+    "basis": "filed",
+    "source": "10K13+10K15",
+    "revenue": 77849,
+    "op_profit": 26764,
+    "non_operating": 0,
+    "pretax": 27052,
+    "tax": 5189,
+    "ni": 21863,
+    "invested_capital_organic": -2730,
+    "net_cash_end": 61422,
+    "ocf": 28833,
+    "capex": 4257,
+    "da": 3755,
+    "dividends": 7455,
+    "buybacks": 5360,
+    "acquisitions": 1584,
+    "issuance": 0
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-06-30",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 86833,
+    "op_profit": 27759,
+    "non_operating": 0,
+    "pretax": 27820,
+    "tax": 5746,
+    "ni": 22074,
+    "invested_capital_organic": -5468,
+    "net_cash_end": 63064,
+    "ocf": 32231,
+    "capex": 5485,
+    "da": 5212,
+    "dividends": 8879,
+    "buybacks": 7316,
+    "acquisitions": 5937,
+    "issuance": 0
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-06-30",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 93580,
+    "op_profit": 18161,
+    "non_operating": 0,
+    "pretax": 18507,
+    "tax": 6314,
+    "ni": 12193,
+    "invested_capital_organic": -3375,
+    "net_cash_end": 61234,
+    "ocf": 29668,
+    "capex": 5944,
+    "da": 5957,
+    "dividends": 9882,
+    "buybacks": 14443,
+    "acquisitions": 3723,
+    "issuance": 0,
+    "other_cash_uses": -557,
+    "cash_begin": 8669,
+    "icf": -23001,
+    "cff": -9668,
+    "fx_effect": -73,
+    "cash_end": 5595,
+    "equity_begin": 89784,
+    "equity_end": 80083,
+    "oci_and_other": 2431,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital, dividends declared vs paid, repurchases recorded vs paid, and OCI on investments",
+    "basis_note": "income and cash flow as presented in the FY2017 10-K (FY2015 operating cash flow 29,668 there vs 29,080 in the FY2015 10-K)"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-06-30",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 85320,
+    "op_profit": 20182,
+    "non_operating": 0,
+    "pretax": 19751,
+    "tax": 2953,
+    "ni": 16798,
+    "invested_capital_organic": -7824,
+    "net_cash_end": 59779,
+    "ocf": 33325,
+    "capex": 8343,
+    "da": 6622,
+    "dividends": 11006,
+    "buybacks": 15969,
+    "acquisitions": 1393,
+    "issuance": 0,
+    "other_cash_uses": -1585,
+    "cash_begin": 5595,
+    "icf": -23950,
+    "cff": -8393,
+    "fx_effect": -67,
+    "cash_end": 6510,
+    "equity_begin": 80083,
+    "equity_end": 71997,
+    "oci_and_other": 2091,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital, dividends declared vs paid, repurchases recorded vs paid, and OCI on investments"
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-06-30",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 89950,
+    "op_profit": 22326,
+    "non_operating": 0,
+    "pretax": 23149,
+    "tax": 1945,
+    "ni": 21204,
+    "invested_capital_organic": -14082,
+    "net_cash_end": 46787,
+    "ocf": 39507,
+    "capex": 8129,
+    "da": 8778,
+    "dividends": 11845,
+    "buybacks": 11788,
+    "acquisitions": 25944,
+    "issuance": 772,
+    "other_cash_uses": -5880,
+    "cash_begin": 6510,
+    "icf": -46781,
+    "cff": 8408,
+    "fx_effect": 19,
+    "cash_end": 7663,
+    "equity_begin": 71997,
+    "equity_end": 72394,
+    "oci_and_other": 2054,
+    "equity_note": "back-solved: stock-based compensation credited to paid-in capital, dividends declared vs paid, repurchases recorded vs paid, and OCI on investments"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2015": {
+    "op_profit": 18161,
+    "non_operating": 0,
+    "da": 5957,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1937,
+    "maintenance_capex": 5944
+   },
+   "FY2016": {
+    "op_profit": 20182,
+    "non_operating": 0,
+    "da": 6622,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1937,
+    "maintenance_capex": 8343
+   },
+   "FY2017": {
+    "op_profit": 22326,
+    "non_operating": 0,
+    "da": 8778,
+    "wc_adjustment": 0,
+    "tax_rate": 0.1937,
+    "maintenance_capex": 8129
+   }
+  },
+  "adjustments": [],
+  "value": 16026.5215,
+  "maintenance_capex_basis": "Greenwald (additions to PP&E less (PP&E + intangibles) / revenue x revenue growth), floored at 'depreciation, amortization, and other' because PP&E depreciation is not printed separately (addendum \u00a75)",
+  "tax_rate_basis": "3-year average of tax / operating income = 19.4% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D7.tax": "the mechanical rate is the FY2015-17 average of tax / operating income; single years swing from 34.8% (FY2015, non-deductible impairment) to 8.7% (FY2017, foreign mix), so each year sits more than 5 points from it",
+  "D6.cumulative": "other_cash_uses = net investing outflow less capex, acquisitions and the change in short-term investments; debt issuance and stock issued to employees are not itemised"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R5 balance sheet",
+   "quote": "Common stock and paid-in capital \u2013 shares authorized 24,000; outstanding 7,708",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7708,
+    "asked_as": "R5: 'Common stock and paid-in capital shares outstanding', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 income statement",
+   "quote": "Net income 21,204",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 21204,
+    "asked_as": "R2: 'Net income', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 income statement",
+   "quote": "Earnings per share: Basic 2.74",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2.74,
+    "asked_as": "R2: 'Earnings per share Basic', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R5 balance sheet",
+   "quote": "Total stockholders' equity 72,394",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 72394,
+    "asked_as": "R5: 'Total stockholders' equity', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R5 balance sheet",
+   "quote": "Cash and cash equivalents 7,663",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7663,
+    "asked_as": "R5: 'Cash and cash equivalents', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R5 balance sheet",
+   "quote": "Short-term investments 125,318",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 125318,
+    "asked_as": "R5: 'Short-term investments', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R5 balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "R5: any 'term deposits' / 'time deposits' line, value not supplied \u2014 none printed",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].revenue": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 income statement",
+   "quote": "Total revenue 89,950",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 89950,
+    "asked_as": "R2: 'Total revenue', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].op_profit": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 income statement",
+   "quote": "Operating income 22,326",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 22326,
+    "asked_as": "R2: 'Operating income', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].ni": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 income statement",
+   "quote": "Net income 21,204",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 21204,
+    "asked_as": "R2: 'Net income', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].da": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R7 cash flows",
+   "quote": "Depreciation, amortization, and other 8,778",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8778,
+    "asked_as": "R7: 'Depreciation, amortization, and other', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].capex": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R7 cash flows",
+   "quote": "Additions to property and equipment (8,129)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8129,
+    "asked_as": "R7: 'Additions to property and equipment (printed -8,129)', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].ocf": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R7 cash flows",
+   "quote": "Net cash from operations 39,507",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 39507,
+    "asked_as": "R7: 'Net cash from operations', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R5 balance sheet",
+   "quote": "Short-term debt 9,072",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9072,
+    "asked_as": "R5: 'Short-term debt', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R5 balance sheet",
+   "quote": "Current portion of long-term debt 1,049",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1049,
+    "asked_as": "R5: 'Current portion of long-term debt', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R5 balance sheet",
+   "quote": "Long-term debt 76,073",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 76073,
+    "asked_as": "R5: 'Long-term debt', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

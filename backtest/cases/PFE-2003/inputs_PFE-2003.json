@@ -1,0 +1,507 @@
+{
+ "meta": {
+  "ticker": "PFE",
+  "listing": "NYSE",
+  "analysis_date": "2003-04-03",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2003-04-03",
+  "blind_scoring": true,
+  "moat_score": 24,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-11",
+  "eq_score": 28,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "AR02",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Pfizer 10-K FY2002, EX-13 2002 annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000095012303003360/y83976exv13.htm",
+   "period": "AR02",
+   "published": "2003-03-27",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR00",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Pfizer 10-K405 FY2000, EX-13.A 2000 annual report (first report after the Warner-Lambert pooling)",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000095012301002716/y46668ex13-a.htm",
+   "period": "AR00",
+   "published": "2001-03-28",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 6162.0,
+    "source": "AR02 balance sheet, 31 Dec 2002 (issued less treasury)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 6162.0,
+  "period_end_date": "2002-12-31",
+  "dilutive": 85.0,
+  "valuation_count": 6247.0,
+  "weighted_avg_basic": 6156.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 9181,
+  "eps_basic": 1.49,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 19950,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com, Pfizer end-of-year market cap 2002: $188.37B",
+    "value": 188370,
+    "currency": "USD",
+    "struck_at_price": 30.57,
+    "struck_on": "2002-12-31",
+    "basis_note": "published after the as-of date; used only to test the share count, struck at the issuer's own year-end 2002 market value per share $30.57 (2002 annual report financial summary). 188,370 / 30.57 = 6,162m = 6,829m issued - 667m treasury. Enters no valuation figure"
+   }
+  ]
+ },
+ "price": {
+  "value": 32.48,
+  "currency": "USD",
+  "date": "2003-04-02",
+  "basis": "ordinary",
+  "p1_timestamp": "Wednesday 2 Apr 2003 NYSE close (last close before the 2003-04-03 as-of; FY2002 10-K filed 2003-03-27). Actual close from Mike's summary table ($32.48); Yahoo's 'raw' close 30.8159 is adjusted for the Nov 2020 Upjohn/Viatris spin-off (factor 1.054): 30.8159 x 1.054 = 32.48. Same factor reconciles 31 Dec 2002: Yahoo 29.0038 x 1.054 = 30.57 = the year-end market value per share printed in Pfizer's 2002 annual report",
+  "sources": [
+   {
+    "name": "Mike's unadjusted-close table (provider not named)",
+    "value": 32.48,
+    "date": "2003-04-02"
+   },
+   {
+    "name": "Yahoo daily close 30.8159 x 1.054 Viatris spin-off factor (derived)",
+    "value": 32.48,
+    "date": "2003-04-02"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2002-12-31",
+  "cash": 1878,
+  "short_term_investments": 10673,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   8669,
+   3140
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY1997",
+    "period_end": "1997-12-31",
+    "basis": "filed",
+    "source": "AR02 financial summary",
+    "revenue": 18975,
+    "op_profit": 3979,
+    "non_operating": 0,
+    "pretax": 3979,
+    "tax": 1081,
+    "ni": 2888,
+    "op_profit_basis": "income from continuing operations before taxes (no operating-income line printed)",
+    "capex": 1391,
+    "da": 588
+   },
+   {
+    "fy": "FY1998",
+    "period_end": "1998-12-31",
+    "basis": "filed",
+    "source": "AR02 financial summary",
+    "revenue": 23017,
+    "op_profit": 4397,
+    "non_operating": 0,
+    "pretax": 4397,
+    "tax": 1163,
+    "ni": 3232,
+    "op_profit_basis": "income from continuing operations before taxes (no operating-income line printed)",
+    "capex": 1951,
+    "da": 668
+   },
+   {
+    "fy": "FY1999",
+    "period_end": "1999-12-31",
+    "basis": "filed",
+    "source": "AR02 financial summary",
+    "revenue": 26940,
+    "op_profit": 6945,
+    "non_operating": 0,
+    "pretax": 6945,
+    "tax": 1968,
+    "ni": 4972,
+    "op_profit_basis": "income from continuing operations before taxes (no operating-income line printed)",
+    "ocf": 5493,
+    "capex": 2493,
+    "da": 773,
+    "invested_capital_organic": 12089,
+    "net_cash_end": -687,
+    "bs_source": "AR00"
+   },
+   {
+    "fy": "FY2000",
+    "period_end": "2000-12-31",
+    "basis": "filed",
+    "source": "AR02 financial summary",
+    "revenue": 26045,
+    "op_profit": 5501,
+    "non_operating": 0,
+    "pretax": 5501,
+    "tax": 1946,
+    "ni": 3542,
+    "op_profit_basis": "income from continuing operations before taxes (no operating-income line printed)",
+    "ocf": 5912,
+    "capex": 2073,
+    "da": 879,
+    "invested_capital_organic": 12613,
+    "net_cash_end": 1451,
+    "bs_source": "AR00",
+    "cash_begin": 2358,
+    "icf": -3447,
+    "cff": -3728,
+    "fx_effect": 4,
+    "cash_end": 1099,
+    "dividends": 2197,
+    "buybacks": 1005,
+    "issuance": 59,
+    "acquisitions": 0,
+    "other_cash_uses": -1442,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions_st_investments": -362,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -1076,
+     "fx": -4
+    },
+    "equity_begin": 13950,
+    "equity_end": 16076,
+    "oci_and_other": 1727,
+    "equity_note": "back-solved: OCI, employee benefit trust movements, stock issued under plans and their tax benefits, and the dividends declared vs paid gap"
+   },
+   {
+    "fy": "FY2001",
+    "period_end": "2001-12-31",
+    "basis": "filed",
+    "source": "AR02 financial summary",
+    "revenue": 29024,
+    "op_profit": 9984,
+    "non_operating": 0,
+    "pretax": 9984,
+    "tax": 2433,
+    "ni": 7537,
+    "op_profit_basis": "income from continuing operations before taxes (no operating-income line printed)",
+    "ocf": 8861,
+    "capex": 2105,
+    "da": 972,
+    "invested_capital_organic": 12406,
+    "net_cash_end": -257,
+    "bs_source": "AR02",
+    "cash_begin": 1099,
+    "icf": -6822,
+    "cff": -2096,
+    "fx_effect": -6,
+    "cash_end": 1036,
+    "dividends": 2715,
+    "buybacks": 3665,
+    "issuance": 62,
+    "acquisitions": 0,
+    "other_cash_uses": 2146,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions_st_investments": 2902,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -762,
+     "fx": 6
+    },
+    "equity_begin": 16076,
+    "equity_end": 18293,
+    "oci_and_other": 998,
+    "equity_note": "back-solved: OCI, employee benefit trust movements, stock issued under plans and their tax benefits, and the dividends declared vs paid gap"
+   },
+   {
+    "fy": "FY2002",
+    "period_end": "2002-12-31",
+    "basis": "filed",
+    "source": "AR02 financial summary",
+    "revenue": 32373,
+    "op_profit": 11796,
+    "non_operating": 0,
+    "pretax": 11796,
+    "tax": 2609,
+    "ni": 9181,
+    "op_profit_basis": "income from continuing operations before taxes (no operating-income line printed)",
+    "ocf": 9864,
+    "capex": 1758,
+    "da": 1036,
+    "invested_capital_organic": 12589,
+    "net_cash_end": 742,
+    "bs_source": "AR02",
+    "cash_begin": 1036,
+    "icf": -4019,
+    "cff": -4999,
+    "fx_effect": -4,
+    "cash_end": 1878,
+    "dividends": 3168,
+    "buybacks": 4996,
+    "issuance": 66,
+    "acquisitions": 0,
+    "other_cash_uses": -991,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions_st_investments": -833,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -162,
+     "fx": 4
+    },
+    "equity_begin": 18293,
+    "equity_end": 19950,
+    "oci_and_other": 574,
+    "equity_note": "back-solved: OCI, employee benefit trust movements, stock issued under plans and their tax benefits, and the dividends declared vs paid gap"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2000": {
+    "op_profit": 5501,
+    "non_operating": 0,
+    "da": 879,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2729,
+    "maintenance_capex": 2073
+   },
+   "FY2001": {
+    "op_profit": 9984,
+    "non_operating": 0,
+    "da": 972,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2729,
+    "maintenance_capex": 1100.9
+   },
+   "FY2002": {
+    "op_profit": 11796,
+    "non_operating": 0,
+    "da": 1036,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2729,
+    "maintenance_capex": 1036
+   }
+  },
+  "adjustments": [],
+  "value": 6672.5277,
+  "maintenance_capex_basis": "Greenwald (purchases of PP&E less PP&E / revenues x revenue growth), floored at depreciation and amortization, capped at capex",
+  "tax_rate_basis": "3-year average of taxes on income / continuing pre-tax income = 27.3% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D8.basis": "FY1997-2002 income lines from the FY2002 report's financial summary: pooled for Warner-Lambert (June 2000) in all years; confectionery, shaving, fish-care and some women's health lines shown as discontinued for 2000-2002 only, earlier years not restated (1999 revenue 26,940 vs 2000 26,045 reflects this). Balance sheets 1999-2000 from the FY2000 report (pooled, before the discontinued restatement), 2001-2002 from the FY2002 report (discontinued assets 1,571 / liabilities 577 shown separately). No comparable pooled balance sheet exists before 1999 in the reports read: E2 cannot be tested on ten years (data limit)",
+  "op": "Pfizer prints no operating-income line; operating profit = income from continuing operations before taxes (FY2002 report's financial summary). It includes net other income/deductions (2002 +120 net income above revenue less cost of sales, SI&A, R&D and merger costs; 2000 +374) and merger-related costs (2002 630, 2001 819, 2000 3,223, 1999 33)",
+  "ic": "organic invested capital = PP&E + receivables + inventories + prepaid expenses and taxes - accounts payable - income taxes payable - accrued compensation - other current liabilities. Cash, short-term investments, short-term loans, long-term loans and investments, goodwill, other assets, dividends payable and discontinued-business assets/liabilities excluded",
+  "pharmacia": "Pharmacia acquisition (agreed July 2002, all-stock, 1.4 Pfizer shares per Pharmacia share) pending at the as-of date; the case values Pfizer standalone as the filing presents it. Outcome is measured on Pfizer shares, which absorbed Pharmacia after the as-of date",
+  "cash_flow": "net cash from discontinued operations (2002 319, 2001 313, 2000 188) folded into investing so the cash identity closes; FY1999 cash flows from the FY2000 report do not close on the FY2002 presentation (20 gap) and are not used for the cash checks",
+  "D7.tax": "taxes / continuing pre-tax income 35.4% (2000, merger costs largely non-deductible), 24.4% (2001), 22.1% (2002)",
+  "D6.cumulative": "other_cash_uses per year = investing flows other than capex (excluding the change in short-term investments, which sits in net cash; including discontinued-operations cash and long-term investment purchases) + financing flows other than dividends, buybacks, issuance and net borrowing - FX",
+  "shares": "valuation count = 6,162m (issued 6,829 - treasury 667) at 31 Dec 2002 + 85m dilutive (weighted diluted 6,241 - basic 6,156)",
+  "D4.price": "actual close $32.48 rests on Mike's table plus Yahoo's spin-off-adjusted close x 1.054 (derived); \u25b2",
+  "D7.vs_fcf": "owner earnings use pre-tax income as operating profit (includes net other income and is after merger-related costs)"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheet",
+   "quote": "Common stock: shares issued 6,829; treasury stock: shares 667 (outstanding 6,162 = issued less treasury)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6162,
+    "asked_as": "label only (AR02 re-opened, values not supplied); read issued 6,829 and treasury 667, outstanding = difference",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statement of income",
+   "quote": "Income from continuing operations before cumulative effect 9,181",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9181,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statement of income",
+   "quote": "Basic EPS, income from continuing operations before cumulative effect $1.49",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1.49,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheet",
+   "quote": "Total shareholders' equity 19,950",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 19950,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheet",
+   "quote": "Cash and cash equivalents 1,878",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1878,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheet",
+   "quote": "Short-term investments 10,673",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10673,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheet",
+   "quote": "Short-term borrowings, including current portion of long-term debt 8,669",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8669,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheet",
+   "quote": "Long-term debt 3,140",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3140,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].revenue": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statement of income",
+   "quote": "Revenues $32,373",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 32373,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].op_profit": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statement of income",
+   "quote": "Income from continuing operations before provision for taxes on income and minority interests 11,796",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11796,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].ni": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statement of income",
+   "quote": "Income from continuing operations before cumulative effect 9,181",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9181,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].da": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Depreciation and amortization 1,036",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1036,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].capex": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Purchases of property, plant and equipment (1,758)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1758,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].ocf": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Net cash provided by operating activities 9,864",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9864,
+    "asked_as": "label only (AR02 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  }
+ }
+}
