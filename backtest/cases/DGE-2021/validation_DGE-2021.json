@@ -1,0 +1,292 @@
+{
+  "ticker": "DGE",
+  "stage": "final",
+  "status": "QUALIFIED",
+  "summary": {
+    "PASS": 24,
+    "NOTE": 0,
+    "FLAG": 2,
+    "SKIP": 6,
+    "GAP": 1,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "PROVISIONAL tag on the verdict",
+    "conviction_cap": 6,
+    "margin_of_safety_add_pts": 10,
+    "report": "data-status box at the top of every deliverable; gaps become the next refresh's fetch list"
+  },
+  "conflicts": [],
+  "gaps": [
+    "D3.mcap (share count): shares.published_market_caps is empty: record at least one published figure"
+  ],
+  "derived": {
+    "owner_earnings": 2425.2096,
+    "owner_earnings_alternative": null,
+    "valuation_count": 2344.1,
+    "net_debt": 11978,
+    "price": 35.935,
+    "price_currency": "GBP",
+    "price_in_reporting_currency": 35.935,
+    "reporting_currency": "GBP",
+    "unit": "millions",
+    "ordinary_share_count": 2335.9,
+    "usable_history": [
+      "FY2011",
+      "FY2012",
+      "FY2013",
+      "FY2014",
+      "FY2015",
+      "FY2016",
+      "FY2017",
+      "FY2018",
+      "FY2019",
+      "FY2020",
+      "FY2021"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2012-FY2021",
+      "tax_rate_used": 0.247,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.3234,
+      "organic_incremental": 0.1675,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 10,
+      "hurdle": 0.155,
+      "roic_by_year": {
+        "FY2012": 0.407,
+        "FY2013": 0.3768,
+        "FY2014": 0.2827,
+        "FY2015": 0.275,
+        "FY2016": 0.2874,
+        "FY2017": 0.3546,
+        "FY2018": 0.3651,
+        "FY2019": 0.3769,
+        "FY2020": 0.1802,
+        "FY2021": 0.3286
+      },
+      "passed": [
+        "E2 organic ROIC >= 15.5% (GBP base 10.5% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E5 incremental organic ROIC FY2012-FY2021 = 16.7% (need >= 15.5%)",
+        "E6 EQ 28/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+        "E7 3-year free cash flow 7,225 vs NOPAT 7,462.23 (97%, need >= 50%); latest year 3,028"
+      ],
+      "failed": [
+        "E1 moat 23/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2021-08-12, on or before analysis date 2021-08-12",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1)",
+        "E8 data status QUALIFIED (must be VERIFIED)"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "15 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency GBP, price currency GBP"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 2,335.9 vs period-end count 2,335.9 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 2,344.1 vs period-end 2,335.9 + dilution 8.2"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 2,660 − senior 0) ÷ EPS 1.138 = 2,337.43 vs weighted average 2,345 (gap 0.32%); passes at ±0.439% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.39%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "GAP",
+      "affects": "share count",
+      "detail": "shares.published_market_caps is empty: record at least one published figure"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Wednesday 11 Aug 2021 LSE close 3,593.50p (last close before the 2021-08-12 as-of; Annual Report/20-F published 2021-08-05). Supplied by Mike (Google Finance). Cum-dividend: the FY2021 final dividend went ex on 12 Aug 2021 (the outcome counts it)"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (Google Finance via Mike) — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 2,749 − debt 14,727 + subsequent events 0 = net cash -11,978; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2021-06-30"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "11 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2011', 'FY2012', 'FY2013', 'FY2014', 'FY2015', 'FY2016', 'FY2017', 'FY2018', 'FY2019', 'FY2020', 'FY2021']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2019",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2019 cash roll-forward: 3,248 vs 3,248 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2019",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2019 equity roll-forward: 8,361 vs 8,361 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2020",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2020 cash roll-forward: 3,153 vs 3,153 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2020",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2020 equity roll-forward: 6,772 vs 6,772 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2021",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2021 cash roll-forward: 3,654 vs 3,654 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2021",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2021 equity roll-forward: 6,897 vs 6,897 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "3-year free cash flow 7,225 vs distributions, acquisitions and change in net cash 7,156: 7,294 vs 7,225 (gap 0.96%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 2,425.21 vs computed (latest revenue 12,733 × 3-year average owner-earnings margin) 2,425.21 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 2,425.21 vs average free cash flow 2,408.33"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 23/30 (need >= 24), trend 4/5 (need >= 3), scored on evidence to 2021-08-12, on or before analysis date 2021-08-12; E3 10 years, operating loss year: False, operating-profit falls > 15%: 2 (max 1); E8 data status QUALIFIED (must be VERIFIED)"
+    }
+  ],
+  "inputs_file": "inputs_DGE-2021.json",
+  "inputs_sha256": "3831f052050be9dfe7b22a658b0d534847f027f28afab3dad8906b329efe9ad9"
+}

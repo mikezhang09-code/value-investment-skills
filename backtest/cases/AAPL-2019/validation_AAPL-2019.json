@@ -1,0 +1,288 @@
+{
+  "ticker": "AAPL",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 24,
+    "NOTE": 1,
+    "FLAG": 2,
+    "SKIP": 6,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 54557.2161,
+    "owner_earnings_alternative": null,
+    "valuation_count": 4474.315,
+    "net_debt": -97851,
+    "price": 257.13,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 257.13,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 4443.236,
+    "usable_history": [
+      "FY2010",
+      "FY2011",
+      "FY2012",
+      "FY2013",
+      "FY2014",
+      "FY2015",
+      "FY2016",
+      "FY2017",
+      "FY2018",
+      "FY2019"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2012-FY2019",
+      "tax_rate_used": 0.203,
+      "average": null,
+      "incremental": null,
+      "organic_average": 60.7211,
+      "organic_incremental": 0.6954,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 10,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY2010": "n/m",
+        "FY2011": "n/m",
+        "FY2012": 216.8822,
+        "FY2013": "n/m",
+        "FY2014": "n/m",
+        "FY2015": "n/m",
+        "FY2016": "n/m",
+        "FY2017": 15.9255,
+        "FY2018": 5.0628,
+        "FY2019": 5.014
+      },
+      "passed": [
+        "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 10 of the last 10 years (need 8; 6 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E5 incremental organic ROIC FY2010-FY2019 = 282.9% (need >= 15.0%)",
+        "E6 EQ 37/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+        "E7 3-year free cash flow 174,791 vs NOPAT 156,349 (112%, need >= 50%); latest year 58,896",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 21/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2019-11-07, on or before analysis date 2019-11-07"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "16 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 4,443.24 vs period-end count 4,443.24 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 4,474.31 vs period-end 4,443.24 + dilution 31.079"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 55,256 − senior 0) ÷ EPS 11.97 = 4,616.21 vs weighted average 4,617.83 (gap 0.04%); passes at ±0.042% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "NOTE",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 3.93% — the FY2019 weighted average is 3.9% above the period-end count because Apple repurchased US$66.9bn of stock during FY2019"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × 257.5 (price the cap was struck at, 2019-11-04) vs published market cap (MacDailyNews 4 Nov 2019: close $257.50, market value $1.164 trillion): 1.14413e+06 vs 1.164e+06 (gap 1.71%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Tuesday 5 Nov 2019 close, stated in a dated research note the next morning"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 2 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (Schaeffer's Investment Research (6 Nov 2019)) — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 205,898 − debt 108,047 + subsequent events 0 = net cash 97,851; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2019-09-28"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2010', 'FY2011', 'FY2012', 'FY2013', 'FY2014', 'FY2015', 'FY2016', 'FY2017', 'FY2018', 'FY2019']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2017",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2017 cash roll-forward: 64,225 vs 64,225 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2017",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2017 equity roll-forward: 134,047 vs 134,047 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2018",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2018 cash roll-forward: 77,434 vs 77,434 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2018",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2018 equity roll-forward: 107,147 vs 107,147 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2019",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2019 cash roll-forward: 69,391 vs 69,391 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2019",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2019 equity roll-forward: 90,488 vs 90,488 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "5-year free cash flow 296,845 vs distributions, acquisitions and change in net cash 289,509: 304,181 vs 296,845 (gap 2.47%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 54,557.2 vs computed (latest revenue 260,174 × 3-year average owner-earnings margin) 54,557.2 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 54,557.2 vs average free cash flow 58,263.7"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 21/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2019-11-07, on or before analysis date 2019-11-07"
+    }
+  ],
+  "inputs_file": "inputs_AAPL-2019.json",
+  "inputs_sha256": "c3d68fc648d3ed66d09093846ed484d817010e963ab0a37366ece0910f588763"
+}

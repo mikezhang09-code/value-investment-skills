@@ -1,0 +1,598 @@
+{
+ "meta": {
+  "ticker": "DGE",
+  "listing": "LSE (ADR DEO on NYSE)",
+  "analysis_date": "2021-08-12",
+  "fiscal_year_end": "06-30",
+  "currency": "GBP",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2021-08-12",
+  "blind_scoring": true,
+  "moat_score": 23,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 28,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "F21",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Diageo Annual Report and Form 20-F FY2021 (year to 30 June 2021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/835403/000083540321000011/deo-20210630.htm",
+   "period": "F21",
+   "published": "2021-08-05",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "F19",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Diageo Form 20-F FY2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/835403/000083540319000005/a20-ff19p12.htm",
+   "period": "F19",
+   "published": "2019-08-05",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "F17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Diageo Form 20-F FY2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/835403/000119312517250792/d374393d20f.htm",
+   "period": "F17",
+   "published": "2017-08-08",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "F15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Diageo Form 20-F FY2015 (selected financial data 2011-2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/835403/000119312515285837/d91995d20f.htm",
+   "period": "F15",
+   "published": "2015-08-11",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "F13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Diageo Form 20-F FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/835403/000104746913008348/a2216206z20-f.htm",
+   "period": "F13",
+   "published": "2013-07-30",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "TVR",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Diageo RNS Total Voting Rights, 1 July 2021 (issued 2,558,828,824; treasury 220,901,356)",
+   "url": "https://www.investegate.co.uk/announcement/rns/diageo--dge/total-voting-rights/6504499",
+   "period": "TVR",
+   "published": "2021-07-01",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 2335.9,
+    "source": "TVR 1 Jul 2021 and F21 own shares, 30 Jun 2021"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 2335.9,
+  "period_end_date": "2021-06-30",
+  "dilutive": 8.2,
+  "valuation_count": 2344.1,
+  "weighted_avg_basic": 2345.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 2660,
+  "eps_basic": 1.138,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 6897,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "GBP",
+  "published_market_caps": []
+ },
+ "price": {
+  "value": 35.935,
+  "currency": "GBP",
+  "date": "2021-08-11",
+  "basis": "ordinary",
+  "p1_timestamp": "Wednesday 11 Aug 2021 LSE close 3,593.50p (last close before the 2021-08-12 as-of; Annual Report/20-F published 2021-08-05). Supplied by Mike (Google Finance). Cum-dividend: the FY2021 final dividend went ex on 12 Aug 2021 (the outcome counts it)",
+  "sources": [
+   {
+    "name": "Google Finance via Mike",
+    "value": 35.935,
+    "date": "2021-08-11"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2021-06-30",
+  "cash": 2749,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1862,
+   12865
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "F15 selected data",
+    "revenue": 9819,
+    "op_profit": 2552,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "F15 selected data",
+    "revenue": 10639,
+    "op_profit": 3108,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "invested_capital_organic": 5750,
+    "bs_source": "F13"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "F15 selected data",
+    "revenue": 11303,
+    "op_profit": 3380,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "invested_capital_organic": 6755,
+    "bs_source": "F13"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "F15 selected data",
+    "revenue": 10258,
+    "op_profit": 2707,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "ocf": 1790,
+    "capex": 642,
+    "da": 629,
+    "invested_capital_organic": 7210,
+    "bs_source": "F15"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "F15 selected data",
+    "revenue": 10813,
+    "op_profit": 2797,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "ocf": 2551,
+    "capex": 638,
+    "da": 440,
+    "invested_capital_organic": 7659,
+    "bs_source": "F15"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "F17",
+    "revenue": 10485,
+    "op_profit": 2841,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "tax": 496,
+    "ni": 2244,
+    "ocf": 2548,
+    "capex": 506,
+    "invested_capital_organic": 7444,
+    "bs_source": "F17"
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-12-31",
+    "basis": "filed",
+    "source": "F17",
+    "revenue": 12050,
+    "op_profit": 3559,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "tax": 732,
+    "ni": 2662,
+    "ocf": 3132,
+    "capex": 518,
+    "invested_capital_organic": 7558,
+    "bs_source": "F17"
+   },
+   {
+    "fy": "FY2018",
+    "period_end": "2018-12-31",
+    "basis": "filed",
+    "source": "F19",
+    "revenue": 12163,
+    "op_profit": 3691,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "tax": 596,
+    "ni": 3022,
+    "invested_capital_organic": 7612,
+    "bs_source": "F19",
+    "net_cash_end": -9028
+   },
+   {
+    "fy": "FY2019",
+    "period_end": "2019-12-31",
+    "basis": "filed",
+    "source": "F19",
+    "revenue": 12867,
+    "op_profit": 4042,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "tax": 898,
+    "ni": 3160,
+    "ocf": 3248,
+    "capex": 671,
+    "da": 374,
+    "invested_capital_organic": 8075,
+    "bs_source": "F19",
+    "net_cash_end": -11623,
+    "cash_begin": 693,
+    "icf": -270,
+    "cff": -2924,
+    "fx_effect": -26,
+    "cash_end": 721,
+    "dividends": 1623,
+    "buybacks": 2775,
+    "issuance": 0,
+    "acquisitions": 0,
+    "other_cash_uses": 804,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": -401,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 1179,
+     "fx": 26
+    },
+    "equity_begin": 9948,
+    "equity_end": 8361,
+    "oci_and_other": -349,
+    "equity_note": "back-solved: currency translation and other OCI, actuarial remeasurements, share-based payments, own shares for schemes, NCI transactions"
+   },
+   {
+    "fy": "FY2020",
+    "period_end": "2020-12-31",
+    "basis": "filed",
+    "source": "F21",
+    "revenue": 11752,
+    "op_profit": 2137,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "tax": 589,
+    "ni": 1409,
+    "ocf": 2320,
+    "capex": 700,
+    "da": 480,
+    "invested_capital_organic": 8931,
+    "bs_source": "F21",
+    "net_cash_end": -13462,
+    "cash_begin": 721,
+    "icf": -805,
+    "cff": 1037,
+    "fx_effect": -120,
+    "cash_end": 3153,
+    "dividends": 1646,
+    "buybacks": 1282,
+    "issuance": 0,
+    "acquisitions": 0,
+    "other_cash_uses": 490,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": 105,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 265,
+     "fx": 120
+    },
+    "equity_begin": 8361,
+    "equity_end": 6772,
+    "oci_and_other": -70,
+    "equity_note": "back-solved: currency translation and other OCI, actuarial remeasurements, share-based payments, own shares for schemes, NCI transactions"
+   },
+   {
+    "fy": "FY2021",
+    "period_end": "2021-12-31",
+    "basis": "filed",
+    "source": "F21",
+    "revenue": 12733,
+    "op_profit": 3731,
+    "non_operating": 0,
+    "op_profit_basis": "reported operating profit (after exceptional operating items)",
+    "tax": 907,
+    "ni": 2660,
+    "ocf": 3654,
+    "capex": 626,
+    "da": 447,
+    "invested_capital_organic": 8551,
+    "bs_source": "F21",
+    "net_cash_end": -11978,
+    "cash_begin": 3153,
+    "icf": -1091,
+    "cff": -2794,
+    "fx_effect": -285,
+    "cash_end": 2637,
+    "dividends": 1646,
+    "buybacks": 109,
+    "issuance": 0,
+    "acquisitions": 0,
+    "other_cash_uses": -269,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": 465,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -1019,
+     "fx": 285
+    },
+    "equity_begin": 6772,
+    "equity_end": 6897,
+    "oci_and_other": -780,
+    "equity_note": "back-solved: currency translation and other OCI, actuarial remeasurements, share-based payments, own shares for schemes, NCI transactions"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2019": {
+    "op_profit": 4042,
+    "non_operating": 0,
+    "da": 374,
+    "wc_adjustment": 0,
+    "tax_rate": 0.247,
+    "maintenance_capex": 425.4
+   },
+   "FY2020": {
+    "op_profit": 2137,
+    "non_operating": 0,
+    "da": 480,
+    "wc_adjustment": 0,
+    "tax_rate": 0.247,
+    "maintenance_capex": 700
+   },
+   "FY2021": {
+    "op_profit": 3731,
+    "non_operating": 0,
+    "da": 447,
+    "wc_adjustment": 0,
+    "tax_rate": 0.247,
+    "maintenance_capex": 447
+   }
+  },
+  "adjustments": [],
+  "_unused": [
+   {
+    "label": "x",
+    "amount": 0,
+    "reason": "trading operating profit excludes restructuring, impairments (incl. goodwill 439 / 338 in 2016 / 2015 and the 2014 impairments) and litigation; they recur, so the 3-year average gap to IFRS operating profit (10,905 / 12,408 / 13,163) is deducted"
+   }
+  ],
+  "value": 2425.2096,
+  "maintenance_capex_basis": "Greenwald (purchase of PP&E and software less (PP&E + biological assets) / net sales x net-sales growth), floored at depreciation and amortisation (segment D&A), capped at capex",
+  "tax_rate_basis": "3-year average of taxation / reported operating profit = 24.7% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D8.basis": "each balance sheet from the latest 20-F that prints it (2012-13 from FY2013 before the IFRS 11 restatement; 2014-15 FY2015; 2016-17 FY2017; 2018-19 FY2019; 2020-21 FY2021). IFRS 16 from FY2020: lease liabilities inside borrowings and right-of-use assets inside PP&E. United Spirits consolidated from 2 July 2014 (intangibles 7,891 -> 11,231)",
+  "op": "reported operating profit (after exceptional operating items: FY2020 -1,357 mainly brand and goodwill impairments in India and elsewhere; FY2021 +15; FY2019 -74). Net sales = sales less excise duties",
+  "ic": "organic invested capital = PP&E + biological assets + inventories (maturing whisky stock) + trade and other receivables - trade and other payables - corporate tax payable. Cash, intangibles (brands, goodwill), associates (34% Mo\u00ebt Hennessy), assets held for sale excluded",
+  "shares_note": "outstanding = 2,558.8m issued - 223m own shares (treasury 220.9m + employee trusts ~2m) = 2,335.9m at 30 June 2021",
+  "D7.tax": "taxation / reported operating profit 22.2% (FY2019), 27.6% (FY2020, depressed profit), 24.3% (FY2021)",
+  "D6.cumulative": "other_cash_uses = investing flows other than capex and acquisitions + financing flows other than dividends, buybacks and net borrowing (incl. dividends to NCI, lease payments, own shares for schemes) - FX; cash is net of bank overdrafts in the cash-flow statement",
+  "shares": "valuation count = 2,335.9m outstanding at 30 Jun 2021 + ~8m dilutive (2,660 / 113.4p - 2,660 / 113.8p)",
+  "D4.price": "price single-provider via Mike (Google Finance); \u25b2",
+  "D7.vs_fcf": "owner earnings use reported operating profit including the FY2020 exceptional impairments (1,357), which lowers the 3-year margin"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "TVR",
+   "page": "Total voting rights, 1 July 2021",
+   "quote": "2,558,828,824 ordinary shares in issue, 220,901,356 held in treasury; F21 own shares 223 million (incl. ~2 million in employee trusts); outstanding 2,335.9 million",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2335.9,
+    "asked_as": "TVR announcement and F21 own-shares figure (Mike's TVR quote; own shares 223m read from F21)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated income statement",
+   "quote": "Attributable to equity shareholders of the parent company 2,660",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2660,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated income statement",
+   "quote": "Basic earnings per share 113.8p",
+   "quote_scale": 0.01,
+   "verified": {
+    "value_read": 1.138,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated balance sheet",
+   "quote": "Equity attributable to equity shareholders of the parent company 6,897",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6897,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated balance sheet",
+   "quote": "Cash and cash equivalents 2,749",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2749,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated balance sheet",
+   "quote": "no short-term investment line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated balance sheet",
+   "quote": "Borrowings and bank overdrafts (current) (1,862)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1862,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated balance sheet",
+   "quote": "Borrowings (non-current) (12,865)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12865,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2021].revenue": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated income statement",
+   "quote": "Net sales 12,733 (sales 19,153 less excise duties 6,420)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12733,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2021].op_profit": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated income statement",
+   "quote": "Operating profit 3,731",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3731,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2021].ni": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated income statement",
+   "quote": "Attributable to equity shareholders of the parent company 2,660",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2660,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2021].da": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Segment note",
+   "quote": "Depreciation and intangible amortisation 447",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 447,
+    "asked_as": "first-pass read only (segment note); not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2021].capex": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Purchase of property, plant and equipment and computer software (626)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 626,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2021].ocf": {
+   "basis": "filed",
+   "source": "F21",
+   "page": "Consolidated statement of cash flows",
+   "quote": "Net cash inflow from operating activities 3,654",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3654,
+    "asked_as": "label only (F21 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

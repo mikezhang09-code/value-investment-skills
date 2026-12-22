@@ -1,0 +1,91 @@
+{
+ "evidence_cutoff": "2003-04-02",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "evidence": "Gross margin rose from 57.2% (FY1992) to a 65.9% peak (FY1998) and was 63.7% in FY2002 (AR02). That is a rise, not a cyclical swing, but it moved more than the 3-point band and slipped about 2 points in FY2001-02. Revenue CAGR FY1992-2002 was 5.2% against roughly 2-3% US inflation. The files note that concentrate price increases to bottlers were part of reported growth. There is no price/volume split, so the 'above inflation in most years with stable volume' anchor is not shown: between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "customer_retention": {
+   "score": 4,
+   "evidence": "No renewal data. The direct customers are franchised bottlers tied to KO by long-term, largely exclusive bottling agreements (pre-cutoff knowledge from 10-K business descriptions). KO also holds the main ones as equity investees: CCE about 38% owned, plus CCA and CCHBC (files: eq_inv 2,332 FY1994 to 4,737 FY2002). Top customers have been stable for more than 5 years, and the contracts make switching costly for the bottler. There is no consumer repeat-rate figure: between 3 and 5.",
+   "basis": "general knowledge",
+   "files_only_score": 3
+  },
+  "market_share_stability": {
+   "score": 5,
+   "evidence": "Pre-cutoff industry data (Beverage Digest/Maxwell): KO held roughly 44% of US carbonated soft drinks and about half of the world CSD market, stable through 1992-2002. That is above 40% of a defined market. Caveat: its share of total non-alcoholic beverages is far lower, and it was weaker in non-carbonates (PepsiCo bought Tropicana in 1998 and Quaker/Gatorade in 2001). The files have no share data, so files-only scores 2 under the rubric's missing-evidence rule (data gap).",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "evidence": "Return on capital as printed in AR02 averaged 29.1% over FY1993-2002 (range 16.2% FY2000 to 39.5% FY1997), against a 10.5% discount rate: 18.6 points above on average. Organic after-tax ROIC (op x 0.7 over ppe+ar+inv+prepaid-ap-acc_tax) was 59-98% in FY1994-2002, e.g. 61% in FY2002 on IC of 6,232. Peers: pre-cutoff, PepsiCo's reported ROIC was well below KO's through the decade. Files-only scores 4 because the files have no peer data and the printed ROC was only 5.7-7.7 points above the rate in FY1999-2000.",
+   "basis": "general knowledge",
+   "files_only_score": 4
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "Pre-cutoff: no new entrant took meaningful CSD share from KO in 1993-2002 despite returns of 25-40%. The early-1990s private-label push (Cott) and new-age brands stayed niche. The barriers are brand plus a franchised bottling/distribution system and fountain contracts. That is scale and distribution, the anchor-3 kind of barrier, not network or regulation, though entry has been unsuccessful for 10+ years: between 3 and 5. The files have no entrant evidence, so files-only scores 2 (data gap).",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "moat_trend": {
+   "score": 2,
+   "evidence": "Printed ROC fell from 39.5% (FY1997) to 24.5% (FY2002). Operating income was 5,001 in FY1997 and 5,458 in FY2002 (1.8%/yr), against 7.1%/yr for FY1992-2002. Operating margin before other operating charges went 30.9% (FY1998) -> 28.6% -> 29.6% -> 30.5% -> 27.9% (FY2002), and gross margin fell 65.6% -> 63.7% in FY2002. Also in this period: the 1999-2000 bottler write-downs (813 and 1,443), the 1999 Belgium/France recall, the CEO change (Dec 1999) and about 5,200 job cuts (Jan 2000). Returns and margins drifted down without a clean 3-year collapse in both margin and share: between 1 and 3.",
+   "basis": "files",
+   "files_only_score": 2
+  },
+  "total": 24,
+  "files_only_total": 17,
+  "class": "wide (>=24)"
+ },
+ "eq": {
+  "class1": {
+   "score": 2,
+   "evidence": "Other operating charges appear in 7 of 11 years (FY1993 50, FY1995 86, FY1996 385, FY1997 60, FY1998 73, FY1999 813, FY2000 1,443), so they recur rather than being one-time. Reported op margin fell to 21.3% in FY2000 against 29.6% before charges. FY2002 NI of 3,050 is after a 926 SFAS 142 cumulative effect (3,976 before), a 30% gap, and other income was -353. FY1997 NI of 4,129 implies about 1,050 of non-operating pretax income (pretax about 6,055 vs op 5,001), consistent with gains on bottler transactions. Normalized vs reported is more than 25% apart in FY1999, FY2000 and FY2002.",
+   "unverified": false
+  },
+  "class2": {
+   "score": 4,
+   "evidence": "Average shares fell from 2,634m (FY1992) to 2,478m (FY2002), -0.6%/yr. NI before cumulative effect grew 9.1%/yr (1,664 to 3,976) and per-share 9.7%/yr (0.63 to 1.60), so dilution drag is negative. DPS rose from 0.28 to 0.80 (11.1%/yr). Buybacks: 1,192-1,796/yr in FY1994-98, at peak valuations (pre-cutoff, KO traded at roughly 40-50x earnings in 1997-98), then cut to 15/133 in FY1999-2000, when the price was lower. That is pro-cyclical buyback timing, so not 5. Dividends plus buybacks were 52-97% of NI.",
+   "unverified": false
+  },
+  "class3": {
+   "score": 3,
+   "evidence": "Equity-method bottler stakes (CCE about 38%, CCA, CCHBC) were 4,737 = 40% of equity in FY2002, peaking at 75% in FY1998. Equity income was 384 in FY2002, 7% of pretax 5,499, so small in the P&L. However, bottler write-downs ran through the operating line in FY1999-2000 and gains on bottler transactions inflated FY1997-98 non-operating income. The main stakes are listed and can be marked. Material balance-sheet weight with moderate earnings noise.",
+   "unverified": false
+  },
+  "class4": {
+   "score": 4,
+   "evidence": "DSO was 36-39 days throughout FY1994-2002 (37 in FY1994, 39 in FY2002). Inventory days drifted up from 52-58 (FY1996-98) to 63-66 (FY1999-2002). OCF/NI averaged 1.29 over FY1998-2002, using 3,976 pre-cumulative-effect NI for FY2002 (1.55 on reported NI). FCF rose from 2,483 (FY1994) to 3,891 (FY2002). The concentrate price increases to bottlers are a watch item: KO sets prices to customers it partly owns.",
+   "unverified": false
+  },
+  "class5": {
+   "score": 4,
+   "evidence": "In July 2002 KO announced it would expense stock options from 2002 (context file). GAAP NI therefore carries the option cost, and the share count fell 6% over 10 years. No non-GAAP add-back in the files. Not 5 because pre-2002 years carry no option expense.",
+   "unverified": false
+  },
+  "class6": {
+   "score": 2,
+   "evidence": "KO's main customers are its own equity investees: CCE about 38% owned and equity-accounted, and the files list CCA and CCHBC among the eq_inv holdings (FY2002 4,737). KO sets the concentrate price for these customers, and the context file says those price increases were part of reported growth. Pre-cutoff 10-Ks show sales to and marketing support payments with equity investees running well above 5% of revenue, which is material under the RPT scan.",
+   "unverified": false
+  },
+  "class7": {
+   "score": 2,
+   "evidence": "The bottling system's capital and debt sit outside KO's consolidated balance sheet through equity accounting (the '49% solution', publicly debated before 2003). Pre-cutoff, CCE carried roughly 11bn of debt, so a 38% proportional share is about 4bn+ against KO's own FY2002 debt of 5,356 (loans 2,475 + current LTD 180 + LTD 2,701). Other liabilities jumped from 961 to 2,260 in FY2002 (pension/other obligations). True net debt is materially above reported.",
+   "unverified": false
+  },
+  "class8": {
+   "score": 3,
+   "evidence": "Intangibles (trademarks + goodwill) rose from 660 (FY1994) to 3,553 (FY2002), 30% of equity, on the warning threshold. Jumps came in FY1999 (547 to 1,960; pre-cutoff, the Cadbury Schweppes brands purchase) and FY2001-02. The 926 SFAS 142 charge in FY2002 points to past overpayment for bottler assets. Europe revenue grew 34% in FY2000-02 (3,929 to 5,262, consistent with consolidating German bottling) against 0-10% in the other segments, so FY2002 revenue growth of 11.5% is partly acquired. Over the 10 years, however, op income growth of 7.1%/yr came mainly from the organic concentrate business.",
+   "unverified": false
+  },
+  "total": 24,
+  "gate_fired": true,
+  "gate_line": "Gate: 3 classes <=2, composite 24/40 -> fires.",
+  "gate_reason": "Fires on the class count: Class 1 (recurring 'other operating charges' and the 926 SFAS 142 effect), Class 6 (material sales to equity-accounted bottlers on KO-set concentrate prices) and Class 7 (bottler debt off balance sheet) all score 2. The composite of 24/40 is exactly at the threshold and does not trigger it alone. Valuation must use normalized earnings and proportionate bottler debt."
+ },
+ "hindsight_caveat": "Scores use only the files and facts public by 2 April 2003. However, the general-knowledge moat inputs (market share, peer ROIC, entrants, bottler debt) are recalled pre-2003 industry data, not documents in the files, and tacit hindsight about the bottler model cannot be fully excluded."
+}

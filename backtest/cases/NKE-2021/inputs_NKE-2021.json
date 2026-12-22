@@ -1,0 +1,618 @@
+{
+ "meta": {
+  "ticker": "NKE",
+  "listing": "NYSE",
+  "analysis_date": "2021-07-23",
+  "fiscal_year_end": "05-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2021-07-23",
+  "blind_scoring": true,
+  "moat_score": 23,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 35,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K21",
+   "tier": "filing",
+   "annual": true,
+   "doc": "NIKE Form 10-K FY2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018721000028/nke-20210531.htm",
+   "period": "10K21",
+   "published": "2021-07-20",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K19",
+   "tier": "filing",
+   "annual": true,
+   "doc": "NIKE Form 10-K FY2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018719000051/nke-531201910k.htm",
+   "period": "10K19",
+   "published": "2019-07-23",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "NIKE Form 10-K FY2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018717000090/nke-5312017x10k.htm",
+   "period": "10K17",
+   "published": "2017-07-20",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "NIKE Form 10-K FY2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018715000113/nke-5312015x10k.htm",
+   "period": "10K15",
+   "published": "2015-07-23",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "NIKE Form 10-K FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018713000092/nke-5312013x10k.htm",
+   "period": "10K13",
+   "published": "2013-07-23",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 1581.801,
+    "source": "10-K FY2021 cover, as of 9 July 2021"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 1581.801,
+  "period_end_date": "2021-07-09",
+  "dilutive": 36.4,
+  "valuation_count": 1618.201,
+  "weighted_avg_basic": 1573.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 5727,
+  "eps_basic": 3.64,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 12767,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "Fortune / Reuters, 25 Jun 2021: Nike at $152 'bringing its market cap to over $240 billion'",
+    "value": 240000,
+    "currency": "USD",
+    "struck_at_price": 152.0,
+    "struck_on": "2021-06-25"
+   }
+  ]
+ },
+ "price": {
+  "value": 163.68,
+  "currency": "USD",
+  "date": "2021-07-22",
+  "basis": "ordinary",
+  "p1_timestamp": "Thursday 22 Jul 2021 NYSE close (last close before the 2021-07-23 as-of), raw traded price supplied by the user (East Money): +1.61% on a previous close of 161.08",
+  "sources": [
+   {
+    "name": "East Money, unadjusted daily close (user-supplied 2026-12-10)",
+    "value": 163.68,
+    "date": "2021-07-22"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2021-05-31",
+  "cash": 9889,
+  "short_term_investments": 3587,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   2,
+   0,
+   9413
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2012",
+    "period_end": "2012-05-31",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 23331,
+    "op_profit": 3083,
+    "non_operating": 0,
+    "pretax": 3025,
+    "tax": 756,
+    "ni": 2223,
+    "invested_capital_organic": 6235,
+    "net_cash_end": 3372,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)",
+    "basis_note": "continuing operations as restated in the FY2013 10-K (Umbro, Cole Haan discontinued); balance sheet holds assets of discontinued operations 615 / liabilities 170, excluded from IC"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-05-31",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 25313,
+    "op_profit": 3238,
+    "non_operating": 0,
+    "pretax": 3256,
+    "tax": 805,
+    "ni": 2472,
+    "invested_capital_organic": 6457,
+    "net_cash_end": 4577,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)",
+    "basis_note": "income statement as presented in the FY2015 10-K (operating overhead 5,051 vs 5,035 in the FY2013 10-K); balance sheet from the FY2013 10-K"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-05-31",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 27799,
+    "op_profit": 3680,
+    "non_operating": 0,
+    "pretax": 3544,
+    "tax": 851,
+    "ni": 2693,
+    "invested_capital_organic": 6462,
+    "net_cash_end": 3769,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-05-31",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 30601,
+    "op_profit": 4175,
+    "non_operating": 0,
+    "pretax": 4205,
+    "tax": 932,
+    "ni": 3273,
+    "invested_capital_organic": 6802,
+    "net_cash_end": 4664,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-05-31",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 32376,
+    "op_profit": 4502,
+    "non_operating": 0,
+    "pretax": 4623,
+    "tax": 863,
+    "ni": 3760,
+    "invested_capital_organic": 8056,
+    "net_cash_end": 3419,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)"
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-05-31",
+    "basis": "filed",
+    "source": "10K19",
+    "revenue": 34350,
+    "op_profit": 4749,
+    "non_operating": 0,
+    "pretax": 4886,
+    "tax": 646,
+    "ni": 4240,
+    "invested_capital_organic": 9011,
+    "net_cash_end": 2377,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)",
+    "ocf": 3846,
+    "capex": 1105,
+    "da": 706,
+    "dividends": 1133,
+    "buybacks": 3223,
+    "acquisitions": 0,
+    "issuance": 0,
+    "other_cash_uses": -149,
+    "cash_begin": 3138,
+    "icf": -1008,
+    "cff": -2148,
+    "fx_effect": -20,
+    "cash_end": 3808,
+    "equity_begin": 12258,
+    "equity_end": 12407,
+    "oci_and_other": 265,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)"
+   },
+   {
+    "fy": "FY2018",
+    "period_end": "2018-05-31",
+    "basis": "filed",
+    "source": "10K19",
+    "revenue": 36397,
+    "op_profit": 4445,
+    "non_operating": 0,
+    "pretax": 4325,
+    "tax": 2392,
+    "ni": 1933,
+    "invested_capital_organic": 8930,
+    "net_cash_end": 1435,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)",
+    "ocf": 4955,
+    "capex": 1028,
+    "da": 747,
+    "dividends": 1243,
+    "buybacks": 4254,
+    "acquisitions": 0,
+    "issuance": 0,
+    "other_cash_uses": 71,
+    "cash_begin": 3808,
+    "icf": 276,
+    "cff": -4835,
+    "fx_effect": 45,
+    "cash_end": 4249,
+    "equity_begin": 12407,
+    "equity_end": 9812,
+    "oci_and_other": 969,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)",
+    "basis_note": "tax includes the one-off US Tax Act charge"
+   },
+   {
+    "fy": "FY2019",
+    "period_end": "2019-05-31",
+    "basis": "filed",
+    "source": "10K21",
+    "revenue": 39117,
+    "op_profit": 4772,
+    "non_operating": 0,
+    "pretax": 4801,
+    "tax": 772,
+    "ni": 4029,
+    "invested_capital_organic": 9038,
+    "net_cash_end": 1184,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)",
+    "ocf": 5903,
+    "capex": 1119,
+    "da": 705,
+    "dividends": 1332,
+    "buybacks": 4286,
+    "acquisitions": 0,
+    "issuance": 0,
+    "other_cash_uses": -56,
+    "cash_begin": 4249,
+    "icf": -264,
+    "cff": -5293,
+    "fx_effect": -129,
+    "cash_end": 4466,
+    "equity_begin": 9812,
+    "equity_end": 9040,
+    "oci_and_other": 817,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)"
+   },
+   {
+    "fy": "FY2020",
+    "period_end": "2020-05-31",
+    "basis": "filed",
+    "source": "10K21",
+    "revenue": 37403,
+    "op_profit": 3115,
+    "non_operating": 0,
+    "pretax": 2887,
+    "tax": 348,
+    "ni": 2539,
+    "invested_capital_organic": 12418,
+    "net_cash_end": -870,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)",
+    "ocf": 2485,
+    "capex": 1086,
+    "da": 721,
+    "dividends": 1452,
+    "buybacks": 3067,
+    "acquisitions": 0,
+    "issuance": 0,
+    "other_cash_uses": -300,
+    "cash_begin": 4466,
+    "icf": -1028,
+    "cff": 2491,
+    "fx_effect": -66,
+    "cash_end": 8348,
+    "equity_begin": 9040,
+    "equity_end": 8055,
+    "oci_and_other": 995,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)",
+    "basis_note": "operating leases on balance sheet from FY2020 (ASC 842)"
+   },
+   {
+    "fy": "FY2021",
+    "period_end": "2021-05-31",
+    "basis": "filed",
+    "source": "10K21",
+    "revenue": 44538,
+    "op_profit": 6937,
+    "non_operating": 0,
+    "pretax": 6661,
+    "tax": 934,
+    "ni": 5727,
+    "invested_capital_organic": 11896,
+    "net_cash_end": 4061,
+    "op_profit_basis": "gross profit less total selling and administrative expense (no operating-income line is printed)",
+    "ocf": 6657,
+    "capex": 695,
+    "da": 744,
+    "dividends": 1638,
+    "buybacks": 608,
+    "acquisitions": 0,
+    "issuance": 0,
+    "other_cash_uses": -43,
+    "cash_begin": 8348,
+    "icf": -3800,
+    "cff": -1459,
+    "fx_effect": 143,
+    "cash_end": 9889,
+    "equity_begin": 8055,
+    "equity_end": 12767,
+    "oci_and_other": 1231,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2019": {
+    "op_profit": 4772,
+    "non_operating": 0,
+    "da": 705,
+    "wc_adjustment": 0,
+    "tax_rate": 0.136,
+    "maintenance_capex": 769.4
+   },
+   "FY2020": {
+    "op_profit": 3115,
+    "non_operating": 0,
+    "da": 721,
+    "wc_adjustment": 0,
+    "tax_rate": 0.136,
+    "maintenance_capex": 1086
+   },
+   "FY2021": {
+    "op_profit": 6937,
+    "non_operating": 0,
+    "da": 744,
+    "wc_adjustment": 0,
+    "tax_rate": 0.136,
+    "maintenance_capex": 695
+   }
+  },
+  "adjustments": [],
+  "value": 4477.9239,
+  "maintenance_capex_basis": "Greenwald (additions to PP&E less (PP&E + intangibles) / revenue x revenue growth), floored at depreciation of PP&E (addendum \u00a75); amortization and impairment (FY2020: 398) not added back",
+  "tax_rate_basis": "3-year average of tax / operating profit = 13.6% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D7.tax": "the mechanical rate is the FY2019-21 average of tax / operating profit (gross profit less S&A); single years range 11.2% (FY2020) to 16.2% (FY2019)",
+  "D6.cumulative": "other_cash_uses = net investing outflow less capex and the change in short-term investments (acquisitions and other investing items are not itemised); debt issued in FY2020 (6,134) sits in financing",
+  "D5.dates": "share count is the 10-K cover count at 9 July 2021 (after the 31 May balance sheet), the latest filed count before the as-of date; FY2021 net repurchases were small (608 for the year)",
+  "leases": "operating lease liabilities (3,398) are not treated as debt: lease cost is already inside operating profit and so inside owner earnings; right-of-use assets sit in organic capital per \u00a75"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R1 cover",
+   "quote": "As of July 9, 2021: Class A 305,011,252; Class B 1,276,789,972 (in millions: 1,581.801)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1581.801224,
+    "asked_as": "R1: 'Class A and Class B shares outstanding on the cover (305,011,252 + 1,276,789,972, 9 Jul 2021)', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R2 income statement",
+   "quote": "Net income 5,727",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5727,
+    "asked_as": "R2: 'Net income', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R2 income statement",
+   "quote": "Basic earnings per common share 3.64",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3.64,
+    "asked_as": "R2: 'Basic earnings per common share', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R4 balance sheet",
+   "quote": "Total shareholders' equity 12,767",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12767,
+    "asked_as": "R4: 'Total shareholders' equity', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R4 balance sheet",
+   "quote": "Cash and equivalents 9,889",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9889,
+    "asked_as": "R4: 'Cash and equivalents', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R4 balance sheet",
+   "quote": "Short-term investments 3,587",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3587,
+    "asked_as": "R4: 'Short-term investments', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R4 balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "R4: 'any term or time deposits line \u2014 none printed', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].revenue": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R2 income statement",
+   "quote": "Revenues 44,538",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 44538,
+    "asked_as": "R2: 'Revenues', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].op_profit": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R2 income statement",
+   "quote": "Gross profit 19,962 less Total selling and administrative expense 13,025 = 6,937",
+   "quote_scale": 1,
+   "quoted_values": [
+    19962,
+    -13025
+   ],
+   "verified": {
+    "value_read": 6937,
+    "asked_as": "R2: 'Gross profit (19,962) and Total selling and administrative expense (13,025), read separately', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].ni": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R2 income statement",
+   "quote": "Net income 5,727",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5727,
+    "asked_as": "R2: 'Net income', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].da": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R6 cash flows",
+   "quote": "Depreciation 744",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 744,
+    "asked_as": "R6: 'Depreciation', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].capex": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R6 cash flows",
+   "quote": "Additions to property, plant and equipment (695)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 695,
+    "asked_as": "R6: 'Additions to property, plant and equipment (printed -695)', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2021].ocf": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R6 cash flows",
+   "quote": "Cash provided by operations 6,657",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6657,
+    "asked_as": "R6: 'Cash provided (used) by operations', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R4 balance sheet",
+   "quote": "Notes payable 2",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2,
+    "asked_as": "R4: 'Notes payable', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R4 balance sheet",
+   "quote": "Current portion of long-term debt 0",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "R4: 'Current portion of long-term debt', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "10K21",
+   "page": "R4 balance sheet",
+   "quote": "Long-term debt 9,413",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9413,
+    "asked_as": "R4: 'Long-term debt', FY2021 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

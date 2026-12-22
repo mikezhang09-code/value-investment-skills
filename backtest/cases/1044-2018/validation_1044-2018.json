@@ -1,0 +1,288 @@
+{
+  "ticker": "1044.HK",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 27,
+    "NOTE": 0,
+    "FLAG": 1,
+    "SKIP": 5,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 3029.1327,
+    "owner_earnings_alternative": null,
+    "valuation_count": 1205.910917,
+    "net_debt": -1850.7469999999994,
+    "price": 75.2,
+    "price_currency": "HKD",
+    "price_in_reporting_currency": 60.203616,
+    "reporting_currency": "RMB",
+    "unit": "millions",
+    "ordinary_share_count": 1205.910917,
+    "usable_history": [
+      "FY2008",
+      "FY2009",
+      "FY2010",
+      "FY2011",
+      "FY2012",
+      "FY2013",
+      "FY2014",
+      "FY2015",
+      "FY2016",
+      "FY2017"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2008-FY2017",
+      "tax_rate_used": 0.2793,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.2066,
+      "organic_incremental": 0.248,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 10,
+      "hurdle": 0.13,
+      "roic_by_year": {
+        "FY2008": 0.1508,
+        "FY2009": 0.2529,
+        "FY2010": 0.2116,
+        "FY2011": 0.1799,
+        "FY2012": 0.2116,
+        "FY2013": 0.1948,
+        "FY2014": 0.2052,
+        "FY2015": 0.23,
+        "FY2016": 0.2228,
+        "FY2017": 0.2065
+      },
+      "passed": [
+        "E2 organic ROIC >= 13.0% (RMB base 8.0% + 5%) in 10 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E5 incremental organic ROIC FY2008-FY2017 = 24.8% (need >= 13.0%)",
+        "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+        "E7 3-year free cash flow 8,926.29 vs NOPAT 9,122.4 (98%, need >= 50%); latest year 3,137.46",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 14/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2018-04-19, on or before analysis date 2018-04-19"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "17 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency RMB, price currency HKD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 1,205.91 vs period-end count 1,205.91 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 1,205.91 vs period-end 1,205.91 + dilution 0"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 3,794.04 − senior 0) ÷ EPS 3.149 = 1,204.84 vs weighted average 1,204.93 (gap 0.01%); passes at ±0.016% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.08%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × 75.2 (price the cap was struck at, 2018-04-18) vs published market cap (user-derived, 18 Apr 2018: 75.20 x 1,206,187,417 shares (31 Mar 2018) = HK$90,705,293,758): 90,684.5 vs 90,705.3 (gap 0.02%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Wednesday 18 Apr 2018 HKEX close (last close before the 2018-04-19 as-of; FY2017 annual report published 12 Apr 2018 per the company's 2018 ESG report). Supplied by Mike: East Money unadjusted and Yahoo agree"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "2 sources within ±2% of 75.2"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 20,929.5 − debt 19,078.7 + subsequent events 0 = net cash 1,850.75; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 2017-12-31"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2008', 'FY2009', 'FY2010', 'FY2011', 'FY2012', 'FY2013', 'FY2014', 'FY2015', 'FY2016', 'FY2017']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 cash roll-forward: 5,893.69 vs 5,893.7 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2015",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2015 equity roll-forward: 14,710.9 vs 14,710.9 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2016",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2016 cash roll-forward: 5,562.8 vs 5,562.8 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2016",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2016 equity roll-forward: 14,726.8 vs 14,726.8 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2017",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2017 cash roll-forward: 6,784.59 vs 6,784.58 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2017",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2017 equity roll-forward: 15,989.4 vs 16,106.4 (gap 0.73%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "5-year free cash flow 13,556.5 vs distributions, acquisitions and change in net cash 13,359.7: 13,753.3 vs 13,556.5 (gap 1.45%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 3,029.13 vs computed (latest revenue 19,825 × 3-year average owner-earnings margin) 3,029.13 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 3,029.13 vs average free cash flow 2,975.43"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "PASS",
+      "affects": "currency conversion",
+      "detail": "1 dated fixing(s)"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 14/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 2018-04-19, on or before analysis date 2018-04-19"
+    }
+  ],
+  "inputs_file": "inputs_1044-2018.json",
+  "inputs_sha256": "54dffaf6afc275615f8306737b5ba9ebfd835af393d157493268c7fdc7f751a1"
+}

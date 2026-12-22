@@ -1,0 +1,130 @@
+{
+ "ticker": "600519",
+ "validation": "validation_600519-2017.json",
+ "owner_earnings": 16695.0722,
+ "treasury": {
+  "cash": 66854.96,
+  "short_term_investments": 450.83,
+  "term_deposits": 0,
+  "restricted_cash": 4060.17,
+  "debt": [
+   10778.82
+  ]
+ },
+ "diluted_shares": 1256.1978,
+ "price": 400.53,
+ "currency": "RMB",
+ "discount_rate": 0.11,
+ "discount_rate_reason": "RMB base = 10% + (China 10y 3.46% - US 10y 2.25%) = 11.21%, rounded to 0.5 -> 11.0% (floor 8%); Step 3b: variability +0.0 (0 operating-profit falls >15% in FY2007-16), moat wide, leverage 0, cyclical 0",
+ "terminal_growth_cap": 0.0346,
+ "terminal_growth_cap_reason": "min(r - 7 points, China 10-year 3.46% on 21 Apr 2017)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "wide",
+  "net_debt_ebitda": 0.0,
+  "cyclical": false,
+  "window": "FY2007-FY2016"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.15,
+  "basis": "lower of 5-yr average organic ROIC 76.2% (FY2012-16) and incremental 73.6% (FY2011->16), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Minority interests (book)",
+   "amount": -3004.41,
+   "reason": "addendum §5: NCI at book"
+  },
+  {
+   "label": "Available-for-sale assets (carrying value)",
+   "amount": 29.0,
+   "reason": "addendum §5: investments at carrying value"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.02,
+   "g2": 0.012,
+   "tg": 0.0246,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.07,
+   "g2": 0.042,
+   "tg": 0.0346,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1,
+   "g2": 0.06,
+   "tg": 0.0346,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0292,
+   "g2": 0.0175,
+   "tg": 0.0246,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0792,
+   "g2": 0.0475,
+   "tg": 0.0346,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1092,
+   "g2": 0.0655,
+   "tg": 0.0346,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.07916412942882878,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Liquor (营业收入; 茅台酒 ~94% of it)",
+    "weight": 1.0,
+    "cagr": 0.0792,
+    "cagr_used": 0.0792
+   }
+  ],
+  "years": 3,
+  "op_cagr5": 0.1401,
+  "g1": 0.0792,
+  "window": "FY2013-FY2016 (3-year)",
+  "sources": "AR16 and AR14 income statements (营业收入)",
+  "excluded": "product-line split (茅台酒 / 系列酒) not used: the FY2013 product split is not in hand; R1 falls back to total liquor revenue as one driver, as for one-segment issuers (V-2017)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY2011-16 14.01% -> g1 = min(15%, half) = 7.00%; R1: driver growth 7.92%, cap 15.00% -> g1 7.92%"
+}

@@ -1,0 +1,604 @@
+{
+ "meta": {
+  "ticker": "EL",
+  "listing": "NYSE",
+  "analysis_date": "2022-08-26",
+  "fiscal_year_end": "06-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2022-08-26",
+  "blind_scoring": true,
+  "moat_score": 18,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 31,
+  "eq_gate_fired": true
+ },
+ "sources": [
+  {
+   "id": "10K22",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Est\u00e9e Lauder Form 10-K FY2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125022000122/el-20220630.htm",
+   "period": "10K22",
+   "published": "2022-08-24",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K20",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Est\u00e9e Lauder Form 10-K FY2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125020000065/el-20200630.htm",
+   "period": "10K20",
+   "published": "2020-08-28",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K18",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Est\u00e9e Lauder Form 10-K FY2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465918053494/a18-14745_110k.htm",
+   "period": "10K18",
+   "published": "2018-08-24",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K16",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Est\u00e9e Lauder Form 10-K FY2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465916141179/a16-11315_110k.htm",
+   "period": "10K16",
+   "published": "2016-08-24",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K14",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Est\u00e9e Lauder Form 10-K FY2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465914062259/a14-14862_110k.htm",
+   "period": "10K14",
+   "published": "2014-08-21",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 356.904,
+    "source": "10-K FY2022 cover, Class A + Class B at 17 August 2022"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 356.904,
+  "period_end_date": "2022-08-17",
+  "dilutive": 4.9,
+  "valuation_count": 361.804,
+  "weighted_avg_basic": 360.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 2390,
+  "eps_basic": 6.64,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 5590,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "user-supplied (East Money), ~US$99.0bn on 25 Aug 2022",
+    "value": 99000,
+    "currency": "USD",
+    "struck_at_price": 277.32,
+    "struck_on": "2022-08-25",
+    "basis_note": "USER-DERIVED, not published: Mike's own share count x close ('\u63a8\u7b97\u503c'); it implies ~357m shares, which tests the cover count only to the extent his share source is independent. No dated published total cap was found (HALO 11 Aug 2022 'US$62.62B' appears to count Class A only)."
+   }
+  ]
+ },
+ "price": {
+  "value": 277.32,
+  "currency": "USD",
+  "date": "2022-08-25",
+  "basis": "ordinary",
+  "p1_timestamp": "Thursday 25 Aug 2022 NYSE close (last close before the 2022-08-26 as-of), raw traded price supplied by the user (East Money): +4.48% on a previous close of 265.43",
+  "sources": [
+   {
+    "name": "East Money, unadjusted daily close (user-supplied 2026-12-10)",
+    "value": 277.32,
+    "date": "2022-08-25"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2022-06-30",
+  "cash": 3957,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   268,
+   5144
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2013",
+    "period_end": "2013-06-30",
+    "basis": "filed",
+    "source": "10K14",
+    "revenue": 10181.7,
+    "op_profit": 1526.0,
+    "non_operating": 0,
+    "pretax": 1475.2,
+    "tax": 451.4,
+    "ni": 1019.8,
+    "invested_capital_organic": 2405.5000000000005,
+    "net_cash_end": 151.4000000000001,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-06-30",
+    "basis": "filed",
+    "source": "10K16",
+    "revenue": 10968.8,
+    "op_profit": 1827.6,
+    "non_operating": 0,
+    "pretax": 1776.8,
+    "tax": 567.7,
+    "ni": 1204.1,
+    "invested_capital_organic": 2817.7,
+    "net_cash_end": 285.9999999999998,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)",
+    "basis_note": "income statement from the FY2016 10-K; balance sheet from the FY2014 10-K"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-06-30",
+    "basis": "filed",
+    "source": "10K16",
+    "revenue": 10780.4,
+    "op_profit": 1606.3,
+    "non_operating": 0,
+    "pretax": 1560.6,
+    "tax": 467.2,
+    "ni": 1088.9,
+    "invested_capital_organic": 2375.3,
+    "net_cash_end": -99.79999999999995,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-06-30",
+    "basis": "filed",
+    "source": "10K18",
+    "revenue": 11262.0,
+    "op_profit": 1610.0,
+    "non_operating": 0,
+    "pretax": 1555.0,
+    "tax": 434.0,
+    "ni": 1115.0,
+    "invested_capital_organic": 2420.5,
+    "net_cash_end": -858.0999999999999,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)",
+    "basis_note": "income statement from the FY2018 10-K (rounded to $m); balance sheet from the FY2016 10-K"
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-06-30",
+    "basis": "filed",
+    "source": "10K18",
+    "revenue": 11824.0,
+    "op_profit": 1692.0,
+    "non_operating": 0,
+    "pretax": 1617.0,
+    "tax": 361.0,
+    "ni": 1249.0,
+    "invested_capital_organic": 3587,
+    "net_cash_end": -1831,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)"
+   },
+   {
+    "fy": "FY2018",
+    "period_end": "2018-06-30",
+    "basis": "filed",
+    "source": "10K20",
+    "revenue": 13683,
+    "op_profit": 2055,
+    "non_operating": 0,
+    "pretax": 1980,
+    "tax": 863,
+    "ni": 1108,
+    "invested_capital_organic": 3425,
+    "net_cash_end": -829,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)",
+    "ocf": 2562,
+    "capex": 629,
+    "da": 531,
+    "dividends": 546,
+    "buybacks": 759,
+    "acquisitions": 0,
+    "issuance": 0,
+    "other_cash_uses": -200,
+    "cash_begin": 1136,
+    "icf": -358,
+    "cff": -1172,
+    "fx_effect": 13,
+    "cash_end": 2181,
+    "equity_begin": 4384,
+    "equity_end": 4688,
+    "oci_and_other": 501,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)",
+    "basis_note": "income statement as presented in the FY2020 10-K (operating income 2,055 vs 2,052 in the FY2018 10-K); tax includes the US Tax Act charge; balance sheet from the FY2018 10-K"
+   },
+   {
+    "fy": "FY2019",
+    "period_end": "2019-06-30",
+    "basis": "filed",
+    "source": "10K20",
+    "revenue": 14863,
+    "op_profit": 2313,
+    "non_operating": 0,
+    "pretax": 2307,
+    "tax": 513,
+    "ni": 1785,
+    "invested_capital_organic": 3407,
+    "net_cash_end": -425,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)",
+    "ocf": 2517,
+    "capex": 744,
+    "da": 557,
+    "dividends": 609,
+    "buybacks": 1555,
+    "acquisitions": 0,
+    "issuance": 0,
+    "other_cash_uses": -683,
+    "cash_begin": 2181,
+    "icf": 473,
+    "cff": -2173,
+    "fx_effect": -11,
+    "cash_end": 2987,
+    "equity_begin": 4688,
+    "equity_end": 4386,
+    "oci_and_other": 77,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)"
+   },
+   {
+    "fy": "FY2020",
+    "period_end": "2020-06-30",
+    "basis": "filed",
+    "source": "10K22",
+    "revenue": 14294,
+    "op_profit": 606,
+    "non_operating": 0,
+    "pretax": 1046,
+    "tax": 350,
+    "ni": 684,
+    "invested_capital_organic": 6963,
+    "net_cash_end": -1114,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)",
+    "ocf": 2280,
+    "capex": 623,
+    "da": 611,
+    "dividends": 503,
+    "buybacks": 893,
+    "acquisitions": 1047,
+    "issuance": 0,
+    "other_cash_uses": 28,
+    "cash_begin": 2987,
+    "icf": -1698,
+    "cff": 1461,
+    "fx_effect": -8,
+    "cash_end": 5022,
+    "equity_begin": 4386,
+    "equity_end": 3935,
+    "oci_and_other": 261,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)",
+    "basis_note": "operating income after goodwill impairment 812 and other intangible / long-lived impairments 614 (Too Faced, BECCA, GlamGlow); leases on balance sheet from FY2020; balance sheet from the FY2020 10-K"
+   },
+   {
+    "fy": "FY2021",
+    "period_end": "2021-06-30",
+    "basis": "filed",
+    "source": "10K22",
+    "revenue": 16215,
+    "op_profit": 2618,
+    "non_operating": 0,
+    "pretax": 3331,
+    "tax": 456,
+    "ni": 2870,
+    "invested_capital_organic": 8488,
+    "net_cash_end": -611,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)",
+    "ocf": 3631,
+    "capex": 637,
+    "da": 651,
+    "dividends": 753,
+    "buybacks": 733,
+    "acquisitions": 1065,
+    "issuance": 0,
+    "other_cash_uses": 162,
+    "cash_begin": 5022,
+    "icf": -1864,
+    "cff": -1892,
+    "fx_effect": 61,
+    "cash_end": 4958,
+    "equity_begin": 3935,
+    "equity_end": 6057,
+    "oci_and_other": 738,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)",
+    "basis_note": "other income 847 (DECIEM remeasurement gain) sits below operating income; DECIEM consolidated from May 2021 (intangibles and redeemable NCI)"
+   },
+   {
+    "fy": "FY2022",
+    "period_end": "2022-06-30",
+    "basis": "filed",
+    "source": "10K22",
+    "revenue": 17737,
+    "op_profit": 3170,
+    "non_operating": 0,
+    "pretax": 3036,
+    "tax": 628,
+    "ni": 2390,
+    "invested_capital_organic": 8186,
+    "net_cash_end": -1455,
+    "op_profit_basis": "reported operating income (after restructuring charges and impairments)",
+    "ocf": 3040,
+    "capex": 1040,
+    "da": 727,
+    "dividends": 840,
+    "buybacks": 2309,
+    "acquisitions": 3,
+    "issuance": 0,
+    "other_cash_uses": -98,
+    "cash_begin": 4958,
+    "icf": -945,
+    "cff": -3036,
+    "fx_effect": -60,
+    "cash_end": 3957,
+    "equity_begin": 6057,
+    "equity_end": 5590,
+    "oci_and_other": 292,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, and OCI (hedges, translation)"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2020": {
+    "op_profit": 606,
+    "non_operating": 0,
+    "da": 611,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3166,
+    "maintenance_capex": 623
+   },
+   "FY2021": {
+    "op_profit": 2618,
+    "non_operating": 0,
+    "da": 651,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3166,
+    "maintenance_capex": 637
+   },
+   "FY2022": {
+    "op_profit": 3170,
+    "non_operating": 0,
+    "da": 727,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3166,
+    "maintenance_capex": 727
+   }
+  },
+  "adjustments": [],
+  "value": 1545.9243,
+  "maintenance_capex_basis": "Greenwald (additions to PP&E less (PP&E + intangibles) / revenue x revenue growth), floored at total depreciation and amortization, because PP&E depreciation is not printed separately (addendum \u00a75, as MSFT-2017)",
+  "tax_rate_basis": "3-year average of tax / operating profit = 31.7% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D7.tax": "the mechanical rate is the FY2020-22 average of tax / operating income; FY2020 is 57.8% (operating income after non-deductible goodwill impairment, tax also on the 557 other income), FY2021 17.4%, FY2022 19.8%",
+  "D5.dates": "share count is the 10-K cover count at 17 August 2022 (after the 30 June balance sheet), the latest filed count before the as-of date",
+  "D6.cumulative": "other_cash_uses = net investing outflow less capex, acquisitions and the change in short-term investments; proceeds from investments (FY2019: 1,229) sit in it; stock-option proceeds are not itemised",
+  "leases": "operating lease liabilities (2,233) are not treated as debt: lease cost is already inside operating income; right-of-use assets sit in organic capital per \u00a75",
+  "bridge": "redeemable noncontrolling interest (DECIEM put, 842) deducted at book (addendum \u00a75: NCI at book)"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R1 cover",
+   "quote": "At August 17, 2022: Class A 231,361,571; Class B 125,542,029 (in millions: 356.904)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 356.9036,
+    "asked_as": "R1: 'Class A and Class B shares outstanding on the cover (231,361,571 + 125,542,029, 17 Aug 2022)', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R3 statement of earnings",
+   "quote": "Net earnings attributable to The Est\u00e9e Lauder Companies Inc. 2,390",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2390,
+    "asked_as": "R3: 'Net earnings attributable to The Est\u00e9e Lauder Companies Inc.', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R3 statement of earnings",
+   "quote": "Net earnings attributable per share, basic 6.64",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6.64,
+    "asked_as": "R3: 'basic net earnings attributable per share', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R5 balance sheet",
+   "quote": "Total stockholders' equity \u2013 The Est\u00e9e Lauder Companies Inc. 5,590",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5590,
+    "asked_as": "R5: 'Total stockholders' equity attributable to The Est\u00e9e Lauder Companies Inc.', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R5 balance sheet",
+   "quote": "Cash and cash equivalents 3,957",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3957,
+    "asked_as": "R5: 'Cash and cash equivalents', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R5 balance sheet",
+   "quote": "no short-term investments line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "R5: 'any short-term investments line \u2014 none printed', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R5 balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "R5: 'any term or time deposits line \u2014 none printed', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2022].revenue": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R3 statement of earnings",
+   "quote": "Net sales 17,737",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 17737,
+    "asked_as": "R3: 'Net sales', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2022].op_profit": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R3 statement of earnings",
+   "quote": "Operating income 3,170",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3170,
+    "asked_as": "R3: 'Operating income', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2022].ni": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R3 statement of earnings",
+   "quote": "Net earnings attributable to The Est\u00e9e Lauder Companies Inc. 2,390",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2390,
+    "asked_as": "R3: 'Net earnings attributable to The Est\u00e9e Lauder Companies Inc.', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2022].da": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R8 cash flows",
+   "quote": "Depreciation and amortization 727",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 727,
+    "asked_as": "R8: 'Depreciation and amortization', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2022].capex": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R8 cash flows",
+   "quote": "Capital expenditures (1,040)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1040,
+    "asked_as": "R8: 'Capital expenditures (printed -1,040)', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2022].ocf": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R8 cash flows",
+   "quote": "Net cash flows provided by operating activities 3,040",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3040,
+    "asked_as": "R8: 'Net cash flows provided by operating activities', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R5 balance sheet",
+   "quote": "Current debt 268",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 268,
+    "asked_as": "R5: 'Current debt', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K22",
+   "page": "R5 balance sheet",
+   "quote": "Long-term debt 5,144",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5144,
+    "asked_as": "R5: 'Long-term debt', FY2022 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

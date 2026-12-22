@@ -1,0 +1,69 @@
+{
+ "evidence_cutoff": "2019-11-07",
+ "moat": {
+  "pricing_power": {
+   "score": 3,
+   "evidence": "Scored 3, between anchors 1 and 5. Price was pushed up: iPhone X launched at $999 (Sep 2017) and iPhone XS Max at $1,099 (Sep 2018), and revenue rose from 229,234 (FY2017) to 265,595 (FY2018). Volume did not hold, though. The Jan 2 2019 letter cut guidance, citing fewer iPhone upgrades. FY2019 revenue fell to 260,174, with iPhone revenue down ~14% (FY2019 10-K). The Sep 2019 iPhone 11 opened at $699, below the $749 of the XR. Reported gross margin, from the 10-Ks recalled as general knowledge (the file has no gross profit line): 43.9% FY2012, 37.6% FY2013, 38-40% FY2014-FY2018 and 37.8% FY2019. That is a ~6-point peak-to-trough swing, but within \u00b13 points outside FY2012. Operating margin from the file: 35.3% FY2012, 30.5% FY2015, 26.7% FY2018, 24.6% FY2019."
+  },
+  "customer_retention": {
+   "score": 4,
+   "evidence": "Scored 4, between 3 and 5. There is no contractual renewal metric, and the file has no retention data. Pre-cutoff public facts: the active installed base was 1.4bn devices (Jan 2019 call), up from 1.3bn (Jan 2018). Paid subscriptions exceeded 450m (Q4 FY19 call, 30 Oct 2019). Services revenue was ~$46.3bn in FY2019 (+16%). iCloud data and App Store purchases create switching friction. Not 5: switching is not contractually or regulatorily costly, and the FY2019 iPhone decline shows that upgrade cycles lengthen."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "evidence": "Mixed, so scored 3. Global smartphone unit share drifted to ~13-15% in 2018-19 from ~15-18% in 2012-2015 (IDC-type counts), and Huawei passed Apple as the #2 vendor by units in 2018. Greater China weakness was cited in the Jan 2019 guidance cut. Against that, US smartphone share stayed around 40%+, Apple held most premium-tier industry profit, and Apple Watch and AirPods led their categories (wearables ~$24.5bn FY2019). The net movement is roughly within a few points."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "evidence": "Operating capital excluding cash, securities and goodwill was near zero or negative: -2,329 (FY2010), 4,427 (FY2012), -4,640 (FY2015), -401 (FY2016), 5,368 (FY2017), 11,161 (FY2018) and 10,162 (FY2019; FY2018-19 exclude intangibles and non-current deferred revenue, which sit in other lines). FY2019 NOPAT was 63,930 x (1-15.9%) = ~53,700, so ROIC is far above 100% in every year FY2010-FY2019. On equity, ROE ran 29-61% in every year FY2010-FY2019 (61.1% FY2019, inflated by buybacks shrinking equity), more than 10 points above the 10% rate in 10 of 10 years. Hardware peers earn single-digit margins."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "Scored 4, between 3 and 5. iOS plus the App Store is a two-sided platform, and no third mobile platform succeeded in 10 years despite attractive returns: Windows Phone was effectively abandoned (Microsoft took a ~$7.6bn Nokia write-off in 2015 and ended support in 2017-19), BlackBerry 10 failed and the Amazon Fire Phone failed. That is a structural network barrier. Not 5: in hardware, Android OEMs (Huawei, Xiaomi, Oppo/Vivo) took global and Greater China share in 2014-2019."
+  },
+  "moat_trend": {
+   "score": 2,
+   "evidence": "Scored 2, between 1 and 3. Operating margin (file) fell for four straight years: 30.5% FY2015, 27.8% FY2016, 26.8% FY2017, 26.7% FY2018, 24.6% FY2019. Revenue fell in FY2019 (260,174 vs 265,595) and iPhone revenue fell ~14%. Global unit share drifted down as Huawei passed Apple in 2018. Not 1: management attributed the weakness to Greater China macro and trade tensions, a strong dollar, carrier subsidy reductions and $29 battery replacements (Jan 2 2019 letter), not mainly to competition. The high-margin Services mix (~$46bn, ~64% gross margin FY2019) and wearables growth partly offset it."
+  },
+  "total": 21,
+  "class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 4,
+   "evidence": "Few one-time items. Non-operating income was small: pretax less op = 1,807 FY2019 (2.7% of pretax), 2,005 FY2018 and 2,745 FY2017. There is one material distortion. FY2018 tax of 13,372 (18.3% effective) blends the pre- and post-TCJA rates and includes one-time TCJA remeasurement and transition-tax effects (Dec 2017), so FY2018 NI of 59,531 is not a clean base. FY2019's 15.9% rate (10,481 / 65,737) is the new run-rate. The EU \u20ac13bn Irish state-aid recovery (Aug 2016 decision, paid into escrow 2018, appeal heard Sep 2019) is pending and policy-contingent. The Qualcomm settlement (Apr 2019) was not separated as a line item. Using a normalized ~16-17% tax keeps the gap to reported NI under 10% in FY2017-FY2019."
+  },
+  "class2": {
+   "score": 5,
+   "evidence": "Dilution is negative. Buybacks were 32,900 (FY2017), 72,738 (FY2018) and 66,897 (FY2019), plus dividends of 12,769, 13,712 and 14,119. Weighted diluted shares were ~4,649m in FY2019 (10-K) against ~5,793m in FY2015 (split-adjusted), a ~20% fall in 4 years. There were no equity issuances, and per-share growth exceeds aggregate growth (dilution drag negative). Shareholder returns of 81,016 in FY2019 exceeded FCF of 58,896, funded from net cash, which fell from 153,215 (FY2017) to 97,851 (FY2019) under the stated net-cash-neutral goal (announced 2018). Buyback price vs intrinsic value is not judged here."
+  },
+  "class3": {
+   "score": 5,
+   "evidence": "The portfolio is large and transparent: cash plus securities were 205,898 at FY2019 (48,844 + 51,713 + 105,341), mostly investment-grade fixed income. Its income is reported below operating income, and non-op was only 1,807 in FY2019. The pre-2018 repatriation-tax overhang was resolved by the TCJA deemed repatriation, whose tax is now a recognized liability. The portfolio must be valued net of debt of 108,047 (cp 5,980 + ltd_c 10,260 + ltd 91,807) and of that payable."
+  },
+  "class4": {
+   "score": 5,
+   "evidence": "OCF/NI was above 1.0 every year: 1.33 (FY2010), 1.52 (FY2015), 1.44 (FY2016), 1.33 (FY2017), 1.30 (FY2018), 1.26 (FY2019). The ratio is easing but healthy. Trade DSO held an 18-35 day band (32 days FY2018-FY2019, no >20-day rise). Inventory was 4,106 on revenue 260,174 (~1.6%). Vendor non-trade receivables of 22,878 (FY2019) were matched by payables of 46,236. The 10-K reports no single customer above 10% of net sales."
+  },
+  "class5": {
+   "score": 4,
+   "evidence": "SBC was ~$6.1bn in FY2019 (10-K; ~2.3% of revenue, the 'elevated' 2-5% band), up from 3,586 (1.5%) in FY2015 (file). Apple headlines GAAP EPS with no SBC add-back. The diluted share count fell ~20% FY2015-FY2019, so buybacks far exceeded SBC vesting. Reported FCF (FY2019 OCF 69,391 - capex 10,495 = 58,896) overstates owner cash by the SBC."
+  },
+  "class6": {
+   "score": 5,
+   "evidence": "A widely held US company with no controlling shareholder. The 10-Ks show no material related-party sales, purchases, loans or guarantees."
+  },
+  "class7": {
+   "score": 4,
+   "evidence": "On-balance-sheet debt rose from 0 (FY2012) to 115,680 (FY2017), then fell to 108,047 (FY2019). Off-balance items disclosed in the FY2019 10-K: operating leases remained off the balance sheet (ASC 842 adopted from FY2020, which began 29 Sep 2019) with ~$10bn+ of future payments; manufacturing purchase obligations of several tens of $bn; and the contingent EU state-aid amount (~$14bn in escrow). All are disclosed and covered by gross cash of 205,898, but they belong in a true net-cash figure."
+  },
+  "class8": {
+   "score": 5,
+   "evidence": "Growth is organic. Revenue rose from 65,225 (FY2010) to 260,174 (FY2019) while acquisition spend stayed small: 638 FY2010, 3,765 FY2014 (Beats), 329 FY2017, 721 FY2018, 624 FY2019. Goodwill was 5,717 in FY2017 (~1.5% of total assets); from FY2018 it sits inside other non-current assets. There have been no goodwill impairments. The Intel smartphone-modem deal (~$1bn, announced Jul 2019) is small. ROIC ex-goodwill is effectively unbounded."
+  },
+  "total": 37,
+  "gate_fired": false,
+  "gate_reason": "The gate fires only if 3+ distortion classes show material issues. None is material. Three classes are flagged but not material. Class 1: FY2018 tax and NI are distorted by the TCJA transition, so use FY2019 or a normalized ~16-17% rate. Class 5: SBC is elevated at ~2.3% of revenue. Class 7: pre-ASC 842 leases, purchase commitments and the EU state-aid contingency. Reported GAAP earnings remain a reliable proxy: OCF/NI is above 1.25 in every year FY2010-FY2019, and non-operating income is under 3% of pretax."
+ },
+ "hindsight_caveat": "Figures outside the file (gross margins, smartphone share, installed base, FY2019 SBC and diluted shares, iPhone and Services revenue) are recalled as pre-cutoff general knowledge and could be coloured by knowing Apple's later trajectory. The moat-trend score of 2 was set from the FY2015-FY2019 margin decline alone, without crediting how the Services pivot later played out."
+}

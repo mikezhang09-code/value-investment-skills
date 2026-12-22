@@ -1,0 +1,283 @@
+{
+  "ticker": "MCD",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 25,
+    "NOTE": 1,
+    "FLAG": 1,
+    "SKIP": 6,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 1863.4262,
+    "owner_earnings_alternative": null,
+    "valuation_count": 1396.6000000000001,
+    "net_debt": 6744.200000000001,
+    "price": 46.0625,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 46.0625,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 1356.2,
+    "usable_history": [
+      "FY1988",
+      "FY1989",
+      "FY1990",
+      "FY1991",
+      "FY1992",
+      "FY1993",
+      "FY1994",
+      "FY1995",
+      "FY1996",
+      "FY1997",
+      "FY1998"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY1995-FY1998",
+      "tax_rate_used": 0.2681,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.1414,
+      "organic_incremental": 0.0367,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 0,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY1995": 0.1544,
+        "FY1996": 0.1396,
+        "FY1997": 0.1416,
+        "FY1998": 0.1301
+      },
+      "passed": [
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 0 (max 1)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E6 EQ 30/40 (need >= 28), Step 3.5 gate fired: False (must be stated false)",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 1999-04-07, on or before analysis date 1999-04-07",
+        "E2 needs 10 usable years with invested_capital_organic (has 4), a known cash-flow currency (USD) and a tax rate",
+        "E5 incremental organic ROIC not computable (see E2)",
+        "E7 3-year free cash flow 1,303.8 vs NOPAT 6,003.78 (22%, need >= 50%); latest year 887"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "16 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 1,356.2 vs period-end count 1,356.2 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 1,396.6 vs period-end 1,356.2 + dilution 40.4"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 1,550.1 − senior 0) ÷ EPS 1.14 = 1,359.74 vs weighted average 1,365.3 (gap 0.41%); passes at ±0.439% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.67%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × 38.4375 (price the cap was struck at, 1998-12-31) vs published market cap (companiesmarketcap.com, McDonald's year-end 1998 market cap $52.08B): 52,128.9 vs 52,080 (gap 0.09%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Tuesday 6 Apr 1999 NYSE close $46 1/16 (O 46.375 / H 46.6875 / L 45.6875, volume 2,755,600; prior close 46.375); last close before the 1999-04-07 as-of; FY1998 10-K filed 1999-03-31. Post 2-for-1 split (March 1999). Supplied by Mike: Yahoo raw and stockspricehistory agree"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "2 sources within ±2% of 46.0625"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 299.2 − debt 7,043.4 + subsequent events 0 = net cash -6,744.2; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "cash, debt and share count all as of 1998-12-31"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "11 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY1988', 'FY1989', 'FY1990', 'FY1991', 'FY1992', 'FY1993', 'FY1994', 'FY1995', 'FY1996', 'FY1997', 'FY1998']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY1996",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1996 cash roll-forward: 2,461 vs 2,461 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY1996",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1996 equity roll-forward: 8,718.2 vs 8,718.2 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY1997",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1997 cash roll-forward: 2,442.3 vs 2,442.3 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY1997",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1997 equity roll-forward: 8,851.6 vs 8,851.6 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY1998",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1998 cash roll-forward: 2,766.3 vs 2,766.3 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY1998",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY1998 equity roll-forward: 9,464.7 vs 9,464.7 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "2-year free cash flow 1,218.1 vs distributions, acquisitions and change in net cash 1,218.1: 1,218.1 vs 1,218.1 (gap 0.00%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 1,863.43 vs computed (latest revenue 12,421 × 3-year average owner-earnings margin) 1,863.43 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "NOTE",
+      "affects": "owner earnings",
+      "detail": "owner earnings 1,863.43 vs average free cash flow 434.6 over the same years — free cash flow is after growth capex: 1996-98 capex 6,366 vs D&A 2,418 funded about 2,000 new restaurants a year; Greenwald maintenance capex (1,177 / 1,164 / 881) leaves growth capex of about 2,100 over three years, which is the gap. Owner earnings kept on the house basis"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 19/30 (need >= 24), trend 2/5 (need >= 3), scored on evidence to 1999-04-07, on or before analysis date 1999-04-07; E2 needs 10 usable years with invested_capital_organic (has 4), a known cash-flow currency (USD) and a tax rate; E5 incremental organic ROIC not computable (see E2); E7 3-year free cash flow 1,303.8 vs NOPAT 6,003.78 (22%, need >= 50%); latest year 887"
+    }
+  ],
+  "inputs_file": "inputs_MCD-1999.json",
+  "inputs_sha256": "5643dbdb0ac01b9cae821f19a7b002dba1ec9b65b732fe8c6ab39feeb4e081c7"
+}

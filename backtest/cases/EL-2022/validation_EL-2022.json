@@ -1,0 +1,312 @@
+{
+  "ticker": "EL",
+  "stage": "final",
+  "status": "VERIFIED",
+  "summary": {
+    "PASS": 28,
+    "NOTE": 1,
+    "FLAG": 2,
+    "SKIP": 6,
+    "GAP": 0,
+    "CONFLICT": 0
+  },
+  "consequences": {
+    "verdict": "normal",
+    "conviction_cap": null,
+    "margin_of_safety_add_pts": 0
+  },
+  "conflicts": [],
+  "gaps": [],
+  "derived": {
+    "owner_earnings": 1545.9243,
+    "owner_earnings_alternative": null,
+    "valuation_count": 361.804,
+    "net_debt": 1455,
+    "price": 277.32,
+    "price_currency": "USD",
+    "price_in_reporting_currency": 277.32,
+    "reporting_currency": "USD",
+    "unit": "millions",
+    "ordinary_share_count": 356.904,
+    "usable_history": [
+      "FY2013",
+      "FY2014",
+      "FY2015",
+      "FY2016",
+      "FY2017",
+      "FY2018",
+      "FY2019",
+      "FY2020",
+      "FY2021",
+      "FY2022"
+    ],
+    "windows": null,
+    "roic": {
+      "window": "FY2013-FY2022",
+      "tax_rate_used": 0.3166,
+      "average": null,
+      "incremental": null,
+      "organic_average": 0.3525,
+      "organic_incremental": 0.1944,
+      "note": "organic = invested capital excluding goodwill and acquired intangibles; use it for growth that does not rely on acquisitions"
+    },
+    "cyclical": false,
+    "compounder": {
+      "eligible": false,
+      "cap_years": null,
+      "roic_streak_years": 2,
+      "hurdle": 0.15,
+      "roic_by_year": {
+        "FY2013": 0.4335,
+        "FY2014": 0.4433,
+        "FY2015": 0.4622,
+        "FY2016": 0.4546,
+        "FY2017": 0.3224,
+        "FY2018": 0.41,
+        "FY2019": 0.464,
+        "FY2020": 0.0595,
+        "FY2021": 0.2108,
+        "FY2022": 0.2646
+      },
+      "passed": [
+        "E2 organic ROIC >= 15.0% (USD base 10.0% + 5%) in 9 of the last 10 years (need 8; 0 with organic capital <= 0 and positive NOPAT, counted as met)",
+        "E3 10 years, operating loss year: False, operating-profit falls > 15%: 1 (max 1)",
+        "E4 meta.cyclical = False (must be stated false)",
+        "E5 incremental organic ROIC FY2013-FY2022 = 19.4% (need >= 15.0%)",
+        "E7 3-year free cash flow 6,651 vs NOPAT 4,369.66 (152%, need >= 50%); latest year 2,000",
+        "E8 data status VERIFIED (must be VERIFIED)"
+      ],
+      "failed": [
+        "E1 moat 18/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2022-08-26, on or before analysis date 2022-08-26",
+        "E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+      ],
+      "addendum": "intrinsic-value ADDENDUM 2026-12-10 (compounder track)"
+    }
+  },
+  "checks": [
+    {
+      "id": "D1",
+      "status": "PASS",
+      "affects": "sourcing of verdict-moving numbers",
+      "detail": "15 verdict-moving numbers carry source, page, matching quote and second-pass read"
+    },
+    {
+      "id": "D2",
+      "status": "PASS",
+      "affects": "units and currency",
+      "detail": "unit millions, reporting currency USD, price currency USD"
+    },
+    {
+      "id": "D3.classes",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "sum of 1 class(es) 356.904 vs period-end count 356.904 (gap 0.00%)"
+    },
+    {
+      "id": "D3.valuation_count",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "valuation count 361.804 vs period-end 356.904 + dilution 4.9"
+    },
+    {
+      "id": "D3.eps",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "(NI 2,390 − senior 0) ÷ EPS 6.64 = 359.94 vs weighted average 360 (gap 0.02%); passes at ±0.075% resolution; senior gate = none"
+    },
+    {
+      "id": "D3.weighted",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "weighted average vs period-end gap 0.87%"
+    },
+    {
+      "id": "D3.bvps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "issuer does not report book value per share (required where a method rests on P/B — Check 14)"
+    },
+    {
+      "id": "D3.dps",
+      "status": "SKIP",
+      "affects": "share count",
+      "detail": "no dividend declared for the period"
+    },
+    {
+      "id": "D3.mcap",
+      "status": "PASS",
+      "affects": "share count",
+      "detail": "shares × 277.32 (price the cap was struck at, 2022-08-25) vs published market cap (user-supplied (East Money), ~US$99.0bn on 25 Aug 2022): 98,976.6 vs 99,000 (gap 0.02%)"
+    },
+    {
+      "id": "D4.P1",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "timestamp read: Thursday 25 Aug 2022 NYSE close (last close before the 2022-08-26 as-of), raw traded price supplied by the user (East Money): +4.48% on a previous close of 265.43"
+    },
+    {
+      "id": "D4.P2",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "quote is 1 calendar day(s) old"
+    },
+    {
+      "id": "D4.P3",
+      "status": "PASS",
+      "affects": "price",
+      "detail": "52-week ranges contain all 0 price(s) on file"
+    },
+    {
+      "id": "D4.P4",
+      "status": "SKIP",
+      "affects": "price",
+      "detail": "no price on file for this name"
+    },
+    {
+      "id": "D4.P5",
+      "status": "FLAG",
+      "affects": "price",
+      "detail": "single source (East Money, unadjusted daily close (user-supplied 2026-12-10)) — print ▲ beside the price"
+    },
+    {
+      "id": "D5",
+      "status": "PASS",
+      "affects": "net cash",
+      "detail": "gross cash-like 3,957 − debt 5,412 + subsequent events 0 = net cash -1,455; issuer publishes no liquidity figure"
+    },
+    {
+      "id": "D5.dates",
+      "status": "NOTE",
+      "affects": "net cash",
+      "detail": "treasury as of 2022-06-30 but share count as of 2022-08-17 — share count is the 10-K cover count at 17 August 2022 (after the 30 June balance sheet), the latest filed count before the as-of date"
+    },
+    {
+      "id": "D8.years",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "10 fiscal year(s) on file"
+    },
+    {
+      "id": "D8.basis",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "usable history: ['FY2013', 'FY2014', 'FY2015', 'FY2016', 'FY2017', 'FY2018', 'FY2019', 'FY2020', 'FY2021', 'FY2022']"
+    },
+    {
+      "id": "D8.breaks",
+      "status": "PASS",
+      "affects": "history (growth, normalisation, discount-rate count)",
+      "detail": "no unexplained discontinuity"
+    },
+    {
+      "id": "D6.cash.FY2018",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2018 cash roll-forward: 2,562 vs 2,562 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2018",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2018 equity roll-forward: 4,688 vs 4,688 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2019",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2019 cash roll-forward: 2,987 vs 2,987 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2019",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2019 equity roll-forward: 4,386 vs 4,386 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2020",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2020 cash roll-forward: 5,022 vs 5,022 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2020",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2020 equity roll-forward: 3,935 vs 3,935 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2021",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2021 cash roll-forward: 4,958 vs 4,958 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2021",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2021 equity roll-forward: 6,057 vs 6,057 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cash.FY2022",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2022 cash roll-forward: 3,957 vs 3,957 (gap 0.00%)"
+    },
+    {
+      "id": "D6.equity.FY2022",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "FY2022 equity roll-forward: 5,590 vs 5,590 (gap 0.00%)"
+    },
+    {
+      "id": "D6.cumulative",
+      "status": "PASS",
+      "affects": "statements behind owner earnings",
+      "detail": "5-year free cash flow 10,357 vs distributions, acquisitions and change in net cash 11,200: 9,514 vs 10,357 (gap 8.14%)"
+    },
+    {
+      "id": "D7",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "operating owner earnings handed to the valuation 1,545.92 vs computed (latest revenue 17,737 × 3-year average owner-earnings margin) 1,545.92 (gap 0.00%)"
+    },
+    {
+      "id": "D7.vs_fcf",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "owner earnings 1,545.92 vs average free cash flow 2,217"
+    },
+    {
+      "id": "D7.cyclical",
+      "status": "PASS",
+      "affects": "owner earnings",
+      "detail": "meta.cyclical stated: not cyclical"
+    },
+    {
+      "id": "D9",
+      "status": "SKIP",
+      "affects": "trend statements",
+      "detail": "no year-to-date period on file; trends rest on full fiscal years"
+    },
+    {
+      "id": "D10",
+      "status": "SKIP",
+      "affects": "currency conversion",
+      "detail": "single-currency analysis"
+    },
+    {
+      "id": "D11",
+      "status": "SKIP",
+      "affects": "stake value",
+      "detail": "no listed stake carries value"
+    },
+    {
+      "id": "D12",
+      "status": "FLAG",
+      "affects": "compounder-track eligibility (shadow; never a gap or conflict)",
+      "detail": "NOT ELIGIBLE — E1 moat 18/30 (need >= 24), trend 3/5 (need >= 3), scored on evidence to 2022-08-26, on or before analysis date 2022-08-26; E6 EQ 31/40 (need >= 28), Step 3.5 gate fired: True (must be stated false)"
+    }
+  ],
+  "inputs_file": "inputs_EL-2022.json",
+  "inputs_sha256": "21436fc3e4cbeab322a4e17bb15b0813164a661b29f1a1f6d32fb5a70c1c3989"
+}

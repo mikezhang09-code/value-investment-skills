@@ -1,0 +1,260 @@
+{
+ "case": "MCD-1999",
+ "as_of": "1999-04-07",
+ "documents": [
+  {
+   "id": "10K98",
+   "doc": "McDonald's Form 10-K FY1998 (eleven-year summary 1988-98; statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000095013199001938/0000950131-99-001938.txt",
+   "published": "1999-03-31"
+  },
+  {
+   "id": "10K96",
+   "doc": "McDonald's Form 10-K FY1996",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390897000007/0000063908-97-000007.txt",
+   "published": "1997-03-28"
+  }
+ ],
+ "notes": {
+  "op": "operating income as reported in the eleven-year summary; 1998 includes $322m of special charges (Made For You $162m, home-office productivity $160m)",
+  "ic": "organic invested capital = net property and equipment + accounts and notes receivable + inventories + prepaid and other current assets - accounts payable - income taxes - other taxes - other accrued liabilities. Cash, intangibles, investments in affiliates, miscellaneous assets and accrued interest excluded",
+  "history": "balance-sheet detail obtained for 1995-1998 only (two 10-Ks read); organic ROIC was 12-14% in all four years, below the 15% USD hurdle (10% + 5), so E2 (>= 8 of 10 years at or above the hurdle) cannot pass whatever the six earlier years show",
+  "split": "per-share figures restated for the 2-for-1 split of March 1999 (before the as-of)"
+ },
+ "annual_USD_million": {
+  "FY1988": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 5521,
+   "op": 1288,
+   "pretax": 1046,
+   "ni": 646
+  },
+  "FY1989": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 6066,
+   "op": 1438,
+   "pretax": 1157,
+   "ni": 727
+  },
+  "FY1990": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 6640,
+   "op": 1596,
+   "pretax": 1246,
+   "ni": 802
+  },
+  "FY1991": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 6695,
+   "op": 1679,
+   "pretax": 1299,
+   "ni": 860
+  },
+  "FY1992": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 7133,
+   "op": 1862,
+   "pretax": 1448,
+   "ni": 959
+  },
+  "FY1993": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 7408,
+   "op": 1984,
+   "pretax": 1676,
+   "ni": 1083
+  },
+  "FY1994": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 8321,
+   "op": 2241,
+   "pretax": 1887,
+   "ni": 1224
+  },
+  "FY1995": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 9795,
+   "op": 2601,
+   "pretax": 2169,
+   "ni": 1427,
+   "cash": 334.8,
+   "ar": 413.6,
+   "inv": 58.0,
+   "prepaid": 149.4,
+   "ppe": 12811.3,
+   "intang": 534.8,
+   "affil": 656.9,
+   "np": 413.0,
+   "ap": 564.3,
+   "taxp": 55.4,
+   "othtax": 127.1,
+   "accint": 117.4,
+   "accr": 352.5,
+   "ltd_c": 165.2,
+   "ltd": 4257.8,
+   "equity": 7861.3,
+   "bs_src": "10K96"
+  },
+  "FY1996": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 10687,
+   "op": 2633,
+   "pretax": 2251,
+   "ni": 1573,
+   "cash": 329.9,
+   "ar": 495.4,
+   "inv": 69.6,
+   "prepaid": 207.6,
+   "ppe": 14352.1,
+   "intang": 747.0,
+   "affil": 694.0,
+   "np": 597.8,
+   "ap": 638.0,
+   "taxp": 22.5,
+   "othtax": 136.7,
+   "accint": 121.7,
+   "accr": 523.1,
+   "ltd_c": 95.5,
+   "ltd": 4830.1,
+   "equity": 8718.2,
+   "bs_src": "10K96",
+   "tax": 678.4,
+   "ocf": 2461.0,
+   "capex": 2375.3,
+   "da": 742.9,
+   "cash_begin": 334.8,
+   "icf": -2570.3,
+   "cff": 104.4,
+   "fx": 0,
+   "cash_end": 329.9,
+   "div": 232.0,
+   "buyback": 599.9,
+   "issuance": 0,
+   "acq": 137.7
+  },
+  "FY1997": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 11409,
+   "op": 2808,
+   "pretax": 2407,
+   "ni": 1642,
+   "cash": 341.4,
+   "ar": 483.5,
+   "inv": 70.5,
+   "prepaid": 246.9,
+   "ppe": 14961.4,
+   "intang": 827.5,
+   "affil": 634.8,
+   "np": 1293.8,
+   "ap": 650.6,
+   "taxp": 52.5,
+   "othtax": 148.5,
+   "accint": 107.1,
+   "accr": 396.4,
+   "ltd_c": 335.6,
+   "ltd": 4834.1,
+   "equity": 8851.6,
+   "bs_src": "10K98",
+   "tax": 764.8,
+   "ocf": 2442.3,
+   "capex": 2111.2,
+   "da": 793.8,
+   "cash_begin": 329.9,
+   "icf": -2217.2,
+   "cff": -213.6,
+   "fx": 0,
+   "cash_end": 341.4,
+   "div": 247.7,
+   "buyback": 755.1,
+   "issuance": 0,
+   "acq": 113.6
+  },
+  "FY1998": {
+   "src": "10K98 eleven-year summary",
+   "revenue": 12421,
+   "op": 2762,
+   "pretax": 2307,
+   "ni": 1550.1,
+   "cash": 299.2,
+   "ar": 609.4,
+   "inv": 77.3,
+   "prepaid": 323.5,
+   "ppe": 16041.6,
+   "intang": 973.1,
+   "affil": 854.1,
+   "np": 686.8,
+   "ap": 621.3,
+   "taxp": 94.2,
+   "othtax": 143.5,
+   "accint": 132.3,
+   "accr": 651.0,
+   "ltd_c": 168.0,
+   "ltd": 6188.6,
+   "equity": 9464.7,
+   "bs_src": "10K98",
+   "tax": 757.3,
+   "ocf": 2766.3,
+   "capex": 1879.3,
+   "da": 881.1,
+   "cash_begin": 341.4,
+   "icf": -1948.2,
+   "cff": -860.3,
+   "fx": 0,
+   "cash_end": 299.2,
+   "div": 240.5,
+   "buyback": 1089.8,
+   "issuance": 0,
+   "acq": 118.4,
+   "shares_out": 1356.2,
+   "shares_issued": 1660.6,
+   "shares_treasury": 304.4,
+   "w_diluted": 1405.7,
+   "eps_diluted": 1.1,
+   "put_options": 59.5,
+   "special_charges": 322,
+   "eps_basic": 1.14,
+   "w_basic": 1365.3
+  }
+ },
+ "segments_R1": {
+  "window": "FY1997-FY1998 (1-year)",
+  "source": "10K98 segment note",
+  "segments": [
+   {
+    "name": "U.S.",
+    "revenue_start": 4602.7,
+    "revenue_latest": 4868.1,
+    "profit_latest": 1043.9
+   },
+   {
+    "name": "Europe",
+    "revenue_start": 3931.5,
+    "revenue_latest": 4466.7,
+    "profit_latest": 1139.8
+   },
+   {
+    "name": "Asia/Pacific",
+    "revenue_start": 1522.8,
+    "revenue_latest": 1633.2,
+    "profit_latest": 351.4
+   },
+   {
+    "name": "Latin America",
+    "revenue_start": 709.2,
+    "revenue_latest": 814.7,
+    "profit_latest": 184.7
+   },
+   {
+    "name": "Other (Canada, Middle East, Africa)",
+    "revenue_start": 642.6,
+    "revenue_latest": 638.7,
+    "profit_latest": 118.2
+   }
+  ],
+  "excluded": "Corporate (operating income -76.1)"
+ },
+ "us10y": {
+  "value": 0.0523,
+  "source": "10-year Treasury, March 1999 average 5.23% (published 6 Apr 1999; macroradar as-of 1999-04-06). r - 7 binds"
+ }
+}

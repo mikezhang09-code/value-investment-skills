@@ -1,0 +1,131 @@
+{
+ "ticker": "GOOGL",
+ "validation": "validation_GOOGL-2018.json",
+ "owner_earnings": 18430.0583,
+ "treasury": {
+  "cash": 10715,
+  "short_term_investments": 91156,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   3969
+  ]
+ },
+ "diluted_shares": 705.698,
+ "price": 1054.56,
+ "currency": "USD",
+ "discount_rate": 0.105,
+ "discount_rate_reason": "USD base 10.0% + Step 3b: variability +0.0 (0 operating-income falls >15% in FY2008-17), moat narrow, leverage 0 (net debt / EBITDA -2.96), cyclical 0",
+ "terminal_growth_cap": 0.0283,
+ "terminal_growth_cap_reason": "min(r - 7 points, US 10-year 2.83% on 12 Feb 2018)",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": -2.96,
+  "cyclical": false,
+  "window": "FY2008-FY2017"
+ },
+ "reinvestment": {
+  "ronic": 0.3875,
+  "terminal_ronic": 0.125,
+  "basis": "lower of 5-yr average organic ROIC 38.8% (FY2013-17) and incremental 39.2% (FY2012->17), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Non-marketable investments (carrying value)",
+   "amount": 7813,
+   "reason": "addendum \u00a75: investments at carrying value"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0271,
+   "g2": 0.0163,
+   "tg": 0.0183,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0771,
+   "g2": 0.0463,
+   "tg": 0.0283,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1071,
+   "g2": 0.0643,
+   "tg": 0.0283,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.1,
+   "g2": 0.06,
+   "tg": 0.0183,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0283,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.0283,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.21283558872236163,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Google",
+    "weight": 1.0,
+    "cagr": 0.2128,
+    "cagr_used": 0.2128
+   },
+   {
+    "name": "Other Bets",
+    "weight": 0.0,
+    "cagr": 0.6442,
+    "cagr_used": 0.25
+   }
+  ],
+  "years": 2,
+  "op_cagr5": 0.1543,
+  "g1": 0.15,
+  "window": "FY2015-FY2017 (2-year; segments exist from the Alphabet reorganisation of Oct 2015)",
+  "sources": "10-K FY2017 XBRL R78 (revenue by segment), R79 (operating income by segment)",
+  "excluded": "reconciling items (FY2017 -3,407, incl. the 2,736 European Commission fine)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating income 5-yr CAGR FY2012-17 15.43% -> g1 = min(15%, half) = 7.71%; R1: driver growth 21.28%, cap 15.00% -> g1 15.00%. Other Bets is loss-making (weight 0), so R1's driver is Google-segment revenue growth"
+}

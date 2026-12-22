@@ -1,0 +1,635 @@
+{
+ "meta": {
+  "ticker": "V",
+  "listing": "NYSE",
+  "analysis_date": "2017-11-24",
+  "fiscal_year_end": "09-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2017-11-24",
+  "blind_scoring": true,
+  "moat_score": 26,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 33,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Form 10-K FY2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316117000044/v093017.htm",
+   "period": "10K17",
+   "published": "2017-11-17",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Form 10-K FY2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316115000013/v093015.htm",
+   "period": "10K15",
+   "published": "2015-11-20",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Form 10-K FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316113000011/v09301310-k.htm",
+   "period": "10K13",
+   "published": "2013-11-21",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Form 10-K FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312511315956/d218694d10k.htm",
+   "period": "10K11",
+   "published": "2011-11-18",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Form 10-K FY2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312510265236/d10k.htm",
+   "period": "10K10",
+   "published": "2010-11-19",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K09",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Visa Form 10-K FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000119312509239249/d10k.htm",
+   "period": "10K09",
+   "published": "2009-11-20",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 2344.807,
+    "source": "class A equivalents on an as-converted basis (10-K FY2017 cover at 10 Nov 2017; preferred as-converted at 30 Sep 2017)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 2344.807,
+  "period_end_date": "2017-11-10",
+  "dilutive": 0.0,
+  "valuation_count": 2344.807,
+  "weighted_avg_basic": 2395,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 6699,
+  "eps_basic": 2.8,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 32760,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "user-supplied data-provider total, 22 Nov 2017: US$250.34bn on a diluted basis (~2,259m shares)",
+    "value": 250340,
+    "currency": "USD",
+    "struck_at_price": 110.82,
+    "struck_on": "2017-11-22",
+    "basis_note": "USER-SUPPLIED, not a published article. The provider total (~2,259m) appears to count all common classes as converted but not the series B/C preferred (76m as-converted at 30 Sep 2017): 2,259 + 76 = 2,335m vs 2,344.8m used here (0.4%). Mike's other figures: Class A only $200.97bn = 1,813.5m shares, matching the 10-K cover's 1,813,463,251 exactly; 'all classes as-converted ~2,247m' $249.05bn (basis not reconciled)."
+   }
+  ]
+ },
+ "price": {
+  "value": 110.82,
+  "currency": "USD",
+  "date": "2017-11-22",
+  "basis": "ordinary",
+  "p1_timestamp": "Wednesday 22 Nov 2017 NYSE close (last close before the 2017-11-24 as-of; 23 Nov Thanksgiving). Mike first supplied 111.71 (East Money), then 110.82 from a second source (close; open 111.70); 110.82 is corroborated independently, so 111.71 is treated as the open, not the close",
+  "sources": [
+   {
+    "name": "User-supplied second source (2026-12-10): close 110.82 at 16:00 EST, open 111.70",
+    "value": 110.82,
+    "date": "2017-11-22"
+   },
+   {
+    "name": "Investing.com, 24 Nov 2017 close report: Visa +1.15 to 111.97 (implies 110.82 on 22 Nov)",
+    "value": 110.82,
+    "date": "2017-11-22"
+   },
+   {
+    "name": "Stockchase, opinion dated 22 Nov 2017: stock price $110.82",
+    "value": 110.82,
+    "date": "2017-11-22"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2017-09-30",
+  "cash": 9874,
+  "short_term_investments": 3564,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1749,
+   16618
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2008",
+    "period_end": "2008-09-30",
+    "basis": "filed",
+    "source": "10K09",
+    "revenue": 6263,
+    "op_profit": 1232,
+    "non_operating": 0,
+    "pretax": 1336,
+    "tax": 532,
+    "ni": 804,
+    "invested_capital_organic": 12776,
+    "net_cash_end": 5334,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "basis_note": "first fiscal year after the October 2007 reorganisation and March 2008 IPO; operating income after litigation provisions; balance sheet and income statement from the FY2009 10-K (full text, not XBRL)"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-09-30",
+    "basis": "filed",
+    "source": "10K10",
+    "revenue": 6911,
+    "op_profit": 3538,
+    "non_operating": 0,
+    "pretax": 4000,
+    "tax": 1648,
+    "ni": 2353,
+    "invested_capital_organic": 11594,
+    "net_cash_end": 4732,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "basis_note": "balance sheet from the FY2010 10-K (full text); income statement from the FY2011 10-K"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-09-30",
+    "basis": "filed",
+    "source": "10K11",
+    "revenue": 8065,
+    "op_profit": 4589,
+    "non_operating": 0,
+    "pretax": 4638,
+    "tax": 1674,
+    "ni": 2966,
+    "invested_capital_organic": 12275,
+    "net_cash_end": 4051,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-09-30",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 9188,
+    "op_profit": 5456,
+    "non_operating": 0,
+    "pretax": 5656,
+    "tax": 2010,
+    "ni": 3650,
+    "invested_capital_organic": 12482,
+    "net_cash_end": 3398,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "basis_note": "income statement from the FY2013 10-K; balance sheet from the FY2011 10-K"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-09-30",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 10421,
+    "op_profit": 2139,
+    "non_operating": 0,
+    "pretax": 2207,
+    "tax": 65,
+    "ni": 2144,
+    "invested_capital_organic": 11875,
+    "net_cash_end": 2817,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "basis_note": "operating income after a 4,100 litigation provision (U.S. covered litigation, interchange settlement)"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-09-30",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 11778,
+    "op_profit": 7239,
+    "non_operating": 0,
+    "pretax": 7257,
+    "tax": 2277,
+    "ni": 4980,
+    "invested_capital_organic": 11737,
+    "net_cash_end": 4255,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "ocf": 3022,
+    "capex": 471,
+    "da": 397,
+    "dividends": 864,
+    "buybacks": 5365,
+    "acquisitions": 0,
+    "issuance": 0,
+    "other_cash_uses": -633,
+    "cash_begin": 2074,
+    "icf": -1164,
+    "cff": -1746,
+    "fx_effect": 0,
+    "cash_end": 2186,
+    "equity_begin": 27630,
+    "equity_end": 26870,
+    "oci_and_other": 489,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, OCI, and FY2016 preferred stock issued for Visa Europe (5,717 at 30 Sep 2016)",
+    "basis_note": "income statement and cash flow from the FY2015 10-K; balance sheet from the FY2013 10-K"
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-09-30",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 12702,
+    "op_profit": 7697,
+    "non_operating": 0,
+    "pretax": 7724,
+    "tax": 2286,
+    "ni": 5438,
+    "invested_capital_organic": 11920,
+    "net_cash_end": 3950,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "ocf": 7205,
+    "capex": 553,
+    "da": 435,
+    "dividends": 1006,
+    "buybacks": 4118,
+    "acquisitions": 149,
+    "issuance": 0,
+    "other_cash_uses": 329,
+    "cash_begin": 2186,
+    "icf": -941,
+    "cff": -6478,
+    "fx_effect": -1,
+    "cash_end": 1971,
+    "equity_begin": 26870,
+    "equity_end": 27413,
+    "oci_and_other": 229,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, OCI, and FY2016 preferred stock issued for Visa Europe (5,717 at 30 Sep 2016)",
+    "basis_note": "operating income after a 453 litigation provision"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-09-30",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 13880,
+    "op_profit": 9064,
+    "non_operating": 0,
+    "pretax": 8995,
+    "tax": 2667,
+    "ni": 6328,
+    "invested_capital_organic": 11943,
+    "net_cash_end": 6015,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "ocf": 6584,
+    "capex": 414,
+    "da": 494,
+    "dividends": 1177,
+    "buybacks": 2910,
+    "acquisitions": 93,
+    "issuance": 0,
+    "other_cash_uses": 410,
+    "cash_begin": 1971,
+    "icf": -1435,
+    "cff": -3603,
+    "fx_effect": 1,
+    "cash_end": 3518,
+    "equity_begin": 27413,
+    "equity_end": 29842,
+    "oci_and_other": 188,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, OCI, and FY2016 preferred stock issued for Visa Europe (5,717 at 30 Sep 2016)",
+    "basis_note": "income statement and cash flow from the FY2017 10-K; balance sheet from the FY2015 10-K"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-09-30",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 15082,
+    "op_profit": 7883,
+    "non_operating": 0,
+    "pretax": 8012,
+    "tax": 2021,
+    "ni": 5991,
+    "invested_capital_organic": 27115,
+    "net_cash_end": -6944,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "ocf": 5574,
+    "capex": 523,
+    "da": 502,
+    "dividends": 1350,
+    "buybacks": 7157,
+    "acquisitions": 9082,
+    "issuance": 0,
+    "other_cash_uses": 489,
+    "cash_begin": 3518,
+    "icf": -10916,
+    "cff": 7477,
+    "fx_effect": -34,
+    "cash_end": 5619,
+    "equity_begin": 29842,
+    "equity_end": 32912,
+    "oci_and_other": 5586,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, OCI, and FY2016 preferred stock issued for Visa Europe (5,717 at 30 Sep 2016)",
+    "basis_note": "operating income after the 1,877 Visa Europe Framework Agreement loss (non-cash, on the Visa Europe acquisition, June 2016); senior notes 15,971 issued; buybacks include 170 of class C"
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-09-30",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 18358,
+    "op_profit": 12144,
+    "non_operating": 0,
+    "pretax": 11694,
+    "tax": 4995,
+    "ni": 6699,
+    "invested_capital_organic": 27983,
+    "net_cash_end": -4929,
+    "op_profit_basis": "reported operating income (after litigation provisions and the FY2016 Visa Europe Framework Agreement loss)",
+    "ocf": 9208,
+    "capex": 707,
+    "da": 556,
+    "dividends": 1579,
+    "buybacks": 6891,
+    "acquisitions": 302,
+    "issuance": 0,
+    "other_cash_uses": -1989,
+    "cash_begin": 5619,
+    "icf": 735,
+    "cff": -5924,
+    "fx_effect": 236,
+    "cash_end": 9874,
+    "equity_begin": 32912,
+    "equity_end": 32760,
+    "oci_and_other": 1619,
+    "equity_note": "back-solved: stock-based compensation and option exercises credited to capital, dividends declared vs paid, repurchases recorded vs paid, OCI, and FY2016 preferred stock issued for Visa Europe (5,717 at 30 Sep 2016)"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2015": {
+    "op_profit": 9064,
+    "non_operating": 0,
+    "da": 494,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3206,
+    "maintenance_capex": 414
+   },
+   "FY2016": {
+    "op_profit": 7883,
+    "non_operating": 0,
+    "da": 502,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3206,
+    "maintenance_capex": 502
+   },
+   "FY2017": {
+    "op_profit": 12144,
+    "non_operating": 0,
+    "da": 556,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3206,
+    "maintenance_capex": 556
+   }
+  },
+  "adjustments": [],
+  "value": 7673.4328,
+  "maintenance_capex_basis": "Greenwald (additions to PP&E less (PP&E + intangibles) / revenue x revenue growth), floored at total depreciation and amortization, because PP&E depreciation is not printed separately (addendum \u00a75, as MSFT-2017)",
+  "tax_rate_basis": "3-year average of tax / operating profit = 32.1% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D7.tax": "the mechanical rate is the FY2015-17 average of tax / operating income; FY2015 29.4%, FY2016 25.6%, FY2017 41.1%",
+  "D3.weighted": "the weighted figure is Visa's as-converted class A count used for EPS (2,395); the period-end as-converted count (2,345) is 2.1% lower because of buybacks (6,891 in FY2017) and series B/C preferred conversion-rate adjustments; no split",
+  "D3.mcap": "reconciling item: the series B and C convertible preferred (32 + 44 = 76m class A equivalents at 13.952, R84) are in this count but not in the provider's total (~2,259m). 2,259 + 76 = 2,335m vs 2,344.8m (0.4%); x 110.82 = 258.8bn vs 259.9bn. The provider's class A-only figure (200.97bn = 1,813.5m) matches the cover count exactly",
+  "D5.dates": "class counts are the 10-K cover counts at 10 November 2017; preferred as-converted counts are at 30 September 2017",
+  "D6.cumulative": "other_cash_uses = net investing outflow (or inflow) less capex, acquisitions and the change in current investments; debt issued in FY2016-17 sits in financing; employee stock proceeds not itemised",
+  "dilution": "diluted EPS equals basic (2.80); as-converted count already includes class B, class C and series B/C preferred, so dilutive = 0",
+  "litigation": "U.S. litigation escrow (restricted cash 1,031) and accrued litigation (982) excluded from treasury and capital: they offset",
+  "preferred": "series B/C preferred counted as class A equivalents at 13.952; their conversion rates can be reduced for VE territory covered losses, which would raise per-share value slightly",
+  "bridge": "non-current available-for-sale investments (1,926) added at carrying value (addendum \u00a75)"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R1 cover + R84",
+   "quote": "10 Nov 2017: class A 1,813,463,251; class B 245,513,385 x 1.6483; class C 12,665,935 x 4.0; series B and C preferred as-converted 32 + 44 (R84, 30 Sep 2017) = 2,344.8m class A equivalents",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2344.8,
+    "asked_as": "R1 + R84: 'class A, B, C shares on the cover (1,813,463,251; 245,513,385; 12,665,935 at 10 Nov 2017), converted at the R84 rates', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 statement of operations",
+   "quote": "Net income 6,699",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6699,
+    "asked_as": "R4: 'Net income', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 statement of operations",
+   "quote": "Class A common stock basic earnings per share 2.80",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2.8,
+    "asked_as": "R4: 'Class A common stock basic earnings per share', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Total equity 32,760",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 32760,
+    "asked_as": "R2: 'Total equity', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Cash and cash equivalents 9,874",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9874,
+    "asked_as": "R2: 'Cash and cash equivalents', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Investment securities: trading 82 + available-for-sale 3,482 = 3,564",
+   "quote_scale": 1,
+   "quoted_values": [
+    82,
+    3482
+   ],
+   "verified": {
+    "value_read": 3564,
+    "asked_as": "R2: 'Investment securities trading (82) and available-for-sale current (3,482), read separately', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "R2: 'any term or time deposits line \u2014 none printed', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].revenue": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 statement of operations",
+   "quote": "Net operating revenues 18,358",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 18358,
+    "asked_as": "R4: 'Net operating revenues', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].op_profit": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 statement of operations",
+   "quote": "Operating income 12,144",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12144,
+    "asked_as": "R4: 'Operating income', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].ni": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R4 statement of operations",
+   "quote": "Net income 6,699",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 6699,
+    "asked_as": "R4: 'Net income', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].da": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R8 cash flows",
+   "quote": "Depreciation and amortization 556",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 556,
+    "asked_as": "R8: 'Depreciation and amortization', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].capex": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R8 cash flows",
+   "quote": "Purchases of property, equipment, technology and intangible assets (707)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 707,
+    "asked_as": "R8: 'Purchases of property, equipment, technology and intangible assets (printed -707)', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2017].ocf": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R8 cash flows",
+   "quote": "Net cash provided by operating activities 9,208",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9208,
+    "asked_as": "R8: 'Net cash provided by operating activities', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Current maturities of long-term debt 1,749",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1749,
+    "asked_as": "R2: 'Current maturities of long-term debt', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K17",
+   "page": "R2 balance sheet",
+   "quote": "Long-term debt 16,618",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 16618,
+    "asked_as": "R2: 'Long-term debt', FY2017 column, value not supplied",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

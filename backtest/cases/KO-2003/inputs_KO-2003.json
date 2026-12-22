@@ -1,0 +1,731 @@
+{
+ "meta": {
+  "ticker": "KO",
+  "listing": "NYSE",
+  "analysis_date": "2003-04-02",
+  "fiscal_year_end": "12-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2003-04-02",
+  "blind_scoring": true,
+  "moat_score": 24,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-11",
+  "eq_score": 24,
+  "eq_gate_fired": true
+ },
+ "sources": [
+  {
+   "id": "AR02",
+   "tier": "filing",
+   "annual": true,
+   "doc": "KO 2002 Form 10-K, EX-13.1 (portions of the 2002 annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134403000031/x13-1.txt",
+   "period": "AR02",
+   "published": "2003-03-26",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR01",
+   "tier": "filing",
+   "annual": true,
+   "doc": "KO 2001 Form 10-K, EX-13.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134402000011/x13-1.txt",
+   "period": "AR01",
+   "published": "2002-03-31",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR99",
+   "tier": "filing",
+   "annual": true,
+   "doc": "KO 1999 Form 10-K, EX-13.1",
+   "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-00-000009/EX-13_1.txt",
+   "period": "AR99",
+   "published": "2000-03-09",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR98",
+   "tier": "filing",
+   "annual": true,
+   "doc": "KO 1998 Form 10-K, EX-13.1",
+   "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-99-000005/EX-13_1.txt",
+   "period": "AR98",
+   "published": "1999-03-31",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR96",
+   "tier": "filing",
+   "annual": true,
+   "doc": "KO 1996 Form 10-K405, EX-13.1",
+   "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-97-000014/EX-13_1.txt",
+   "period": "AR96",
+   "published": "1997-03-11",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR95",
+   "tier": "filing",
+   "annual": true,
+   "doc": "KO 1995 Form 10-K405, EX-13.1",
+   "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-96-000006/EX-13_1.txt",
+   "period": "AR95",
+   "published": "1996-03-31",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR94",
+   "tier": "filing",
+   "annual": true,
+   "doc": "KO 1994 Form 10-K405, EX-13.1",
+   "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-95-000007/EX-13_1.txt",
+   "period": "AR94",
+   "published": "1995-03-13",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 2470.979137,
+    "source": "AR02 balance sheet: issued less treasury at 31 Dec 2002"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 2470.979137,
+  "period_end_date": "2002-12-31",
+  "dilutive": 5.0,
+  "valuation_count": 2475.979137,
+  "weighted_avg_basic": 2478,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 3050,
+  "eps_basic": 1.23,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 11800,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "KO 2002 annual report (EX-13.1), Selected Financial Data: Total market value of common stock $108,328m at 31 Dec 2002",
+    "value": 108328,
+    "currency": "USD",
+    "struck_at_price": 43.84,
+    "struck_on": "2002-12-31",
+    "basis_note": "published by the issuer; struck at the 31 Dec 2002 close $43.84 (Stock Prices table) \u2014 tests the share count (108,328 / 43.84 = 2,471.0m)"
+   }
+  ]
+ },
+ "price": {
+  "value": 40.39,
+  "currency": "USD",
+  "date": "2003-04-01",
+  "basis": "ordinary",
+  "p1_timestamp": "Tuesday 1 Apr 2003 NYSE close (last close before the 2003-04-02 as-of; FY2002 10-K filed 2003-03-26). Supplied by Mike. A Google AI answer gave $20.20 'unadjusted' and a ~$49.5bn cap; rejected: KO had 2,471m shares (10-K cover, 21 Feb 2003) and no split between 1996 and 2012, so $20.20 implies half the company's value \u2014 it is the 2012-split-adjusted figure, and the cap was computed from it",
+  "sources": [
+   {
+    "name": "User-supplied close (Mike)",
+    "value": 40.39,
+    "date": "2003-04-01"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2002-12-31",
+  "cash": 2126,
+  "short_term_investments": 219,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   2475,
+   180,
+   2701
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY1992",
+    "period_end": "1992-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 11820,
+    "op_profit": 2747,
+    "non_operating": 0,
+    "tax": 863,
+    "ni": 1664,
+    "ocf": 2232,
+    "capex": 1083,
+    "da": 310,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)"
+   },
+   {
+    "fy": "FY1993",
+    "period_end": "1993-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 12527,
+    "op_profit": 3099,
+    "non_operating": 0,
+    "tax": 997,
+    "ni": 2176,
+    "ocf": 2508,
+    "capex": 800,
+    "da": 333,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "invested_capital_organic": 3586,
+    "net_cash_end": -2022,
+    "bs_source": "AR94"
+   },
+   {
+    "fy": "FY1994",
+    "period_end": "1994-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 14570,
+    "op_profit": 3637,
+    "non_operating": 0,
+    "tax": 1174,
+    "ni": 2554,
+    "ocf": 3361,
+    "capex": 878,
+    "da": 382,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "invested_capital_organic": 3660,
+    "net_cash_end": -1978,
+    "bs_source": "AR95",
+    "icf": -1215,
+    "cff": -1792,
+    "fx_effect": 34,
+    "cash_begin": 998,
+    "cash_end": 1386,
+    "dividends": 1006,
+    "buybacks": 1192,
+    "other_cash_uses": 241,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": 272,
+     "financing_ex_dividends_buybacks_net_borrowing": 3,
+     "fx": -34
+    }
+   },
+   {
+    "fy": "FY1995",
+    "period_end": "1995-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 16283,
+    "op_profit": 4026,
+    "non_operating": 0,
+    "tax": 1342,
+    "ni": 2986,
+    "ocf": 3328,
+    "capex": 937,
+    "da": 421,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "invested_capital_organic": 4046,
+    "net_cash_end": -2749,
+    "bs_source": "AR96",
+    "icf": -1226,
+    "cff": -2278,
+    "fx_effect": -43,
+    "cash_begin": 1386,
+    "cash_end": 1167,
+    "dividends": 1110,
+    "buybacks": 1796,
+    "other_cash_uses": 256,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": 286,
+     "financing_ex_dividends_buybacks_net_borrowing": -73,
+     "fx": 43
+    }
+   },
+   {
+    "fy": "FY1996",
+    "period_end": "1996-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 16635,
+    "op_profit": 3915,
+    "non_operating": 0,
+    "tax": 1104,
+    "ni": 3492,
+    "ocf": 3463,
+    "capex": 990,
+    "da": 442,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "invested_capital_organic": 3793,
+    "net_cash_end": -2855,
+    "bs_source": "AR96",
+    "icf": -1050,
+    "cff": -2102,
+    "fx_effect": -45,
+    "cash_begin": 1167,
+    "cash_end": 1433,
+    "dividends": 1247,
+    "buybacks": 1521,
+    "other_cash_uses": -189,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": -17,
+     "financing_ex_dividends_buybacks_net_borrowing": -217,
+     "fx": 45
+    }
+   },
+   {
+    "fy": "FY1997",
+    "period_end": "1997-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 16611,
+    "op_profit": 5001,
+    "non_operating": 0,
+    "tax": 1926,
+    "ni": 4129,
+    "ocf": 4033,
+    "capex": 1093,
+    "da": 384,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "invested_capital_organic": 3564,
+    "net_cash_end": -2032,
+    "bs_source": "AR98",
+    "icf": -500,
+    "cff": -3095,
+    "fx_effect": -134,
+    "cash_begin": 1433,
+    "cash_end": 1737,
+    "dividends": 1387,
+    "buybacks": 1262,
+    "other_cash_uses": -532,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": -474,
+     "financing_ex_dividends_buybacks_net_borrowing": -192,
+     "fx": 134
+    }
+   },
+   {
+    "fy": "FY1998",
+    "period_end": "1998-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 16301,
+    "op_profit": 4967,
+    "non_operating": 0,
+    "tax": 1665,
+    "ni": 3533,
+    "ocf": 3433,
+    "capex": 863,
+    "da": 381,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "invested_capital_organic": 4064,
+    "net_cash_end": -3342,
+    "bs_source": "AR98",
+    "icf": -2161,
+    "cff": -1333,
+    "fx_effect": -28,
+    "cash_begin": 1737,
+    "cash_end": 1648,
+    "dividends": 1480,
+    "buybacks": 1563,
+    "other_cash_uses": 837,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": 1245,
+     "financing_ex_dividends_buybacks_net_borrowing": -436,
+     "fx": 28
+    }
+   },
+   {
+    "fy": "FY1999",
+    "period_end": "1999-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 16767,
+    "op_profit": 3982,
+    "non_operating": 0,
+    "tax": 1388,
+    "ni": 2431,
+    "ocf": 3883,
+    "capex": 1069,
+    "da": 438,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "invested_capital_organic": 4452,
+    "net_cash_end": -4415,
+    "bs_source": "AR99",
+    "icf": -3421,
+    "cff": -471,
+    "fx_effect": -28,
+    "cash_begin": 1648,
+    "cash_end": 1611,
+    "dividends": 1580,
+    "buybacks": 15,
+    "other_cash_uses": 2292,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": 2310,
+     "financing_ex_dividends_buybacks_net_borrowing": -46,
+     "fx": 28
+    }
+   },
+   {
+    "fy": "FY2000",
+    "period_end": "2000-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 17354,
+    "op_profit": 3691,
+    "non_operating": 0,
+    "tax": 1222,
+    "ni": 2177,
+    "ocf": 3585,
+    "capex": 733,
+    "da": 465,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "pretax": 3399,
+    "invested_capital_organic": 4391,
+    "net_cash_end": -3759,
+    "bs_source": "AR01",
+    "icf": -1165,
+    "cff": -2072,
+    "fx_effect": -140,
+    "cash_begin": 1611,
+    "cash_end": 1819,
+    "dividends": 1685,
+    "buybacks": 133,
+    "equity_begin": 9513,
+    "equity_end": 9316,
+    "oci_and_other": -556,
+    "equity_note": "FY2000-02 equity roll from the AR02 statement of share-owners' equity: oci_and_other = other comprehensive income (2000 -1,035; 2001 -111; 2002 -409) + stock issued to employees, tax benefits, restricted-stock and (2002) stock-compensation lines; 2002 treasury purchases are 707 in the equity statement vs 691 in cash flow (cash figure used)",
+    "other_cash_uses": 378,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": 560,
+     "financing_ex_dividends_buybacks_net_borrowing": -322,
+     "fx": 140
+    }
+   },
+   {
+    "fy": "FY2001",
+    "period_end": "2001-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 17545,
+    "op_profit": 5352,
+    "non_operating": 0,
+    "tax": 1691,
+    "ni": 3969,
+    "ocf": 4110,
+    "capex": 769,
+    "da": 502,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "pretax": 5670,
+    "invested_capital_organic": 5160,
+    "net_cash_end": -3184,
+    "bs_source": "AR01",
+    "icf": -1188,
+    "cff": -2830,
+    "fx_effect": -45,
+    "cash_begin": 1819,
+    "cash_end": 1866,
+    "dividends": 1791,
+    "buybacks": 277,
+    "equity_begin": 9316,
+    "equity_end": 11366,
+    "oci_and_other": 149,
+    "equity_note": "FY2000-02 equity roll from the AR02 statement of share-owners' equity: oci_and_other = other comprehensive income (2000 -1,035; 2001 -111; 2002 -409) + stock issued to employees, tax benefits, restricted-stock and (2002) stock-compensation lines; 2002 treasury purchases are 707 in the equity statement vs 691 in cash flow (cash figure used)",
+    "other_cash_uses": 698,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": 424,
+     "financing_ex_dividends_buybacks_net_borrowing": 229,
+     "fx": 45
+    }
+   },
+   {
+    "fy": "FY2002",
+    "period_end": "2002-12-31",
+    "basis": "filed",
+    "source": "AR02",
+    "revenue": 19564,
+    "op_profit": 5458,
+    "non_operating": 0,
+    "tax": 1523,
+    "ni": 3050,
+    "ocf": 4742,
+    "capex": 851,
+    "da": 614,
+    "op_profit_basis": "operating income as reported, after other operating charges; equity income, interest and other income excluded (addendum \u00a75)",
+    "pretax": 5499,
+    "invested_capital_organic": 6232,
+    "net_cash_end": -3011,
+    "bs_source": "AR02",
+    "icf": -1187,
+    "cff": -3327,
+    "fx_effect": 32,
+    "cash_begin": 1866,
+    "cash_end": 2126,
+    "dividends": 1987,
+    "buybacks": 691,
+    "equity_begin": 11366,
+    "equity_end": 11800,
+    "oci_and_other": 62,
+    "equity_note": "FY2000-02 equity roll from the AR02 statement of share-owners' equity: oci_and_other = other comprehensive income (2000 -1,035; 2001 -111; 2002 -409) + stock issued to employees, tax benefits, restricted-stock and (2002) stock-compensation lines; 2002 treasury purchases are 707 in the equity statement vs 691 in cash flow (cash figure used)",
+    "other_cash_uses": 1040,
+    "other_cash_uses_parts": {
+     "other_investing_ex_marketable_securities": 185,
+     "financing_ex_dividends_buybacks_net_borrowing": 887,
+     "fx": -32
+    }
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2000": {
+    "op_profit": 3691,
+    "non_operating": 0,
+    "da": 465,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3087,
+    "maintenance_capex": 527.2
+   },
+   "FY2001": {
+    "op_profit": 5352,
+    "non_operating": 0,
+    "da": 502,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3087,
+    "maintenance_capex": 692.4
+   },
+   "FY2002": {
+    "op_profit": 5458,
+    "non_operating": 0,
+    "da": 614,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3087,
+    "maintenance_capex": 614
+   }
+  },
+  "adjustments": [],
+  "value": 3497.6036,
+  "maintenance_capex_basis": "Greenwald (capex less (PP&E + trademarks and goodwill) / revenue x revenue growth), floored at depreciation (selected financial data), capped at capex",
+  "tax_rate_basis": "3-year average of income taxes / operating income = 30.9% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D8.basis": "income lines FY1992-2002 from the FY2002 annual report's selected financial data (as restated by the company); balance sheets as printed in the annual report named per year (the later report where two print the same year); 1994 prepaid includes finance subsidiary receivables 55 and other assets include finance subsidiary receivables and investments 255",
+  "D6.cash.FY2000": "the FY2001 report prints 2000 year-end cash as 1,891 in the cash-flow statement against 1,819 on the balance sheet and 1,611 + 208 = 1,819; 1,819 used",
+  "op": "operating income as reported, after 'other operating charges' (FY1999 813, FY2000 1,443: bottler write-downs and restructuring); equity income, interest and other income are below the line and excluded by \u00a75",
+  "D6.cumulative": "other_cash_uses per year = investing flows other than capex and marketable-securities purchases (bottler and trademark acquisitions) + financing flows other than dividends, buybacks and net borrowing - FX",
+  "bridge": "equity-method and cost-method bottler investments added at carrying value (addendum \u00a75), not at market",
+  "D7.tax": "income taxes / operating income averages 30.9% over FY2000-02; the reported effective rate (on pre-tax income incl. equity income and other items) was 36.0% in FY2000 because of non-deductible bottler write-downs, 29.8% in 2001 and 27.7% in 2002",
+  "D4.single_source": "price single-source (Mike); the 10-K cover (2,471.0m shares at 21 Feb 2003; $121.2bn non-affiliate value at the 28 Jun 2002 close) supports a ~$40 level, not the $20.20 split-adjusted quote",
+  "shares": "valuation count = 2,471.0m at 31 Dec 2002 + 5m dilutive securities (income statement)"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheets",
+   "quote": "Issued 3,490,818,627 shares; treasury stock 1,019,839,490 shares",
+   "quote_scale": 1e-06,
+   "quoted_values": [
+    3490818627,
+    -1019839490
+   ],
+   "verified": {
+    "value_read": 2470.979137,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statements of income",
+   "quote": "NET INCOME $ 3,050",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 3050,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statements of income",
+   "quote": "BASIC NET INCOME PER SHARE $ 1.23",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 1.23,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheets",
+   "quote": "TOTAL SHARE-OWNERS' EQUITY 11,800",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 11800,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheets",
+   "quote": "Cash and cash equivalents $ 2,126",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 2126,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheets",
+   "quote": "Marketable securities 219",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 219,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheets",
+   "quote": "no term-deposit line",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheets",
+   "quote": "Loans and notes payable 2,475",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 2475,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheets",
+   "quote": "Current maturities of long-term debt 180",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 180,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated balance sheets",
+   "quote": "LONG-TERM DEBT 2,701",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 2701,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].revenue": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statements of income",
+   "quote": "NET OPERATING REVENUES $19,564",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 19564,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].op_profit": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statements of income",
+   "quote": "OPERATING INCOME 5,458",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 5458,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].ni": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statements of income",
+   "quote": "NET INCOME $ 3,050",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 3050,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].da": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Selected financial data",
+   "quote": "Depreciation 614",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 614,
+    "asked_as": "label only (AR02 selected financial data re-opened)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].capex": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statements of cash flows",
+   "quote": "Purchases of property, plant and equipment (851)",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 851,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2002].ocf": {
+   "basis": "filed",
+   "source": "AR02",
+   "page": "Consolidated statements of cash flows",
+   "quote": "Net cash provided by operating activities 4,742",
+   "quote_scale": 1.0,
+   "verified": {
+    "value_read": 4742,
+    "asked_as": "label only (AR02 re-opened, value not supplied)",
+    "read_on": "2026-12-11"
+   }
+  }
+ }
+}

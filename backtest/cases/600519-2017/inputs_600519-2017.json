@@ -1,0 +1,597 @@
+{
+ "meta": {
+  "ticker": "600519",
+  "listing": "SSE",
+  "analysis_date": "2017-04-22",
+  "fiscal_year_end": "12-31",
+  "currency": "RMB",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2017-04-22",
+  "blind_scoring": true,
+  "moat_score": 24,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 34,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "AR16",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Kweichow Moutai 2016 Annual Report",
+   "url": "http://static.cninfo.com.cn/finalpage/2017-04-15/1203301659.PDF",
+   "period": "AR16",
+   "published": "2017-04-15",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR14",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Kweichow Moutai 2014 Annual Report",
+   "url": "http://static.cninfo.com.cn/finalpage/2015-04-21/1200877315.PDF",
+   "period": "AR14",
+   "published": "2015-04-21",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Kweichow Moutai 2012 Annual Report",
+   "url": "http://static.cninfo.com.cn/finalpage/2013-03-29/62296687.PDF",
+   "period": "AR12",
+   "published": "2013-03-29",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Kweichow Moutai 2010 Annual Report",
+   "url": "http://pdf.dfcfw.com/pdf/H2_AN201203020004791631_1.pdf",
+   "period": "AR10",
+   "published": "2011-03-21",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "AR08",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Kweichow Moutai 2008 Annual Report summary (with financial statements)",
+   "url": "http://pdf.dfcfw.com/pdf/H2_AN201202280004394031_01.pdf",
+   "period": "AR08",
+   "published": "2009-03-25",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 1256.1978,
+    "source": "AR16, 期末总股本 (unchanged since the 2015 bonus issue)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 1256.1978,
+  "period_end_date": "2016-12-31",
+  "dilutive": 0.0,
+  "valuation_count": 1256.1978,
+  "weighted_avg_basic": 1256.1978,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 16718.36,
+  "eps_basic": 13.31,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 72894.14,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "RMB",
+  "published_market_caps": [
+   {
+    "source": "Yicai, 23 Apr 2017: total market cap RMB 5,031亿 at the 21 Apr close",
+    "value": 503100,
+    "currency": "RMB",
+    "struck_at_price": 400.53,
+    "struck_on": "2017-04-21",
+    "basis_note": "published article; 400.53 x 1,256.1978m shares = 503,145m (0.01% from 5,031亿, rounding)"
+   }
+  ]
+ },
+ "price": {
+  "value": 400.53,
+  "currency": "RMB",
+  "date": "2017-04-21",
+  "basis": "ordinary",
+  "p1_timestamp": "Friday 21 Apr 2017 SSE close (last close before the 2017-04-22 as-of; FY2016 annual report dated 2017-04-15 on cninfo/SSE, released the evening of 14 Apr). Mike supplied the 14 Apr close (395.45), which is the close before release, not the protocol date; 400.53 on 21 Apr from three independent press reports",
+  "sources": [
+   {
+    "name": "Yicai (第一财经) via Wanjia Fund, 23 Apr 2017: 4月21日收盘报400.53元, 当日下跌3.56%, 总市值5031亿元",
+    "value": 400.53,
+    "date": "2017-04-21"
+   },
+   {
+    "name": "Economic Observer via Sina Finance, 23 Apr 2017: 21日下跌3.56%, 报收400.53元",
+    "value": 400.53,
+    "date": "2017-04-21"
+   },
+   {
+    "name": "Securities Daily via ifeng, 25 Apr 2017: 2017年股价由334.15元涨至400.53元 (through the 21 Apr close)",
+    "value": 400.53,
+    "date": "2017-04-21"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2016-12-31",
+  "cash": 66854.96,
+  "short_term_investments": 450.83,
+  "term_deposits": 0,
+  "restricted_cash": 4060.17,
+  "debt": [
+   10778.82
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2007",
+    "period_end": "2007-12-31",
+    "basis": "filed",
+    "source": "AR08",
+    "revenue": 7237.43,
+    "op_profit": 4478.16,
+    "non_operating": 0,
+    "pretax": 4522.03,
+    "tax": 1555.97,
+    "ni": 2830.83,
+    "invested_capital_organic": 3515.78,
+    "net_cash_end": 4722.71,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)",
+    "basis_note": "其他应付款 includes 应付股利 41.8 at 2007 year-end"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "AR08",
+    "revenue": 8241.69,
+    "op_profit": 5287.03,
+    "non_operating": 0,
+    "pretax": 5385.3,
+    "tax": 1384.54,
+    "ni": 3799.48,
+    "invested_capital_organic": 3121.86,
+    "net_cash_end": 8093.72,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "AR10",
+    "revenue": 9670.0,
+    "op_profit": 5940.38,
+    "non_operating": 0,
+    "pretax": 6080.54,
+    "tax": 1527.65,
+    "ni": 4312.45,
+    "invested_capital_organic": 4772.4,
+    "net_cash_end": 9743.15,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "AR10",
+    "revenue": 11633.28,
+    "op_profit": 6980.8,
+    "non_operating": 0,
+    "pretax": 7162.42,
+    "tax": 1822.66,
+    "ni": 5051.19,
+    "invested_capital_organic": 5585.89,
+    "net_cash_end": 12888.39,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "AR12",
+    "revenue": 18402.36,
+    "op_profit": 11979.54,
+    "non_operating": 0,
+    "pretax": 12334.66,
+    "tax": 3084.34,
+    "ni": 8763.15,
+    "invested_capital_organic": 6368.76,
+    "net_cash_end": 18254.69,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)",
+    "ocf": 10148.56,
+    "capex": 2184.53,
+    "break_note": "organic growth (price and volume); no acquisition or change in consolidation scope"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "AR12",
+    "revenue": 26455.34,
+    "op_profit": 18409.65,
+    "non_operating": 0,
+    "pretax": 18700.49,
+    "tax": 4692.04,
+    "ni": 13308.08,
+    "invested_capital_organic": 12444.87,
+    "net_cash_end": 22062.0,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)",
+    "ocf": 11921.31,
+    "capex": 4211.9,
+    "icf": -4199.48,
+    "cff": -3914.52,
+    "cash_begin": 18254.69,
+    "cash_end": 22062.0,
+    "dividends": 4149.61,
+    "other_cash_uses": -247.51
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "AR14",
+    "revenue": 30921.8,
+    "op_profit": 21244.26,
+    "non_operating": 0,
+    "pretax": 21432.36,
+    "tax": 5467.46,
+    "ni": 15136.64,
+    "invested_capital_organic": 20602.21,
+    "net_cash_end": 22502.35,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)",
+    "ocf": 12655.02,
+    "capex": 5405.74,
+    "icf": -5339.31,
+    "cff": -7385.97,
+    "cash_begin": 22062.0,
+    "cash_end": 21991.74,
+    "other_cash_uses": 6808.93,
+    "da": 520.48
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "AR14",
+    "revenue": 31573.93,
+    "op_profit": 21393.16,
+    "non_operating": 0,
+    "pretax": 21882.34,
+    "tax": 5612.97,
+    "ni": 15349.8,
+    "invested_capital_organic": 30655.7,
+    "net_cash_end": 23722.53,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)",
+    "ocf": 12632.52,
+    "capex": 4431.07,
+    "icf": -4580.16,
+    "cff": -5041.43,
+    "fx_effect": -5.45,
+    "cash_begin": 21991.74,
+    "cash_end": 24997.23,
+    "equity_begin": 42622.22,
+    "dividends": 4541.0,
+    "oci_and_other": -0.62,
+    "other_cash_uses": 2440.28,
+    "equity_end": 53430.4,
+    "equity_note": "dividends = cash distribution to parent shareholders (bonus shares credited to 股本 excluded); oci_and_other = OCI",
+    "da": 675.35,
+    "basis_note": "interest income 643 of the consolidated finance company is outside operating profit (§5)"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "AR16",
+    "revenue": 32659.58,
+    "op_profit": 21374.26,
+    "non_operating": 0,
+    "pretax": 22001.71,
+    "tax": 5546.72,
+    "ni": 15503.09,
+    "invested_capital_organic": 34153.88,
+    "net_cash_end": 30852.63,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)",
+    "ocf": 17436.34,
+    "capex": 2061.47,
+    "icf": -2048.79,
+    "cff": -5588.02,
+    "fx_effect": -16.27,
+    "cash_begin": 24997.23,
+    "cash_end": 34780.49,
+    "equity_begin": 53430.4,
+    "dividends": 4995.1,
+    "oci_and_other": -12.41,
+    "other_cash_uses": 3249.67,
+    "equity_end": 63925.98,
+    "equity_note": "dividends = cash distribution to parent shareholders (bonus shares credited to 股本 excluded); oci_and_other = OCI",
+    "da": 761.46
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "AR16",
+    "revenue": 38862.19,
+    "op_profit": 23074.92,
+    "non_operating": 0,
+    "pretax": 23957.88,
+    "tax": 6027.24,
+    "ni": 16718.36,
+    "invested_capital_organic": 17506.17,
+    "net_cash_end": 56526.97,
+    "op_profit_basis": "营业收入 - 营业成本 - 税金及附加 - 销售费用 - 管理费用 (finance company interest and 财务费用 excluded)",
+    "ocf": 37451.25,
+    "capex": 1019.18,
+    "icf": -1102.5,
+    "cff": -8334.51,
+    "fx_effect": 0.07,
+    "cash_begin": 34780.49,
+    "cash_end": 62794.79,
+    "equity_begin": 63925.98,
+    "dividends": 7752.0,
+    "oci_and_other": 1.8,
+    "other_cash_uses": 3005.72,
+    "equity_end": 72894.14,
+    "equity_note": "dividends = cash distribution to parent shareholders (bonus shares credited to 股本 excluded); oci_and_other = OCI",
+    "da": 842.73
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2014": {
+    "op_profit": 21393.16,
+    "non_operating": 0,
+    "da": 675.35,
+    "wc_adjustment": 0,
+    "tax_rate": 0.261,
+    "maintenance_capex": 4142.8
+   },
+   "FY2015": {
+    "op_profit": 21374.26,
+    "non_operating": 0,
+    "da": 761.46,
+    "wc_adjustment": 0,
+    "tax_rate": 0.261,
+    "maintenance_capex": 1562.9
+   },
+   "FY2016": {
+    "op_profit": 23074.92,
+    "non_operating": 0,
+    "da": 842.73,
+    "wc_adjustment": 0,
+    "tax_rate": 0.261,
+    "maintenance_capex": 842.7
+   }
+  },
+  "adjustments": [],
+  "value": 16695.0722,
+  "maintenance_capex_basis": "Greenwald (capex less (fixed assets + intangibles) / revenue x revenue growth), floored at depreciation of fixed assets (固定资产折旧, printed in the cash-flow supplement); amortization not added back",
+  "tax_rate_basis": "3-year average of income tax / operating profit = 26.1% (addendum §5)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D7.tax": "tax / operating profit (finance-company income excluded) is 26.0-26.2% in FY2014-16",
+  "D6.cumulative": "other_cash_uses per year = other investing flows + financing flows other than parent dividends (minority dividends, interest) - FX effect + finance-company deposits net of its loans and placements (inside operating cash flow, bank-style) - increase in restricted cash (central-bank reserve, acceptance margins: inside 货币资金, outside cash equivalents) + borrowing; FY2013 parent dividend not split out (whole financing outflow in other_cash_uses). Cash flows read for FY2011-16 (operating cash flow and capex); dividends paid include minority dividends and interest; finance-company deposits and loans move inside operating cash flow (bank-style presentation)",
+  "deposits": "the consolidated group finance company takes deposits from controlling-shareholder entities (10,779 at end-2016); they are counted as debt against consolidated cash",
+  "minority": "minority interests (3,004) deducted at book (addendum §5: NCI at book)",
+  "bridge": "available-for-sale assets (29) added at carrying value",
+  "moat_sensitivity": "blind scorer: moat 24/30 (wide, exactly on the threshold) rests partly on pre-cutoff general knowledge for market share and trend (peers' FY2014 revenue falls); excluding it, market share would score 2 under the missing-evidence rule and the total 22 (narrow). Frozen as scored (24); the narrow reading is reported as a sensitivity"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "第二节 主要会计数据",
+   "quote": "期末总股本 1,256,197,800 股",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 1256.1978,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并利润表",
+   "quote": "归属于母公司所有者的净利润 16,718,362,734.16",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 16718.36,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并利润表",
+   "quote": "基本每股收益 13.31",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 13.31,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并资产负债表",
+   "quote": "归属于母公司所有者权益合计 72,894,137,783.25",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 72894.14,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并资产负债表",
+   "quote": "货币资金 66,854,962,118.22",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 66854.96,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并资产负债表",
+   "quote": "拆出资金 390,000,000.00 + 发放贷款及垫款 60,833,517.03",
+   "quote_scale": 1e-06,
+   "quoted_values": [
+    390000000.0,
+    60833517.03
+   ],
+   "verified": {
+    "value_read": 450.83,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并资产负债表",
+   "quote": "no separate term-deposit line (deposits sit inside 货币资金)",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2016].revenue": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并利润表",
+   "quote": "营业收入 38,862,189,993.84",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 38862.19,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2016].op_profit": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并利润表",
+   "quote": "营业收入 38,862.19 - 营业成本 3,410.10 - 税金及附加 6,508.93 - 销售费用 1,681.05 - 管理费用 4,187.19 (RMB m)",
+   "quote_scale": 1,
+   "quoted_values": [
+    38862.19,
+    -3410.1,
+    -6508.93,
+    -1681.05,
+    -4187.19
+   ],
+   "verified": {
+    "value_read": 23074.92,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2016].ni": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并利润表",
+   "quote": "归属于母公司所有者的净利润 16,718,362,734.16",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 16718.36,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2016].da": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "现金流量表补充资料",
+   "quote": "固定资产折旧 842,728,072.04",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 842.73,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2016].capex": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并现金流量表",
+   "quote": "购建固定资产、无形资产和其他长期资产支付的现金 1,019,178,136.92",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 1019.18,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.restricted_cash": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "附注 现金及现金等价物",
+   "quote": "存放中央银行法定存款准备金 3,783,619,094.23 + 银行承兑汇票保证金 276,548,211.00",
+   "quote_scale": 1e-06,
+   "quoted_values": [
+    3783619094.23,
+    276548211.0
+   ]
+  },
+  "statements.years[FY2016].ocf": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并现金流量表",
+   "quote": "经营活动产生的现金流量净额 37,451,249,647.05",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 37451.25,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "AR16",
+   "page": "合并资产负债表",
+   "quote": "吸收存款及同业存放 10,778,818,332.13",
+   "quote_scale": 1e-06,
+   "verified": {
+    "value_read": 10778.82,
+    "asked_as": "label only (AR16 re-opened, value not supplied)",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "ticker": "JNJ",
+ "validation": "validation_JNJ-2004.json",
+ "owner_earnings": 7225.2552,
+ "treasury": {
+  "cash": 5377,
+  "short_term_investments": 4230,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1139,
+   2955
+  ]
+ },
+ "diluted_shares": 3007.973,
+ "price": 50.88,
+ "currency": "USD",
+ "discount_rate": 0.105,
+ "discount_rate_reason": "USD base 10%; Step 3b: variability +0.0 (0 operating-income falls >15% in FY1993-2003), moat narrow, leverage 0 (net debt / EBITDA -0.45), cyclical 0",
+ "terminal_growth_cap": 0.035,
+ "terminal_growth_cap_reason": "min(r - 7 points, US 10-year 4.08%, February 2004 average) \u2014 r - 7 binds",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": -0.45,
+  "cyclical": false,
+  "window": "FY1993-FY2003"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.125,
+  "basis": "lower of 4-yr average organic ROIC 61.0% (FY2000-03, balance sheets available) and incremental 999.0% (FY2000->03), cap 60%"
+ },
+ "bridge": [],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0482,
+   "g2": 0.0289,
+   "tg": 0.025,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0982,
+   "g2": 0.0589,
+   "tg": 0.035,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1282,
+   "g2": 0.0769,
+   "tg": 0.035,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0915,
+   "g2": 0.0549,
+   "tg": 0.025,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.1415,
+   "g2": 0.0849,
+   "tg": 0.035,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.15,
+   "g2": 0.09,
+   "tg": 0.035,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.14154910809960478,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "Consumer",
+    "weight": 0.1307,
+    "cagr": 0.0843,
+    "cagr_used": 0.0843
+   },
+   {
+    "name": "Pharmaceutical",
+    "weight": 0.5531,
+    "cagr": 0.1464,
+    "cagr_used": 0.1464
+   },
+   {
+    "name": "Medical Devices and Diagnostics",
+    "weight": 0.3162,
+    "cagr": 0.1567,
+    "cagr_used": 0.1567
+   }
+  ],
+  "years": 2,
+  "op_cagr5": 0.1964,
+  "g1": 0.1415,
+  "window": "FY2001-FY2003 (2-year)",
+  "sources": "AR03 segment note",
+  "excluded": "expenses not allocated to segments (-351)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY1998-03 19.64% -> g1 = half = 9.82%; R1: driver growth 14.15%, cap 15.00% -> g1 14.15%"
+}

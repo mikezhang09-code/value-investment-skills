@@ -1,0 +1,99 @@
+{
+ "ticker": "0700.HK",
+ "validation": "validation_0700-2022.json",
+ "owner_earnings": 125320.1063,
+ "treasury": {
+  "cash": 184658,
+  "short_term_investments": 0,
+  "term_deposits": 116615,
+  "restricted_cash": 2594,
+  "debt": [
+   162577,
+   20473,
+   143232,
+   10062,
+   18372,
+   6086
+  ]
+ },
+ "diluted_shares": 9814.425,
+ "price": 183.416744,
+ "currency": "RMB",
+ "discount_rate": 0.09000000000000001,
+ "discount_rate_reason": "house formula at as-of yields: 10% + (China 10y ~2.7% - US 10y 4.08%) = 8.6% -> 8.5%; Step 3b: variability 0, moat narrow +0.5, leverage 0, cyclical 0",
+ "terminal_growth_cap": 0.015,
+ "terminal_growth_cap_reason": "r 8.5% - 7 points = 1.5% (below the China 10-year), as-of rate build",
+ "risk": {
+  "op_profit_declines": 0,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 0.34,
+  "cyclical": false,
+  "window": "FY2012-FY2021, operating profit excluding other gains"
+ },
+ "reinvestment": {
+  "ronic": 0.6,
+  "terminal_ronic": 0.11,
+  "basis": "organic invested capital <= 0 in most years (customer-funded): measured returns n/m, so the 60% house cap binds"
+ },
+ "bridge": [
+  {
+   "label": "Investments in associates (carrying value)",
+   "amount": 310209,
+   "reason": "Check 22; addendum §5: investments at carrying value"
+  },
+  {
+   "label": "Investments in joint ventures",
+   "amount": 6676,
+   "reason": "carrying value"
+  },
+  {
+   "label": "Financial assets at FVPL (non-current and current)",
+   "amount": 219160,
+   "reason": "fair value on the balance sheet"
+  },
+  {
+   "label": "Financial assets at FVOCI",
+   "amount": 143563,
+   "reason": "fair value on the balance sheet"
+  },
+  {
+   "label": "Non-controlling interests (book)",
+   "amount": -67387,
+   "reason": "minority share of the operations, at book"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum §5"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0414,
+   "g2": 0.0248,
+   "tg": 0.004999999999999999,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0914,
+   "g2": 0.0548,
+   "tg": 0.015,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1214,
+   "g2": 0.0728,
+   "tg": 0.015,
+   "p": 0.15
+  }
+ ],
+ "mechanical_note": "operating profit (ex other gains) 5-year CAGR FY2016-21 18.3% -> g1 = half = 9.14%; price HK$200.80 x 0.91343"
+}

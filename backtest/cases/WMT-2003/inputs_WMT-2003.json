@@ -1,0 +1,722 @@
+{
+ "meta": {
+  "ticker": "WMT",
+  "listing": "NYSE",
+  "analysis_date": "2003-04-22",
+  "fiscal_year_end": "01-31",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2003-04-22",
+  "blind_scoring": true,
+  "moat_score": 23,
+  "moat_trend": 4,
+  "moat_scored_on": "2026-12-11",
+  "eq_score": 33,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "AR03",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Wal-Mart 10-K FY2003 (FYE 31 Jan 2003), EX-13 annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416903000005/ex13final.htm",
+   "period": "AR03",
+   "published": "2003-04-15",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR02",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Wal-Mart 10-K FY2002, EX-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416902000004/ex13final.htm",
+   "period": "AR02",
+   "published": "2002-04-30",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR00",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Wal-Mart 10-K FY2000, EX-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000104169/000010416900000002/0000104169-00-000002.txt",
+   "period": "AR00",
+   "published": "2000-04-17",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR98",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Wal-Mart 10-K FY1998, EX-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000104169/000010416998000003/0000104169-98-000003.txt",
+   "period": "AR98",
+   "published": "1998-04-23",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR96",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Wal-Mart 10-K FY1996, EX-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000104169/000010416996000002/0000104169-96-000002.txt",
+   "period": "AR96",
+   "published": "1996-04-23",
+   "retrieved": "2026-12-11"
+  },
+  {
+   "id": "AR95",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Wal-Mart 10-K FY1995, annual report",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000104169/000010416995000004/0000104169-95-000004.txt",
+   "period": "AR95",
+   "published": "1995-04-27",
+   "retrieved": "2026-12-11"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 4395.0,
+    "source": "AR03 balance sheet, 31 Jan 2003"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 4395.0,
+  "period_end_date": "2003-01-31",
+  "dilutive": 16.0,
+  "valuation_count": 4411.0,
+  "weighted_avg_basic": 4430.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 8039,
+  "eps_basic": 1.81,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 39337,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "companiesmarketcap.com, Walmart end-of-year market cap 2002: $223.43B",
+    "value": 223430,
+    "currency": "USD",
+    "struck_at_price": 50.51,
+    "struck_on": "2002-12-31",
+    "basis_note": "published after the as-of date; used only to test the share count, struck at the 31 Dec 2002 raw close $50.51 (Mike; open 50.60, prior close 50.64). 223,430 / 50.51 = 4,423m vs 4,395m on the 31 Jan 2003 balance sheet. Enters no valuation figure"
+   }
+  ]
+ },
+ "price": {
+  "value": 54.98,
+  "currency": "USD",
+  "date": "2003-04-21",
+  "basis": "ordinary",
+  "p1_timestamp": "Monday 21 Apr 2003 NYSE close (last close before the 2003-04-22 as-of; FY2003 10-K filed 2003-04-15). Supplied by Mike: O 55.42 / H 55.45 / L 54.77 / C 54.98, volume ~20.0m; prior close (17 Apr) 55.41. Yahoo's split-adjusted close 18.3267 x 3 (Feb 2024 3:1 split) = 54.98. $55.99 is the 22 Apr close, not 21 Apr",
+  "sources": [
+   {
+    "name": "stockspricehistory.com raw daily close (via Mike)",
+    "value": 54.98,
+    "date": "2003-04-21"
+   },
+   {
+    "name": "Yahoo Finance daily close 18.3267 x 3 split factor (via Mike)",
+    "value": 54.98,
+    "date": "2003-04-21"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2003-01-31",
+  "cash": 2758,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1079,
+   4538,
+   176,
+   16607,
+   3001
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY1993",
+    "period_end": "1993-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 55484,
+    "op_profit": 3478,
+    "non_operating": 0,
+    "pretax": 3162,
+    "tax": 1171,
+    "ni": 1995,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit"
+   },
+   {
+    "fy": "FY1994",
+    "period_end": "1994-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 67344,
+    "op_profit": 4200,
+    "non_operating": 0,
+    "pretax": 3695,
+    "tax": 1358,
+    "ni": 2333,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 2195,
+    "capex": 3644,
+    "da": 849,
+    "invested_capital_organic": 19302,
+    "net_cash_end": -9586,
+    "bs_source": "AR95"
+   },
+   {
+    "fy": "FY1995",
+    "period_end": "1995-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 82494,
+    "op_profit": 4954,
+    "non_operating": 0,
+    "pretax": 4258,
+    "tax": 1581,
+    "ni": 2681,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 2906,
+    "capex": 3734,
+    "da": 1070,
+    "invested_capital_organic": 23076,
+    "net_cash_end": -11546,
+    "bs_source": "AR96"
+   },
+   {
+    "fy": "FY1996",
+    "period_end": "1996-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 93627,
+    "op_profit": 5239,
+    "non_operating": 0,
+    "pretax": 4359,
+    "tax": 1606,
+    "ni": 2740,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 2383,
+    "capex": 3566,
+    "da": 1304,
+    "invested_capital_organic": 27486,
+    "net_cash_end": -13315,
+    "bs_source": "AR96"
+   },
+   {
+    "fy": "FY1997",
+    "period_end": "1997-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 104859,
+    "op_profit": 5696,
+    "non_operating": 0,
+    "pretax": 4877,
+    "tax": 1794,
+    "ni": 3056,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 5930,
+    "capex": 2643,
+    "da": 1463,
+    "invested_capital_organic": 27095,
+    "net_cash_end": -9751,
+    "bs_source": "AR98"
+   },
+   {
+    "fy": "FY1998",
+    "period_end": "1998-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 117958,
+    "op_profit": 6452,
+    "non_operating": 0,
+    "pretax": 5719,
+    "tax": 2115,
+    "ni": 3526,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 7123,
+    "capex": 2636,
+    "da": 1634,
+    "invested_capital_organic": 28192,
+    "net_cash_end": -9368,
+    "bs_source": "AR98"
+   },
+   {
+    "fy": "FY1999",
+    "period_end": "1999-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 137634,
+    "op_profit": 7937,
+    "non_operating": 0,
+    "pretax": 7323,
+    "tax": 2740,
+    "ni": 4430,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 7580,
+    "capex": 3734,
+    "da": 1872,
+    "invested_capital_organic": 29470,
+    "net_cash_end": -8734,
+    "bs_source": "AR00",
+    "cash_begin": 1447,
+    "icf": -4418,
+    "cff": -2730,
+    "fx_effect": 0,
+    "cash_end": 1879,
+    "dividends": 693,
+    "buybacks": 1202,
+    "issuance": 0,
+    "acquisitions": 855,
+    "other_cash_uses": 462,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": -171,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 633,
+     "fx": 0
+    },
+    "equity_begin": 18503,
+    "equity_end": 21112,
+    "oci_and_other": 74,
+    "equity_note": "back-solved: foreign-currency translation and other OCI (FY2003 +1,113 translation, -148 hedges, -206 pension), stock options exercised, and the gap between repurchases recorded (FY2003 3,383) and paid (3,232)"
+   },
+   {
+    "fy": "FY2000",
+    "period_end": "2000-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 165013,
+    "op_profit": 9924,
+    "non_operating": 0,
+    "pretax": 9083,
+    "tax": 3338,
+    "ni": 5377,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 8194,
+    "capex": 6183,
+    "da": 2375,
+    "invested_capital_organic": 38074,
+    "net_cash_end": -20226,
+    "bs_source": "AR00",
+    "cash_begin": 1879,
+    "icf": -16846,
+    "cff": 8553,
+    "fx_effect": 76,
+    "cash_end": 1856,
+    "dividends": 890,
+    "buybacks": 101,
+    "issuance": 0,
+    "acquisitions": 10419,
+    "other_cash_uses": 2093,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": 244,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 1925,
+     "fx": -76
+    },
+    "equity_begin": 21112,
+    "equity_end": 25834,
+    "oci_and_other": 336,
+    "equity_note": "back-solved: foreign-currency translation and other OCI (FY2003 +1,113 translation, -148 hedges, -206 pension), stock options exercised, and the gap between repurchases recorded (FY2003 3,383) and paid (3,232)"
+   },
+   {
+    "fy": "FY2001",
+    "period_end": "2001-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 191329,
+    "op_profit": 11311,
+    "non_operating": 0,
+    "pretax": 10116,
+    "tax": 3692,
+    "ni": 6295,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 9604,
+    "capex": 8042,
+    "da": 2868,
+    "invested_capital_organic": 43147,
+    "net_cash_end": -20262,
+    "bs_source": "AR02",
+    "cash_begin": 1856,
+    "icf": -8714,
+    "cff": -442,
+    "fx_effect": -250,
+    "cash_end": 2054,
+    "dividends": 1070,
+    "buybacks": 193,
+    "issuance": 581,
+    "acquisitions": 627,
+    "other_cash_uses": 289,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": 45,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -6,
+     "fx": 250
+    },
+    "equity_begin": 25834,
+    "equity_end": 31343,
+    "oci_and_other": -104,
+    "equity_note": "back-solved: foreign-currency translation and other OCI (FY2003 +1,113 translation, -148 hedges, -206 pension), stock options exercised, and the gap between repurchases recorded (FY2003 3,383) and paid (3,232)"
+   },
+   {
+    "fy": "FY2002",
+    "period_end": "2002-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 217799,
+    "op_profit": 11937,
+    "non_operating": 0,
+    "pretax": 10751,
+    "tax": 3897,
+    "ni": 6671,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 10260,
+    "capex": 8383,
+    "da": 3290,
+    "invested_capital_organic": 47333,
+    "net_cash_end": -19719,
+    "bs_source": "AR03",
+    "cash_begin": 2054,
+    "icf": -7146,
+    "cff": -2978,
+    "fx_effect": -29,
+    "cash_end": 2161,
+    "dividends": 1249,
+    "buybacks": 1214,
+    "issuance": 0,
+    "acquisitions": 0,
+    "other_cash_uses": -1129,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": -1237,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 79,
+     "fx": 29
+    },
+    "equity_begin": 31343,
+    "equity_end": 35102,
+    "oci_and_other": -449,
+    "equity_note": "back-solved: foreign-currency translation and other OCI (FY2003 +1,113 translation, -148 hedges, -206 pension), stock options exercised, and the gap between repurchases recorded (FY2003 3,383) and paid (3,232)"
+   },
+   {
+    "fy": "FY2003",
+    "period_end": "2003-01-31",
+    "basis": "filed",
+    "source": "AR03",
+    "revenue": 244524,
+    "op_profit": 13644,
+    "non_operating": 0,
+    "pretax": 12719,
+    "tax": 4487,
+    "ni": 8039,
+    "op_profit_basis": "income before income taxes and minority interest + net interest (eleven-year summary); equals the FY2003 statement's operating profit",
+    "ocf": 12532,
+    "capex": 9355,
+    "da": 3432,
+    "invested_capital_organic": 52805,
+    "net_cash_end": -22643,
+    "bs_source": "AR03",
+    "cash_begin": 2161,
+    "icf": -9709,
+    "cff": -2222,
+    "fx_effect": -4,
+    "cash_end": 2758,
+    "dividends": 1328,
+    "buybacks": 3232,
+    "issuance": 0,
+    "acquisitions": 749,
+    "other_cash_uses": 792,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions": -395,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 1183,
+     "fx": 4
+    },
+    "equity_begin": 35102,
+    "equity_end": 39337,
+    "oci_and_other": 756,
+    "equity_note": "back-solved: foreign-currency translation and other OCI (FY2003 +1,113 translation, -148 hedges, -206 pension), stock options exercised, and the gap between repurchases recorded (FY2003 3,383) and paid (3,232)"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2001": {
+    "op_profit": 11311,
+    "non_operating": 0,
+    "da": 2868,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3272,
+    "maintenance_capex": 2868
+   },
+   "FY2002": {
+    "op_profit": 11937,
+    "non_operating": 0,
+    "da": 3290,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3272,
+    "maintenance_capex": 3290
+   },
+   "FY2003": {
+    "op_profit": 13644,
+    "non_operating": 0,
+    "da": 3432,
+    "wc_adjustment": 0,
+    "tax_rate": 0.3272,
+    "maintenance_capex": 3682.2
+   }
+  },
+  "adjustments": [],
+  "value": 9224.0061,
+  "maintenance_capex_basis": "Greenwald (payments for property and equipment less (owned PP&E + capital-lease property) / net sales x net-sales growth), floored at depreciation and amortization, capped at capex",
+  "tax_rate_basis": "3-year average of income taxes / operating profit = 32.7% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D8.basis": "each balance sheet from the latest annual report that prints it (Jan 2002 on the FY2003 presentation: prepaid 1,103, goodwill 8,566; the FY2002 report printed 1,471 and 8,595). Income lines FY1993-2003 from the FY2003 eleven-year summary",
+  "op": "operating profit = income before income taxes and minority interest + net interest (debt + capital leases - interest income), from the FY2003 eleven-year summary; equals the FY2003 statement's 'operating profit' 13,644 (FY2002 11,937, FY2001 11,311). Includes other income (membership fees etc.)",
+  "ic": "organic invested capital = owned PP&E + property under capital leases + receivables + inventories (LIFO) + prepaid - accounts payable - accrued liabilities - accrued income taxes. Cash, goodwill, other assets excluded; capital lease obligations treated as debt. Jan 1994 current assets also include 200 of recoverable sale/leaseback costs (excluded)",
+  "minority": "minority interest (mainly Wal-Mart de Mexico public float) 1,362 at Jan 2003 is deducted in the bridge; operating profit includes it (minority share of net income FY2003 193)",
+  "options": "stock options expensed from 1 Feb 2003 (SFAS 123, announced Aug 2002, retroactive restatement reduces retained earnings by 348); FY2003 pro forma cost 84 net of tax",
+  "fy2000": "FY2000 includes ASDA (acquired Jul 1999, investment in international operations 10,419); FY2000 financing as restated in the FY2002 report (8,553; 8,629 in the FY2000 report, with no separate FX line)",
+  "D7.tax": "income taxes / operating profit 32.6%, 32.6%, 32.9% in FY2001-03; reported effective rate on pre-tax income 36.5%, 36.2%, 35.3%",
+  "D6.cumulative": "other_cash_uses per year = investing flows other than capex and acquisitions + financing flows other than dividends, buybacks, issuance and net borrowing - FX (acquisitions = investment in international operations)",
+  "shares": "valuation count = 4,395m at 31 Jan 2003 + 16m dilutive (weighted diluted 4,446 - basic 4,430); 10-K cover 4,385.7m at 31 Mar 2003",
+  "D4.price": "price two-source via Mike",
+  "D7.vs_fcf": "free cash flow FY2001-03 (avg 2,205) is after growth capex for new and relocated stores (payments for property 9,355 in FY2003 vs depreciation 3,432); owner earnings deduct only maintenance capex (Greenwald, floored at depreciation), growth is charged through the reinvestment rate g/RONIC in the DCF"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "Common stock ... issued and outstanding 4,395 shares",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4395,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of income",
+   "quote": "Net income 8,039",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8039,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of income",
+   "quote": "Basic net income per common share $1.81",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1.81,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "Total shareholders' equity 39,337",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 39337,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "Cash and cash equivalents 2,758",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2758,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "no short-term investment line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "Commercial paper 1,079",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1079,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "Long-term debt due within one year 4,538",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4538,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "Obligations under capital leases due within one year 176",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 176,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[3]": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "Long-term debt 16,607",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 16607,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "treasury.debt[4]": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated balance sheets",
+   "quote": "Long-term obligations under capital leases 3,001",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3001,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].revenue": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of income",
+   "quote": "Net sales $244,524",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 244524,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].op_profit": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of income",
+   "quote": "Operating profit 13,644",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 13644,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].ni": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of income",
+   "quote": "Net income 8,039",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8039,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].da": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of cash flows",
+   "quote": "Depreciation and amortization 3,432",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3432,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].capex": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of cash flows",
+   "quote": "Payments for property and equipment (9,355)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 9355,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  },
+  "statements.years[FY2003].ocf": {
+   "basis": "filed",
+   "source": "AR03",
+   "page": "Consolidated statements of cash flows",
+   "quote": "Net cash provided by operating activities 12,532",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12532,
+    "asked_as": "label only (AR03 re-opened, values not supplied)",
+    "read_on": "2026-12-11"
+   }
+  }
+ }
+}

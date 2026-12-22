@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2003-09-12",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "basis": "files",
+   "files_only_score": 4,
+   "evidence": "Operating margin rose from 35.3% (FY1993: 1,326/3,753) to 50.7% peak (FY1999: 10,010/19,747) while revenue grew 8.6x to 32,187 (FY2003); FY2003 segment margins Client 80.5% (8,281/10,286) and Information Worker 76.1% (7,393/9,718). Licensing 6.0 (FY2002) raised effective prices amid customer complaints, yet unearned revenue rose 7,743 -> 9,015. Not 5: gross margin not printed, and consolidated operating margin fell 9.6 pts from FY1999 to 41.1% FY2003 (legal charges 1,666 and new-venture losses), a swing >5 pts."
+  },
+  "customer_retention": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 4,
+   "evidence": "No renewal rate printed. Unearned revenue grew from nil (FY1994-95) to 9,015 (28% of FY2003 revenue) on multi-year volume licensing with Software Assurance; customers signed Licensing 6.0 despite complaints about higher cost (files). General knowledge (public by 2003): the US v. Microsoft Findings of Fact (Nov 1999) found an 'applications barrier to entry' and high switching costs around Windows; Office file formats embedded in enterprise workflows -> switching demonstrably costly (anchor 5). Files alone show a deferred-revenue base and acceptance of a price rise but no retention metric -> 4."
+  },
+  "market_share_stability": {
+   "score": 5,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Files print no market-share figure (data gap; rubric scores missing evidence 2). The files show DOJ/state consent decree (approved Nov 2002) and an open EU investigation, consistent with but not measuring dominance. General knowledge (public by 2003): court Findings of Fact (1999) put Windows above 90% of Intel-compatible PC operating systems for most of the 1990s; Office held the large majority of office-suite revenue after displacing WordPerfect/Lotus in the mid-1990s -> holds above 40% of a defined market (anchor 5)."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "basis": "files",
+   "files_only_score": 5,
+   "evidence": "Organic invested capital (PP&E+AR+inventory+other CA - AP - accruals - unearned revenue) was 715 in FY1994-95 (ROIC 161%/191% on NOPAT) and negative every year FY1996-FY2003 (FY2003: -6,122), so ROIC is unbounded; even adding goodwill+intangibles 3,512 leaves IC negative (-2,610). Operating margin 34-51% for 11 years. Return on reported equity ~16% (NI 9,993/equity 61,020) only because of 49,048 of cash and 13,692 of investments. Far above any discount rate in all years."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "basis": "general knowledge",
+   "files_only_score": 3,
+   "evidence": "Desktop OS and productivity: no successful entrant through 2003 despite 76-80% segment margins (Client, Information Worker FY2003); general knowledge: OS/2 failed in the 1990s and the network-effect/applications barrier was a court finding (1999) -> structural. But the files record a credible entrant: Linux gaining in servers and governments (Munich, May 2003) choosing Linux desktops; Server and Tools margin only 28% (1,848/6,519). Files alone show one credible entrant in 10 years -> 3; with the general-knowledge record of the desktop franchise, 4 (between 3 and 5)."
+  },
+  "moat_trend": {
+   "score": 3,
+   "basis": "general knowledge",
+   "files_only_score": 2,
+   "evidence": "Consolidated operating margin fell four straight years: 50.7% FY1999, 47.9%, 46.3%, 42.0%, 41.1% FY2003; revenue growth slowed from 29-38% (FY1996-99) to 16%, 10%, 12%, 13%. Causes are largely non-competitive: FY2003 legal charges 1,666 (AOL 750 + class actions 916; ex-these margin ~46.2%) and losses in new units (Home & Entertainment -940, MSN -394, MBS -308, Mobile -175 = -1,817 in FY2003); core Client+IW margin 78% (15,674/20,004). Rising threats: Linux, Licensing 6.0 pushback, EU case, Eolas award. General knowledge: Windows/Office share stable through 2003 -> 'stable' (3). Files alone: margins falling 3+ years, no share data and only a 1-year segment window to show core stability -> 2 (between 1 and 3)."
+  },
+  "total": 26,
+  "files_only_total": 20,
+  "class": "wide (>=24)",
+  "files_only_class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Operating income is clean of investment gains, but net income is dominated by large disclosed one-offs: pre-tax investment impairments 4.80bn (FY2001), 4.32bn (FY2002, offset by 1.25bn Expedia gain), 1.15bn (FY2003); FY2001 cumulative-effect charge -375. FY2003 operating income bears legal charges 1,666 (AOL 750, class actions 916) and the 520m Eolas award (Aug 2003) is unrecorded. Adding back FY2003 legal charges alone moves NI ~11%; FY2001-02 impairments are ~40% of reported NI (>25% band). Litigation is serial (DOJ, AOL, Sun, class actions, Eolas, EU), so legal costs are partly recurring. Transparent separation, large normalization needed -> 3."
+  },
+  "class2": {
+   "score": 2,
+   "unverified": false,
+   "evidence": "Weighted basic shares 10,683 (FY2001) -> 10,811 (FY2002) -> 10,723 (FY2003): flat despite repurchases of 6,074/6,069/6,486 against issuance to employee plans of 1,620/1,497/2,120, i.e. ~13.4bn net cash (~1.4x FY2003 NI over three years) spent merely to hold the count flat. Options outstanding 1,549m = 14.4% of 10,771 shares outstanding (forward dilution >5%). No 10-year per-share series in the files (FY1993-2000 share counts absent). First dividend only FY2003 (857). Per-share economics held only by buying back option dilution -> 2."
+  },
+  "class3": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "Cash and short-term investments 49,048 plus equity and other investments 13,692 = 62,740, more than book equity 61,020. Investment income/(loss) swung -36 (FY2001), -305 (FY2002), +1,577 (FY2003) on multi-billion impairments; losses on equity investees -159/-92/-68. Disclosed separately below operating income, so the operating line is usable, but the portfolio makes net income noisy and the strategic stakes are not itemized in the evidence -> 3 (Type C: exclude investment line from normalized earnings)."
+  },
+  "class4": {
+   "score": 3,
+   "unverified": false,
+   "evidence": "DSO (year-end AR/revenue x 365) rose from 35 days (FY1998) to 41, 52, 53, 66 (FY2002) and 59 (FY2003): +24 days FY1998-2003, a red-flag move on the table. Offsetting: unearned revenue rose to 9,015 (28% of revenue), consistent with annual billing of multi-year volume licences (AR billed in advance of recognition), and OCF/NI averaged 1.61x FY1999-2003 (1.56, 1.21, 1.83, 1.85, 1.58), though OCF is lifted by the tax benefit of option exercises (FY1999 OCF restated 10,030 -> 12,146 on that reclassification). Inventory small (640). Customer concentration not in files. Mixed -> 3."
+  },
+  "class5": {
+   "score": 2,
+   "unverified": false,
+   "evidence": "Stock options not expensed through FY2003 (APB 25); the pro forma cost is in the notes but not in reported operating income, so reported earnings overstate owner earnings. Overhang 1,549m options (14.4% of shares); grants 448m/82m/254m FY2001-03, exercises 246m/198m/234m. Buybacks of ~6.1-6.5bn a year left the share count flat, i.e. option cost paid in cash. Reported OCF includes the option tax benefit (FY1999 restatement +2,116). Mitigant: July 2003 announcement to stop granting options, grant restricted stock and expense stock compensation from FY2004. Material -> 2."
+  },
+  "class6": {
+   "score": 3,
+   "unverified": true,
+   "evidence": "No related-party disclosure in the evidence file; scored 3 by rule (missing evidence) and cannot fire the gate. (General knowledge: widely held US company with no controlling-shareholder structure; no material RPTs known by 2003 -- not used for the score.)"
+  },
+  "class7": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "No debt of any kind (std, ltd = 0 every year); cash and short-term investments 49,048. Contingencies: Eolas jury award ~520m not recorded; EU antitrust investigation open (fine unquantified); class actions accrued 916 in FY2003; Sun suit ongoing. Probable unrecorded items are ~1-2% of net cash. Operating leases and any guarantees not in the evidence. Small, disclosed contingencies vs. a large net cash position -> 4."
+  },
+  "class8": {
+   "score": 4,
+   "unverified": false,
+   "evidence": "Goodwill nil through FY2001, 1,426 FY2002, 3,128 FY2003 (Navision 1,197, Rare 281, Placeware 180) = 5.1% of equity and ~4.8% of total assets (healthy band); cash-flow 'acq' line 0 (stock deals). FY2003 revenue growth 3,822 (+13.5%) is overwhelmingly organic: MBS, the acquisition-driven segment, added 269 (308 -> 577) and lost 308. ROIC ex-goodwill unchanged (IC negative either way). Three acquisitions in FY2003 sits in the 3-5/yr 'warning' band -> 4."
+  },
+  "total": 24,
+  "gate_fired": false,
+  "gate_line": "Gate: 2 classes <=2 (class2, class5), composite 24/40 -> does not fire.",
+  "gate_reason": "Two material classes (class2 per-share/buyback-offset dilution, class5 unexpensed options with a 14.4% overhang), below the 3-class trigger; composite 24/40 sits exactly at the threshold, so the gate does not fire, but only by the minimum margin: any one further point lost (e.g. class4 to 2 on the 24-day DSO rise, or class1 to 2 on serial litigation) would fire it. Class6 is unverified at 3 and did not contribute."
+ },
+ "hindsight_caveat": "Scored blind from the FY1995-FY2003 10-K figures and facts public by 2003-09-12. General knowledge used only for pre-cutoff facts (1999 Findings of Fact on Windows share and the applications barrier, OS/2's failure, Office's displacement of WordPerfect/Lotus) and marked per criterion; the files-only moat total is 20 (narrow) against 26 (wide) with general knowledge, the gap coming from market share (no share data in files), retention, barriers and trend. The scorer knows in general terms how Microsoft and its stock fared after 2003; that knowledge was deliberately not used, but it cannot be fully excluded as an influence, especially on the moat_trend score (3) and the knife-edge EQ composite (24/40)."
+}

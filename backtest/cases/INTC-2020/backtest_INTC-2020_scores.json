@@ -1,0 +1,70 @@
+{
+ "evidence_cutoff": "2020-01-24",
+ "moat": {
+  "pricing_power": {
+   "score": 2,
+   "evidence": "Operating margin swung from 35.7% (FY2010: 15,588/43,623) to 23.3% (FY2013), 21.7% (FY2016, incl. 1,886 restructuring), 32.9% (FY2018) and 30.6% (FY2019: 22,035/71,965), a range of about 14 points. Gross margin is not in the files. Per the pre-cutoff 10-Ks it fell from about 65% (FY2010) to about 59% (FY2019), so it swings more than 5 points, which is the anchor-1 test. Scored 2 rather than 1 because the decline comes from 10nm ramp costs, the loss-making memory business (NSG -1,176 in FY2019) and modem/mix, not from cutting list prices. Data-centre and client ASPs rose in 2018-19 during the 14nm supply shortage (pre-cutoff earnings commentary). That sits between anchors 1 and 3."
+  },
+  "customer_retention": {
+   "score": 3,
+   "evidence": "No renewal or retention metric exists: sales are per-unit to OEMs and cloud operators. The same top OEM customers (Dell, Lenovo, HP) have each been more than 10% of revenue for well over 5 years per the pre-cutoff 10-Ks, together about 39% in FY2019. That meets the anchor-3 test of top customers stable for 5+ years. x86 software compatibility gives some switching cost, but customers can and do dual-source with AMD on the same instruction set, so it does not reach anchor 5."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "evidence": "Intel holds well above 40% of x86 client and server CPU units, which is the anchor-5 test (public Mercury Research data, pre-cutoff: roughly 80%+ overall x86 and about 95% of servers in 2019). Against that, AMD's overall x86 unit share rose from roughly 10% (2016) to the mid-teens in late 2019 after Ryzen/EPYC (2017) and 7nm Zen 2 (2019). That is roughly 5 points lost, at the anchor-1 boundary, and more in desktop. Intel also exited smartphone modems (announced April 2019) after failing in mobile. The anchor-5 and anchor-1 signals offset each other, so the score is 3. These share figures are approximate, from general pre-cutoff knowledge, and are not in the files."
+  },
+  "returns_on_capital": {
+   "score": 4,
+   "evidence": "Organic invested capital (ppe+intang+ar+inv+oca-ap-accr) went from 17,708 (FY2010) to 64,344 (FY2019). After-tax return at an 18% normalized tax rate: 72% (FY2010), 31% (FY2013), 23% (FY2016, the low), 28% (FY2017), 32% (FY2018) and 28% (FY2019), averaging about 37% over 10 years. Including goodwill it is still 18-57% (FY2019 19.9%). So the return beats the ~10% discount rate by more than 10 points in every year, which satisfies part of anchor 5. Scored 4, not 5, because the anchor-5 peer test (above the peer median in 8 of 10 years) cannot be demonstrated from the files. TSMC and TI also earn high returns, and NVIDIA's exceeded Intel's in 2017-18. Returns are also trending down from FY2010-11 as capex/D&A rose to 1.5-2.0x (FY2016-19)."
+  },
+  "barriers_to_entry": {
+   "score": 3,
+   "evidence": "Barriers are structural in part: the x86 licence duopoly, about $15-16bn a year of capex (FY2018 15,181; FY2019 16,213) and the software ecosystem. No new x86 entrant has appeared in 10 years. But one credible competitor broke through, and capital was not the barrier: AMD, fabless on TSMC 7nm, launched 2019 products ahead of Intel's delayed 10nm. Intel's process lead was lost to TSMC (7nm in volume in 2018; Intel 10nm delayed from 2016 into late 2019). Arm-based server chips (AWS Graviton, announced 2018) and NVIDIA GPUs in data-centre acceleration are further entrants. This matches anchor 3 (scale deters most entrants; one credible entrant in 10 years)."
+  },
+  "moat_trend": {
+   "score": 2,
+   "evidence": "Margins are not falling for 3 years: operating margin was 28.8% (FY2017), 32.9% (FY2018) and 30.6% (FY2019), and DCG revenue grew 19,064 to 23,481 and CCG 34,003 to 37,146 over FY2017-19. Share and technology position have been falling since 2017: AMD Ryzen/EPYC gains, the 10nm delay, the 14nm shortage in 2018-19 that ceded units, and AMD 7nm products in 2019. Management cited competition and guided to a more competitive environment and lower 2020 gross margin (10nm transition) in its 2019 and 23 Jan 2020 commentary. One of the two anchor-1 conditions (share falling with management citing competition) is met and margins are holding, so this sits between anchors 1 and 3."
+  },
+  "total": 17,
+  "class": "none (<18)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "evidence": "Reported net income needs normalization in several years. FY2016 includes 1,886 of restructuring (it is not one-off: Intel also restructured in 2014 and 2015). The FY2017 tax of 10,751 includes the US Tax Act charge, so the ETR was 52.8% and NI 9,601 against about 14.8bn at an 18% rate, a gap above 25%. The FY2018-19 ETRs of 9.7% and 12.5% are low. Non-operating gains are in pretax: FY2017 pretax minus op = 2,302 and FY2019 = 2,023, mostly equity-investment gains, which have been marked through P&L since 2018. FY2019 normalized NI (op 22,035 at 15% tax) is about 18.7bn against 21,048 reported, an 11% gap. That puts it in the 10-25% band: use normalized."
+  },
+  "class2": {
+   "score": 5,
+   "evidence": "FY2019 diluted weighted shares were 4,473 (basic 4,417) and the cover count was 4,277 in Jan 2020. Per the pre-cutoff 10-Ks, diluted shares were about 5.7bn in FY2010, so the count fell about 21% (-2.6%/yr). Buybacks were 3,001 (FY2015), 2,587, 3,615, 10,730 (FY2018) and 13,576 (FY2019), against issuance of 555-1,108 a year and SBC of 1,705 (FY2019), so the net share count fell. Buybacks in 2018-19 were made at roughly 10-13x earnings (FY2019 diluted EPS 4.71). Per-share growth exceeds aggregate growth, so there is no dilution drag."
+  },
+  "class3": {
+   "score": 4,
+   "evidence": "Equity and other long-term investments were 7,243 in FY2019 (peak 10,896 in FY2016), about 9% of equity, mainly Intel Capital and other stakes. Since 2018 (ASU 2016-01) their fair-value changes run through P&L. Net non-operating gains were about 2.0bn in FY2019 (pretax 24,058 vs op 22,035), about 8% of pretax, and are presented below operating income so they can be stripped out. The investments are small relative to the business. Excluded from normalized earnings."
+  },
+  "class4": {
+   "score": 3,
+   "evidence": "Cash conversion is strong: OCF/NI was 1.67 (FY2015), 2.11, 2.30, 1.40 and 1.57 (FY2019), each above 1.0. Collections are lengthening, though. DSO on year-end AR rose from 24 days (FY2010) and 29 (FY2016) to 39 (FY2019: 7,659/71,965), up 10 days in 3 years, which is the warning band. Inventory to revenue rose from 31 days (FY2010) to 44 days (FY2019: 8,744). Customer concentration: Dell, Lenovo and HP were about 39% of FY2019 revenue (pre-cutoff 10-K), in the 20-40% warning band."
+  },
+  "class5": {
+   "score": 4,
+   "evidence": "FY2019 SBC was 1,705, 2.4% of revenue (71,965), in the 2-5% 'elevated' band. GAAP net income already deducts it. Intel's non-GAAP measures excluded acquisition amortization (1,622 in FY2019) and restructuring, not SBC (per its pre-cutoff earnings releases). Net buybacks reduced the share count, so RSU vesting is more than offset. The FY2019 FCF of 16.9bn in the 23 Jan 2020 release (33,145 - 16,213) includes the SBC add-back of about 1.7bn."
+  },
+  "class6": {
+   "score": 5,
+   "evidence": "Intel is a widely held US company with no controlling shareholder. Its pre-cutoff 10-K and proxy disclosures show no material related-party sales, purchases, loans or guarantees, and none appear in the filed figures."
+  },
+  "class7": {
+   "score": 4,
+   "evidence": "Debt is on the balance sheet and visible: 29,001 in FY2019, up from 2,115 in FY2010. Cash plus short-term investments were 13,123, so net debt is about 15.9bn, small against FY2019 OCF of 33,145. Operating leases have been capitalized since ASC 842 (2019) and are modest. The FY2017 Tax Act transition tax is recorded as a long-term liability. Defined-benefit pension exposure is modest relative to scale (pre-cutoff 10-K). Large fab and equipment purchase commitments are disclosed in the contractual-obligations table. Not 5, because net debt swung from 19.8bn net cash (FY2010) to net debt, and the capex commitments are large."
+  },
+  "class8": {
+   "score": 3,
+   "evidence": "Goodwill went from 4,531 (FY2010) through 9,254 (FY2011, McAfee), 14,099 (FY2016, Altera; acquisitions cash 15,470) and 24,389 (FY2017, Mobileye; +10.3bn) to 26,276 (FY2019). That is 34% of equity (warning band 30-100%) and about 19% of total assets. Growth is mostly organic: revenue rose 55,355 to 71,965 (FY2015-19, +30%), and acquired revenue was roughly PSG 1,987 plus Mobileye 879 (FY2019), so organic growth was about +25%. The acquired assets earn poor returns, though. PSG (Altera, about $16.7bn) grew only 1,902 to 1,987 over FY2017-19, and its operating income fell from 458 to 318, under 2% pre-tax on the price paid. McAfee was majority-divested in 2017. ROIC is 28% ex-goodwill and 20% including it (FY2019). Intel is not a serial acquirer (3 large deals in 10 years)."
+  },
+  "total": 31,
+  "gate_fired": false,
+  "gate_fired_le3": true,
+  "gate_reason": "Gate condition: 3 or more classes with material issues. Reading (b), material = score <=2: 0 classes (none), so the gate does not fire. Reading (a), material = score <=3: 3 classes (class1, class4, class8), so the gate fires. Under (a) the issues are: Class 1, the Tax Act charge, low 2018-19 tax rates and about 2bn of non-operating investment gains (normalized FY2019 NI about 18.7bn vs 21.0bn reported); Class 4, DSO up from 29 to 39 days in FY2016-19 and top-3 customer concentration of about 39%; Class 8, goodwill at 34% of equity and the Altera/PSG under-earning. Composite 31/40 is 'good': the reported numbers are directionally reliable. In either case the valuation should use a normalized tax rate and exclude investment gains."
+ },
+ "hindsight_caveat": "Scored only from the FY2010-FY2019 10-K figures in the file and facts public by 24 Jan 2020; later events and the share-price path were deliberately excluded. Gross margins, historical share counts, customer-concentration percentages and x86 market-share estimates come from general pre-cutoff knowledge, not the supplied JSON, and are approximate."
+}

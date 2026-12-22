@@ -1,0 +1,619 @@
+{
+ "meta": {
+  "ticker": "NESN",
+  "listing": "SIX",
+  "analysis_date": "2017-03-14",
+  "fiscal_year_end": "12-31",
+  "currency": "CHF",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2017-03-14",
+  "blind_scoring": true,
+  "moat_score": 20,
+  "moat_trend": 3,
+  "moat_scored_on": "2026-12-12",
+  "eq_score": 28,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "FS16",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Nestl\u00e9 Financial Statements 2016 (Annual Report 2016 published 7 Mar 2017; statements released 16 Feb 2017)",
+   "url": "https://www.nestle.com/asset-library/Documents/Library/Documents/Financial_Statements/2016-Financial-Statements-EN.pdf",
+   "period": "FS16",
+   "published": "2017-03-07",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "FS14",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Nestl\u00e9 Financial Statements 2014 (cash flow 2014: L'Or\u00e9al shares exchanged for Galderma, non-cash portion 3,201)",
+   "url": "https://www.nestle.com/asset-library/Documents/Library/Documents/Financial_Statements/2014-Financial-Statements-EN.pdf",
+   "period": "FS14",
+   "published": "2015-02-19",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "FS12",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Nestl\u00e9 Financial Statements 2012",
+   "url": "https://www.nestle.com/asset-library/Documents/Library/Documents/Financial_Statements/2012-Financial-Statements-EN.pdf",
+   "period": "FS12",
+   "published": "2013-02-14",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "FS11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Nestl\u00e9 Financial Statements 2011 (5-year review 2007-2011)",
+   "url": "https://www.nestle.com/asset-library/Documents/Library/Documents/Financial_Statements/2011-Financial-Statements-EN.pdf",
+   "period": "FS11",
+   "published": "2012-02-16",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "FS10",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Nestl\u00e9 Financial Statements 2010",
+   "url": "https://www.nestle.com/asset-library/Documents/Library/Documents/Financial_Statements/2010-Financial-Statements-EN.pdf",
+   "period": "FS10",
+   "published": "2011-02-17",
+   "retrieved": "2026-12-12"
+  },
+  {
+   "id": "FS08",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Nestl\u00e9 Financial Statements 2008",
+   "url": "https://www.nestle.com/asset-library/Documents/Library/Documents/Financial_Statements/2008-Financial-Statements-EN.pdf",
+   "period": "FS08",
+   "published": "2009-02-19",
+   "retrieved": "2026-12-12"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 3098.0,
+    "source": "FS16 note 17, 31 Dec 2016 (issued less treasury)"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 3098.0,
+  "period_end_date": "2016-12-31",
+  "dilutive": 6.0,
+  "valuation_count": 3104.0,
+  "weighted_avg_basic": 3091.0,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 8531,
+  "eps_basic": 2.76,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 64590,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "CHF",
+  "published_market_caps": [
+   {
+    "source": "Nestl\u00e9 Financial Statements 2016, five-year review: market capitalisation 2016 CHF 226,310m",
+    "value": 226310,
+    "currency": "CHF",
+    "struck_at_price": 72.75,
+    "struck_on": "2016-12-30",
+    "basis_note": "issuer-published at year-end 2016; struck at the issuer's implied year-end price CHF 72.75 (treasury shares 14.2m valued at CHF 1,033m, equity note) \u2014 rounded inputs, about \u00b10.4%"
+   }
+  ]
+ },
+ "price": {
+  "value": 75.9,
+  "currency": "CHF",
+  "date": "2017-03-13",
+  "basis": "ordinary",
+  "p1_timestamp": "Monday 13 Mar 2017 SIX close (last close before the 2017-03-14 as-of; 2016 Annual Report published 2017-03-07). Supplied by Mike: Yahoo NESN.SW chart API unadjusted close 75.9000015. No split or spin-off since the 2008 10-for-1 split; Yahoo's lower adjusted close removes dividends only",
+  "sources": [
+   {
+    "name": "Yahoo Finance NESN.SW chart API, unadjusted close (via Mike)",
+    "value": 75.9,
+    "date": "2017-03-13"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2016-12-31",
+  "cash": 7990,
+  "short_term_investments": 1306,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   12118,
+   11091
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2007",
+    "period_end": "2007-12-31",
+    "basis": "filed",
+    "source": "FS11 5-yr review (EBIT, incl. Alcon)",
+    "revenue": 107552,
+    "op_profit": 15024,
+    "non_operating": 0,
+    "tax": 3416,
+    "ni": 10649,
+    "ocf": 13439,
+    "capex": 4971,
+    "da": 3211,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 28731,
+    "bs_source": "FS08"
+   },
+   {
+    "fy": "FY2008",
+    "period_end": "2008-12-31",
+    "basis": "filed",
+    "source": "FS11 5-yr review (EBIT, incl. Alcon)",
+    "revenue": 109908,
+    "op_profit": 15676,
+    "non_operating": 0,
+    "tax": 3787,
+    "ni": 18039,
+    "ocf": 10763,
+    "capex": 4869,
+    "da": 3249,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 28145,
+    "bs_source": "FS08"
+   },
+   {
+    "fy": "FY2009",
+    "period_end": "2009-12-31",
+    "basis": "filed",
+    "source": "FS11 5-yr review (EBIT, incl. Alcon)",
+    "revenue": 107618,
+    "op_profit": 15699,
+    "non_operating": 0,
+    "tax": 3362,
+    "ni": 10428,
+    "ocf": 17934,
+    "capex": 4641,
+    "da": 3369,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 25246,
+    "bs_source": "FS10"
+   },
+   {
+    "fy": "FY2010",
+    "period_end": "2010-12-31",
+    "basis": "filed",
+    "source": "FS11 5-yr review (TOP restated; Alcon deconsolidated Aug 2010)",
+    "revenue": 93015,
+    "op_profit": 14832,
+    "non_operating": 0,
+    "tax": 3693,
+    "ni": 34233,
+    "ocf": 13608,
+    "capex": 4576,
+    "da": 3182,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 25725,
+    "bs_source": "FS10"
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-12-31",
+    "basis": "filed",
+    "source": "FS12 (TOP; OCF restated)",
+    "revenue": 83642,
+    "op_profit": 12538,
+    "non_operating": 0,
+    "tax": 3112,
+    "ni": 9487,
+    "ocf": 10180,
+    "capex": 4779,
+    "da": 2925,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 29556,
+    "bs_source": "FS12"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-12-31",
+    "basis": "filed",
+    "source": "FS16 5-yr review (restated IFRS 11/IAS 19)",
+    "revenue": 89721,
+    "op_profit": 13464,
+    "non_operating": 0,
+    "tax": 3259,
+    "ni": 10228,
+    "ocf": 15668,
+    "capex": 5273,
+    "da": 3150,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 30961,
+    "bs_source": "FS12"
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-12-31",
+    "basis": "filed",
+    "source": "FS16 5-yr review",
+    "revenue": 92158,
+    "op_profit": 14047,
+    "non_operating": 0,
+    "tax": 3256,
+    "ni": 10015,
+    "ocf": 14992,
+    "capex": 4928,
+    "da": 3165,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 27712,
+    "bs_source": "FS14",
+    "net_cash_end": -14690
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-12-31",
+    "basis": "filed",
+    "source": "FS16 5-yr review",
+    "revenue": 91612,
+    "op_profit": 14019,
+    "non_operating": 0,
+    "tax": 3367,
+    "ni": 14456,
+    "ocf": 14700,
+    "capex": 3914,
+    "da": 3058,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 29157,
+    "bs_source": "FS14",
+    "net_cash_end": -12325,
+    "op_profit_ifrs": 10905,
+    "cash_begin": 6415,
+    "icf": -3072,
+    "cff": -10637,
+    "fx_effect": 42,
+    "cash_end": 7448,
+    "dividends": 6863,
+    "buybacks": 1617,
+    "issuance": 0,
+    "acquisitions": 1986,
+    "other_cash_uses": -2045,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions_st_investments": -3623,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 1620,
+     "fx": -42
+    },
+    "equity_begin": 62575,
+    "equity_end": 70130,
+    "oci_and_other": 1579,
+    "equity_note": "back-solved: currency translation and other OCI, actuarial remeasurements, share-based payments, treasury-share movements and cancellations"
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-12-31",
+    "basis": "filed",
+    "source": "FS16 5-yr review",
+    "revenue": 88785,
+    "op_profit": 13382,
+    "non_operating": 0,
+    "tax": 3305,
+    "ni": 9066,
+    "ocf": 14302,
+    "capex": 3872,
+    "da": 3178,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 25729,
+    "bs_source": "FS16",
+    "net_cash_end": -15425,
+    "op_profit_ifrs": 12408,
+    "cash_begin": 7448,
+    "icf": -4153,
+    "cff": -12235,
+    "fx_effect": -478,
+    "cash_end": 4884,
+    "dividends": 6950,
+    "buybacks": 6377,
+    "issuance": 0,
+    "acquisitions": 530,
+    "other_cash_uses": -327,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions_st_investments": 263,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": -1068,
+     "fx": 478
+    },
+    "equity_begin": 70130,
+    "equity_end": 62338,
+    "oci_and_other": -3531,
+    "equity_note": "back-solved: currency translation and other OCI, actuarial remeasurements, share-based payments, treasury-share movements and cancellations"
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-12-31",
+    "basis": "filed",
+    "source": "FS16",
+    "revenue": 89469,
+    "op_profit": 13693,
+    "non_operating": 0,
+    "tax": 4413,
+    "ni": 8531,
+    "ocf": 15582,
+    "capex": 4010,
+    "da": 3132,
+    "op_profit_basis": "trading operating profit (2010-16) / EBIT (2007-09)",
+    "invested_capital_organic": 25234,
+    "bs_source": "FS16",
+    "net_cash_end": -13913,
+    "op_profit_ifrs": 13163,
+    "cash_begin": 4884,
+    "icf": -6123,
+    "cff": -6184,
+    "fx_effect": -169,
+    "cash_end": 7990,
+    "dividends": 6937,
+    "buybacks": 0,
+    "issuance": 760,
+    "acquisitions": 585,
+    "other_cash_uses": 3298,
+    "other_cash_uses_parts": {
+     "other_investing_ex_capex_acquisitions_st_investments": 1143,
+     "financing_ex_dividends_buybacks_issuance_net_borrowing": 1986,
+     "fx": 169
+    },
+    "equity_begin": 62338,
+    "equity_end": 64590,
+    "oci_and_other": -102,
+    "equity_note": "back-solved: currency translation and other OCI, actuarial remeasurements, share-based payments, treasury-share movements and cancellations"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2014": {
+    "op_profit": 14019,
+    "non_operating": 0,
+    "da": 3058,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2698,
+    "maintenance_capex": 3914
+   },
+   "FY2015": {
+    "op_profit": 13382,
+    "non_operating": 0,
+    "da": 3178,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2698,
+    "maintenance_capex": 3872
+   },
+   "FY2016": {
+    "op_profit": 13693,
+    "non_operating": 0,
+    "da": 3132,
+    "wc_adjustment": 0,
+    "tax_rate": 0.2698,
+    "maintenance_capex": 3799.3
+   }
+  },
+  "adjustments": [
+   {
+    "label": "Net other trading and operating items (3-yr average margin, after tax)",
+    "amount": -1108.1,
+    "reason": "trading operating profit excludes restructuring, impairments (incl. goodwill 439 / 338 in 2016 / 2015 and the 2014 impairments) and litigation; they recur, so the 3-year average gap to IFRS operating profit (10,905 / 12,408 / 13,163) is deducted"
+   }
+  ],
+  "value": 8105.2461,
+  "maintenance_capex_basis": "Greenwald (capital expenditure less PP&E / sales x sales growth), floored at depreciation and amortisation, capped at capex",
+  "tax_rate_basis": "3-year average of taxes / trading operating profit = 27.0% (addendum \u00a75; 2016 includes a one-time CHF 0.5bn Swiss deferred-tax charge)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D8.basis": "each balance sheet from the report that prints it (2012 from the 2012 report, before the 2013 IFRS 11 / IAS 19 restatement; equity 60,947 vs 61,007 restated). Income lines as noted per year",
+  "op": "history uses trading operating profit (2010-2016; 2012-16 restated in the 2016 five-year review) and EBIT (2007-2009, the pre-2011 measure, before restructuring and impairment, including Alcon until its deconsolidation in August 2010). Owner earnings use the IFRS 'operating profit' line for 2014-2016 (10,905 / 12,408 / 13,163: after net other trading and operating items, goodwill impairment 439 / 338 in 2016 / 2015, and the 2014 impairments)",
+  "alcon": "Alcon (eye care) was consolidated until August 2010 (24.8% sold in 2008, the remaining 52% in 2010). 2007-2008 balance sheets include it; 2009 shows it as held for sale (excluded from organic capital); the 2010-2011 fall in trading operating profit (14,832 -> 12,538, -15.5%) is the Alcon exit, counted mechanically as an operating-profit fall",
+  "ic": "organic invested capital = PP&E + inventories + trade and other receivables + prepayments and accrued income - trade and other payables - accruals and deferred income - current income tax liabilities. Cash, short-term investments, goodwill, intangibles, associates (L'Or\u00e9al stake), financial assets, derivatives, assets held for sale, provisions and employee benefits excluded",
+  "dividends": "dividends to shareholders of the parent; dividends to non-controlling interests (424 / 432) fall into other financing",
+  "D7.tax": "taxes / trading operating profit 24.0% (2014), 24.7% (2015), 32.2% (2016, incl. CHF 0.5bn one-off); taxes are charged on profit before associates",
+  "D6.cumulative": "other_cash_uses = investing flows other than capex, acquisitions and the change in short-term investments + financing flows other than dividends to shareholders, buybacks, issuance and net borrowing (incl. dividends to non-controlling interests) - FX",
+  "shares": "valuation count = 3,098.0m outstanding at 31 Dec 2016 + 6m dilutive (weighted diluted 3,097 - basic 3,091)",
+  "D4.price": "price single-provider via Mike (Yahoo unadjusted); \u25b2",
+  "D7.vs_fcf": "owner earnings start from trading operating profit with a deduction for recurring net other trading and operating items (see adjustments)"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Note 17 Equity",
+   "quote": "3,112,160,000 registered shares; treasury shares 14.2 million; outstanding 3,098.0 million",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3098.0,
+    "asked_as": "read in the first pass from note 17 (issued 3,112,160,000; treasury 14.2m); not re-read",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated income statement",
+   "quote": "Profit for the year attributable to shareholders of the parent (Net profit) 8,531",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8531,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated income statement",
+   "quote": "Basic earnings per share 2.76",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 2.76,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated balance sheet",
+   "quote": "Equity attributable to shareholders of the parent 64,590",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 64590,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated balance sheet",
+   "quote": "Cash and cash equivalents 7,990",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 7990,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated balance sheet",
+   "quote": "Short-term investments 1,306",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 1306,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated balance sheet",
+   "quote": "no term-deposit line",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated balance sheet",
+   "quote": "Financial debt (current liabilities) 12,118",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12118,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated balance sheet",
+   "quote": "Financial debt (non-current liabilities) 11,091",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11091,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2016].revenue": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated income statement",
+   "quote": "Sales 89,469",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 89469,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2016].op_profit": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated income statement",
+   "quote": "Trading operating profit 13,693",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 13693,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2016].ni": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated income statement",
+   "quote": "Profit for the year attributable to shareholders of the parent (Net profit) 8,531",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 8531,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2016].da": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated cash flow statement",
+   "quote": "Depreciation and amortisation 3,132",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 3132,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2016].capex": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated cash flow statement",
+   "quote": "Capital expenditure (4,010)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 4010,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  },
+  "statements.years[FY2016].ocf": {
+   "basis": "filed",
+   "source": "FS16",
+   "page": "Consolidated cash flow statement",
+   "quote": "Operating cash flow 15,582",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 15582,
+    "asked_as": "label only (FS16 re-opened, values not supplied)",
+    "read_on": "2026-12-12"
+   }
+  }
+ }
+}

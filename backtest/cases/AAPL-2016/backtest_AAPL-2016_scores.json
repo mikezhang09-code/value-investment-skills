@@ -1,0 +1,69 @@
+{
+ "evidence_cutoff": "2016-05-16",
+ "moat": {
+  "pricing_power": {
+   "score": 3,
+   "evidence": "Between anchors 1 and 5, scored 3. Price held: Apple kept premium iPhone pricing through the 6/6 Plus cycle (FY2015 revenue 233,715 vs 182,795 in FY2014, +28%), and Q2 FY16 gross margin was 39.4% (40.8% a year earlier). But margins swing: operating margin (file) 12.7% FY2006, 35.3% FY2012, 28.7% FY2013-14, 30.5% FY2015, ~30.2% 1H FY16 (op 38,158 / rev 126,429 from the Q1-Q2 FY16 releases). That is a 6.6-point FY2012-13 drop, and reported gross margin fell from 43.9% (FY2012) to 37.6% (FY2013), so swings exceed the 3-point band. Also, the iPhone SE launched in Mar 2016 at a lower $399 price point. Volume is not stable either: iPhone units fell to 51.2m from 61.2m in Q2 FY16."
+  },
+  "customer_retention": {
+   "score": 4,
+   "evidence": "Between 3 and 5. There is no contractual renewal data and the filed figures hold no retention metric. Public facts before the cutoff: Apple reported more than 1bn active devices (Jan 2016 call). Third-party surveys of 2015-16 put iPhone repeat-purchase loyalty in the high 80s%. iOS/iCloud/App Store data and purchases create real switching friction. Deferred revenue (mostly software/service obligations) rose from 1,617 (FY2008) to 8,940 current + 3,624 non-current (FY2015). Not 5: switching is not demonstrably costly in a contractual or regulatory sense, and the Q2 FY16 unit decline shows upgrade cycles can lengthen."
+  },
+  "market_share_stability": {
+   "score": 3,
+   "evidence": "Mixed. Global smartphone unit share has stayed within roughly 15-19% since 2011 (about 15% in CY Q1 2016 on IDC-type counts), so it is down 2-4 points from the 2012 peak. US smartphone subscriber share was above 40% and stable, and Apple took most industry profit in the premium tier. Against that, iPad share fell sharply (from above 40% to the mid-20s of tablets) and iPad revenue has declined for successive quarters. Greater China revenue fell 26% y/y in Q2 FY16 as local brands (Huawei, Oppo/Vivo) gained. Scored 3: the core-category US share is held and global share is roughly within range, offset by the tablet loss."
+  },
+  "returns_on_capital": {
+   "score": 5,
+   "evidence": "Operating capital excluding cash, securities and goodwill (ppe+intang+ar+vendor+inv+oca-ap-accr-defrev) was negative in FY2006-FY2010 (e.g. -1,190 in FY2010), 7,075 in FY2012 and -1,016 in FY2015; it is 4,100 in FY2015 with goodwill. FY2015 NOPAT = 71,230 x (1-26.4%) = ~52,400, so ROIC is effectively unbounded (>1,000%). On a cash-inclusive basis ROE was 19.9% (FY2006), 24-35% FY2007-FY2014 and 44.7% (FY2015), above the 10% rate by more than 10 points in 9 of 10 years. That is far above hardware peers (PC/handset makers with single-digit margins) every year."
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "Between 3 and 5. iOS plus the App Store is a two-sided platform, and no third platform has succeeded in 10 years despite very attractive returns: Microsoft wrote off ~$7.6bn of the Nokia handset acquisition (Jul 2015), BlackBerry 10 failed and the Amazon Fire Phone failed (2014). That is a structural, network-type barrier. Not 5: in hardware, Android OEMs and Chinese entrants (Xiaomi, Huawei, Oppo/Vivo) did take share in 2013-2016, including in Greater China (-26% y/y in Q2 FY16), and Android, not Apple, holds the dominant platform position."
+  },
+  "moat_trend": {
+   "score": 2,
+   "evidence": "Between 1 and 3. Operating margin is below the FY2012 peak of 35.3%: 28.7% (FY2013), 28.7% (FY2014), 30.5% (FY2015), ~27.7% in Q2 FY16 (13,987 / 50,557). The 26 Apr 2016 results showed the first y/y revenue decline in 13 years (-13%) and the first-ever iPhone unit decline (-16%). Q3 guidance was $41-43bn against $49.6bn a year earlier. Global smartphone and tablet share has drifted down since 2012. Not 1: margins rebounded in FY2015 rather than falling for 3+ consecutive years, and management attributed the decline to FX, macro (Greater China) and a tough comparison with the iPhone 6 cycle rather than to competition."
+  },
+  "total": 21,
+  "class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 4,
+   "evidence": "Few one-time items. Non-operating income was small: pretax less op = 1,285 in FY2015 (1.8% of pretax), 980 in FY2014 and 1,156 in FY2013, so the normalized-NI gap is <10%. One flag is policy-contingent: the ~26% effective tax rate (FY2015 19,121/72,515) relies on indefinitely reinvested foreign earnings. The FY2015 10-K discloses US tax not provided on $91.5bn of foreign earnings (unrecognized liability ~$30bn). The EU state-aid probe of Apple's Irish tax rulings (opened Jun 2014) was pending. There is also a transition break: the FY2006 income figures predate the 2009 retrospective revenue-recognition adoption (10-K/A FY2009), so FY2006-FY2007 growth is not comparable."
+  },
+  "class2": {
+   "score": 5,
+   "evidence": "Dilution is negative. 1H FY16 weighted diluted shares were 5,567.5m and period-end shares 5,478m (10-Q). Public FY2012 diluted shares were ~6,617m split-adjusted (945m pre 7:1 split, Jun 2014), and FY2015 diluted shares were ~5,793m, so the count fell ~16% in 3.5 years, funded by buybacks of 22,860 (FY2013), 45,000 (FY2014) and 35,253 (FY2015). FY2006 diluted shares were ~6.2bn split-adjusted, so per-share growth exceeds aggregate over 10 years: no dilution drag. There were no equity issuances. Buyback price vs intrinsic value is not judged here."
+  },
+  "class3": {
+   "score": 4,
+   "evidence": "The portfolio is large but transparent: cash+st+lt securities of 232,928 at 26 Mar 2016 (21,514+33,769+177,645), mostly investment-grade fixed income, with income of only ~1.3bn/yr kept separate from operating income. Not 5: most of it is held by foreign subsidiaries, and repatriation would trigger US tax ($91.5bn of earnings un-provided at FY2015). It must be valued net of that tax and net of debt (cp 7,998 + ltd 2,500 + 69,374 = 79,872), not at face value."
+  },
+  "class4": {
+   "score": 5,
+   "evidence": "OCF/NI was 1.57 (FY2007), 1.57 (FY2008), 1.23 (FY2009), 1.33 (FY2010), 1.45 (FY2011), 1.22 (FY2012), 1.45 (FY2013), 1.51 (FY2014) and 1.52 (FY2015), above 1.0 every year. Trade DSO stayed in a 18-35 day band (26 days FY2015) with no trend. Inventory was 2,349 on revenue 233,715 (~1%). Negative operating working capital is funded by payables (ap 35,490 FY2015). Watch item: vendor non-trade receivables (component sales to contract manufacturers) rose from 4,414 (FY2010) to 13,494 (FY2015), but they are matched by payables."
+  },
+  "class5": {
+   "score": 5,
+   "evidence": "SBC was 3,586 in FY2015, 1.5% of revenue, in the 'normal' band. Apple reports GAAP EPS with no SBC-add-back headline. The diluted share count fell (above), so buybacks exceeded SBC vesting rather than merely offsetting it. Note that reported FCF (OCF 81,266 - capex 11,488) overstates owner cash by the SBC amount."
+  },
+  "class6": {
+   "score": 5,
+   "evidence": "A widely held US company with no controlling shareholder. 10-K disclosures show no material related-party sales, purchases, loans or guarantees."
+  },
+  "class7": {
+   "score": 4,
+   "evidence": "Debt is on the balance sheet and rising fast, from 0 (FY2012) to 16,960 (FY2013), 35,295 (FY2014 incl. cp), 64,462 (FY2015) and 79,872 (Mar 2016). Borrowing in the US funds buybacks and dividends while cash sits offshore, which in effect defers the repatriation tax. Off-balance items (disclosed in the 10-K) are pre-ASC 842 operating leases of several $bn, unconditional manufacturing purchase commitments of ~$29bn, and the unrecognized deferred tax on foreign earnings of ~$30bn. All are disclosed and covered by gross cash, but they must be added to a true net-cash figure."
+  },
+  "class8": {
+   "score": 5,
+   "evidence": "Growth is organic: revenue rose from 24,578 (FY2007) to 233,715 (FY2015) with goodwill of only 5,116 (2.2% of total assets, 4.3% of equity). Acquisition spend was small (638 FY2010, 244 FY2011, 350 FY2012, 496 FY2013, 343 FY2015). The largest deal was Beats in FY2014 (acq 3,765, goodwill +3,039). There are no goodwill impairments, and ROIC ex-goodwill is effectively unbounded (operating capital ~0)."
+  },
+  "total": 37,
+  "gate_fired": false,
+  "gate_reason": "The gate fires only if 3+ distortion classes show material issues. None is material. Three classes are flagged but not material: Class 1 (tax rate depends on deferral of the repatriation tax), Class 3 (offshore cash must be taken net of repatriation tax) and Class 7 (rising debt plus purchase commitments and leases). Reported GAAP earnings are a reliable proxy (OCF/NI >1.2 every year, normalized NI within 10% of reported). The offshore-cash tax haircut is a valuation adjustment to the cash, not to earnings."
+ },
+ "hindsight_caveat": "The pre-cutoff 'general knowledge' figures (IDC-type share, loyalty surveys, split-adjusted share counts, Q1-Q2 FY16 quarterly lines) are recalled from memory and could be coloured by later knowledge of how Apple fared. The eq framework text itself names Apple's buyback pattern as the 'positive counter-example', a later judgement that was deliberately not used in scoring Class 2."
+}

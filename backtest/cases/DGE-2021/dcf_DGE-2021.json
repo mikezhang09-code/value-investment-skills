@@ -1,0 +1,155 @@
+{
+ "ticker": "DGE",
+ "validation": "validation_DGE-2021.json",
+ "owner_earnings": 2425.2096,
+ "treasury": {
+  "cash": 2749,
+  "short_term_investments": 0,
+  "term_deposits": 0,
+  "restricted_cash": 0,
+  "debt": [
+   1862,
+   12865
+  ]
+ },
+ "diluted_shares": 2344.1,
+ "price": 35.935,
+ "currency": "GBP",
+ "discount_rate": 0.11,
+ "discount_rate_reason": "GBP base = 10% + (UK 10y 0.57% - US 10y 1.24%) = 9.33%, rounded, floor 8% -> 9.5%; Step 3b: variability +1.0 (2 operating-profit falls >15% in FY2012-21: FY2014 and FY2020), moat narrow, leverage 0 (net debt / EBITDA 2.87), cyclical 0",
+ "terminal_growth_cap": 0.0057,
+ "terminal_growth_cap_reason": "min(r - 7 points, UK 10-year 0.57%, end-July 2021) \u2014 the local yield binds",
+ "risk": {
+  "op_profit_declines": 2,
+  "operating_loss_year": false,
+  "moat": "narrow",
+  "net_debt_ebitda": 2.87,
+  "cyclical": false,
+  "window": "FY2012-FY2021"
+ },
+ "reinvestment": {
+  "ronic": 0.3211,
+  "terminal_ronic": 0.13,
+  "basis": "lower of 5-yr average organic ROIC 32.1% (FY2017-21) and incremental 60.5% (FY2016->21), cap 60%"
+ },
+ "bridge": [
+  {
+   "label": "Investments in associates and joint ventures (carrying value; mainly 34% of Mo\u00ebt Hennessy)",
+   "amount": 3308,
+   "reason": "share of associates' profit is below operating profit, so not in owner earnings"
+  },
+  {
+   "label": "Non-controlling interests (carrying value)",
+   "amount": -1534,
+   "reason": "operating profit includes the minority share (mainly United Spirits)"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0,
+   "g2": 0.0,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.028,
+   "g2": 0.0168,
+   "tg": 0.0057,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.058,
+   "g2": 0.0348,
+   "tg": 0.0057,
+   "p": 0.15
+  }
+ ],
+ "scenarios_R1": [
+  {
+   "name": "Disruption",
+   "g1": 0.0,
+   "g2": -0.02,
+   "tg": 0.0,
+   "p": 0.1,
+   "oe_factor": 0.8,
+   "oe_factor_reason": "addendum \u00a75"
+  },
+  {
+   "name": "Bear",
+   "g1": 0.0497,
+   "g2": 0.0298,
+   "tg": 0.0,
+   "p": 0.25
+  },
+  {
+   "name": "Base",
+   "g1": 0.0997,
+   "g2": 0.0598,
+   "tg": 0.0057,
+   "p": 0.5
+  },
+  {
+   "name": "Bull",
+   "g1": 0.1297,
+   "g2": 0.0778,
+   "tg": 0.0057,
+   "p": 0.15
+  }
+ ],
+ "growth_R1": {
+  "g_driver": 0.09968517016860687,
+  "weights_basis": "segment profit",
+  "segments": [
+   {
+    "name": "North America",
+    "weight": 0.5658,
+    "cagr": 0.1268,
+    "cagr_used": 0.1268
+   },
+   {
+    "name": "Europe and Turkey",
+    "weight": 0.1606,
+    "cagr": -0.0035,
+    "cagr_used": -0.0035
+   },
+   {
+    "name": "Africa",
+    "weight": 0.0432,
+    "cagr": 0.049,
+    "cagr_used": 0.049
+   },
+   {
+    "name": "Latin America and Caribbean",
+    "weight": 0.0766,
+    "cagr": 0.152,
+    "cagr_used": 0.152
+   },
+   {
+    "name": "Asia Pacific",
+    "weight": 0.1538,
+    "cagr": 0.096,
+    "cagr_used": 0.096
+   }
+  ],
+  "years": 1,
+  "op_cagr5": 0.056,
+  "g1": 0.0997,
+  "window": "FY2020-FY2021 (1-year)",
+  "sources": "F21 segment note (operating profit before exceptional items)",
+  "excluded": "SC&P (eliminated), Corporate and other (net sales 20, operating profit -208)",
+  "recorded": "valued at the same freeze as R0, before any outcome"
+ },
+ "mechanical_note": "R0: operating profit 5-yr CAGR FY2016-21 5.60% -> g1 = half = 2.80%; R1: driver growth 9.97%, cap 10.60% -> g1 9.97%"
+}

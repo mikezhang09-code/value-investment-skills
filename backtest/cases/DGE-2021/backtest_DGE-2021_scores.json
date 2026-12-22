@@ -1,0 +1,92 @@
+{
+ "evidence_cutoff": "2021-08-12",
+ "moat": {
+  "pricing_power": {
+   "score": 4,
+   "evidence": "Operating margin on net sales held 25.9-31.4% FY2011-FY2021 excluding the FY2020 impairment year (FY2012 29.2%, FY2015 25.9%, FY2019 31.4%, FY2020 29.7% before 1,357 exceptionals, FY2021 29.3%); rose FY2015->FY2019 on premiumisation. Swing ~5.5 pts is at the edge of the '1' anchor's 5-pt band but the direction is up, not input-cost driven. No gross-margin or price/volume split in the files, so the '5' anchor (price above inflation with stable volume) is not proven; between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "customer_retention": {
+   "score": 3,
+   "evidence": "No retention data in the files (consumer spirits, repeat purchase via distributors/on- and off-trade). General knowledge to 2021: century-old brands (Johnnie Walker, Smirnoff, Guinness, Baileys) with habitual repeat purchase; dividend per share rose every year 2011-2021 (40.4p->72.55p) consistent with steady demand. Files alone: no evidence -> 2 per rubric.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "market_share_stability": {
+   "score": 4,
+   "evidence": "Files give only a qualitative statement: market leader in Scotch whisky and many spirits categories; no share series. General knowledge to 2021: largest international spirits company by net sales, leader in Scotch (~one-third-plus of category) and in US spirits, gained in US tequila (Don Julio, Casamigos) over 2015-2021; share broadly held vs Pernod Ricard, Bacardi, Beam Suntory, Brown-Forman. Not >40% of a defined market, hence 4 not 5. Files alone: share not measurable -> 2.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "returns_on_capital": {
+   "score": 4,
+   "evidence": "Organic invested capital (PP&E+bio+inventory+receivables-payables-tax) 5,750 (FY2012) to 8,551 (FY2021); pre-tax return on it 36.5-54.1% in every year except FY2020 (23.9% after 1,357 impairments), FY2021 43.6% -> roughly 30-40% after ~20-25% tax, far above an ~8% rate. Including brands/goodwill (intangibles 10,764) pre-tax return falls to 14.3-21.4% (FY2021 19.3%, ~15% after tax), only ~6-7 pts above the rate, the acquired-brand cost (United Spirits 2014) dilutes it. No peer ROIC in the files, so the 'above peer median 8 of 10 years' leg of the 5 anchor is unproven.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "Structural barriers visible in files: inventories (maturing Scotch) 6,045 = 47% of net sales at June 2021 (multi-year ageing capital a new entrant cannot shortcut); marketing 2,163 = 17% of net sales; global route to market across five regions (North America op profit 2,237 on 5,209 net sales). But craft and celebrity brands did enter: Casamigos (founded 2013) grew enough that Diageo bought it in 2017, i.e. at least one credible entrant in 10 years -> between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "moat_trend": {
+   "score": 4,
+   "evidence": "Operating margin rose four straight years FY2015 25.9% -> FY2016 27.1% -> FY2017 29.5% -> FY2018 30.3% -> FY2019 31.4% on premiumisation (non-cyclical cause, 'reserve' brands and tequila). FY2020 29.7% pre-exceptional and FY2021 29.3% sit ~2 pts below the FY2019 peak because of COVID on-trade and travel-retail closures (cyclical), with FY2021 organic net sales +16%. Rising for 3+ years before the shock, then stable -> between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "total": 23,
+  "files_only_total": 20,
+  "class": "narrow (18-23)",
+  "files_only_class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 3,
+   "evidence": "Exceptional operating items disclosed separately: FY2019 -74, FY2020 -1,357 (mainly brand and goodwill impairments in India and elsewhere; reported op 2,137 vs 3,494 before exceptionals, a 39% gap; NI 1,409), FY2021 +15. Items are clearly labelled and non-cash, but the FY2020 impairment is large and points to prior overpayment (United Spirits); exceptionals recur in most years.",
+   "unverified": false
+  },
+  "class2": {
+   "score": 4,
+   "evidence": "Buybacks 1,507 (FY2018), 2,775 (FY2019), 1,282 (FY2020), 109 (FY2021); issuance 0; weighted shares 2,354m -> 2,345m; outstanding 2,335.9m vs 2,558.8m issued (220.9m in treasury). No dilution; dividend per share up every year 2011-2021. Deduction: buybacks were partly debt-funded (net borrowings ~7.6bn FY2012 -> 12.0bn FY2021; FY2019 buyback 2,775 + dividends 1,623 vs OCF 3,248) and done at high multiples.",
+   "unverified": false
+  },
+  "class3": {
+   "score": 4,
+   "evidence": "34% Moet Hennessy held as an associate (carrying 3,308 at June 2021; share of profit 335 in FY2021, ~9% of profit before tax of ~3,567 = NI 2,660 + tax 907). Recurring operating-type income from a real business, reported on its own line and easy to strip out or value separately (SOTP); not a mark-to-market portfolio.",
+   "unverified": false
+  },
+  "class4": {
+   "score": 4,
+   "evidence": "OCF/NI: FY2016 1.14, FY2017 1.18, FY2019 1.03, FY2020 1.65, FY2021 1.37 (all >1). Receivable days 72 (FY2012) -> 94 (FY2016) -> 68 (FY2021), not rising. Inventory days rose 136 (FY2012) -> 173 (FY2021) (inventory 6,045 = 47% of net sales), largely deliberate whisky maturation stock, but it ties up capital and is the one weak indicator.",
+   "unverified": false
+  },
+  "class5": {
+   "score": 3,
+   "evidence": "No share-based payment figure in the evidence file. Reports under IFRS with SBC expensed and buybacks reduced the share count, so no sign of an SBC add-back problem; general knowledge suggests share-based payments are well under 1% of net sales, but that is not evidenced here. Scored 3 per the missing-evidence rule.",
+   "unverified": true
+  },
+  "class6": {
+   "score": 3,
+   "evidence": "No related-party note in the evidence file. Diageo plc has no controlling shareholder. The one known issue is the 55% subsidiary United Spirits (Vijay Mallya era governance problems, public before cutoff), which shows up in the FY2020 India impairments; no figure to size it. Scored 3 per the missing-evidence rule.",
+   "unverified": true
+  },
+  "class7": {
+   "score": 4,
+   "evidence": "IFRS 16 adopted FY2020 with lease liabilities inside borrowings and right-of-use assets in PP&E, so leases are on the balance sheet. Net debt (borrowings less cash) 11,978 at June 2021 (~2.9x operating profit 3,731 + D&A 447), up from 7,553 in FY2012, leverage that is visible, not hidden. Pension position, guarantees and contingencies are not in the file, so not fully verified.",
+   "unverified": false
+  },
+  "class8": {
+   "score": 3,
+   "evidence": "Intangibles (brands, goodwill) 10,764 vs equity attributable 6,897 (1.56x, >1x for every year FY2012-21: 1.16-1.67x), so tangible equity is negative. United Spirits consolidation from July 2014 lifted intangibles 7,891 -> 11,231, and FY2020 impairments of 1,357 (India brands) show part of that was overpaid. Acquisitions modest otherwise (Casamigos 2017; acq 0 in FY2019-21) and growth is mainly organic (FY2021 organic net sales +16%; net sales CAGR 2.6% FY2011-21 reported, depressed by FX and disposals). Return on capital including intangibles ~15% after tax vs ~35% on organic capital.",
+   "unverified": false
+  },
+  "total": 28,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 28/40 -> does not fire.",
+  "gate_reason": "No class scores 2 or below (lowest are classes 1, 5, 6 and 8 at 3; classes 5 and 6 are 3 only because evidence is missing and are marked unverified), and the composite of 28/40 is above the 24/40 threshold."
+ },
+ "hindsight_caveat": "Scored only from the evidence file, the rubrics and general knowledge of facts public by 12 Aug 2021. Where general knowledge was used (customer_retention, market_share_stability), files_only_score shows the file-supported score; the files-only moat total is 20 (also narrow). Nothing after the cutoff (Diageo's later trading, guidance, management changes, share-price path) was used, but the scorer is aware Diageo is widely seen as a quality franchise, which could bias judgment calls upward; the conservative scores on ROIC (no peer data) and moat_trend (FY2020-21 below the FY2019 peak) are meant to offset that."
+}

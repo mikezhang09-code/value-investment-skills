@@ -1,0 +1,632 @@
+{
+ "meta": {
+  "ticker": "AAPL",
+  "listing": "NASDAQ",
+  "analysis_date": "2019-11-07",
+  "fiscal_year_end": "09-30",
+  "currency": "USD",
+  "unit": "millions",
+  "scope": "deep_dive",
+  "cyclical": false,
+  "ads_ratio": null,
+  "compounder_candidate": true,
+  "moat_evidence_cutoff": "2019-11-07",
+  "blind_scoring": true,
+  "moat_score": 21,
+  "moat_trend": 2,
+  "moat_scored_on": "2026-12-10",
+  "eq_score": 37,
+  "eq_gate_fired": false
+ },
+ "sources": [
+  {
+   "id": "10K15",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312515356351/d17062d10k.htm",
+   "period": "10K15",
+   "published": "2015-10-28",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K13",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312513416534/d590790d10k.htm",
+   "period": "10K13",
+   "published": "2013-10-30",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K11",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312511282113/d220209d10k.htm",
+   "period": "10K11",
+   "published": "2011-10-26",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K17",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm",
+   "period": "10K17",
+   "published": "2017-11-03",
+   "retrieved": "2026-12-10"
+  },
+  {
+   "id": "10K19",
+   "tier": "filing",
+   "annual": true,
+   "doc": "Apple Form 10-K FY2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+   "period": "10K19",
+   "published": "2019-10-31",
+   "retrieved": "2026-12-10"
+  }
+ ],
+ "shares": {
+  "classes": [
+   {
+    "name": "common",
+    "count": 4443.236,
+    "source": "10-Q p.5"
+   }
+  ],
+  "count_basis": "ordinary",
+  "period_end_count": 4443.236,
+  "period_end_date": "2019-09-28",
+  "dilutive": 31.079,
+  "valuation_count": 4474.315,
+  "weighted_avg_basic": 4617.834,
+  "senior_instrument": {
+   "classification": "none"
+  },
+  "ni_attributable": 55256,
+  "eps_basic": 11.97,
+  "eps_dp": 2,
+  "bvps": null,
+  "equity_attributable": 90488,
+  "dps": null,
+  "dividends_declared": 0,
+  "per_share_currency": "USD",
+  "published_market_caps": [
+   {
+    "source": "MacDailyNews 4 Nov 2019: close $257.50, market value $1.164 trillion",
+    "value": 1164000,
+    "currency": "USD",
+    "struck_at_price": 257.5,
+    "struck_on": "2019-11-04"
+   }
+  ]
+ },
+ "price": {
+  "value": 257.13,
+  "currency": "USD",
+  "date": "2019-11-05",
+  "basis": "ordinary",
+  "p1_timestamp": "Tuesday 5 Nov 2019 close, stated in a dated research note the next morning",
+  "sources": [
+   {
+    "name": "Schaeffer's Investment Research (6 Nov 2019)",
+    "value": 257.13,
+    "date": "2019-11-05"
+   }
+  ],
+  "on_file": []
+ },
+ "treasury": {
+  "as_of": "2019-09-28",
+  "cash": 48844,
+  "short_term_investments": 51713,
+  "term_deposits": 0,
+  "other_liquid": 105341,
+  "restricted_cash": 0,
+  "debt": [
+   5980,
+   10260,
+   91807
+  ],
+  "subsequent_cash_events": []
+ },
+ "statements": {
+  "years": [
+   {
+    "fy": "FY2010",
+    "period_end": "2010-09-30",
+    "basis": "filed",
+    "source": "10K11",
+    "revenue": 65225,
+    "op_profit": 18385,
+    "non_operating": 0,
+    "pretax": 18540,
+    "tax": 4527,
+    "ni": 14013,
+    "invested_capital_organic": -2671,
+    "net_cash_end": 51011,
+    "da": 1027,
+    "ocf": 18595,
+    "capex": 2121
+   },
+   {
+    "fy": "FY2011",
+    "period_end": "2011-09-30",
+    "basis": "filed",
+    "source": "10K11",
+    "revenue": 108249,
+    "op_profit": 33790,
+    "non_operating": 0,
+    "pretax": 34205,
+    "tax": 8283,
+    "ni": 25922,
+    "invested_capital_organic": -4857,
+    "net_cash_end": 81570,
+    "da": 1814,
+    "ocf": 37529,
+    "capex": 7452,
+    "dividends": 0,
+    "buybacks": 0,
+    "acquisitions": 244,
+    "issuance": 0,
+    "other_cash_uses": 718,
+    "break_note": "revenue +66%: iPhone and iPad; organic, no restatement"
+   },
+   {
+    "fy": "FY2012",
+    "period_end": "2012-09-30",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 156508,
+    "op_profit": 55241,
+    "non_operating": 0,
+    "pretax": 55763,
+    "tax": 14030,
+    "ni": 41733,
+    "invested_capital_organic": 203,
+    "net_cash_end": 121251,
+    "da": 3277,
+    "ocf": 50856,
+    "capex": 9402,
+    "dividends": 2488,
+    "buybacks": 0,
+    "acquisitions": 350,
+    "issuance": 0,
+    "other_cash_uses": -275
+   },
+   {
+    "fy": "FY2013",
+    "period_end": "2013-09-30",
+    "basis": "filed",
+    "source": "10K13",
+    "revenue": 170910,
+    "op_profit": 48999,
+    "non_operating": 0,
+    "pretax": 50155,
+    "tax": 13118,
+    "ni": 37037,
+    "invested_capital_organic": -399,
+    "net_cash_end": 129801,
+    "da": 6757,
+    "ocf": 53666,
+    "capex": 9076,
+    "dividends": 10564,
+    "buybacks": 22860,
+    "acquisitions": 496,
+    "issuance": 0,
+    "other_cash_uses": 2205
+   },
+   {
+    "fy": "FY2014",
+    "period_end": "2014-09-30",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 182795,
+    "op_profit": 52503,
+    "non_operating": 0,
+    "pretax": 53483,
+    "tax": 13973,
+    "ni": 39510,
+    "invested_capital_organic": -411,
+    "net_cash_end": 119944,
+    "da": 7946,
+    "ocf": 59713,
+    "capex": 9813,
+    "dividends": 11126,
+    "buybacks": 45000,
+    "acquisitions": 3765,
+    "issuance": 0,
+    "other_cash_uses": 108
+   },
+   {
+    "fy": "FY2015",
+    "period_end": "2015-09-30",
+    "basis": "filed",
+    "source": "10K15",
+    "revenue": 233715,
+    "op_profit": 71230,
+    "non_operating": 0,
+    "pretax": 72515,
+    "tax": 19121,
+    "ni": 53394,
+    "invested_capital_organic": -8533,
+    "net_cash_end": 141204,
+    "da": 11257,
+    "ocf": 81266,
+    "capex": 11488,
+    "dividends": 11561,
+    "buybacks": 35253,
+    "acquisitions": 343,
+    "issuance": 0,
+    "other_cash_uses": 1292
+   },
+   {
+    "fy": "FY2016",
+    "period_end": "2016-09-30",
+    "basis": "filed",
+    "source": "10K17",
+    "revenue": 215639,
+    "op_profit": 60024,
+    "non_operating": 0,
+    "pretax": 61372,
+    "tax": 15685,
+    "ni": 45687,
+    "invested_capital_organic": -3607,
+    "net_cash_end": 150553,
+    "da": 10505,
+    "ocf": 65824,
+    "capex": 13548,
+    "dividends": 12150,
+    "buybacks": 29722,
+    "acquisitions": 297,
+    "issuance": 0,
+    "other_cash_uses": -423
+   },
+   {
+    "fy": "FY2017",
+    "period_end": "2017-09-30",
+    "basis": "filed",
+    "source": "10K17+10K19",
+    "revenue": 229234,
+    "op_profit": 61344,
+    "non_operating": 0,
+    "pretax": 64089,
+    "tax": 15738,
+    "ni": 48351,
+    "invested_capital_organic": 3070,
+    "net_cash_end": 153215,
+    "da": 10157,
+    "ocf": 64225,
+    "capex": 12451,
+    "dividends": 12769,
+    "buybacks": 32900,
+    "acquisitions": 329,
+    "issuance": 0,
+    "other_cash_uses": 2161,
+    "cash_begin": 20484,
+    "icf": -46446,
+    "cff": -17974,
+    "fx_effect": 0,
+    "cash_end": 20289,
+    "equity_begin": 128249,
+    "equity_end": 134047,
+    "oci_and_other": 3116,
+    "equity_note": "back-solved from the balance sheets and cash dividends/buybacks paid: holds share-based compensation credits, net shares withheld for taxes, OCI on securities and the declared-vs-paid timing of dividends",
+    "basis_note": "cash flow as presented in the FY2019 10-K (restricted-cash basis)"
+   },
+   {
+    "fy": "FY2018",
+    "period_end": "2018-09-30",
+    "basis": "filed",
+    "source": "10K19",
+    "revenue": 265595,
+    "op_profit": 70898,
+    "non_operating": 0,
+    "pretax": 72903,
+    "tax": 13372,
+    "ni": 59531,
+    "invested_capital_organic": 11161,
+    "net_cash_end": 122617,
+    "da": 10903,
+    "ocf": 77434,
+    "capex": 13313,
+    "dividends": 13712,
+    "buybacks": 72738,
+    "acquisitions": 721,
+    "issuance": 0,
+    "other_cash_uses": 7319,
+    "cash_begin": 20289,
+    "icf": 16066,
+    "cff": -87876,
+    "fx_effect": 0,
+    "cash_end": 25913,
+    "equity_begin": 134047,
+    "equity_end": 107147,
+    "oci_and_other": 19,
+    "equity_note": "back-solved from the balance sheets and cash dividends/buybacks paid: holds share-based compensation credits, net shares withheld for taxes, OCI on securities and the declared-vs-paid timing of dividends",
+    "basis_note": "goodwill, acquired intangibles and non-current deferred revenue are inside other non-current lines from FY2018"
+   },
+   {
+    "fy": "FY2019",
+    "period_end": "2019-09-30",
+    "basis": "filed",
+    "source": "10K19",
+    "revenue": 260174,
+    "op_profit": 63930,
+    "non_operating": 0,
+    "pretax": 65737,
+    "tax": 10481,
+    "ni": 55256,
+    "invested_capital_organic": 10162,
+    "net_cash_end": 97851,
+    "da": 12547,
+    "ocf": 69391,
+    "capex": 10495,
+    "dividends": 14119,
+    "buybacks": 66897,
+    "acquisitions": 624,
+    "issuance": 0,
+    "other_cash_uses": -2882,
+    "cash_begin": 25913,
+    "icf": 45896,
+    "cff": -90976,
+    "fx_effect": 0,
+    "cash_end": 50224,
+    "equity_begin": 107147,
+    "equity_end": 90488,
+    "oci_and_other": 9101,
+    "equity_note": "back-solved from the balance sheets and cash dividends/buybacks paid: holds share-based compensation credits, net shares withheld for taxes, OCI on securities and the declared-vs-paid timing of dividends",
+    "basis_note": "goodwill, acquired intangibles and non-current deferred revenue are inside other non-current lines"
+   }
+  ]
+ },
+ "owner_earnings": {
+  "method": "margin",
+  "components": {
+   "FY2017": {
+    "op_profit": 61344,
+    "non_operating": 0,
+    "da": 10157,
+    "wc_adjustment": 0,
+    "tax_rate": 0.203,
+    "maintenance_capex": 10311.2
+   },
+   "FY2018": {
+    "op_profit": 70898,
+    "non_operating": 0,
+    "da": 10903,
+    "wc_adjustment": 0,
+    "tax_rate": 0.203,
+    "maintenance_capex": 10903
+   },
+   "FY2019": {
+    "op_profit": 63930,
+    "non_operating": 0,
+    "da": 12547,
+    "wc_adjustment": 0,
+    "tax_rate": 0.203,
+    "maintenance_capex": 10495
+   }
+  },
+  "adjustments": [],
+  "value": 54557.2161,
+  "maintenance_capex_basis": "Greenwald (capex less (PP&E + acquired intangibles) / revenue x revenue growth; a shrinking year adds nothing back), floored at total D&A because the 10-K does not print PP&E depreciation separately (addendum \u00a75)",
+  "tax_rate_basis": "3-year average of tax / operating income = 20.3% (addendum \u00a75)"
+ },
+ "fx": [],
+ "stakes": [],
+ "notes": {
+  "D3.weighted": "the FY2019 weighted average is 3.9% above the period-end count because Apple repurchased US$66.9bn of stock during FY2019",
+  "D6.cumulative": "other_cash_uses = net investing outflow less capex, acquisitions and the change in marketable securities (which net cash already counts); share issuance to employees and tax withholding are not itemised"
+ },
+ "provenance": {
+  "shares.classes[common].count": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "Common stock ... 4,443,236 (thousands) shares issued and outstanding, September 28, 2019",
+   "quote_scale": 0.001,
+   "verified": {
+    "value_read": 4443.236,
+    "asked_as": "shares issued and outstanding, common stock line",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.ni_attributable": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "29",
+   "quote": "Net income 55,256",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 55256,
+    "asked_as": "Net income FY2019",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.eps_basic": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "17/29",
+   "quote": "Basic earnings per share 11.97",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 11.97,
+    "asked_as": "Basic EPS FY2019 (read 2026-12-10 from Item 6 and the statement)",
+    "read_on": "2026-12-10"
+   }
+  },
+  "shares.equity_attributable": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "Total shareholders' equity 90,488",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 90488,
+    "asked_as": "Total shareholders' equity",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.cash": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "Cash and cash equivalents 48,844",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 48844,
+    "asked_as": "Cash and cash equivalents",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.short_term_investments": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "Marketable securities (current) 51,713",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 51713,
+    "asked_as": "Marketable securities, current",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.term_deposits": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "no term-deposit line; non-current marketable securities are recorded under other_liquid",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 0,
+    "asked_as": "no line",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.other_liquid": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "Marketable securities (non-current) 105,341",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 105341,
+    "asked_as": "Marketable securities, non-current",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2019].revenue": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "29",
+   "quote": "Total net sales 260,174",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 260174,
+    "asked_as": "Total net sales",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2019].op_profit": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "29",
+   "quote": "Operating income 63,930",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 63930,
+    "asked_as": "Operating income",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2019].ni": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "29",
+   "quote": "Net income 55,256",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 55256,
+    "asked_as": "Net income",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2019].da": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "33",
+   "quote": "Depreciation and amortization 12,547",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 12547,
+    "asked_as": "Depreciation and amortization",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2019].capex": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "33",
+   "quote": "Payments for acquisition of property, plant and equipment (10,495)",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10495,
+    "asked_as": "Payments for acquisition of PP&E",
+    "read_on": "2026-12-10"
+   }
+  },
+  "statements.years[FY2019].ocf": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "33",
+   "quote": "Cash generated by operating activities 69,391",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 69391,
+    "asked_as": "Cash generated by operating activities",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[0]": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "Commercial paper 5,980",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 5980,
+    "asked_as": "Commercial paper",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[1]": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "Term debt (current) 10,260",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 10260,
+    "asked_as": "Term debt, current",
+    "read_on": "2026-12-10"
+   }
+  },
+  "treasury.debt[2]": {
+   "basis": "filed",
+   "source": "10K19",
+   "page": "31",
+   "quote": "Term debt (non-current) 91,807",
+   "quote_scale": 1,
+   "verified": {
+    "value_read": 91807,
+    "asked_as": "Term debt, non-current",
+    "read_on": "2026-12-10"
+   }
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "evidence_cutoff": "2003-04-22",
+ "moat": {
+  "pricing_power": {
+   "score": 3,
+   "evidence": "Gross margin 20.4% FY1993, 20.8% FY1998, 21.5% FY2003 (AR03 field notes): stable-to-rising within +/-3 pts over 10 yrs despite mix shift to lower-margin grocery (Supercenters) and SAM'S (3.2% segment margin). Business model is everyday low price, not above-inflation price increases; no evidence of raising prices above inflation. Anchor 3.",
+   "basis": "files",
+   "files_only_score": 3
+  },
+  "customer_retention": {
+   "score": 3,
+   "evidence": "Files carry no repeat-purchase or SAM'S membership renewal rate (membership fees sit inside other income 2,001 FY2003 but no renewal %). General knowledge to Apr 2003: weekly habitual grocery/general-merchandise trips at Supercenters (1,258 at Jan 2003) and recurring club membership support roughly anchor-3 repeat purchase; switching costs for shoppers are nil. Files alone: data gap -> 2.",
+   "basis": "general knowledge",
+   "files_only_score": 2
+  },
+  "market_share_stability": {
+   "score": 5,
+   "evidence": "Revenue 55,484 FY1993 -> 244,524 FY2003 (revenue CAGR 16.0%), growth of 11-22% in every year FY1994-2003 vs US retail growth of roughly 4-5%/yr (general knowledge) = share gained in every year; Fortune 500 No.1 by revenue (Mar 2003); main discount rival Kmart in Chapter 11 since Jan 2002 and closing stores. Files show the growth but not a measured share series -> files-only 4.",
+   "basis": "general knowledge",
+   "files_only_score": 4
+  },
+  "returns_on_capital": {
+   "score": 4,
+   "evidence": "Organic ROIC (NOPAT on avg operating IC, file definitions): FY1995 14.7%, FY1996 13.1%, FY1997 13.2%, FY1998 14.7%, FY1999 17.2%, FY2000 18.6%, FY2001 17.7%, FY2002 16.8%, FY2003 17.6% (NOPAT 8,831; IC 52,805). Including goodwill 9,521, FY2003 ROIC ~14.9%. ROE 21.6% FY2003. At a ~9% rate this is ~6-9 pts above, rising; no peer series in files to test the >10 pt / peer-median anchor -> between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "barriers_to_entry": {
+   "score": 4,
+   "evidence": "Scale distribution/purchasing cost advantage; no new entrant gained scale in US discount retail in the 10 years to 2003; incumbent Kmart failed (Chapter 11 Jan 2002); Supercenter grocery expansion pressuring supermarket chains. Barrier is scale/cost (structural-leaning) rather than network/regulation/switching cost, and Target/Costco remain credible competitors -> between 3 and 5.",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "moat_trend": {
+   "score": 4,
+   "evidence": "Share rising for 3+ yrs for a non-cyclical reason (Supercenter roll-out; revenue +12.3% FY2003, +13.8% FY2002, +15.9% FY2001); gross margin up 20.8% FY1998 -> 21.5% FY2003; ROIC 13-15% FY1995-98 -> 17-18% FY1999-2003; International segment profit 1,305 -> 2,033. Offsets: operating margin drifted 6.0% FY2000 -> 5.6% FY2003 (SG&A 15.0% -> 16.8% of sales FY1993-2003), SAM'S profit flat at 1,028, Germany loss-making since 1998. Between stable (3) and rising (5).",
+   "basis": "files",
+   "files_only_score": 4
+  },
+  "total": 23,
+  "files_only_total": 21,
+  "class": "narrow (18-23)"
+ },
+ "eq": {
+  "class1": {
+   "score": 4,
+   "evidence": "One-time items small: FY2000 cumulative effect of accounting change -198 (SAM'S membership fee recognition, 3.7% of NI 5,377) and a FY2000 lawsuit settlement (ROA 9.5% vs 9.8% ex-settlement). Other income 2,001 FY2003 is largely recurring membership/rental income. Pending wage-and-hour and Dukes class actions are a recurring-litigation risk. Normalized vs reported gap <10%.",
+   "unverified": false
+  },
+  "class2": {
+   "score": 4,
+   "evidence": "No dilution: weighted basic shares 4,465 FY2001, 4,465 FY2002, 4,430 FY2003; shares outstanding 4,395 Jan 2003, 4,386 Mar 2003. Buybacks FY1999-2003 1,202/101/193/1,214/3,232 vs issuance 581 (FY2001). Diluted 4,446 vs basic 4,430 (0.4% overhang). Per-share series only for FY2001-03 in files, so 10-yr per-share CAGR not computable -> 4 not 5.",
+   "unverified": false
+  },
+  "class3": {
+   "score": 5,
+   "evidence": "No investment portfolio: cash 2,758 vs revenue 244,524; interest is a net cost (net interest 925 FY2003); operating profit 13,644 is all retail operations. Minority interest 1,362 (Wal-Mart de Mexico float) is consolidated and deducted transparently.",
+   "unverified": false
+  },
+  "class4": {
+   "score": 5,
+   "evidence": "OCF/NI FY1999-2003: 1.71, 1.52, 1.53, 1.54, 1.56 (5-yr avg 1.57). Inventory days (approx, COGS ~79% of sales) fell from ~79 FY1996 to ~47 FY2003; AP/inventory 0.37 FY1994 -> 0.69 FY2003. Receivables 2,108 = 0.9% of revenue. No customer concentration (retail).",
+   "unverified": false
+  },
+  "class5": {
+   "score": 5,
+   "evidence": "FY2003 pro forma option cost 84 net of tax (1.0% of NI 8,039; ~0.03% of revenue). Company announced Aug 2002 it will expense options from 1 Feb 2003 with retroactive restatement (retained earnings -348). No non-GAAP add-back.",
+   "unverified": false
+  },
+  "class6": {
+   "score": 3,
+   "evidence": "Files contain no related-party transactions note or volume data. (Walton family is the controlling holder; no RPT figures in evidence.) Missing evidence -> 3, cannot fire gate.",
+   "unverified": true
+  },
+  "class7": {
+   "score": 3,
+   "evidence": "Capital leases on balance sheet (3,001 + 176 current) and treated as debt; litigation contingencies disclosed (Dukes, wage-and-hour). But operating lease commitments - the main off-balance-sheet item for a retailer - are not in the evidence file, so true net debt cannot be computed. Scored 3 as missing evidence on the main item.",
+   "unverified": true
+  },
+  "class8": {
+   "score": 4,
+   "evidence": "Growth mostly organic (store openings): acquisitions 855 FY1999, 10,419 FY2000 (ASDA), 627 FY2001, 0 FY2002, 749 FY2003 vs capex 3.7-9.4bn/yr. Goodwill 9,521 = 24% of equity 39,337 (<30% healthy). Organic ROIC 17.6% vs ~14.9% incl. goodwill FY2003. Germany acquisitions (1998) loss-making; one large deal (ASDA) inside the window -> 4.",
+   "unverified": false
+  },
+  "total": 33,
+  "gate_fired": false,
+  "gate_line": "Gate: 0 classes <=2, composite 33/40 -> does not fire.",
+  "gate_reason": "No class scores <=2 and composite is above 24/40. Classes 6 and 7 are unverified (scored 3 for missing evidence) and cannot fire the gate in any case."
+ },
+ "hindsight_caveat": "Scored only from the evidence file (FY1993-FY2003 annual-report figures and facts public by 22 Apr 2003) plus general knowledge public by that date (US retail market growth ~4-5%/yr, habitual shopping/club membership behaviour). No post-April-2003 business or stock outcomes were used. The scorer nonetheless knows Wal-Mart's later history, so some unconscious hindsight cannot be ruled out; criteria marked 'general knowledge' carry a files_only_score to bound that."
+}
